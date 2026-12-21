@@ -299,7 +299,7 @@ export function countsOf(q: ReturnType<typeof scheduleRows>) {
 }
 
 /** Chooses the next card. `exclude` avoids showing the card that was just answered twice in a row. */
-export function next(host: QueueHost, scope: StudyScope, opts: { exclude?: number } = {}): { card: StudyCard | null; counts: ReturnType<typeof countsOf> } {
+export function next(host: QueueHost, scope: StudyScope, opts: { exclude?: number | number[] } = {}): { card: StudyCard | null; counts: ReturnType<typeof countsOf> } {
   const read = () => pickNext(host, scope, opts);
   return scope.deck ? read() : host.engine.withDeckRead(read);
 }
@@ -313,10 +313,11 @@ function nextQueue(host: QueueHost, scope: StudyScope) {
   return scheduleRows(host, scope, selection, t, rows);
 }
 
-function pickNext(host: QueueHost, scope: StudyScope, opts: { exclude?: number }) {
+function pickNext(host: QueueHost, scope: StudyScope, opts: { exclude?: number | number[] }) {
   const q = nextQueue(host, scope);
   const counts = countsOf(q);
-  const not = (list: Candidate[]) => opts.exclude === undefined ? list : list.filter((c) => c.id !== opts.exclude);
+  const excluded = new Set([opts.exclude ?? []].flat());
+  const not = (list: Candidate[]) => list.filter((c) => !excluded.has(c.id));
   const learningNow = not(q.ahead ? q.learning : q.learning.filter((c) => c.due <= q.nowIso));
   const reviews = not(q.reviews);
   const news = not(q.news);

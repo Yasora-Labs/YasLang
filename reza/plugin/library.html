@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reza Study Workspace</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{color-scheme:dark;--rz-bg:#111827;--rz-surface:#182435;--rz-border:#354559;--rz-ink:#f1f5fb;--rz-muted:#b2c2d5;--rz-accent:#83dfcf}
+html,body{margin:0;padding:0;min-width:0;width:100%;min-height:100%;background:#111827;color:#f1f5fb;font:14px/1.5 system-ui,-apple-system,sans-serif;direction:ltr}
+html{overflow-x:hidden}
+body{display:block;position:static;text-align:left}
+#rz-root{position:relative;display:block;left:0;top:0;float:none;transform:none;width:100%;max-width:820px;min-width:0;margin:0;padding:22px 18px 36px;overflow-wrap:anywhere;isolation:isolate}
+#rz-root *{min-width:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:30px;line-height:1.2;letter-spacing:-.035em}h2{font-size:20px}h3{font-size:16px}
+small,.muted,footer{color:#b2c2d5}button,input,select,textarea{font:inherit;color:#f1f5fb}
+button{cursor:pointer;background:#182435;border:1px solid #354559;border-radius:10px;padding:9px 13px;min-height:40px;max-width:100%;overflow-wrap:anywhere}
+button:hover{border-color:#83dfcf}button:focus-visible,input:focus-visible{outline:2px solid #83dfcf;outline-offset:2px}
+.primary,nav button[aria-selected=true]{background:#83dfcf;color:#102b2b;border-color:#83dfcf;font-weight:650}
+nav{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 18px;position:sticky;top:0;padding:8px 0;background:#111827;z-index:2}
+nav button{white-space:nowrap;flex:0 1 auto;padding:8px 12px}
+.panel{background:#182435;border:1px solid #354559;border-radius:16px;padding:16px;margin:12px 0}
+.hero{background:linear-gradient(125deg,#243d68,#204d50);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.hero small{color:#dcecff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:11px 0}
+#summary,#progressSummary{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{text-align:left;min-height:110px;border-top:3px solid var(--rz-tile,#83dfcf);display:flex;flex-direction:column;justify-content:space-between;gap:4px;padding:12px;width:100%}.icon{font-size:23px}.lang-mark{font-size:14px;letter-spacing:.08em;font-weight:750;border:1px solid #53677d;border-radius:6px;padding:3px 8px;align-self:flex-start;color:#f1f5fb}
+.metric{padding:12px;border:1px solid #354559;border-radius:12px;background:#182435}.metric b{display:block;font-size:25px;font-variant-numeric:tabular-nums}
+.bar{height:9px;background:#354559;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:#83dfcf;border-radius:10px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.stack{display:grid;gap:9px}input,select,textarea{background:#111827;border:1px solid #354559;border-radius:8px;padding:9px;width:100%;max-width:100%}label{display:grid;gap:4px}textarea{resize:vertical;min-height:100px;font-family:ui-monospace,monospace;font-size:12px}
+.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;margin-top:8px}.day{padding:4px 1px;border-radius:7px;background:#243047;min-height:35px}.today{outline:2px solid #83dfcf}.goal{background:#514326}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;align-items:end;text-align:center}.column{background:#83dfcf;border-radius:4px 4px 0 0;min-height:2px}.plot{height:90px;display:flex;align-items:end;justify-content:center}
+.notice{color:#ffd695}.hidden,[hidden]{display:none!important}.crumb{margin:10px 0}.tag{border:1px solid #354559;border-radius:20px;padding:4px 10px}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.empty{padding:12px;color:#b2c2d5}footer{margin-top:20px}
+@media(max-width:580px){#rz-root{padding:12px 10px 24px}h1{font-size:24px}.panel{padding:12px}.split{grid-template-columns:minmax(0,1fr)}nav{position:static;gap:5px;margin:8px 0 12px}nav button{flex:1 1 28%;font-size:12px;padding:7px 5px}.metric{padding:8px}.metric b{font-size:20px}.tile{min-height:92px;padding:10px}}
+@media(max-width:300px){#summary,#progressSummary{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:minmax(0,1fr)}}
+
+#rz-root{width:100%;max-width:none;min-height:100vh;padding:clamp(12px,2.1vw,30px);display:flex;flex-direction:column}
+#rz-root footer{margin-top:auto;padding-top:20px}
+#tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+#homeTopics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+#homeTopics .panel{margin:0}
+.topic{display:flex;justify-content:space-between;text-align:left;width:100%;gap:8px;margin-top:6px;min-height:40px}
+.topic small{flex-shrink:0}
+#progress,#sync{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#progress>h2,#progress>#progressSummary,#sync>h2{grid-column:1/-1}
+#progress>.panel,#sync>.panel{margin:0}
+#calendar .split{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+#calendar .day{min-height:44px}
+@media(min-width:1000px){#rz-root nav button{min-width:120px}.hero{padding:22px}.tile{min-height:120px}}
+@media(max-width:720px){#progress,#sync,#calendar .split,#homeTopics{grid-template-columns:minmax(0,1fr)}#rz-root nav{position:static}#rz-root nav button{flex:1 1 28%}}
+@media(max-width:420px){#languages{grid-template-columns:minmax(0,1fr)}.metric{padding:7px}.metric b{font-size:20px}.metric small{font-size:11px}.hero .primary{width:100%}}
+
+/* Phone first: one row of tabs, two big language tiles, topics as tiles. */
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+nav button{font-size:11px;padding:8px 2px;min-height:44px}
+.tile.lang{min-height:150px}.tile.lang strong{font-size:17px}.tile .go{color:var(--rz-tile);font-weight:700}
+#homeTopics{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+#homeTopics .panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#homeTopics h3{grid-column:1/-1}
+.topic{flex-direction:column;justify-content:space-between;margin-top:0;min-height:72px}
+</style></head><body><div id="rz-root">
+<header><div><h1>Study Workspace</h1></div><span class="tag" id="connection">Connecting</span></header>
+<nav aria-label="Workspace sections" id="tabs"></nav>
+<section id="home" class="page">
+<div class="grid" id="languages"></div>
+<p class="muted" id="queue"></p>
+<h2>Study by topic</h2><div id="homeTopics"></div><div class="row"><button id="nativeLibrary">Classic library</button><button id="nativeBrowse">Browse cards</button><button id="nativeSettings">Settings</button></div>
+</section>
+<section id="library" class="page" hidden>
+<h2>Library</h2><div class="row crumb" id="crumb"></div><label>Search decks<input id="search" type="search" placeholder="Search by name"></label><div class="grid" id="tiles"></div>
+</section>
+<section id="progress" class="page" hidden>
+<h2>Progress</h2><div class="grid" id="progressSummary"></div>
+<div class="panel"><h3>Review queue by category</h3><p class="muted">Category totals before daily study limits. Open native statistics for actual review history.</p><div id="queueBars" class="stack"></div></div>
+<div class="panel"><h3>Weekly study log</h3><p class="muted">Manually recorded totals in this workspace.</p><div id="week" class="week"></div><button id="nativeStats">Open native statistics →</button></div>
+</section>
+<section id="calendar" class="page" hidden>
+<h2>Calendar & goals</h2><div class="split"><div class="panel"><div class="row"><button id="prev" aria-label="Previous month">‹</button><h3 id="month"></h3><button id="next" aria-label="Next month">›</button></div><div id="calendarGrid" class="calendar"></div></div>
+<div class="panel"><h3>Study goal</h3><form id="goalForm" class="stack"><label>Goal name<input id="goalName" required value="C1 speaking"></label><label>Deadline<input id="deadline" type="date" required></label><label>Target cards<input id="target" type="number" min="1" value="1200" required></label><button class="primary">Save goal</button></form><p id="goalInfo" class="muted"></p><form id="logForm" class="stack"><label>Study date<input id="logDate" type="date" required></label><label>Cards studied<input id="logCount" type="number" min="0" value="0" required></label><button>Save daily log</button></form></div></div>
+<button id="nativeAgenda">Open native agenda →</button>
+</section>
+<section id="sync" class="page" hidden>
+<h2>Devices & sync</h2><div class="panel stack"><h3>Mac and phone</h3><p>Use Etude's native encrypted collection sync to transfer cards and review history. This workspace does not sync collections itself.</p><button class="primary" id="nativeSync">Open Etude settings →</button><ol><li>Back up your collection on the Mac.</li><li>Configure the native sync folder or supported cloud option in Etude.</li><li>Use the same sync destination and credentials on your phone, if its Etude client supports it.</li><li>Check card and review counts on both devices before studying on both.</li></ol><p class="notice">Live sync with the Mac is not set up. Move progress with Settings → Data backup; restoring replaces everything on the receiving device.</p></div>
+<div class="panel"><h3>Workspace preferences</h3><p class="muted">Goal and manual log are stored in plugin storage when available.</p><div class="stack"><p class="muted">Copy the backup text to save your planner outside Etude, or paste a previous backup below.</p><div class="row"><button id="exportPlan">Show backup text</button><button id="importPlan">Replace plan from text</button></div><label>Planner backup (JSON)<textarea id="planText" spellcheck="false" placeholder="Show or paste a planner backup"></textarea></label><p class="muted">Import replaces only this workspace’s goal and manual study log, never flashcards or native review history.</p></div></div>
+</section>
+<p id="status" role="status" class="notice"></p><footer>Reza Language Studio · 0.4.1</footer>
+</div><script>
+const $=id=>document.getElementById(id);
+const host=typeof etude!=='undefined'?etude:null;
+const pages=[['home','⌂ Home'],['library','▦ Library'],['progress','▥ Progress'],['calendar','▦ Calendar'],['sync','⇄ Sync']];
+let decks=[],path=[],active='home',plan={name:'C1 speaking',deadline:'',target:1200,logs:{}},month=new Date();
+month.setDate(1);
+const key=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+const today=key(new Date());
+const number=n=>Number.isFinite(Number(n))?Math.max(0,Number(n)):0;
+function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+function button(text,fn,cls){const n=node('button',text,cls);n.onclick=fn;return n}
+function message(s){$('status').textContent=s}
+async function go(url){if(!host){message('Preview only');return}try{await host.ui.navigate(url)}catch(e){message(String(e))}}
+function study(name=''){return go('/study'+(name?'?deck='+encodeURIComponent(name):''))}
+function show(p){active=p;document.querySelectorAll('.page').forEach(x=>x.hidden=x.id!==p);document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.page===p)));message('');if(p==='library')renderLibrary();if(p==='progress')renderProgress();if(p==='calendar')renderCalendar();window.scrollTo(0,0)}
+for(const [id,label] of pages){const b=button(label,()=>show(id));b.dataset.page=id;b.setAttribute('aria-selected',String(id==='home'));$('tabs').append(b)}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>show(b.dataset.page));
+const leaves=()=>decks.filter(d=>!decks.some(x=>x.name.startsWith(d.name+'::')));
+const under=(d,p)=>!p.length||p.every((s,i)=>d.name.split('::')[i]===s);
+const due=d=>number(d.learning)+number(d.review);
+function totals(list){return {cards:list.reduce((a,d)=>a+number(d.cards),0),new:list.reduce((a,d)=>a+number(d.new),0),due:list.reduce((a,d)=>a+due(d),0)}}
+function metric(label,value){const n=node('div',undefined,'metric');n.append(node('small',label),node('b',String(value)));return n}
+const icons=['✦','◆','❝','↔','∞','●','▦','◎'],colors=['#a78bfa','#2dd4bf','#60a5fa','#f59e0b','#f472b6','#22d3ee','#94a3b8','#fb923c'];
+function languageMark(label){return /deutsch|german/i.test(label)?'DE':/english|englisch/i.test(label)?'EN':''}
+function tile(label,sub,i,fn,root=false){const b=button('',fn,'tile'),mark=root?languageMark(label):'';b.style.setProperty('--rz-tile',mark==='DE'?'#a78bfa':mark==='EN'?'#2dd4bf':colors[i%8]);b.append(node('span',mark||icons[i%8],mark?'lang-mark':'icon'),node('strong',label),node('small',sub));return b}
+function home(){const box=$('languages');box.replaceChildren();for(const l of [...new Set(decks.map(d=>d.name.split('::')[0]))]){const root=decks.find(d=>d.name===l)||totals(leaves().filter(d=>under(d,[l])));const n=number(root.new),d=root.due!==undefined?number(root.due):due(root);const t=tile(l,d+' due · '+n+' new today',0,()=>study(l),true);t.classList.add('lang');t.append(node('span',n+d?'Start →':'Done for today','go'));box.append(t)}$('queue').textContent='Each button studies one language only. The other language is on the back of the card.'}
+function renderLibrary(){const q=$('search').value.toLowerCase();$('crumb').replaceChildren(button('All languages',()=>{path=[];$('search').value='';renderLibrary()}));path.forEach((s,i)=>$('crumb').append(button(s,()=>{path=path.slice(0,i+1);$('search').value='';renderLibrary()})));const groups=new Map();for(const d of decks){const parts=d.name.split('::');if(q){if(d.name.toLowerCase().includes(q))groups.set(d.name,{label:d.name,parts,leaf:!decks.some(x=>x.name.startsWith(d.name+'::'))});continue}if(!under(d,path)||parts.length<=path.length)continue;const sub=parts.slice(0,path.length+1),full=sub.join('::');groups.set(full,{label:sub.at(-1),parts:sub,leaf:!decks.some(x=>x.name.startsWith(full+'::'))})}
+$('tiles').replaceChildren();let i=0;for(const [full,v] of groups){const t=totals(leaves().filter(d=>under(d,v.parts)));$('tiles').append(tile(v.label,t.cards+' cards · '+t.due+' due',i++,()=>{if(v.leaf)go('/deck?name='+encodeURIComponent(full));else{path=v.parts;$('search').value='';renderLibrary()}},v.parts.length===1))}if(!groups.size)$('tiles').append(node('p','No matching decks.','empty'))}
+$('nativeLibrary').onclick=()=>go('/?library=1');$('nativeBrowse').onclick=()=>go('/browse');$('nativeSettings').onclick=()=>go('/settings#plugins');$('search').oninput=renderLibrary;
+function renderProgress(){const t=totals(leaves());$('progressSummary').replaceChildren(metric('Cards',t.cards),metric('Due',t.due),metric('New in categories',t.new));const g=new Map();for(const d of leaves()){const l=d.name.split('::').slice(0,2).join(' / ');g.set(l,(g.get(l)||0)+due(d)+number(d.new))}const sorted=[...g].sort((a,b)=>b[1]-a[1]);const max=Math.max(1,...sorted.map(x=>x[1]));$('queueBars').replaceChildren();for(const [l,n] of sorted){const r=node('div');r.append(node('small',l+' · '+n));const b=node('div',undefined,'bar'),f=node('i');f.style.width=100*n/max+'%';b.append(f);r.append(b);$('queueBars').append(r)}const w=$('week');w.replaceChildren();let ds=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);ds.push(d)}const m=Math.max(1,...ds.map(d=>number(plan.logs[key(d)])));for(const d of ds){const n=number(plan.logs[key(d)]),c=node('div'),plot=node('div',undefined,'plot'),bar=node('div',undefined,'column');bar.style.height=100*n/m+'%';bar.style.width='65%';plot.append(bar);c.append(node('small',String(n)),plot,node('small',d.toLocaleDateString('en',{weekday:'short'})));w.append(c)}}
+$('nativeStats').onclick=()=>go('/stats');$('nativeAgenda').onclick=()=>go('/agenda');$('nativeSync').onclick=()=>go('/settings#sync');
+async function persist(){try{if(host)await host.storage.set('workspacePlan',plan);else localStorage.setItem('workspacePlan',JSON.stringify(plan));message('Plan saved.')}catch(e){message('Save failed: '+e)}}
+function validDate(s){if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;const d=new Date(s+'T12:00:00');return !Number.isNaN(d.getTime())&&key(d)===s}
+function valid(p){return p&&typeof p.name==='string'&&p.name.trim().length>0&&p.name.length<=200&&validDate(p.deadline)&&Number.isInteger(p.target)&&p.target>0&&p.target<=1000000&&p.logs&&typeof p.logs==='object'&&!Array.isArray(p.logs)&&Object.keys(p.logs).length<=3660&&Object.entries(p.logs).every(([k,v])=>validDate(k)&&k<=today&&Number.isInteger(v)&&v>=0&&v<=1000000)}
+function renderCalendar(){const y=month.getFullYear(),m=month.getMonth();$('month').textContent=month.toLocaleDateString('en',{month:'long',year:'numeric'});const c=$('calendarGrid');c.replaceChildren();for(const d of ['M','T','W','T','F','S','S'])c.append(node('small',d));for(let i=0;i<(new Date(y,m,1).getDay()+6)%7;i++)c.append(node('span'));for(let i=1;i<=new Date(y,m+1,0).getDate();i++){const k=key(new Date(y,m,i));const b=button(String(i),()=>{$('logDate').value=k;$('logCount').value=number(plan.logs[k])},'day'+(k===today?' today':'')+(k===plan.deadline?' goal':''));b.style.minHeight='36px';b.style.padding='4px';c.append(b)}$('goalName').value=plan.name;$('deadline').value=plan.deadline;$('target').value=plan.target;const total=Object.values(plan.logs).reduce((a,n)=>a+number(n),0);const remaining=Math.max(0,plan.target-total),days=Math.max(0,Math.ceil((new Date(plan.deadline+'T12:00:00')-new Date(today+'T12:00:00'))/86400000)+1);$('goalInfo').textContent=total+' / '+plan.target+' cards logged · '+remaining+' remaining · '+(days?Math.ceil(remaining/days)+' per day': 'Deadline passed')}
+$('prev').onclick=()=>{month.setMonth(month.getMonth()-1);renderCalendar()};$('next').onclick=()=>{month.setMonth(month.getMonth()+1);renderCalendar()};
+$('goalForm').onsubmit=async e=>{e.preventDefault();const p={...plan,name:$('goalName').value.trim(),deadline:$('deadline').value,target:Number($('target').value)};if(!valid(p)){message('Invalid goal.');return}plan=p;renderCalendar();await persist()};
+$('logForm').onsubmit=async e=>{e.preventDefault();const k=$('logDate').value,n=Number($('logCount').value);if(!validDate(k)||k>today||!Number.isInteger(n)||n<0||n>1000000){message('Invalid daily total.');return}plan.logs[k]=n;renderCalendar();await persist()};
+$('exportPlan').onclick=()=>{$('planText').value=JSON.stringify(plan,null,2);$('planText').focus();$('planText').select();message('Backup text selected. Copy it to save your planner.')};
+$('importPlan').onclick=async()=>{try{const raw=$('planText').value;if(raw.length>1000000)throw Error('Backup too large');const p=JSON.parse(raw);if(!valid(p))throw Error('Invalid planner backup');const previous=plan;plan={name:p.name.trim(),deadline:p.deadline,target:p.target,logs:{...p.logs}};try{if(host)await host.storage.set('workspacePlan',plan);else localStorage.setItem('workspacePlan',JSON.stringify(plan))}catch(e){plan=previous;throw e}renderCalendar();renderProgress();message('Planner backup imported.')}catch(err){message('Import failed: '+String(err))}};
+
+function renderHomeTopics(){
+ const box=$('homeTopics');box.replaceChildren();
+ const roots=[...new Set(decks.map(d=>d.name.split('::')[0]))];
+ for(const root of roots){
+  const panel=node('div',undefined,'panel');
+  panel.append(node('h3',root));
+  const names=[...new Set(decks.filter(d=>d.name.startsWith(root+'::')).map(d=>d.name.split('::')[1]))].sort();
+  for(const name of names){
+   const b=button('',()=>{
+    const full=root+'::'+name;
+    if(decks.some(d=>d.name.startsWith(full+'::'))){
+     path=[root,name];$('search').value='';show('library');
+    }else go('/deck?name='+encodeURIComponent(full));
+   },'topic');
+   const t=totals(leaves().filter(d=>under(d,[root,name]))),count=t.new+t.due;
+   b.append(node('span',name),node('small',count+' to learn'));
+   panel.append(b);
+  }box.append(panel);
+ }
+}
+
+async function init(){try{decks=host?await host.read.decks():['Deutsch','English'].flatMap(l=>['Grammar','Vocabulary','Expressions','Patterns','Collocations','Work','Speaking','Corrections'].map(x=>({name:l+'::'+x,cards:20,new:10,review:2})));if(!Array.isArray(decks))throw Error('Unexpected deck response');$('connection').textContent=host?'Etude connected':'Demo preview';try{const p=host?await host.storage.get('workspacePlan'):JSON.parse(localStorage.getItem('workspacePlan')||'null');if(valid(p))plan=p}catch(e){message('Could not read preferences.')}if(!plan.deadline){const d=new Date();d.setDate(d.getDate()+90);plan.deadline=key(d)}$('logDate').value=today;home();renderHomeTopics();renderCalendar();renderProgress();if(active==='library')renderLibrary()}catch(e){$('connection').textContent='Connection unavailable';message(String(e))}}
+init();
+</script></body></html>

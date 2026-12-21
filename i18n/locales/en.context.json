@@ -2148,6 +2148,46 @@
     "kind": "button",
     "maxChars": 20
   },
+  "study.control.previous": {
+    "description": "Study card control: Previous.",
+    "kind": "button",
+    "maxChars": 20
+  },
+  "study.control.flip": {
+    "description": "Study card control: Flip.",
+    "kind": "button",
+    "maxChars": 20
+  },
+  "study.control.audio": {
+    "description": "Study card control: Audio.",
+    "kind": "button",
+    "maxChars": 20
+  },
+  "study.control.skip": {
+    "description": "Study card control: Skip.",
+    "kind": "button",
+    "maxChars": 20
+  },
+  "study.control.next": {
+    "description": "Study card control: Next.",
+    "kind": "button",
+    "maxChars": 20
+  },
+  "study.control.know": {
+    "description": "Study card control: I know it.",
+    "kind": "button",
+    "maxChars": 20
+  },
+  "study.control.preview": {
+    "description": "Study card control: Preview.",
+    "kind": "button",
+    "maxChars": 20
+  },
+  "study.control.toolbar": {
+    "description": "Study card control: Card controls.",
+    "kind": "button",
+    "maxChars": 20
+  },
   "study.check": {
     "description": "Primary button to submit and check an interactive card answer.",
     "kind": "button",

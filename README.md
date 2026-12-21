@@ -1,3 +1,17 @@
+# Reza Etude
+
+A private, personal fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6 for studying German and English B2-C1 vocabulary on Android, the web (PWA) and the Mac. The original README follows below and describes upstream Etude.
+
+- [PROJECT_STATUS.md](PROJECT_STATUS.md): what works, what was tested, what is left.
+- [HANDOVER.md](HANDOVER.md): architecture, build, install, emulator tests, Mac setup, synchronization, card direction and review controls.
+- [CHANGELOG.md](CHANGELOG.md): changes made in this fork.
+
+The code is AGPL-3.0 ([LICENSE](LICENSE)); upstream history and attribution are preserved. The Etude name and logo are not covered by that license ([TRADEMARK.md](TRADEMARK.md)): keep this repository private, and rename the app and replace the logo before publishing or sharing any build.
+
+No collection, database, deck package or media belongs in this repository.
+
+---
+
 <h1><img src="web/public/logo.svg" width="30" height="30" align="absmiddle" alt=""> etude</h1>
 
 [![Mentioned in Awesome FSRS](https://awesome.re/mentioned-badge.svg)](https://github.com/open-spaced-repetition/awesome-fsrs#etude)

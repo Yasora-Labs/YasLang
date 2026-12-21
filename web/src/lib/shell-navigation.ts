@@ -4,7 +4,12 @@ export const DOCK_ROUTES = ["/start", "/", "/notes", "/more"] as const;
 export const TOOL_ROUTES = ["/agenda", "/market", "/agents"] as const;
 
 /** Keep route IDs stable for preferences, keyboard shortcuts and plugins. */
+// Set by plugin-ui, so this module stays free of React and browser imports.
+let pluginHome: () => string | null = () => null;
+export const setPluginHome = (fn: typeof pluginHome) => { pluginHome = fn; };
+
 export function shellDestination(route: string) {
+  if (route === "/start") return pluginHome() ?? route;
   return route === "/" ? "/?library=1" : route;
 }
 
@@ -26,7 +31,7 @@ export function shellSection(path: string): string {
 }
 
 export function dockIndex(path: string) {
-  const section = shellSection(path);
+  const section = path === pluginHome() ? "/start" : shellSection(path);
   const index = DOCK_ROUTES.findIndex((route) => route === section);
   return index < 0 ? DOCK_ROUTES.indexOf("/more") : index;
 }

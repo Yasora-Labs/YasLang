@@ -74,3 +74,11 @@ node desktop/build.ts && node desktop/smoke.ts   # installers for this system in
 - Test against temp databases, never a real collection.
 - No AI or tool attribution in commits, code comments or docs. Keep comments brief and only where they add something.
 - Markdown paragraphs are one line each (no hard wrapping).
+
+## Reza fork
+
+- Read [HANDOVER.md](HANDOVER.md) and [PROJECT_STATUS.md](PROJECT_STATUS.md) first. Continue the existing work; don't recreate the app.
+- Never modify a production collection, the original APKG files, ids, GUIDs or media. Ask before applying anything to the working database or replacing the installed Mac app.
+- Never commit a database, backup, deck package, media, key or APK. Private backups are encrypted before they leave the machine.
+- Never force-push or rewrite history. `origin` is upstream Etude (don't push there); `reza` is the private repository.
+- After a validated milestone: commit, push to `reza`, update the Drive backups and PROJECT_STATUS.md, then verify both.

@@ -70,7 +70,7 @@ export function studyRoutes(app: Hono, etude: Etude) {
     return c.json(etude.next(batchScope(b), { exclude: b.exclude }));
   });
   app.get("/api/study/counts", (c) => c.json(etude.counts(scopeOf(c))));
-  app.get("/api/study/next", (c) => c.json(etude.next(scopeOf(c), { exclude: c.req.query("exclude") ? Number(c.req.query("exclude")) : undefined })));
+  app.get("/api/study/next", (c) => c.json(etude.next(scopeOf(c), { exclude: c.req.query("exclude")?.split(",").map(Number) })));
   app.get("/api/study/card/:cardId", (c) => c.json(etude.present(Number(c.req.param("cardId")), c.req.query("seed") ? Number(c.req.query("seed")) : undefined)));
   app.post("/api/study/submit", async (c) => {
     const b = await body(c);

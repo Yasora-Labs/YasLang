@@ -1139,7 +1139,7 @@ export const api = {
         order: s.order,
       })}`,
     ),
-  next: (s: Scope, exclude?: number) => s.allowedCardIds !== undefined
+  next: (s: Scope, exclude?: number | number[]) => s.allowedCardIds !== undefined
     ? call<{ card: StudyCard | null; counts: Counts }>("POST", "/api/study/next", { ...s, exclude })
     : call<{ card: StudyCard | null; counts: Counts }>(
       "GET",
@@ -1152,7 +1152,7 @@ export const api = {
         limit: s.limit,
         noNew: s.noNew ? 1 : undefined,
         order: s.order,
-        exclude,
+        exclude: exclude === undefined ? undefined : String(exclude),
       })}`,
     ),
   card: (cardId: number, seed?: number) => call<StudyCard>("GET", `/api/study/card/${cardId}${qs({ seed })}`),

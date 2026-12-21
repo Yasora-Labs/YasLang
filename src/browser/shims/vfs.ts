@@ -267,13 +267,14 @@ export function flush(): Promise<void> {
         }
       }
     }
-    for (const p of write) {
+    // A few at a time: one by one, restoring thousands of media files takes many minutes on a phone.
+    const writeOne = async (p: string) => {
       const data = files.get(p);
-      if (!data) continue;
+      if (!data) return;
       // A retried recursive deletion must run before any recreated descendants.
       if (failed && [...removed.keys()].some((dir) => p === dir || p.startsWith(dir + "/"))) {
         dirty.add(p);
-        continue;
+        return;
       }
       try {
         await withFolder(p, true, async (dir, name) => {
@@ -285,7 +286,8 @@ export function flush(): Promise<void> {
         failed ??= e;
         if (files.has(p)) dirty.add(p);
       }
-    }
+    };
+    for (let i = 0; i < write.length; i += 8) await Promise.all(write.slice(i, i + 8).map(writeOne));
     if (failed) throw failed;
   });
   return flushing;

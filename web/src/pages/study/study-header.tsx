@@ -83,7 +83,7 @@ export function StudyHeader({
 
   return (
     <StudyTop title={title} crumb={deckPath} onBack={exit} backLabel={batch ? t("reviewGuide.openDeck") : undefined}>
-      {card && phase !== "done" && <span className="st-tag max-md:hidden">{typeLabel(card.type)}</span>}
+      {card && phase !== "done" && typeLabel(card.type) && <span className="st-tag max-md:hidden">{typeLabel(card.type)}</span>}
       {studyPrefs.showCardTimer && card && phase !== "done" && phase !== "loading" && (
         <CardElapsedTimer
           shownAt={shownAt}

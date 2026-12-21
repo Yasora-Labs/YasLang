@@ -56,7 +56,7 @@ writeFileSync(
   JSON.stringify(
     {
       name: "etude",
-      productName: "Etude",
+      productName: "Reza Etude",
       version: pkg.version,
       description: pkg.description,
       author: pkg.author,
@@ -99,8 +99,8 @@ const hasRpmbuild = (() => {
 if (process.platform === "linux" && !hasRpmbuild) console.warn("rpmbuild isn't installed: skipping the .rpm");
 
 const config: Configuration = {
-  appId: "study.etude.desktop",
-  productName: "Etude",
+  appId: "local.reza.etude",
+  productName: "Reza Etude",
   copyright: "© 2026 Etude contributors",
   directories: { app: "dist/app", output: "dist/out", buildResources: "build" },
   // The engine reads its own files from disk, as in a checkout.
@@ -118,8 +118,8 @@ const config: Configuration = {
   mac: {
     category: "public.app-category.education",
     target: [
-      { target: "dmg", arch: ["arm64", "x64"] },
-      { target: "zip", arch: ["arm64", "x64"] },
+      { target: "dmg", arch: ["arm64"] },
+      { target: "zip", arch: ["arm64"] },
     ],
     artifactName: "Etude-mac-${arch}.${ext}",
     minimumSystemVersion: "12.0",

@@ -1,0 +1,13 @@
+# Needs reza-collection-backup.zip in the phone's Download folder. Replaces the app's collection.
+appId: study.reza.etude
+---
+- launchApp
+- extendedWaitUntil: {visible: "More", timeout: 60000}
+- tapOn: "More"
+- tapOn: "Settings"
+- swipe: {start: "50%, 70%", end: "50%, 30%"}
+- waitForAnimationToEnd
+- tapOn: "Data.*"
+- tapOn: "Restore"
+- tapOn: "reza-collection-backup.zip"
+- tapOn: "Replace and restore"

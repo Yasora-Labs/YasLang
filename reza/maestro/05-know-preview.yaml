@@ -1,0 +1,15 @@
+# "I know it" rates Good without showing the answer. Preview mode never rates.
+appId: study.reza.etude
+---
+- tapOn: "I know it"
+- waitForAnimationToEnd
+- tapOn: "Preview"
+- tapOn: "Show answer"
+- waitForAnimationToEnd
+- assertNotVisible: "Again.*"
+- takeScreenshot: 11-preview-mode
+- tapOn: "Next"
+- waitForAnimationToEnd
+- tapOn: "Next"
+- waitForAnimationToEnd
+- tapOn: "Preview"

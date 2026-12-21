@@ -43,7 +43,8 @@ import { DeckFinder } from "@/components/deck-finder";
 import { NOTE_GRAPH_EVENT } from "@/lib/note-graph-event";
 import { PluginHost } from "@/components/plugin-host";
 import { usePluginUiState } from "@/lib/plugin-ui";
-import { isNativeApp } from "@/lib/platform";
+import { shellDestination } from "@/lib/shell-navigation";
+import { isNativeApp, pluginsBlocked } from "@/lib/platform";
 import { TooSmallHost } from "@/components/too-small";
 import { pulseShellMotion } from "@/lib/shell-motion";
 import { reportShell, setShellHandler } from "@/lib/view-remote";
@@ -664,6 +665,13 @@ export function App() {
     navigate(`/plugin/${encodeURIComponent(pluginId)}/${encodeURIComponent(screenId)}`, { replace: true, top: true });
   }, [pendingHome, awaitingDesktopMigration, bareRoot, pluginUi.safeMode, pluginUi.homeScreen, pluginUi.summaries]);
   const studying = path === "/study" || path === "/watch";
+  useLayoutEffect(() => {
+    if (pendingHome || awaitingDesktopMigration || pluginsBlocked()) return;
+    if (path !== "/start" && !bareRoot) return;
+    const target = shellDestination("/start");
+    if (target !== "/start")
+      navigate(target, { replace: true, top: true });
+  }, [path, bareRoot, pendingHome, awaitingDesktopMigration, pluginUi]);
   const fullStudy = studying && phone;
   const notesId = useRef<string | null>(null);
   if (path === "/notes") notesId.current = params.get("id");
@@ -961,7 +969,7 @@ export function App() {
       <DeckFinder enabled={!studying && path !== "/embed" && path !== "/browse" && path !== "/deck"} />
       {path !== "/embed" && !phone && <LazyNoteGraphGate />}
       {path !== "/embed" && <CalendarReminders />}
-      {path !== "/embed" && !isNativeApp() && <PluginHost />}
+      {path !== "/embed" && !pluginsBlocked() && <PluginHost />}
       <HolidaySnow hidden={studying} />
       {collectionReady && path !== "/embed" && <NotificationToast />}
       <Toaster position={phone ? "bottom-center" : "top-center"} mobileOffset={phone ? { bottom: studying ? 104 : 92, left: 12, right: 12 } : undefined} />

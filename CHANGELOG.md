@@ -1,3 +1,13 @@
+## Reza fork (2026-12-21), on Etude 3.9.6
+
+- Android app (Capacitor) that can carry a private collection and restore it on first launch.
+- Study controls: Previous, Flip, Audio, Skip, Next, I know it, Preview. Only "I know it" and the ratings record a review.
+- Separate German and English queues: reverse cards are suspended, not deleted.
+- Study home plugin with one tile per language, running on Android; iOS keeps plugins blocked.
+- Phone layout: four ratings in one row; on a phone on its side the ratings stay pinned and the controls form a side column.
+- Imported Anki card type ids are no longer shown as labels.
+- Faster media writing when restoring a large collection in the browser engine.
+
 # Changelog
 
 ## 3.9.6

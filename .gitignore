@@ -22,3 +22,33 @@ node_modules
 
 # desktop app build output
 desktop/dist/
+
+# local tool state
+.serena/
+
+# credentials and signing keys
+.env.*
+!.env.example
+*.key
+*.pem
+*.jks
+*.keystore
+*.p12
+google-services.json
+credentials*.json
+client_secret*.json
+
+# private data and backups: these go to encrypted Drive backups, never to git
+*.sqlite
+*.sqlite3
+*.db-journal
+*.apkg
+*.colpkg
+*.gpg
+reza-collection*.zip
+etude-backup*.zip
+
+# build artifacts
+*.apk
+*.aab
+/reza/out/

@@ -1,0 +1,18 @@
+# Open German study from Home, turn the card, flip back and forth, then rate Good.
+appId: study.reza.etude
+---
+- extendedWaitUntil: {visible: "Study by topic", timeout: 90000}
+- tapOn: {text: ".*Reza Deutsch B2-C1.*", index: 0}
+- extendedWaitUntil: {visible: "Flip", timeout: 30000}
+- tapOn: "Audio"
+- takeScreenshot: 08-controls
+- tapOn: "Flip"
+- extendedWaitUntil: {visible: "Good.*", timeout: 30000}
+- tapOn: "Flip"
+- waitForAnimationToEnd
+- takeScreenshot: 09-flipped-back
+- tapOn: "Flip"
+- waitForAnimationToEnd
+- takeScreenshot: 10-ratings
+- tapOn: "Good.*"
+- waitForAnimationToEnd

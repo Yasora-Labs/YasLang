@@ -1,0 +1,13 @@
+# Settings > Data > Download backup, saved with the system file picker.
+appId: study.reza.etude
+---
+- launchApp
+- extendedWaitUntil: {visible: "Study by topic", timeout: 90000}
+- tapOn: "More"
+- tapOn: "Settings"
+- swipe: {start: "50%, 70%", end: "50%, 30%"}
+- waitForAnimationToEnd
+- tapOn: "Data.*"
+- tapOn: "Download backup"
+- extendedWaitUntil: {visible: "(?i)save", timeout: 240000}
+- tapOn: "(?i)save"

@@ -1,0 +1,13 @@
+appId: study.reza.etude
+---
+- launchApp
+- extendedWaitUntil: {visible: "Study by topic", timeout: 90000}
+- tapOn: {text: ".*Reza Deutsch B2-C1.*", index: 0}
+- extendedWaitUntil: {visible: "Flip", timeout: 30000}
+- setOrientation: LANDSCAPE_LEFT
+- waitForAnimationToEnd
+- takeScreenshot: 15-landscape-study
+- tapOn: "Show answer"
+- extendedWaitUntil: {visible: "Good.*", timeout: 30000}
+- takeScreenshot: 16-landscape-back
+- setOrientation: PORTRAIT

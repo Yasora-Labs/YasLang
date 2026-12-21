@@ -1,0 +1,26 @@
+# Run with the phone offline, after a force stop. English queue: English front only; Again, Hard, Easy.
+appId: study.reza.etude
+---
+- launchApp: {stopApp: false}
+- extendedWaitUntil: {visible: "Study by topic", timeout: 90000}
+- takeScreenshot: 12-offline-home
+- tapOn: {text: ".*Reza English B2-C1.*", index: 0}
+- extendedWaitUntil: {visible: "Flip", timeout: 30000}
+- takeScreenshot: 13-en-front
+- tapOn: "Flip"
+- extendedWaitUntil: {visible: "Again.*", timeout: 30000}
+- takeScreenshot: 14-en-back
+- tapOn: "Again.*"
+- waitForAnimationToEnd
+- tapOn: "Show answer"
+- tapOn: "Hard.*"
+- waitForAnimationToEnd
+- tapOn: "Show answer"
+- tapOn: "Easy.*"
+- waitForAnimationToEnd
+- setOrientation: LANDSCAPE_LEFT
+- waitForAnimationToEnd
+- takeScreenshot: 15-landscape-study
+- tapOn: "Show answer"
+- takeScreenshot: 16-landscape-back
+- setOrientation: PORTRAIT

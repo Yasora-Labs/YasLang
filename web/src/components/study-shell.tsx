@@ -32,6 +32,8 @@ export function useStudyTypeLabel() {
     return () => { alive = false; };
   }, [locale]);
   return (id: string) => {
+    // Imported Anki types are only identifiers, not words worth a label.
+    if (id.startsWith("anki-")) return "";
     if (locale === "en") return id;
     const type = types.find((item) => item.id === id);
     return type && type.builtin && !type.edited ? builtinTypeName(type, translate) : id;
@@ -186,7 +188,8 @@ export function Eyebrow({ items }: { items: { text: string; strong?: boolean; hl
 export function cardEyebrow(card: StudyCard, extra: { ahead?: boolean; practice?: boolean; variant?: boolean; typeLabel?: string } = {}) {
   const items: { text: string; strong?: boolean; hl?: boolean; title?: string }[] = [];
   if (card.state === 0) items.push({ text: t("study.eyebrow.new"), strong: true });
-  items.push({ text: extra.typeLabel ?? card.type });
+  const typeLabel = extra.typeLabel ?? card.type;
+  if (typeLabel) items.push({ text: typeLabel });
   if (card.scheduler.id !== "fsrs") items.push({ text: card.scheduler.name });
   if (card.generated && extra.variant !== false) items.push({ text: t("study.eyebrow.variant"), title: t("study.eyebrow.variantTitle") });
   if (extra.ahead) items.push({ text: t("study.eyebrow.practicingAhead") });

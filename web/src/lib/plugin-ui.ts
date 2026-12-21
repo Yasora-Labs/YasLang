@@ -1,5 +1,6 @@
 // Shared external store managing active plugin `ui.style` stylesheets, `ui.layout` overrides,
 // custom `ui.screen` frame registrations, optional home-screen opt-in, and Safe Mode recovery.
+import { setPluginHome } from "./shell-navigation";
 import { useSyncExternalStore } from "react";
 import { sanitizePluginCss } from "../../../src/core/plugin-css.ts";
 import {
@@ -247,6 +248,10 @@ export function usePluginUiState(): PluginUiSnapshot {
 export function getPluginUiSnapshot(): PluginUiSnapshot {
   return cachedSnapshot;
 }
+
+setPluginHome(() => !cachedSnapshot.safeMode && cachedSnapshot.summaries.some(
+  (p) => p.pluginId === "reza-study-home-fixed" && p.screens.some((s) => s.id === "library"),
+) ? "/plugin/reza-study-home-fixed/library" : null);
 
 export function isPluginSafeMode(): boolean {
   return safeMode;

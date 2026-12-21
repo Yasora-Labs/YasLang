@@ -23,8 +23,9 @@
 .st-batch-undo { display: inline-flex; gap: 8px; justify-content: center; align-items: center; min-height: 44px; padding-inline: 16px; cursor: pointer; color: var(--muted-foreground); }
 .st-batch-undo:hover { color: var(--foreground); }
 @container (max-width: 620px) {
-  .st-guide-host .st-rt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .st-guide-host .st-rt:has(.st-guide-caption) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .st-guide-host .st-rb { padding-block: 7px; gap: 1px; }
+  .st-guide-host:not(:has(.st-guide-caption)) .st-guide-line { display: none; }
 }
 @media (hover: none) {
   .st-guide-host kbd, .st-guide-host .st-kbd { display: none; }
@@ -33,6 +34,12 @@
   .st-batch-actions { flex-direction: column; width: 100%; max-width: 320px; }
 }
 @media (max-height: 540px) {
-  .st-guide-host .st-slot { position: static; }
-  .st-guide-host { padding-bottom: 0; }
+  .st-guide-host:has(.st-guide-caption) .st-slot { position: static; }
+  .st-guide-host:has(.st-guide-caption) { padding-bottom: 0; }
+  /* A phone on its side: one low bar under the card; the card controls sit in a column on the right. */
+  .st-slot:has([role="toolbar"]) { min-height: 0; gap: 4px; padding: 4px 88px max(10px, env(safe-area-inset-bottom)) 16px; }
+  .st-slot:has([role="toolbar"]) .st-rb { padding-block: 4px; gap: 0; }
+  .st-slot:has([role="toolbar"]) .st-guide-line:not(:has([role="status"])) { display: none; }
+  div:has(> .st-slot [role="toolbar"]) .st-stage { padding-block: 0; }
+  div:has(> .st-slot [role="toolbar"]) .st-paper { min-height: 0; padding: 4px 10px; gap: 4px; }
 }

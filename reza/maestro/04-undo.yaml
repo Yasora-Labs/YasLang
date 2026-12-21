@@ -1,0 +1,5 @@
+# Right after a rating, Previous undoes it (native undo).
+appId: study.reza.etude
+---
+- tapOn: "Previous"
+- waitForAnimationToEnd

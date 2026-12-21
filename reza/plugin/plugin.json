@@ -1,0 +1,30 @@
+{
+  "etude": "plugin/1",
+  "id": "reza-study-home-fixed",
+  "name": "Reza Study Workspace",
+  "version": "0.4.1",
+  "author": "Reza Language Studio",
+  "description": "Responsive library, progress, planner and sync shortcuts",
+  "main": "main.js",
+  "views": {
+    "library": "library.html"
+  },
+  "screens": [
+    {
+      "id": "library",
+      "title": "Reza Study Workspace",
+      "view": "library",
+      "replaceHome": true
+    }
+  ],
+  "permissions": [
+    "ui.commands",
+    "ui.screen",
+    "read.decks",
+    "storage"
+  ],
+  "platforms": [
+    "desktop",
+    "web"
+  ]
+}

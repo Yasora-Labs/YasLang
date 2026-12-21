@@ -95,3 +95,8 @@ export type DesktopBridge = {
   };
 };
 export const desktopApp = (): DesktopBridge | undefined => (globalThis as { etudeDesktop?: DesktopBridge }).etudeDesktop;
+
+/** Plugins stay off in the store apps. This Android build is installed directly, so it runs them. */
+export function pluginsBlocked(): boolean {
+  return isNativeApp() && cap()?.getPlatform?.() !== "android";
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Reza Etude</string>
+    <string name="title_activity_main">Reza Etude</string>
+    <string name="package_name">study.reza.etude</string>
+    <string name="custom_url_scheme">study.reza.etude</string>
+</resources>

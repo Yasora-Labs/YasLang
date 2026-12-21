@@ -61,7 +61,7 @@ export function PluginScreenPage({ pluginId, screenId }: { pluginId: string; scr
   const frameProps = usePluginFrameSrc(framePath, frameKey);
 
   return (
-    <div className="flex h-full min-h-[calc(100dvh-48px)] w-full flex-col bg-background phone:h-[calc(100dvh-var(--tabbar-h))] phone:min-h-0" data-plugin-screen={`${pluginId}:${screenId}`}>
+    <div className="flex h-full min-h-[calc(100dvh-48px)] w-full flex-col bg-background phone:h-[calc(100dvh-var(--tabbar-h))] phone:min-h-0 phone:pt-[env(safe-area-inset-top)]" data-plugin-screen={`${pluginId}:${screenId}`}>
       <header className="flex h-9 shrink-0 items-center justify-between gap-2 border-b border-border/70 bg-background/90 px-3 text-xs backdrop-blur-md">
         <div className="flex min-w-0 items-center gap-2">
           <button

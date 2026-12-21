@@ -1002,7 +1002,7 @@ export class Etude {
 
   counts(scope: StudyScope, src?: QueueSource) { return studyQueue.counts(this.studyQueueHost, scope, src); }
   private countsOf(q: QueueResult) { return studyQueue.countsOf(q); }
-  next(scope: StudyScope, opts: { exclude?: number } = {}): { card: StudyCard | null; counts: ReturnType<Etude["counts"]> } {
+  next(scope: StudyScope, opts: { exclude?: number | number[] } = {}): { card: StudyCard | null; counts: ReturnType<Etude["counts"]> } {
     return studyQueue.next(this.studyQueueHost, scope, opts);
   }
 

@@ -96,7 +96,7 @@ interface BrowserEngineMethods {
     decks: number; items: Changes; cards: number; reviews: number; read: { notes: number; cards: number; reviews: number };
     media: { files: number; bytes: number }; skipped: { what: string; name: string; reason: string }[];
   };
-  next(scope: Scope, opts?: { exclude?: number }): { card: Card | null; counts: Counts };
+  next(scope: Scope, opts?: { exclude?: number | number[] }): { card: Card | null; counts: Counts };
   submit(cardId: number, seed: number, answer: Cloneable, opts?: { noAi?: boolean; practice?: boolean; asOf?: string; placement?: string | boolean }): Graded & {
     wantsFeedback: boolean;
   } & ({ attemptId: null; retry: { hint: string; view: Record<string, unknown> } } | { attemptId: number; retry: null });

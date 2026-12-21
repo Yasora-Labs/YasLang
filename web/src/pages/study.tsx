@@ -23,6 +23,7 @@ import { useI18n } from "@/lib/i18n";
 import { openFeedback } from "@/components/feedback-dialog";
 import { warmupLimit, type Phase } from "./study/session";
 import { useStudyActivity, useStudySession } from "./study/use-study-session";
+import { StudyControls } from "@/pages/study/study-controls";
 import { useStudyChat } from "./study/use-study-chat";
 import { CardFeedback, useStageLayout } from "./study/card-stage";
 import { StudyHeader, PhoneActions } from "./study/study-header";
@@ -133,6 +134,10 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
   const [ready, setReady] = useState(true);
   const [mountedKey, setMountedKey] = useState<string | null>(null);
   const [practice, setPractice] = useState(false);
+  // Preview: look through the queue without rating anything.
+  const [preview, setPreview] = useState(false);
+  const skipped = useRef(new Set<number>());
+  const seen = useRef<number[]>([]);
   const phone = usePhone();
   const fun = useFunMode();
   const [tools, setTools] = useState(false);
@@ -281,7 +286,8 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
       const [card, counts] = await Promise.all([api.card(cardId), api.counts(effectiveScope)]);
       return { card, counts };
     }
-    return api.next(effectiveScope, exclude);
+    const out = [...skipped.current, ...(exclude === undefined ? [] : [exclude])];
+    return api.next(effectiveScope, out.length ? out : undefined);
   }, [batch, scope.deck, scope.q, scope.ahead, scope.placement, scope.warmup, scope.limit, scope.noNew, scope.order]);
 
   const loadFailed = useCallback((e: unknown, cardId?: number) => {
@@ -342,7 +348,7 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
     busy.current = true;
     setPhase("grading");
     try {
-      const r = await api.submit(card, answer, practice, noAi);
+      const r = await api.submit(card, answer, practice || preview, noAi);
       if (cardGen !== cardGenRef.current) return;
       setPendingSubmission(null);
       if (r.retry) {
@@ -398,7 +404,7 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
     } finally {
       busy.current = false;
     }
-  }, [cardGen, card, phase, practice, askFeedback, noAi, loadFailed]);
+  }, [cardGen, card, phase, practice, preview, askFeedback, noAi, loadFailed]);
 
   const leaveFocus = useCallback(() => {
     focusManualRef.current = true;
@@ -482,7 +488,7 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
   }, [batch, guideActive]);
 
   const rate = useCallback(async (rating: Rating | 0) => {
-    if (cardGen !== cardGenRef.current || !card || phase !== "result" || busy.current) return;
+    if (preview || cardGen !== cardGenRef.current || !card || phase !== "result" || busy.current) return;
     busy.current = true;
     if (studyPrefsRef.current.audioInterruptOnAnswer) {
       frame.current?.stopAudio();
@@ -501,6 +507,7 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
       // this point loads the next queue only; it must not submit the rating twice.
       const rateRes = await api.rate(card.cardId, rating, { attemptId: attemptId ?? undefined, durationMs: dur, practice });
       recordReview(card, rateRes, !!rating && !practice);
+      seen.current = [];
       activity?.answered(card, rating, dur, {
         used_hint: !!retry,
         used_ai_grade: result?.grade?.grader?.kind === "ai",
@@ -534,7 +541,7 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
     } finally {
       busy.current = false;
     }
-  }, [cardGen, card, phase, attemptId, practice, applyNextResult, currentKey, paper, bare, scope.warmup, t, fmtNumber, batch, load, fetchNext, loadFailed, recordReview, result, feedback, retry]);
+  }, [cardGen, card, phase, attemptId, practice, applyNextResult, currentKey, paper, bare, scope.warmup, t, fmtNumber, batch, load, fetchNext, loadFailed, recordReview, result, feedback, retry, preview]);
 
   // Start the fly-off once the leaving card is pinned where it was.
   useLayoutEffect(() => {
@@ -589,6 +596,39 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
       busy.current = false;
     }
   }, [batch, load, t]);
+
+  /** Leave this card without rating it. Skipped cards stay away until the session is reopened. */
+  const move = useCallback((skip: boolean) => {
+    if (!card || busy.current || flipping) return;
+    seen.current.push(card.cardId);
+    if (skip) skipped.current.add(card.cardId);
+    void load(card.cardId);
+  }, [card, flipping, load]);
+
+  const previous = useCallback(() => {
+    if (busy.current || flipping) return;
+    const id = seen.current.pop();
+    if (id === undefined) return void (!preview && undo());
+    skipped.current.delete(id);
+    void load(undefined, id);
+  }, [flipping, load, preview, undo]);
+
+  /** Rate Good without turning the card over. */
+  const know = useCallback(async () => {
+    if (cardGen !== cardGenRef.current || !card || phase !== "answer" || flipping || busy.current) return;
+    busy.current = true;
+    try {
+      const receipt = await api.rate(card.cardId, 3, { durationMs: Date.now() - shownAt.current });
+      recordReview(card, receipt, true);
+      seen.current = [];
+      emitPluginReview({ cardId: card.cardId, rating: 3, deck: card.deck, durationMs: Date.now() - shownAt.current });
+      await load(card.cardId);
+    } catch (e) {
+      toast.error((e as Error).message);
+    } finally {
+      busy.current = false;
+    }
+  }, [cardGen, card, phase, flipping, load, recordReview]);
 
   /** A drill: record this result, then go straight into another run of the same card. */
   const again = useCallback(async () => {
@@ -952,6 +992,19 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
       )}
       {card && showBar && (phase === "answer" || phase === "grading" || phase === "result" || (phase === "loading" && exiting)) && (
         <Slot ref={(el) => { slotRef.current = el; (slotSwap as React.MutableRefObject<HTMLDivElement | null>).current = el; }} className={cn(exiting && "leaving")}>
+          {!batch && card && card.grader === "self" && !chatting && (phase === "answer" || phase === "result") && (
+            <StudyControls
+              preview={preview}
+              canFlip={phase === "answer" || flip?.key === currentKey}
+              onPreview={() => setPreview((v) => !v)}
+              onPrevious={previous}
+              onFlip={() => phase === "answer" ? reveal() : setFlip((f) => f && { key: f.key, side: f.side === "back" ? "front" : "back" })}
+              onNext={() => move(false)}
+              onSkip={() => move(true)}
+              onAudio={() => (flip?.key === currentKey && flip?.side === "back" ? backFrame.current : frame.current)?.playAudio({ scope: "all" })}
+              onKnow={!preview && phase === "answer" ? () => void know() : undefined}
+            />
+          )}
           {hasAsk && !followUp.sawChat && !chatting && <AskTab fun={fun} onClick={followUp.openChat} />}
           {phone && sk.on ? (
             <div className="st-row"><SketchBar sk={sk} /></div>
@@ -1007,7 +1060,7 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
                 </button>
               )}
             </div>
-          ) : !card.scheduler.ratings ? (
+          ) : preview ? null : !card.scheduler.ratings ? (
             <div className="st-row">
               {!batch && <button className="st-sec" onClick={again}>
                 <RotateCcw className="size-4" /> {t("study.drill.goAgain")}

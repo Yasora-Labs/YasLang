@@ -1,0 +1,18 @@
+# Start on a German card. Audio, Next, Skip, Previous and Flip: none of these records a review.
+appId: study.reza.etude
+---
+- tapOn: "Audio"
+- takeScreenshot: 03-audio
+- tapOn: "Next"
+- waitForAnimationToEnd
+- takeScreenshot: 04-next
+- tapOn: "Skip"
+- waitForAnimationToEnd
+- takeScreenshot: 05-skip
+- tapOn: "Previous"
+- waitForAnimationToEnd
+- takeScreenshot: 06-previous
+- tapOn: "Flip"
+- extendedWaitUntil: {visible: "Good.*", timeout: 30000}
+- waitForAnimationToEnd
+- takeScreenshot: 07-back
