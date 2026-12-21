@@ -2,7 +2,7 @@
 try {
   await etude.commands.register({
     id: 'open-workspace',
-    label: 'Open Reza Study Workspace',
+    label: 'Open YasLang',
     async run() { await etude.ui.openScreen('library'); }
   });
 } catch (error) {

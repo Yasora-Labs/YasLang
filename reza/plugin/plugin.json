@@ -1,9 +1,9 @@
 {
   "etude": "plugin/1",
   "id": "reza-study-home-fixed",
-  "name": "Reza Study Workspace",
-  "version": "0.4.1",
-  "author": "Reza Language Studio",
+  "name": "YasLang",
+  "version": "0.5.0",
+  "author": "YasLang",
   "description": "Responsive library, progress, planner and sync shortcuts",
   "main": "main.js",
   "views": {
@@ -12,7 +12,7 @@
   "screens": [
     {
       "id": "library",
-      "title": "Reza Study Workspace",
+      "title": "YasLang",
       "view": "library",
       "replaceHome": true
     }

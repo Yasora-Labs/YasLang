@@ -56,7 +56,7 @@ writeFileSync(
   JSON.stringify(
     {
       name: "etude",
-      productName: "Reza Etude",
+      productName: "YasLang",
       version: pkg.version,
       description: pkg.description,
       author: pkg.author,
@@ -100,11 +100,13 @@ if (process.platform === "linux" && !hasRpmbuild) console.warn("rpmbuild isn't i
 
 const config: Configuration = {
   appId: "local.reza.etude",
-  productName: "Reza Etude",
+  productName: "YasLang",
   copyright: "© 2026 Etude contributors",
   directories: { app: "dist/app", output: "dist/out", buildResources: "build" },
   // The engine reads its own files from disk, as in a checkout.
   asar: false,
+  // A private build can carry a collection (etude.db and media/); the app copies it on first launch.
+  extraResources: process.env.SEED_DIR ? [{ from: process.env.SEED_DIR, to: "collection" }] : [],
   // The only native package (the optimizer) ships prebuilt for each system.
   npmRebuild: false,
   electronFuses: {
@@ -121,7 +123,7 @@ const config: Configuration = {
       { target: "dmg", arch: ["arm64"] },
       { target: "zip", arch: ["arm64"] },
     ],
-    artifactName: "Etude-mac-${arch}.${ext}",
+    artifactName: "YasLang-mac-${arch}.${ext}",
     minimumSystemVersion: "12.0",
     hardenedRuntime: true,
     // Absolute: codesign doesn't run from this folder.
@@ -169,12 +171,12 @@ try {
     let text = readFileSync(yml, "utf8");
     for (const [arch, name] of Object.entries(MAC_NAMES)) {
       for (const ext of [".dmg", ".dmg.blockmap"]) {
-        const from = join(OUT, `Etude-mac-${arch}${ext}`);
-        if (existsSync(from)) renameSync(from, join(OUT, `Etude-mac-${name}${ext}`));
+        const from = join(OUT, `YasLang-mac-${arch}${ext}`);
+        if (existsSync(from)) renameSync(from, join(OUT, `YasLang-mac-${name}${ext}`));
       }
-      text = text.replaceAll(`Etude-mac-${arch}.dmg`, `Etude-mac-${name}.dmg`);
+      text = text.replaceAll(`YasLang-mac-${arch}.dmg`, `YasLang-mac-${name}.dmg`);
     }
-    if (notarized) for (const name of Object.values(MAC_NAMES)) text = notarizeDmg(`Etude-mac-${name}.dmg`, text);
+    if (notarized) for (const name of Object.values(MAC_NAMES)) text = notarizeDmg(`YasLang-mac-${name}.dmg`, text);
     writeFileSync(yml, text);
   }
 } finally {

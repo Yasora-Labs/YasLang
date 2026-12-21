@@ -73,7 +73,7 @@ else {
         app.quit();
       });
   });
-  app.setAboutPanelOptions({ applicationName: "Etude", applicationVersion: VERSION, website: "https://etude.study" });
+  app.setAboutPanelOptions({ applicationName: "YasLang", applicationVersion: VERSION, website: "https://github.com/mreidi/reza-etude-pwa" });
   app.whenReady().then(async () => {
     log(`Etude ${VERSION} starting (Electron ${process.versions.electron}, ${process.platform})`);
     // Start slow external probes (login shell env, remote server reachability) immediately so they run
@@ -243,7 +243,7 @@ function windowManager() {
     // Narrower or shorter than the desktop layout holds (about 480×400), Minimi's squished face takes over.
     minWidth: 200,
     minHeight: 220,
-    title: "Etude",
+    title: "YasLang",
     show: false,
     autoHideMenuBar: !isMac,
     icon: isMac ? undefined : join(ROOT, "web", "dist", "icon-512.png"),

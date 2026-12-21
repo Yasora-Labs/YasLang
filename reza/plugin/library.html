@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Reza Study Workspace</title>
+<title>YasLang</title>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{color-scheme:dark;--rz-bg:#111827;--rz-surface:#182435;--rz-border:#354559;--rz-ink:#f1f5fb;--rz-muted:#b2c2d5;--rz-accent:#83dfcf}
@@ -55,8 +55,9 @@ nav button{font-size:11px;padding:8px 2px;min-height:44px}
 #homeTopics .panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 #homeTopics h3{grid-column:1/-1}
 .topic{flex-direction:column;justify-content:space-between;margin-top:0;min-height:72px}
+.rz-i{display:inline-block;width:22px;height:22px;line-height:0}.rz-i svg{width:100%;height:100%}#rz-root nav button .rz-i{display:block;margin:0 auto 4px}.tile .rz-i.icon{width:30px;height:30px;color:var(--rz-tile)}.topic .topic-icon{width:28px;height:28px;margin-bottom:6px;color:#2dd4bf}#homeTopics .panel:first-child .topic-icon{color:#a78bfa}
 </style></head><body><div id="rz-root">
-<header><div><h1>Study Workspace</h1></div><span class="tag" id="connection">Connecting</span></header>
+<header><div><h1>YasLang</h1></div><span class="tag" id="connection">Connecting</span></header>
 <nav aria-label="Workspace sections" id="tabs"></nav>
 <section id="home" class="page">
 <div class="grid" id="languages"></div>
@@ -77,14 +78,18 @@ nav button{font-size:11px;padding:8px 2px;min-height:44px}
 <button id="nativeAgenda">Open native agenda →</button>
 </section>
 <section id="sync" class="page" hidden>
-<h2>Devices & sync</h2><div class="panel stack"><h3>Mac and phone</h3><p>Use Etude's native encrypted collection sync to transfer cards and review history. This workspace does not sync collections itself.</p><button class="primary" id="nativeSync">Open Etude settings →</button><ol><li>Back up your collection on the Mac.</li><li>Configure the native sync folder or supported cloud option in Etude.</li><li>Use the same sync destination and credentials on your phone, if its Etude client supports it.</li><li>Check card and review counts on both devices before studying on both.</li></ol><p class="notice">Live sync with the Mac is not set up. Move progress with Settings → Data backup; restoring replaces everything on the receiving device.</p></div>
+<h2>Devices & sync</h2><div class="panel stack"><h3>Mac and phone</h3><p>Use the app's encrypted collection sync to transfer cards and review history. This workspace does not sync collections itself.</p><button class="primary" id="nativeSync">Open settings →</button><ol><li>Back up your collection on the Mac.</li><li>Configure the native sync folder or supported cloud option in Etude.</li><li>Use the same sync destination and credentials on your phone, if its Etude client supports it.</li><li>Check card and review counts on both devices before studying on both.</li></ol><p class="notice">Live sync with the Mac is not set up. Move progress with Settings → Data backup; restoring replaces everything on the receiving device.</p></div>
 <div class="panel"><h3>Workspace preferences</h3><p class="muted">Goal and manual log are stored in plugin storage when available.</p><div class="stack"><p class="muted">Copy the backup text to save your planner outside Etude, or paste a previous backup below.</p><div class="row"><button id="exportPlan">Show backup text</button><button id="importPlan">Replace plan from text</button></div><label>Planner backup (JSON)<textarea id="planText" spellcheck="false" placeholder="Show or paste a planner backup"></textarea></label><p class="muted">Import replaces only this workspace’s goal and manual study log, never flashcards or native review history.</p></div></div>
 </section>
-<p id="status" role="status" class="notice"></p><footer>Reza Language Studio · 0.4.1</footer>
+<p id="status" role="status" class="notice"></p><footer>YasLang · 0.5.0</footer>
 </div><script>
 const $=id=>document.getElementById(id);
 const host=typeof etude!=='undefined'?etude:null;
-const pages=[['home','⌂ Home'],['library','▦ Library'],['progress','▥ Progress'],['calendar','▦ Calendar'],['sync','⇄ Sync']];
+const SVG={home:'<path d="M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10"/>',library:'<path d="M4 4h5v16H4zM9 4h5v16H9zM15 5l4-1 3 15-4 1z"/>',progress:'<path d="M4 20V4M4 20h17M8 17v-5M13 17V8M18 17v-8"/>',calendar:'<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/>',sync:'<path d="M20 8a8 8 0 0 0-14-2L4 9M4 4v5h5M4 16a8 8 0 0 0 14 2l2-3M20 20v-5h-5"/>',
+'01':'<path d="M4 17 9 5l5 12M6 13h6M13 18l3 3 6-7"/>','02':'<path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/>','03':'<path d="M4 5h16v11H9l-5 4zM9 9v2M14 9v2"/>','04':'<path d="M3 4h8v7H3zM13 4h8v7h-8zM8 14h8v7H8z"/>','05':'<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>','06':'<path d="M4 8h16v12H4zM9 8V4h6v4M4 13h16"/>','07':'<path d="M3 4h18M5 4v11h14V4M12 15v3M8 21l4-3 4 3M8 11l3-3 2 2 3-3"/>','08':'<path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3M13 20h8"/>'};
+function icon(name,cls){const n=node('span',undefined,'rz-i'+(cls?' '+cls:''));n.setAttribute('aria-hidden','true');n.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(SVG[name]||SVG['02'])+'</svg>';return n}
+const topicKey=s=>(/^(\d\d)/.exec(s)||[])[1];
+const pages=[['home','Home'],['library','Library'],['progress','Progress'],['calendar','Calendar'],['sync','Sync']];
 let decks=[],path=[],active='home',plan={name:'C1 speaking',deadline:'',target:1200,logs:{}},month=new Date();
 month.setDate(1);
 const key=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
@@ -96,7 +101,7 @@ function message(s){$('status').textContent=s}
 async function go(url){if(!host){message('Preview only');return}try{await host.ui.navigate(url)}catch(e){message(String(e))}}
 function study(name=''){return go('/study'+(name?'?deck='+encodeURIComponent(name):''))}
 function show(p){active=p;document.querySelectorAll('.page').forEach(x=>x.hidden=x.id!==p);document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.page===p)));message('');if(p==='library')renderLibrary();if(p==='progress')renderProgress();if(p==='calendar')renderCalendar();window.scrollTo(0,0)}
-for(const [id,label] of pages){const b=button(label,()=>show(id));b.dataset.page=id;b.setAttribute('aria-selected',String(id==='home'));$('tabs').append(b)}
+for(const [id,label] of pages){const b=button('',()=>show(id));b.append(icon(id),node('span',label));b.dataset.page=id;b.setAttribute('aria-selected',String(id==='home'));$('tabs').append(b)}
 document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>show(b.dataset.page));
 const leaves=()=>decks.filter(d=>!decks.some(x=>x.name.startsWith(d.name+'::')));
 const under=(d,p)=>!p.length||p.every((s,i)=>d.name.split('::')[i]===s);
@@ -105,7 +110,7 @@ function totals(list){return {cards:list.reduce((a,d)=>a+number(d.cards),0),new:
 function metric(label,value){const n=node('div',undefined,'metric');n.append(node('small',label),node('b',String(value)));return n}
 const icons=['✦','◆','❝','↔','∞','●','▦','◎'],colors=['#a78bfa','#2dd4bf','#60a5fa','#f59e0b','#f472b6','#22d3ee','#94a3b8','#fb923c'];
 function languageMark(label){return /deutsch|german/i.test(label)?'DE':/english|englisch/i.test(label)?'EN':''}
-function tile(label,sub,i,fn,root=false){const b=button('',fn,'tile'),mark=root?languageMark(label):'';b.style.setProperty('--rz-tile',mark==='DE'?'#a78bfa':mark==='EN'?'#2dd4bf':colors[i%8]);b.append(node('span',mark||icons[i%8],mark?'lang-mark':'icon'),node('strong',label),node('small',sub));return b}
+function tile(label,sub,i,fn,root=false){const b=button('',fn,'tile'),mark=root?languageMark(label):'';b.style.setProperty('--rz-tile',mark==='DE'?'#a78bfa':mark==='EN'?'#2dd4bf':colors[i%8]);b.append(mark?node('span',mark,'lang-mark'):topicKey(label)?icon(topicKey(label),'icon'):node('span',icons[i%8],'icon'),node('strong',label),node('small',sub));return b}
 function home(){const box=$('languages');box.replaceChildren();for(const l of [...new Set(decks.map(d=>d.name.split('::')[0]))]){const root=decks.find(d=>d.name===l)||totals(leaves().filter(d=>under(d,[l])));const n=number(root.new),d=root.due!==undefined?number(root.due):due(root);const t=tile(l,d+' due · '+n+' new today',0,()=>study(l),true);t.classList.add('lang');t.append(node('span',n+d?'Start →':'Done for today','go'));box.append(t)}$('queue').textContent='Each button studies one language only. The other language is on the back of the card.'}
 function renderLibrary(){const q=$('search').value.toLowerCase();$('crumb').replaceChildren(button('All languages',()=>{path=[];$('search').value='';renderLibrary()}));path.forEach((s,i)=>$('crumb').append(button(s,()=>{path=path.slice(0,i+1);$('search').value='';renderLibrary()})));const groups=new Map();for(const d of decks){const parts=d.name.split('::');if(q){if(d.name.toLowerCase().includes(q))groups.set(d.name,{label:d.name,parts,leaf:!decks.some(x=>x.name.startsWith(d.name+'::'))});continue}if(!under(d,path)||parts.length<=path.length)continue;const sub=parts.slice(0,path.length+1),full=sub.join('::');groups.set(full,{label:sub.at(-1),parts:sub,leaf:!decks.some(x=>x.name.startsWith(full+'::'))})}
 $('tiles').replaceChildren();let i=0;for(const [full,v] of groups){const t=totals(leaves().filter(d=>under(d,v.parts)));$('tiles').append(tile(v.label,t.cards+' cards · '+t.due+' due',i++,()=>{if(v.leaf)go('/deck?name='+encodeURIComponent(full));else{path=v.parts;$('search').value='';renderLibrary()}},v.parts.length===1))}if(!groups.size)$('tiles').append(node('p','No matching decks.','empty'))}
@@ -137,12 +142,12 @@ function renderHomeTopics(){
     }else go('/deck?name='+encodeURIComponent(full));
    },'topic');
    const t=totals(leaves().filter(d=>under(d,[root,name]))),count=t.new+t.due;
-   b.append(node('span',name),node('small',count+' to learn'));
+   b.append(icon(topicKey(name),'topic-icon'),node('span',name.replace(/^\d\d\s*/,'')),node('small',count+' to learn'));
    panel.append(b);
   }box.append(panel);
  }
 }
 
-async function init(){try{decks=host?await host.read.decks():['Deutsch','English'].flatMap(l=>['Grammar','Vocabulary','Expressions','Patterns','Collocations','Work','Speaking','Corrections'].map(x=>({name:l+'::'+x,cards:20,new:10,review:2})));if(!Array.isArray(decks))throw Error('Unexpected deck response');$('connection').textContent=host?'Etude connected':'Demo preview';try{const p=host?await host.storage.get('workspacePlan'):JSON.parse(localStorage.getItem('workspacePlan')||'null');if(valid(p))plan=p}catch(e){message('Could not read preferences.')}if(!plan.deadline){const d=new Date();d.setDate(d.getDate()+90);plan.deadline=key(d)}$('logDate').value=today;home();renderHomeTopics();renderCalendar();renderProgress();if(active==='library')renderLibrary()}catch(e){$('connection').textContent='Connection unavailable';message(String(e))}}
+async function init(){try{decks=host?await host.read.decks():['Deutsch','English'].flatMap(l=>['Grammar','Vocabulary','Expressions','Patterns','Collocations','Work','Speaking','Corrections'].map(x=>({name:l+'::'+x,cards:20,new:10,review:2})));if(!Array.isArray(decks))throw Error('Unexpected deck response');$('connection').textContent=host?'Connected':'Demo preview';try{const p=host?await host.storage.get('workspacePlan'):JSON.parse(localStorage.getItem('workspacePlan')||'null');if(valid(p))plan=p}catch(e){message('Could not read preferences.')}if(!plan.deadline){const d=new Date();d.setDate(d.getDate()+90);plan.deadline=key(d)}$('logDate').value=today;home();renderHomeTopics();renderCalendar();renderProgress();if(active==='library')renderLibrary()}catch(e){$('connection').textContent='Connection unavailable';message(String(e))}}
 init();
 </script></body></html>

@@ -20,10 +20,19 @@ registerHooks({
 
 const { homedir } = await import("node:os");
 const { join } = await import("node:path");
-const { existsSync } = await import("node:fs");
-const home = join(homedir(), "Downloads/Rich_V3_Check/Study_Home_Final");
+const { existsSync, cpSync, renameSync, rmSync } = await import("node:fs");
+// This Mac's existing collection if there is one, else the app's own, filled once from the copy shipped inside it.
+const earlier = join(homedir(), "Downloads/Rich_V3_Check/Study_Home_Final");
+const home = existsSync(join(earlier, "etude.db")) ? earlier : join(homedir(), "Library/Application Support/YasLang/collection");
 const db = join(home, "etude.db");
-if (!existsSync(db)) throw new Error("Collection missing");
+const seed = join(process.resourcesPath, "collection");
+if (!existsSync(db) && existsSync(join(seed, "etude.db"))) {
+  const partial = home + ".partial";
+  rmSync(partial, { recursive: true, force: true });
+  cpSync(seed, partial, { recursive: true });
+  rmSync(home, { recursive: true, force: true });
+  renameSync(partial, home);
+}
 process.env.ETUDE_HOME = home;
 process.env.ETUDE_DB = db;
 process.env.ETUDE_PORT = "4627";

@@ -9,6 +9,7 @@ import { DrawerHeader } from "@/components/drawer";
 import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { useMoreTools } from "@/components/more-tools";
 import { MoreIcon } from "@/components/nav-icons";
+import { Logo } from "@/components/logo";
 import { moreActive, shellDestination, shellSection } from "@/lib/shell-navigation";
 import { useSyncProblem } from "@/lib/use-sync-problem";
 import { toast } from "sonner";
@@ -16,7 +17,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { SidebarUpdate } from "@/components/update-bar";
 import { SidebarChatsPanel } from "@/components/chat-sidebar";
 import { fmtDate, fmtNumber, t, useI18n } from "@/lib/i18n";
-import { AgendaIcon, AgentsIcon, HomeIcon, LibraryIcon, NotesIcon, MarketIcon, OruNavIcon, SettingsIcon } from "@/components/nav-icons";
+import { AgendaIcon, AgentsIcon, HomeIcon, LibraryIcon, NotesIcon, MarketIcon, SettingsIcon } from "@/components/nav-icons";
 import { refreshSidebarDueBadge, useSidebarDueBadge } from "@/lib/home";
 import { openScreen, type ScreenOpen } from "@/lib/screen-tabs";
 import { ACCOUNT_EVENT, account } from "@/lib/account";
@@ -918,7 +919,7 @@ export const Sidebar = memo(function Sidebar({ path, mode }: { path: string; mod
         data-sidebar-brand
         className="pointer-events-none mb-4 flex size-9 shrink-0 items-center justify-center self-center text-muted-foreground select-none"
       >
-        <OruNavIcon className="size-6 shrink-0" />
+        <Logo className="size-6 shrink-0" />
       </div>
       <nav
         ref={navRef}

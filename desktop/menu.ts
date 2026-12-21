@@ -55,7 +55,7 @@ export function installMenu(i18n: DesktopI18n, windows: WindowManager, getEngine
   const settings: MenuItemConstructorOptions = { label: isMac ? dt("desktop.menu.settingsMac") : dt("desktop.menu.settings"), accelerator: "CmdOrCtrl+,", click: () => go("/settings") };
   const template: MenuItemConstructorOptions[] = [
     ...(isMac
-      ? [{ label: "Etude", submenu: [{ role: "about" }, { type: "separator" }, settings, { type: "separator" }, { role: "services" }, { type: "separator" }, { role: "hide" }, { role: "hideOthers" }, { role: "unhide" }, { type: "separator" }, { role: "quit" }] } as MenuItemConstructorOptions]
+      ? [{ label: "YasLang", submenu: [{ role: "about" }, { type: "separator" }, settings, { type: "separator" }, { role: "services" }, { type: "separator" }, { role: "hide" }, { role: "hideOthers" }, { role: "unhide" }, { type: "separator" }, { role: "quit" }] } as MenuItemConstructorOptions]
       : []),
     {
       label: dt("desktop.menu.file"),

@@ -802,7 +802,7 @@ export function App() {
     const deck = params.get("deck") ?? undefined;
     const q = params.get("q") ?? undefined;
     const card = params.get("card") ? Number(params.get("card")) : undefined;
-    const title = params.get("title") ?? (deck ? deck.split("::").pop()! : q ? q : "Etude");
+    const title = params.get("title") ?? (deck ? deck.split("::").pop()! : q ? q : "YasLang");
     return (
       <TooltipProvider delayDuration={300}>
         <Suspense fallback={null}>

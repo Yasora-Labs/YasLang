@@ -1,5 +1,6 @@
 "use client";
 
+import { Logo } from "@/components/logo";
 import * as React from "react";
 import { pageScheme, THEME_EVENT } from "@/lib/theme";
 import { useReduceMotion } from "@/lib/reduce-motion";
@@ -590,7 +591,7 @@ export function EtudeLoadingScreen({
       aria-live="polite"
       className={`flex w-full flex-col items-center justify-center gap-3.5 text-center text-muted-foreground ${className}`.trim()}
     >
-      <EtudeLogoFold mode="loop" size={size} speed={speed} />
+      <span className="animate-pulse motion-reduce:animate-none" style={{ width: size * 0.7, height: size * 0.7, animationDuration: `${1.6 / speed}s` }}><Logo className="size-full" /></span>
       {label ? <span className="text-[13.5px] font-medium tracking-[-0.01em]">{label}</span> : null}
     </div>
   );

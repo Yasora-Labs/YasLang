@@ -102,9 +102,9 @@ hooks.deregister();
 
 import { points } from "./fixtures/oru-master.ts";
 
-test("the compact UI mark uses one cut-paper path without gradients", () => {
+test("the compact UI mark is a single path without gradients", () => {
   const mark = JSDOM.fragment(renderToStaticMarkup(createElement(Logo, {})));
-  assert.equal(mark.querySelectorAll('svg[data-oru-mark="cut"] > path').length, 1);
+  assert.equal(mark.querySelectorAll('svg > path').length, 1);
   assert.equal(mark.querySelectorAll("linearGradient, radialGradient").length, 0);
 });
 

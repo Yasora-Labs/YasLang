@@ -24,7 +24,6 @@ node_modules
 desktop/dist/
 
 # local tool state
-.serena/
 
 # credentials and signing keys
 .env.*
