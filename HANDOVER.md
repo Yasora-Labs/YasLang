@@ -12,7 +12,7 @@ PWA: `npm ci && npm run build:browser`, output in `dist-browser/`.
 
 Android: `sh scripts/build-reza-apk.sh` needs the Android SDK and Java 21 or newer (taken from Android Studio). `SEED=<backup.zip>` puts a private collection inside the APK; such an APK must never be shared or committed.
 
-Mac: `node desktop/build.ts`. The installed Mac app has not been replaced by this work.
+Mac: `npm run build && node desktop/build.ts` (the first step matters: the desktop build packages whatever is already in `web/dist`). The app is `desktop/dist/out/mac-arm64/Reza Etude.app`; copy it to `/Applications`. `desktop/main.mjs` points it at `~/Downloads/Rich_V3_Check/Study_Home_Final`, a copy of the earlier database with the card direction and study home applied; on a Mac without that folder the app does not start. The earlier database in `Study_Home_Fixed_Test` is kept unchanged, and the previous app is zipped in `~/Downloads/Rich_V3_Check/Reza-Etude-previous-app.zip`. The unmodified upstream `Etude.app` is a separate app.
 
 ## Install on a phone
 
@@ -24,7 +24,7 @@ Flows are in `reza/maestro/`. Run them on a dedicated emulator: `maestro --devic
 
 ## Card direction
 
-The German deck shows German on the front with English on the back; the English deck shows English on the front with German on the back. Each note type has faces `t0` and `t1`; `t1` repeats the other language's direction and is suspended by `reza/apply-directions.sh` (undo with `etude card unsuspend`). It has been applied to the phone collection only, not to the working database.
+The German deck shows German on the front with English on the back; the English deck shows English on the front with German on the back. Each note type has faces `t0` and `t1`; `t1` repeats the other language's direction and is suspended by `reza/apply-directions.sh` (undo with `etude card unsuspend`). It is applied to the phone collection and to the Mac's `Study_Home_Final` copy. Phone and Mac progress are separate.
 
 ## Review controls
 

@@ -6,6 +6,7 @@
 - Study home plugin with one tile per language, running on Android; iOS keeps plugins blocked.
 - Phone layout: four ratings in one row; on a phone on its side the ratings stay pinned and the controls form a side column.
 - Imported Anki card type ids are no longer shown as labels.
+- Mac app rebuilt with the same changes, on a copy of the collection.
 - Faster media writing when restoring a large collection in the browser engine.
 
 # Changelog

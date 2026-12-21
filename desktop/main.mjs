@@ -21,9 +21,9 @@ registerHooks({
 const { homedir } = await import("node:os");
 const { join } = await import("node:path");
 const { existsSync } = await import("node:fs");
-const home = join(homedir(), "Downloads/Rich_V3_Check/Study_Home_Fixed_Test");
+const home = join(homedir(), "Downloads/Rich_V3_Check/Study_Home_Final");
 const db = join(home, "etude.db");
-if (!existsSync(db)) throw new Error("Recovered collection missing");
+if (!existsSync(db)) throw new Error("Collection missing");
 process.env.ETUDE_HOME = home;
 process.env.ETUDE_DB = db;
 process.env.ETUDE_PORT = "4627";

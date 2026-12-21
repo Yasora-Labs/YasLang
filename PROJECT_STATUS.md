@@ -16,6 +16,10 @@
 
 The full flows ran on a build that differs from the released APK only in the Android backup settings; the released APK was then clean-installed and smoke-tested.
 
+## Mac
+
+Reza Etude in `/Applications` was rebuilt with the same changes and uses `Study_Home_Final` (2400 cards, 1200 suspended, integrity ok). Home tiles, German study, Flip, Next, Skip, Previous, Preview and audio playback were checked in the app; Preview recorded nothing. Ratings and the English queue were not exercised on the Mac.
+
 ## Not verified
 
 Audio was not heard by ear. No physical phone was tested. The PWA was checked for offline start in Chromium only, without a collection.
@@ -23,7 +27,6 @@ Audio was not heard by ear. No physical phone was tested. The PWA was checked fo
 ## Outstanding
 
 - Install on the owner's phone.
-- Apply the card direction and study home plugin 0.4.1 to the working database and replace the installed Mac app (both need the owner's approval).
 - Live synchronization between Mac and phone (not set up).
 - Persian interface (there is no Persian locale or card text).
 - On a phone on its side, long card backs still need scrolling.
