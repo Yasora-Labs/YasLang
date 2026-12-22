@@ -89,7 +89,6 @@ export const NAV_GROUPS: { label: string; labelKey: string; items: Item[] }[] = 
     label: "Make",
     labelKey: "shell.nav.group.make",
     items: [
-      { to: "/market", label: "Market", icon: MarketIcon, match: (p) => p === "/market" },
     ],
   },
 ];

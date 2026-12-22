@@ -8,7 +8,7 @@ import { showStorageCover, startCore } from "./client.ts";
 import { native, startNativeShell } from "./native-shell.ts";
 import { storageProblem } from "./storage-check.ts";
 
-/** A personal APK may carry a backup at seed/collection.zip (scripts/build-reza-apk.sh). Loaded once, into an empty app only. */
+/** A personal APK may carry a backup at seed/collection.zip (scripts/build-apk.sh). Loaded once, into an empty app only. */
 async function seedCollection(core: ReturnType<typeof startCore>) {
   if (localStorage.getItem("etude.seeded")) return;
   const decks = (await (await core.fetch("/api/decks")).json()) as { cards: number }[];

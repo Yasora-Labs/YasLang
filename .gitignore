@@ -50,4 +50,4 @@ etude-backup*.zip
 # build artifacts
 *.apk
 *.aab
-/reza/out/
+/yaslang/out/

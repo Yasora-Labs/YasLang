@@ -333,7 +333,6 @@ function buildCommands(pluginCommands: PluginCommand[] = []): Command[] {
     { id: "go-stats", label: t("decks.finder.cmdGoStats"), also: "stats statistics charts estatisticas", hint: screenHint, icon: BarChart3, run: go("/stats") },
     { id: "go-types", label: t("shell.nav.cardTypes"), also: "types card types templates modelos tipos", hint: screenHint, icon: TypesIcon, run: go("/types") },
     { id: "go-agenda", label: t("decks.finder.cmdGoAgenda"), also: "agenda calendar exams deadlines due tasks calendario", hint: screenHint, icon: Calendar, run: go("/agenda") },
-    { id: "go-market", label: t("decks.finder.cmdGoMarket"), also: "market shop store loja", hint: screenHint, icon: Store, run: go("/market") },
   ];
   // Phones have no panes to place things in.
   return isPhone() ? out.filter((c) => !c.place || c.id === "chat").map((c) => (c.place ? { ...c, place: undefined, run: () => chatToPanel({ key: Math.random().toString(36).slice(2, 9), conv: null }) } : c)) : out;

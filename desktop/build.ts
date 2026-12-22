@@ -99,7 +99,7 @@ const hasRpmbuild = (() => {
 if (process.platform === "linux" && !hasRpmbuild) console.warn("rpmbuild isn't installed: skipping the .rpm");
 
 const config: Configuration = {
-  appId: "local.reza.etude",
+  appId: "local.yaslang.app",
   productName: "YasLang",
   copyright: "© 2026 Etude contributors",
   directories: { app: "dist/app", output: "dist/out", buildResources: "build" },
@@ -139,7 +139,7 @@ const config: Configuration = {
   // Signed with the same certificate; notarized and stapled below, after electron-builder.
   dmg: { sign: signed },
   win: { target: [{ target: "nsis", arch: ["x64"] }] },
-  nsis: { oneClick: true, perMachine: false, artifactName: "Etude-windows-setup.${ext}" },
+  nsis: { oneClick: true, perMachine: false, artifactName: "YasLang-windows-setup.${ext}" },
   linux: {
     target: ["AppImage", "deb", ...(hasRpmbuild ? ["rpm"] : [])],
     // /usr/bin/etude is the etude command; the app's program gets another name.
@@ -164,9 +164,11 @@ try {
     chmodSync(file, 0o600);
     process.env.APPLE_API_KEY = file;
   }
-  await build({ projectDir: DESKTOP, config, publish: "never" });
+  // --win cross-builds the Windows installer from a Mac.
+  const windows = process.argv.includes("--win");
+  await build({ projectDir: DESKTOP, config, publish: "never", ...(windows && { win: [] }) });
 
-  if (process.platform === "darwin") {
+  if (process.platform === "darwin" && !windows) {
     const yml = join(OUT, "latest-mac.yml");
     let text = readFileSync(yml, "utf8");
     for (const [arch, name] of Object.entries(MAC_NAMES)) {

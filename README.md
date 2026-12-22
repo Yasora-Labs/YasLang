@@ -18,7 +18,7 @@ Node 26 or newer.
 ```sh
 npm ci
 npm run build:browser              # web app, in dist-browser/
-sh scripts/build-reza-apk.sh       # Android; needs the Android SDK and Java 21
+sh scripts/build-apk.sh            # Android; needs the Android SDK and Java 21
 npm run build && node desktop/build.ts   # desktop installers, in desktop/dist/out/
 ```
 
@@ -26,7 +26,9 @@ To put your own collection inside a private build, set `SEED=<backup.zip>` for A
 
 ## Sync
 
-Live sync between devices is not set up. Progress moves with Settings, Data, Download backup and Restore.
+On Mac and Windows, turn on sync in Settings and pick a folder inside Google Drive (Google Drive for desktop). Use the same folder and password on each computer. The collection is encrypted before it is written there.
+
+Android has no live sync. Move progress with Settings, Data, Download backup (save it to Google Drive) and Restore; restoring replaces the whole collection on that device.
 
 ## License
 

@@ -23,7 +23,7 @@ const { join } = await import("node:path");
 const { existsSync, cpSync, renameSync, rmSync } = await import("node:fs");
 // This Mac's existing collection if there is one, else the app's own, filled once from the copy shipped inside it.
 const earlier = join(homedir(), "Downloads/Rich_V3_Check/Study_Home_Final");
-const home = existsSync(join(earlier, "etude.db")) ? earlier : join(homedir(), "Library/Application Support/YasLang/collection");
+const home = existsSync(join(earlier, "etude.db")) ? earlier : join(process.platform === "win32" ? process.env.APPDATA : join(homedir(), "Library/Application Support"), "YasLang", "collection");
 const db = join(home, "etude.db");
 const seed = join(process.resourcesPath, "collection");
 if (!existsSync(db) && existsSync(join(seed, "etude.db"))) {

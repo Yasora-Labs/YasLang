@@ -1,4 +1,4 @@
-package study.reza.etude;
+package study.yaslang.app;
 
 import android.app.Activity;
 import android.content.Intent;

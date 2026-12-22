@@ -5,5 +5,5 @@
 set -e
 : "${ETUDE_HOME:?set ETUDE_HOME to the collection to change}"
 export ETUDE_DB="$ETUDE_HOME/etude.db"
-CLI="${ETUDE_SRC:-$HOME/Downloads/Reza-Etude-TtLQTm}/src/cli/main.ts"
+CLI="${ETUDE_SRC:-$(cd "$(dirname "$0")/.." && pwd)}/src/cli/main.ts"
 sqlite3 -readonly "$ETUDE_DB" "select c.id from cards c join items i on i.id=c.item_id where i.type like 'anki-reza-rich-%' and c.face='t1' and c.suspended=0" | node "$CLI" card suspend -
