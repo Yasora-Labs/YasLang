@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.1.3
+
+- Learning packages are split by level (German and English B2 and C1; A1, A2, B1 and C2 are listed as coming). Deck names no longer carry the owner's name.
+
 ## YasMemora 1.1.2  - Start, loading and error screens show the YasMemora name and jasmine instead of Etude's.  ## YasMemora 1.1.1
 
 - Desktop apps no longer send usage or error reports (the Android and web builds already did not).

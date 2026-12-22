@@ -22,7 +22,7 @@ A Yasora Labs product, sister to YasNava. YasMemora (formerly YasLang) is a fork
 
 ## Learning packages
 
-The installers hold only the app. On first start it offers German B2-C1 and English B2-C1 Rich V3 (570 learning units and 1,140 cards each). A download shows its size, can be paused, resumed or cancelled, and is checked against a SHA-256 manifest before it is installed. German voice audio is an optional 37.5 MB download. English voice audio is not distributed, because that voice was trained on research-only data. Updating a package keeps your progress, decks and suspended cards. Your own Anki files can be imported too.
+The installers hold only the app. On first start it offers German and English packages by level: B2 (360 learning units, 720 cards) and C1 (210 units, 420 cards). A1, A2, B1 and C2 are not written yet. A download shows its size, can be paused, resumed or cancelled, and is checked against a SHA-256 manifest before it is installed. German voice audio is an optional 37.5 MB download. English voice audio is not distributed, because that voice was trained on research-only data. Updating a package keeps your progress, decks and suspended cards. Your own Anki files can be imported too.
 
 Credits: German IPA from Wiktionary (CC BY-SA), English IPA from ipa-dict, German voice by Piper Thorsten (CC0).
 

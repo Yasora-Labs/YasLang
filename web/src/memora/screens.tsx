@@ -55,6 +55,12 @@ function Failed({ retry }: { retry(): void }) {
   return <button type="button" className="mm-quiet" onClick={retry}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("failed")}</button>;
 }
 
+type Word = (key: "german" | "english") => string;
+/** "German B2" for a language's level deck, else the deck's own name. */
+const titleOf = (m: Word, name: string) => {
+  const code = languageOf(name);
+  return code ? m(code === "de" ? "german" : "english") + (/ [ABC]\d$/.exec(name) ?? "") : short(name);
+};
 /** The language a top-level deck teaches, from its name. */
 const languageOf = (name: string) => (/deutsch|german/i.test(name) ? "de" : /english|englisch/i.test(name) ? "en" : null);
 const short = (name: string) => name.split("::").pop()!.replace(/^Reza /, "").replace(/^\d+\s+/, "");
@@ -135,10 +141,9 @@ export function MemoraHome() {
           </div>
           <section className="mm-section mm-queues">
             {data.decks.map((d) => {
-              const code = languageOf(d.name);
               return (
                 <article key={d.id} className="mm-queue mm-glass">
-                  <h3>{code === "de" ? m("german") : code === "en" ? m("english") : short(d.name)}</h3>
+                  <h3>{titleOf(m, d.name)}</h3>
                   <div className="mm-counts">
                     <div><b>{n(d.learning + d.review)}</b><span>{m("due")}</span></div>
                     <div><b>{n(d.new)}</b><span>{m("new")}</span></div>
@@ -305,7 +310,7 @@ export function MemoraProgress() {
               <tbody>
                 {data.languages.map(({ name, stats }) => (
                   <tr key={name}>
-                    <td>{languageOf(name) === "de" ? m("german") : languageOf(name) === "en" ? m("english") : short(name)}</td>
+                    <td>{titleOf(m, name)}</td>
                     <td>{n(stats.cards.total - stats.cards.new)}</td>
                     <td>{n(stats.cards.learning)}</td>
                     <td>{pct(stats.trueRetention.rate)}</td>

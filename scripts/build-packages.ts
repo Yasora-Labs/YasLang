@@ -10,11 +10,13 @@ import { Etude } from "../src/core/engine.ts";
 const [source, out] = process.argv.slice(2);
 if (!source || !out) throw new Error("usage: build-packages.ts <collection dir> <out dir>");
 
-const VERSION = "3.0.1";
-const PACKS = [
-  { id: "de-b2c1", language: "de", name: "German B2-C1 Rich V3", deck: "Reza Deutsch B2-C1", personal: "08 Persönliche Fehler" },
-  { id: "en-b2c1", language: "en", name: "English B2-C1 Rich V3", deck: "Reza English B2-C1", personal: "08 Personal Corrections" },
+const VERSION = "3.1.0";
+const LANGUAGES = [
+  { code: "de", name: "German", deck: "Deutsch", source: "Reza Deutsch B2-C1", personal: "08 Persönliche Fehler" },
+  { code: "en", name: "English", deck: "English", source: "Reza English B2-C1", personal: "08 Personal Corrections" },
 ];
+// A level without content yet gets no package; the app lists it as coming.
+const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 // The English voice was trained on research-only data, so its recordings are never published.
 const UNLICENSED_AUDIO = "rls3_en_";
 
@@ -28,7 +30,30 @@ for (const row of etude.db.all<{ id: string; fields: string }>("SELECT id, field
 }
 
 // The learner's own mistakes are private and never published.
-for (const p of PACKS) etude.deleteDeck(`${p.deck}::${p.personal}`, { items: true });
+for (const l of LANGUAGES) etude.deleteDeck(`${l.source}::${l.personal}`, { items: true });
+
+// One deck tree per level ("Deutsch B2::01 Grammatik::Alltag"), without the owner's name. Item ids stay.
+const PACKS: { id: string; language: string; name: string; deck: string; level: string }[] = [];
+for (const l of LANGUAGES) {
+  const rows = etude.db.all<{ id: string; deck: string; fields: string }>(
+    "SELECT i.id, d.name AS deck, i.fields FROM items i JOIN decks d ON d.id = i.deck_id WHERE d.name LIKE ? || '::%'", l.source);
+  const moves = new Map<string, string[]>();
+  for (const row of rows) {
+    const fields = JSON.parse(row.fields) as Record<string, string>;
+    const path = row.deck.slice(l.source.length + 2).replace(/ B2–C1/g, "");
+    const deck = `${l.deck} ${fields.Level}::${path}`;
+    moves.set(deck, [...(moves.get(deck) ?? []), row.id]);
+    fields.Category = fields.Category?.replace("B2–C1", fields.Level);
+    fields.Source = "";
+    etude.db.run("UPDATE items SET fields = ? WHERE id = ?", JSON.stringify(fields), row.id);
+  }
+  for (const [deck, ids] of [...moves].sort(([a], [b]) => a.localeCompare(b))) etude.moveItems(ids, deck);
+  for (const level of LEVELS) {
+    const deck = `${l.deck} ${level}`;
+    if ([...moves.keys()].some((name) => name.startsWith(`${deck}::`)))
+      PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck, level });
+  }
+}
 
 mkdirSync(out, { recursive: true });
 function file(name: string, pack: object) {
@@ -37,8 +62,9 @@ function file(name: string, pack: object) {
   return { url: name, size: data.length, sha256: createHash("sha256").update(data).digest("hex") };
 }
 
-const packages = PACKS.map(({ personal, ...p }) => {
+const packages = PACKS.map((p) => {
   const { mediaFiles = {}, ...pack } = etude.exportPack({ deck: p.deck, name: p.name });
+  for (const type of (pack.types ?? []) as { name?: string }[]) type.name = type.name?.replace(/\bReza /, "");
   const media = Object.entries(mediaFiles as Record<string, string>);
   // Sorted, so both languages share one voice file when they use the same recordings.
   const audio = Object.fromEntries(media.filter(([n]) => n.endsWith(".mp3")).sort(([a], [b]) => a.localeCompare(b)));
@@ -52,7 +78,6 @@ const packages = PACKS.map(({ personal, ...p }) => {
   return {
     ...p,
     version: VERSION,
-    level: "B2-C1",
     units: pack.items.length,
     cards,
     minAppVersion: "1.1.0",

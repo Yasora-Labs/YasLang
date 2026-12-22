@@ -29,9 +29,11 @@ const WORDS = {
   kept: ["Protected from automatic cleanup", "Vor automatischem Löschen geschützt", "در برابر پاک‌سازی خودکار محافظت شده"],
   backup: ["Back up in Settings", "In den Einstellungen sichern", "پشتیبان‌گیری در تنظیمات"],
   importFile: ["Import an Anki file", "Anki-Datei importieren", "وارد کردن فایل Anki"],
+  soon: ["Coming soon", "Demnächst", "به‌زودی"],
 } as const;
 
 const RECORD = "yasmemora.packages";
+const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 type Record_ = { [id: string]: { version: string; audio: boolean } };
 const recorded = (): Record_ => JSON.parse(localStorage.getItem(RECORD) ?? "{}");
 
@@ -119,8 +121,18 @@ export function MemoraPackages() {
           {m("withAudio")}
         </label>
       )}
-      <section className="mm-section mm-queues">
-        {list?.map((p) => {
+      {list && (["de", "en"] as const).map((code) => (
+        <section key={code} className="mm-section">
+          <h2>{m(code === "de" ? "german" : "english")}</h2>
+          <div className="mm-queues">
+            {LEVELS.map((level) => {
+          const p = list.find((x) => x.language === code && x.level === level);
+          if (!p) return (
+            <article key={level} className="mm-queue mm-glass">
+              <h3 dir="ltr">{level}</h3>
+              <p className="mm-muted">{m("soon")}</p>
+            </article>
+          );
           const have = installed(p);
           const mine = job?.id === p.id ? job : null;
           const tooOld = compareVersions(APP_VERSION, p.minAppVersion) < 0;
@@ -128,9 +140,9 @@ export function MemoraPackages() {
           const needsAudio = !!have && !have.audio && !!p.audio;
           return (
             <article key={p.id} className="mm-queue mm-glass">
-              <h3 dir="ltr">{p.name}</h3>
+              <h3 dir="ltr">{level}</h3>
               <p className="mm-muted">
-                {n(p.units)} {m("units")} · {n(p.cards)} {m("cards")} · {size(p.size + (audio && p.audio ? p.audio.size : 0))} · v{p.version}
+                {n(p.units)} {m("units")} · {n(p.cards)} {m("cards")} · {size(p.size + (audio && p.audio ? p.audio.size : 0))}
               </p>
               {mine ? (
                 <>
@@ -156,11 +168,13 @@ export function MemoraPackages() {
                   {tooOld ? m("appTooOld") : update ? m("update") : m("install")}
                 </button>
               )}
-              {p.credits && <p className="mm-muted mm-credits" dir="ltr">{p.credits}</p>}
             </article>
           );
-        })}
-      </section>
+            })}
+          </div>
+        </section>
+      ))}
+      {list && <p className="mm-muted mm-credits" dir="ltr">{[...new Set(list.map((p) => p.credits).filter(Boolean))].join(" ")}</p>}
       <section className="mm-section mm-glass">
         <h2>{m("storage")}</h2>
         {space && <p className="mm-muted"><HardDrive size={16} strokeWidth={1.5} aria-hidden="true" /> {size(space.used)} {m("used")} · {size(space.free)} {m("free")}</p>}
