@@ -218,8 +218,8 @@ export function startCore(opts: { native?: NativeHandler; platform?: "ios" | "an
   void lock.ready.then(() => {
     worker = new Worker(new URL("./worker.ts", import.meta.url), { type: "module" });
     worker.onmessage = onmessage;
-    worker.onerror = (ev) => crash(`Etude worker error: ${ev.message || ev.error?.message || "core worker crashed"}`);
-    worker.onmessageerror = () => crash("Etude worker message could not be deserialized");
+    worker.onerror = (ev) => crash(`YasMemora worker error: ${ev.message || ev.error?.message || "core worker crashed"}`);
+    worker.onmessageerror = () => crash("YasMemora worker message could not be deserialized");
     post({ hello: { native: !!opts.native, platform: opts.platform ?? "web", automated: isAutomatedBrowser(navigator) } });
     state = "active";
     for (const entry of pending.values()) entry.start?.();

@@ -62,5 +62,5 @@ test("backups: declared sizes are counted before anything is inflated; other ent
   assert.throws(() => readBackup(bomb, { file: 1024 ** 3, total: 32 * 1024 * 1024, entries: 100 }), /too large to restore here: it would unpack to more than/);
   const many = Object.fromEntries(Array.from({ length: 6 }, (_, i) => [`media/${i}`, new Uint8Array(1)]));
   assert.throws(() => readBackup(zipSync(many), { file: 1024, total: 1024, entries: 5 }), /more than 5 files/);
-  assert.throws(() => readBackup(new TextEncoder().encode("not a zip at all")), /isn't an Etude backup \(not a zip\)/);
+  assert.throws(() => readBackup(new TextEncoder().encode("not a zip at all")), /isn't a YasMemora backup \(not a zip\)/);
 });

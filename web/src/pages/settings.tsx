@@ -246,7 +246,10 @@ function GithubMark({ className }: { className?: string }) {
   );
 }
 
-const ABOUT_LINKS = [
+const ABOUT_LINKS = typeof __YASLANG__ !== "undefined" ? [
+  { label: "GitHub", href: "https://github.com/Yasora-Labs/YasMemora", icon: GithubMark },
+  { label: "Docs", href: "https://github.com/Yasora-Labs/YasMemora#readme", icon: BookOpen },
+] : [
   { label: "GitHub", href: "https://github.com/Zibhelina/etude", icon: GithubMark },
   { label: "Website", href: "https://etude.study/", icon: Globe },
   { label: "Docs", href: "https://github.com/Zibhelina/etude/tree/main/docs", icon: BookOpen },
@@ -655,7 +658,7 @@ export function SettingsPage() {
     data: tr("settings.page.dataSummary"),
     privacy: tr("settings.page.privacySummary"),
     keys: tr("settings.page.keyboardSummary"),
-    about: typeof __YASLANG__ === "undefined" ? tr("settings.page.version", { version: saved.version ?? "" }).trim() : "YasMemora 1.1.1",
+    about: typeof __YASLANG__ === "undefined" ? tr("settings.page.version", { version: saved.version ?? "" }).trim() : "YasMemora 1.1.2",
   };
 
   const body = (g: GroupId, deferred: boolean) => {
@@ -1026,7 +1029,7 @@ export function SettingsPage() {
                     <span data-settings-title className="sr-only">{tr("settings.page.etude_6ae937")}</span>
                     <Wordmark className="text-[1.35rem] leading-none" />
                     <div className="mt-1 text-[13px] text-muted-foreground">
-                      {typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> }) : `YasMemora 1.1.1 · Yasora Labs · Etude ${saved.version ?? ""} · FSRS-6 · AGPL-3.0`}
+                      {typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> }) : "YasMemora 1.1.2 · Yasora Labs · FSRS-6 · AGPL-3.0 · based on Etude"}
                     </div>
                   </div>
                 </div>
@@ -1039,10 +1042,10 @@ export function SettingsPage() {
                       {l.label === "Website" ? tr("settings.page.website") : l.label === "Docs" ? tr("settings.page.docs") : l.label}
                     </a>
                   ))}
-                  <a href={contactMail()} onClick={(e) => (e.preventDefault(), openMail(contactMail()))} className="inline-flex items-center gap-1.5 font-medium text-muted-foreground transition-colors hover:text-foreground" data-contact>
+                  {typeof __YASLANG__ === "undefined" && <a href={contactMail()} onClick={(e) => (e.preventDefault(), openMail(contactMail()))} className="inline-flex items-center gap-1.5 font-medium text-muted-foreground transition-colors hover:text-foreground" data-contact>
                     <Mail className="size-3.5" />
                     {tr("settings.page.contactUs")}
-                  </a>
+                  </a>}
                 </div>
                 <p className="text-[13px] text-muted-foreground">
                   {rich(tr("settings.page.contactDescription", { email: CONTACT_EMAIL }), { email: (v) => <span className="text-foreground/90">{v}</span> })}

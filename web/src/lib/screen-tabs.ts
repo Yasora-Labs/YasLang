@@ -135,7 +135,7 @@ export function screenTitle(route: string | null): string {
     }
   }
   const key = NAMES[screenOf(route)];
-  return key ? t(key) : "Etude";
+  return key ? t(key) : "YasMemora";
 }
 
 // How a screen opens from the sidebar: in the tab in front (a plain click), in a new tab beside it, or in a pane to

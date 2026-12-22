@@ -280,7 +280,7 @@ export const CalendarRail = memo(function CalendarRail({
         {/* Etude built-in overlays */}
         <div className="cal-rail-section">
           <div className="cal-rail-head">
-            <span>Etude overlays</span>
+            <span>Study overlays</span>
           </div>
           {(
             [

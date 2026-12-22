@@ -135,7 +135,7 @@ const config: Configuration = {
     entitlements: join(DESKTOP, "build", "entitlements.mac.plist"),
     entitlementsInherit: join(DESKTOP, "build", "entitlements.mac.plist"),
     extendInfo: {
-      NSMicrophoneUsageDescription: "Etude uses the microphone for voice dictation in Ask.",
+      NSMicrophoneUsageDescription: "YasMemora uses the microphone for voice dictation in Ask.",
     },
     // Inside the app folder only native modules are code; the app's seal covers the other files.
     signIgnore: ["/Contents/Resources/app/(?!.*\\.node$)"],
@@ -150,7 +150,7 @@ const config: Configuration = {
     // /usr/bin/etude is the etude command; the app's program gets another name.
     executableName: "etude-desktop",
     category: "Education",
-    maintainer: "Etude <hello@etude.study>",
+    maintainer: "Yasora Labs <yasora-labs@users.noreply.github.com>",
     synopsis: "Spaced repetition with programmable card types",
     syncDesktopName: true,
   },

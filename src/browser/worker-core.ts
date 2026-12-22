@@ -69,7 +69,7 @@ function backup(): Uint8Array {
 async function restore(bytes: Uint8Array): Promise<{ media: number }> {
   const files = readBackup(bytes);
   const image = files["etude.db"];
-  if (!image || new TextDecoder().decode(image.subarray(0, 16)) !== SQLITE_MAGIC) throw new Error("that file isn't an Etude backup (no etude.db inside)");
+  if (!image || new TextDecoder().decode(image.subarray(0, 16)) !== SQLITE_MAGIC) throw new Error("that file isn't a YasMemora backup (no etude.db inside)");
   // Check it opens as a collection, and drop its sync state: this device would otherwise reuse the
   // identity of the one the backup came from.
   const { createWasmConnection, importOpfsImage } = await import("../core/sql-wasm.ts");
@@ -77,7 +77,7 @@ async function restore(bytes: Uint8Array): Promise<{ media: number }> {
   let clean: Uint8Array;
   try {
     const tables = (probe.prepare("SELECT name FROM sqlite_master WHERE type = 'table'").all() as { name: string }[]).map((r) => r.name);
-    if (!tables.includes("items") || !tables.includes("cards")) throw new Error("that backup has no Etude collection in it");
+    if (!tables.includes("items") || !tables.includes("cards")) throw new Error("that backup has no card collection in it");
     const qId = (s: string) => `"${s.replaceAll('"', '""')}"`;
     const triggers = (probe.prepare("SELECT name FROM sqlite_master WHERE type = 'trigger' AND name LIKE 'sync_%'").all() as { name: string }[]).map((r) => r.name);
     for (const tr of triggers) probe.exec(`DROP TRIGGER IF EXISTS ${qId(tr)}`);

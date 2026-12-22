@@ -1,6 +1,6 @@
 # Changelog
 
-## YasMemora 1.1.1
+## YasMemora 1.1.2  - Start, loading and error screens show the YasMemora name and jasmine instead of Etude's.  ## YasMemora 1.1.1
 
 - Desktop apps no longer send usage or error reports (the Android and web builds already did not).
 - Linux AppImage and .deb, and an unsigned Android app bundle.

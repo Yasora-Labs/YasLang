@@ -75,6 +75,7 @@ export function createDesktopI18n(opts: {
       rebuild();
       return { pref, locale: active };
     },
-    t: (key: string, params?: TranslateParams) => translate(key, params),
+    // The catalogs are upstream's; this app carries its own name.
+    t: (key: string, params?: TranslateParams) => translate(key, params).replace(/\bEtude\b/g, "YasMemora"),
   };
 }

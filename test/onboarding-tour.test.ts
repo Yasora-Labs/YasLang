@@ -262,12 +262,12 @@ describe("onboarding-tour logic", () => {
     assert.equal(centered.card.arrowY, null);
   });
 
-  it("ships zero-network inline Oru boot loader in browser and web index.html", () => {
+  it("ships the YasMemora boot mark in browser and web index.html", () => {
     for (const rel of ["src/browser/index.html", "web/index.html"]) {
       const html = readFileSync(resolve(process.cwd(), rel), "utf8");
       assert.ok(html.includes('class="et-boot"'), `${rel} keeps .et-boot container`);
-      assert.ok(html.includes('class="et-boot-mark"'), `${rel} inlines Oru SVG mark`);
-      assert.ok(html.includes('points="385,571 600,180 622,525 420,612"'), `${rel} uses exact Oru favicon polygons`);
+      assert.ok(html.includes('class="et-boot-mark"'), `${rel} has the boot mark`);
+      assert.ok(html.includes('src="/logo.svg"') && !html.includes("<polygon"), `${rel} shows the jasmine, not the upstream crane`);
       assert.ok(!html.includes("etude-logo-fold.js"), `${rel} makes zero extra script request for boot loader`);
     }
   });

@@ -110,11 +110,15 @@ let snapshot: Snapshot = {
   system: resolveLocale(systemTags, APPROVED_LOCALES),
   version,
 };
-let activeTranslate = createTranslator({
+// The catalogs are upstream's; this app carries its own name.
+const branded = (translate: ReturnType<typeof createTranslator>): ReturnType<typeof createTranslator> =>
+  typeof __YASLANG__ === "undefined" ? translate : (key, params) => translate(key, params).replace(/\bEtude\b/g, "YasMemora");
+
+let activeTranslate = branded(createTranslator({
   locale: activeLocale,
   catalog: loadedCatalogs.get(activeLocale) ?? (activeLocale === PSEUDO_LOCALE ? enCatalog : {}),
   fallbackCatalog: enCatalog,
-});
+}));
 
 const listeners = new Set<() => void>();
 
@@ -127,11 +131,11 @@ function applyDocumentLang(locale: LocaleId) {
 
 function emit() {
   version += 1;
-  activeTranslate = createTranslator({
+  activeTranslate = branded(createTranslator({
     locale: activeLocale,
     catalog: loadedCatalogs.get(activeLocale) ?? (activeLocale === PSEUDO_LOCALE ? enCatalog : {}),
     fallbackCatalog: enCatalog,
-  });
+  }));
   snapshot = {
     pref,
     locale: activeLocale,

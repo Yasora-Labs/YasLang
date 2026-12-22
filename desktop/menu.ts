@@ -102,8 +102,8 @@ export function installMenu(i18n: DesktopI18n, windows: WindowManager, getEngine
     {
       role: "help",
       submenu: [
-        { label: dt("desktop.menu.website"), click: () => void shell.openExternal("https://etude.study") },
-        { label: dt("desktop.menu.reportProblem"), click: () => void shell.openExternal("https://github.com/Zibhelina/etude/issues") },
+        { label: dt("desktop.menu.website"), click: () => void shell.openExternal("https://github.com/Yasora-Labs/YasMemora") },
+        { label: dt("desktop.menu.reportProblem"), click: () => void shell.openExternal("https://github.com/Yasora-Labs/YasMemora/issues") },
         { type: "separator" },
         { label: dt("desktop.menu.showLogs"), click: () => void shell.openPath(logDir()) },
         ...(isMac ? [] : ([{ type: "separator" }, { role: "about" }] as MenuItemConstructorOptions[])),

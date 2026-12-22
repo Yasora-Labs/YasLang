@@ -138,7 +138,7 @@ async function exercise(width, height, touch) {
       assert.equal((await api(page, "/api/items/before")).fields.front, "Keep");
       await choose({ ...backup, buffer: backup.buffer.subarray(0, 128) });
       await activate(button(dialog, "Replace and restore"));
-      await page.getByText(/isn't an Etude backup/i).first().waitFor();
+      await page.getByText(/isn't a YasMemora backup/i).first().waitFor();
       await snap(page, "rejected");
       assert.equal((await api(page, "/api/items/before")).fields.front, "Keep");
       console.log(engine, width, "cancel and truncated zip kept original card");

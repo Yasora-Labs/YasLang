@@ -12,7 +12,7 @@ const BASE = "__BASE__";
 const CACHE = "etude-web-__BUILD__";
 const SHELL = `${BASE}/`;
 const ENTRY = "__ENTRY__";
-const BOOT = [`${BASE}/csp-boot.js`, `${BASE}/theme-boot.js`, `${BASE}/etude-logo-fold.js`];
+const BOOT = [`${BASE}/csp-boot.js`, `${BASE}/theme-boot.js`, `${BASE}/logo.svg`];
 const PRECACHE = /*__PRECACHE__*/ [];
 const CATALOGS = /*__CATALOGS__*/ {};
 

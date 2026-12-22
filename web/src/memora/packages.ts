@@ -1,5 +1,5 @@
 // Downloads learning packages: in resumable parts that survive a restart, checked against the manifest before use.
-export const APP_VERSION = "1.1.1";
+export const APP_VERSION = "1.1.2";
 export const PACKAGES_URL = "https://yasora-labs.github.io/YasMemora/packages/manifest.json";
 
 export interface PackFile { url: string; size: number; sha256: string }

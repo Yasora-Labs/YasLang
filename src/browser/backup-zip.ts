@@ -34,6 +34,6 @@ export function readBackup(bytes: Uint8Array, limits = BACKUP_LIMITS): Record<st
     });
   } catch (e) {
     if (e instanceof TooLarge) throw new Error(`that backup is too large to restore here: ${e.message}`);
-    throw new Error("that file isn't an Etude backup (not a zip)");
+    throw new Error("that file isn't a YasMemora backup (not a zip)");
   }
 }

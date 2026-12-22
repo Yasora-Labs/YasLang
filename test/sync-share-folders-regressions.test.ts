@@ -1213,7 +1213,7 @@ test("P2-18: vite injects core precache assets into sw.js and sw.js avoids break
   assert.ok(newCache.has("/app/app.webmanifest"));
   assert.ok(newCache.has("/app/apple-touch-icon.png"));
   assert.ok(newCache.has("/app/icon-512.png"));
-  for (const url of ["/app/", "/app/csp-boot.js", "/app/theme-boot.js", "/app/etude-logo-fold.js", ...precache]) {
+  for (const url of ["/app/", "/app/csp-boot.js", "/app/theme-boot.js", "/app/logo.svg", ...precache]) {
     assert.ok(newCache.has(url), `expected precached URL: ${url}`);
   }
 

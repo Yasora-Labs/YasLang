@@ -128,7 +128,7 @@ export function renderServiceWorker(template: string, base: string, bundle: Reco
     .update(bundle["index.html"]?.source ?? readFileSync(here("./index.html")))
     .update(readFileSync(here("./csp-boot.js")))
     .update(readFileSync(here("../../web/public/theme-boot.js")))
-    .update(readFileSync(here("../../web/public/etude-logo-fold.js")))
+    .update(readFileSync(here("../../web/public/logo.svg")))
     .update([...Object.keys(bundle).sort(), ...precache].join("\n"))
     .digest("hex").slice(0, 12);
   const entry = Object.keys(bundle).find((file) => bundle[file].isEntry && bundle[file].facadeModuleId?.replaceAll("\\", "/").endsWith("/index.html"));
