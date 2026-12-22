@@ -1,5 +1,10 @@
 # Changelog
 
+## YasMemora 1.4.2
+
+- A topic lists its cards, and each can be heard.
+- Reading stops when you leave the study screen.
+
 ## YasMemora 1.4.1
 
 - Home shows one card per language; opening it lists the levels and their sections.

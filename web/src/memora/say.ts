@@ -7,6 +7,8 @@ export const setDeck = (deck: string) => {
   void import("./tts").then(({ warm }) => warm(deckLang));
 };
 
+export const hush = () => void import("./tts").then(({ stop }) => stop());
+
 // A card is untrusted: it may post as often and as much as it likes, so the limits live here.
 // Measured from when the dialog closes, so queued card messages cannot reopen it.
 let quietUntil = 0;

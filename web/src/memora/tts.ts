@@ -53,6 +53,14 @@ function engine(): Worker {
   return worker;
 }
 
+/** Silences what is playing and drops what is still being made. */
+export function stop() {
+  latest++;
+  started?.();
+  started = undefined;
+  playing?.stop();
+}
+
 /** False when no voice for this language has been downloaded yet. `ready` runs when the sound starts. */
 export function speak(text: string, lang: Lang, ready?: () => void): boolean {
   const voice = chosen()[lang];

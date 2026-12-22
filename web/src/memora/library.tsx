@@ -1,8 +1,9 @@
-import { useState, lazy, Suspense } from "react";
-import { ChevronLeft, ChevronRight, Download, Play, Search } from "lucide-react";
+import { useState, useEffect, lazy, Suspense } from "react";
+import { ChevronLeft, ChevronRight, Download, Play, Search, Volume2 } from "lucide-react";
 import { api, type DeckNode, type Stats } from "@/lib/api";
 import { navigate, useLocation } from "@/lib/router";
 import { topicOf } from "./icons";
+import { say, hush } from "./say";
 import { useText } from "./strings";
 import { useLoaded, Failed, tops, languageOf, short, inStudy, study } from "./screens";
 
@@ -28,6 +29,27 @@ function Tile({ deck, rows, onClick, drill, label }: { deck: DeckNode; rows: Non
       <small>{n(learned)} / {n(cards)} {m("learned")}</small>
       <span className="mm-bar"><i style={{ width: `${(100 * learned) / Math.max(1, cards)}%` }} /></span>
     </button>
+  );
+}
+
+/** The cards of a topic with nothing below it, each with a button to hear it. */
+function Cards({ deck }: { deck: string }) {
+  const { m } = useText();
+  const { data, failed, retry } = useLoaded(() => api.search(`deck:"${deck}"`, { limit: 200 }));
+  useEffect(() => hush, []);
+  // A note with a reverse side has two cards under one title.
+  const rows = [...new Map((data?.rows ?? []).map((r) => [r.itemId, r])).values()];
+  if (failed) return <Failed retry={retry} />;
+  return (
+    <ul className="mm-section" aria-label={m("cards")}>
+      {rows.map((r) => (
+        <li key={r.itemId}>
+          <button type="button" className="mm-quiet" style={{ width: "100%", justifyContent: "flex-start", marginBottom: 8 }} onClick={() => say(r.title, languageOf(deck), false)}>
+            <Volume2 size={18} strokeWidth={1.5} aria-hidden="true" /><bdi>{r.title}</bdi>
+          </button>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -79,6 +101,7 @@ export function MemoraLibrary() {
         <div className="mm-tiles">
           {childrenOf(chosen).map((d) => <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)} />)}
         </div>
+        {data && !childrenOf(chosen).length && <Cards key={chosen.name} deck={chosen.name} />}
       </div>
     );
   }
