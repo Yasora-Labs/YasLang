@@ -2,6 +2,7 @@
 
 ## YasMemora 1.3.1
 
+- The old Decks screen no longer appears; reopening an earlier page shows YasMemora's home.
 - Voices are at the top of Learning packages, and the "download a voice" message opens them.
 
 ## YasMemora 1.3.0

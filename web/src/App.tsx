@@ -348,8 +348,8 @@ const RouteHost = memo(function RouteHost({
       return <LazyStudyPage key={`${deck}|${q}|${card}|${ahead}|${placement}|${warmup}|${limit}|${noNew}|${order}`} scope={{ deck, q, ahead, placement, warmup, limit, noNew, order }} startCard={card} title={deck ? deck.split("::").pop()! : q ? t("shell.study.searchTitle", { query: q }) : t("shell.study.allCards")} />;
     }
     if (typeof __YASLANG__ !== "undefined") {
-      // YasMemora's own screens; a deck, a search or the archive still opens the shared pages.
-      if ((path === "/" && !search) || path.startsWith("/plugin/reza-study-home") || path === "/start") return <MemoraHome />;
+      // YasMemora's own screens; only the archive keeps the shared decks list.
+      if ((path === "/" && !params.get("archive")) || path === "/home" || path.startsWith("/plugin/reza-study-home") || path === "/start") return <MemoraHome />;
       if (path === "/library") return <Suspense fallback={null}><MemoraLibrary /></Suspense>;
       if (path === "/packages") return <Suspense fallback={null}><MemoraPackages /></Suspense>;
       if (path === "/stats" && !params.get("deck")) return <MemoraProgress />;
@@ -369,6 +369,7 @@ const RouteHost = memo(function RouteHost({
     }
     if (path === "/notes") return phone ? <LazyNotesPage id={params.get("id")} /> : null;
     if (path === "/more") return <LazyMorePage />;
+    if (typeof __YASLANG__ !== "undefined" && params.get("archive") !== "1") return <MemoraHome />;
     return <DecksPage key={path} archived={params.get("archive") === "1"} />;
   }, [path, search, phone, t]);
 
