@@ -9,15 +9,17 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
 import { Etude } from "../src/core/engine.ts";
-import { readContent } from "./content.ts";
+import { readContent, readTopics } from "./content.ts";
 
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
 
-const VERSION = "3.2.0";
+const VERSION = "3.4.0";
 const MIN_APP = "1.3.0";
 // Voices need the app that has their engine.
 const VOICE_APP = "1.4.0";
+// Changes only with the voice files, so a card update does not ask for them again.
+const VOICES_VERSION = "3.2.0";
 const LANGUAGES = [
   { code: "de", name: "German", deck: "Deutsch", source: "Reza Deutsch B2-C1", personal: "08 Persönliche Fehler" },
   { code: "en", name: "English", deck: "English", source: "Reza English B2-C1", personal: "08 Personal Corrections" },
@@ -38,18 +40,28 @@ for (const row of etude.db.all<{ id: string; fields: string }>("SELECT id, field
   etude.db.run("UPDATE items SET fields = ? WHERE id = ?", JSON.stringify(fields), row.id);
 }
 
-// One deck tree per level ("Deutsch B2::01 Grammatik::Alltag"), without the owner's name. Item ids stay.
+// The learner's cards move into the app's categories (yaslang/user-cards.json, by card number, which
+// both courses share). Item ids stay, so review history stays.
+const content = join(import.meta.dirname, "..", "yaslang", "content");
+const tree = readTopics(readFileSync(join(content, "topics.md"), "utf8"));
+const placed = new Map(Object.entries(JSON.parse(readFileSync(join(content, "..", "user-cards.json"), "utf8")) as Record<string, number[]>).flatMap(([topic, cards]) => cards.map((card) => [card, tree.get(topic)!] as const)));
+/** A word with or without its article is the same card. */
+const bare = (text: string) => text.toLowerCase().replace(/^(der|die|das|the|to) /, "").replace(/[.!?…]+$/, "").trim();
+const taken = new Set<string>();
 const PACKS: { id: string; language: string; name: string; deck: string; level: string }[] = [];
-for (const l of LANGUAGES) {
-  const rows = etude.db.all<{ id: string; deck: string; fields: string }>(
-    "SELECT i.id, d.name AS deck, i.fields FROM items i JOIN decks d ON d.id = i.deck_id WHERE d.name LIKE ? || '::%'", l.source);
+for (const [i, l] of LANGUAGES.entries()) {
+  const rows = etude.db.all<{ id: string; fields: string }>(
+    "SELECT i.id, i.fields FROM items i JOIN decks d ON d.id = i.deck_id WHERE d.name LIKE ? || '::%'", l.source);
   const moves = new Map<string, string[]>();
   for (const row of rows) {
     const fields = JSON.parse(row.fields) as Record<string, string>;
-    const path = row.deck.slice(l.source.length + 2).replace(/ B2–C1/g, "");
-    const deck = `${l.deck} ${fields.Level}::${path}`;
+    const place = placed.get(Number(fields.ID?.split("-").at(-1)));
+    if (!place) throw new Error(`no category for card ${fields.ID}`);
+    const deck = `${l.deck} ${fields.Level}::${place.areas[i]}::${place.topics[i]}`;
     moves.set(deck, [...(moves.get(deck) ?? []), row.id]);
-    fields.Category = fields.Category?.replace("B2–C1", fields.Level);
+    taken.add(`${l.code} ${fields.Level} ${bare(fields.Target ?? "")}`);
+    fields.Category = place.areas[i]!;
+    fields.Topic = place.topics[i]!;
     fields.Source = "";
     etude.db.run("UPDATE items SET fields = ? WHERE id = ?", JSON.stringify(fields), row.id);
   }
@@ -63,15 +75,16 @@ for (const l of LANGUAGES) {
 
 // One sentence in three languages serves both courses: each shows its own language first.
 const written = new Set<string>();
-const content = join(import.meta.dirname, "..", "yaslang", "content");
 for (const name of readdirSync(content).filter((f) => f.endsWith(".txt")).sort()) {
   const level = name.split("-")[0]!.toUpperCase();
   for (const { areas, topics, de, en, fa } of readContent(readFileSync(join(content, name), "utf8"))) {
     for (const [i, l] of LANGUAGES.entries()) {
       const [front, back] = i ? [en, de] : [de, en];
+      // The learner's own card has examples and more; the written twin is left out.
+      if (taken.has(`${l.code} ${level} ${bare(front)}`)) continue;
       const id = `ym-${level.toLowerCase()}-${l.code}-${createHash("sha256").update(`${topics[i]}|${front}`).digest("hex").slice(0, 12)}`;
       etude.upsertItem({ id, type: "basic", deck: `${l.deck} ${level}::${areas[i]}::${topics[i]}`, fields: { front, back, extra: fa } });
-      if (!written.has(`${l.code}-${level}`)) PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
+      if (!PACKS.some((p) => p.id === `${l.code}-${level.toLowerCase()}`)) PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
       written.add(`${l.code}-${level}`);
     }
   }
@@ -115,7 +128,7 @@ const packages = PACKS.map((p) => {
     units: pack.items.length,
     cards,
     minAppVersion: MIN_APP,
-    credits: (written.has(`${p.language}-${p.level}`) ? "Written for YasMemora." : "German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict.") + " Voices: Supertonic 3 by Supertone (OpenRAIL-M).",
+    credits: (written.has(`${p.language}-${p.level}`) ? "Written for YasMemora." : "") + (p.level === "B2" || p.level === "C1" ? " German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict." : "") + " Voices: Supertonic 3 by Supertone (OpenRAIL-M).",
     ...file(`${p.id}-${VERSION}.ypack`, text),
   };
 });
@@ -129,7 +142,7 @@ const supertonicParts = (style: string) =>
 const voices = (["de", "en"] as const).flatMap((language) =>
   ([["F1", "female"], ["M1", "male"]] as const).map(([style, gender]) => {
     const parts = supertonicParts(style);
-    return { id: `${language}-supertonic-${style.toLowerCase()}`, language, name: `Supertonic ${style}`, gender, version: VERSION, minAppVersion: VOICE_APP, model: parts.estimator, config: parts.settings, parts };
+    return { id: `${language}-supertonic-${style.toLowerCase()}`, language, name: `Supertonic ${style}`, gender, version: VOICES_VERSION, minAppVersion: VOICE_APP, model: parts.estimator, config: parts.settings, parts };
   }),
 );
 cpSync(join(voicesDir, "supertonic", "LICENSE"), join(out, "supertonic-LICENSE.txt"));

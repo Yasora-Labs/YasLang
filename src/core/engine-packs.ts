@@ -313,11 +313,13 @@ export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boole
       else host.setTagMeta(t.name, t);
       report.tags++;
     }
+    const left = new Set<string>();
     const base = (host.db.get("SELECT COALESCE(MAX(ord), 0) AS n FROM items")!.n as number) + 1;
     (pack.items ?? []).forEach((it, i) => {
       try {
         const fields = unpackMedia(store, it.fields ?? {}, !!opts.dryRun);
-        const old = opts.keep ? host.db.get<{ fields: string }>("SELECT fields FROM items WHERE id = ?", idOf(it.id)) : undefined;
+        const old = opts.keep ? host.db.get<{ fields: string; deck: string }>("SELECT i.fields, d.name AS deck FROM items i JOIN decks d ON d.id = i.deck_id WHERE i.id = ?", idOf(it.id)) : undefined;
+        if (old && old.deck !== it.deck) left.add(old.deck);
         // An update never empties a field or repoints media the collection already has.
         if (old) for (const [k, v] of Object.entries(parse<Record<string, unknown>>(old.fields, {}))) {
           if (v && (!fields[k] || String(v).includes("/media/"))) fields[k] = v;
@@ -329,6 +331,11 @@ export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boole
       }
     });
     if (report.errors.length) throw new EtudeError(`import failed:\n${report.errors.join("\n")}`);
+    // A pack that regroups its cards leaves no empty shells behind: each deck it emptied goes, then its parents.
+    // The top deck stays, and so does any deck with cards or subdecks of its own.
+    const paths = [...left].flatMap((name) => name.split("::").map((_, i, parts) => parts.slice(0, i + 1).join("::")).slice(1));
+    for (const name of [...new Set(paths)].sort((a, b) => b.split("::").length - a.split("::").length))
+      host.db.run("DELETE FROM decks WHERE name = ? AND NOT EXISTS (SELECT 1 FROM items WHERE deck_id = decks.id) AND NOT EXISTS (SELECT 1 FROM decks c WHERE substr(c.name, 1, length(decks.name) + 2) = decks.name || '::')", name);
   };
   const suspend = (after: number) => {
     for (const [item, face] of pack.suspended ?? []) host.db.run("UPDATE cards SET suspended = 1 WHERE item_id = ? AND face = ? AND id > ?", idOf(item), face, after);

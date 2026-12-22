@@ -61,3 +61,14 @@ test("a package update keeps progress, decks, media and suspended cards", async 
   assert.match(fields.back, /a\.mp3/);
   assert.equal(etude.db.get<{ description: string }>("SELECT description FROM decks WHERE name = 'Lang::Topic'")!.description, "mine");
 });
+
+test("a package that regroups cards removes only the decks it emptied", async () => {
+  const etude = await Etude.open(":memory:");
+  const item = (id: string, deck: string) => ({ id, type: "basic", deck, fields: { front: id, back: "x" } });
+  etude.importPack({ etude: "pack/1", items: [item("a", "Lang::Old::Topic"), item("b", "Lang::Mixed::Topic")] }, { keep: true });
+  etude.upsertItem(item("own", "Lang::Mixed::Topic"));
+  etude.ensureDeck("Lang::My empty one");
+  etude.importPack({ etude: "pack/1", items: [item("a", "Lang::New::Topic"), item("b", "Lang::New::Topic")] }, { keep: true });
+  const decks = etude.db.all<{ name: string }>("SELECT name FROM decks WHERE name LIKE 'Lang%' ORDER BY name").map((d) => d.name);
+  assert.deepEqual(decks, ["Lang", "Lang::Mixed", "Lang::Mixed::Topic", "Lang::My empty one", "Lang::New", "Lang::New::Topic"]);
+});
