@@ -85,8 +85,8 @@ Beifall ernten | to earn applause | تشویق دریافت کردن
 in Frage stellen | to call into question | زیر سؤال بردن
 Kenntnis erlangen | to gain knowledge of something | از موضوعی مطلع شدن
 ein Geständnis ablegen | to make a confession | اعتراف کردن
-# Tiere | Animals
-## Haus- & Nutztiere | Pets & Farm Animals
+# Wohnen & Haushalt | Home & Household
+## Haustiere | Pets
 der Truthahn | the turkey cock | بوقلمون نر
 das Ferkel | the piglet | بچه‌خوک
 # Dinge & Gegenstände | Everyday Objects
@@ -96,7 +96,8 @@ die Schublade klemmt | the drawer is stuck | کشو گیر کرده است
 der Staubwedel | the feather duster | گردگیر پردار
 der Briefbeschwerer | the paperweight | وزنه‌ی روی کاغذ
 die Wärmflasche | the hot-water bottle | کیسه‌ی آب گرم
-## Küchensachen | Kitchen Items
+# Essen & Kochen | Food & Cooking
+## Küchengeräte | Kitchen Tools
 die Küchenwaage | the kitchen scales | ترازوی آشپزخانه
 der Trichter | the funnel | قیف
 der Mörser | the mortar | هاون

@@ -1,5 +1,5 @@
-# Tiere | Animals
-## Haus- & Nutztiere | Pets & Farm Animals
+# Wohnen & Haushalt | Home & Household
+## Haustiere | Pets
 das Haustier | the pet | حیوان خانگی
 das Nutztier | the farm animal | حیوان اهلی پرورشی
 die Kuh | the cow | گاو ماده

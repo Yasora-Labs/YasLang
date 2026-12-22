@@ -95,8 +95,8 @@ zum Ausdruck bringen | to express | بیان کردن
 Bescheid wissen | to be in the know | در جریان بودن
 in Betracht kommen | to be a possibility | قابل بررسی بودن
 starker Kaffee und schwacher Trost | strong coffee and cold comfort | قهوه‌ی غلیظ و دل‌خوشی ناچیز
-# Tiere | Animals
-## Haus- & Nutztiere | Pets & Farm Animals
+# Wohnen & Haushalt | Home & Household
+## Haustiere | Pets
 das Fohlen | the foal | کره‌اسب
 der Ziegenbock | the billy goat | بز نر
 das Küken | the chick | جوجه
@@ -121,7 +121,8 @@ Die Stute verteidigt ihr Junges. | The mare defends her young. | مادیان ا
 die Mehrfachsteckdose | the power strip | چندراهی برق
 der Aschenbecher | the ashtray | زیرسیگاری
 die Vorhangstange | the curtain rail | میله‌ی پرده
-## Küchensachen | Kitchen Items
+# Essen & Kochen | Food & Cooking
+## Küchengeräte | Kitchen Tools
 der Topflappen | the pot holder | دستگیره‌ی قابلمه
 den Wasserkocher entkalken | to descale the kettle | رسوب کتری برقی را گرفتن
 Wo steckt denn schon wieder der Korkenzieher? | Where on earth has the corkscrew got to this time? | دربازکن چوب‌پنبه باز کجا غیبش زده؟
