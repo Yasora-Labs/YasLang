@@ -213,6 +213,8 @@ interface PackEnvelope {
   tags?: (string | PackMetadata)[];
   assets?: Record<string, unknown>[];
   mediaFiles?: Record<string, string>;
+  /** Cards that start suspended, by item and face. Applied only to cards this import creates. */
+  suspended?: [string, string][];
 }
 
 function plainObject(value: unknown): value is Record<string, unknown> {
@@ -259,7 +261,7 @@ function checkPackEnvelope(pack: unknown): asserts pack is PackEnvelope {
 }
 
 /** `ids` imports some of the pack's items under another id (pack id → id here); the Market uses it for ids Sync deleted. */
-export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boolean; ids?: Record<string, string> } = {}) {
+export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boolean; ids?: Record<string, string>; keep?: boolean } = {}) {
   checkPackEnvelope(pack);
   const idOf = (id: string) => (opts.ids && typeof id === "string" && Object.hasOwn(opts.ids, id) ? opts.ids[id] : id);
   const addedMedia: string[] = [];
@@ -285,6 +287,7 @@ export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boole
     // Schedulers first: presets and decks may name them.
     for (const sc of pack.schedulers ?? []) report.schedulers[host.saveScheduler(sc).result]++;
     for (const p of pack.presets ?? []) {
+      if (opts.keep && host.db.get("SELECT 1 FROM presets WHERE id = ?", p.id)) continue;
       host.savePreset({ id: p.id, name: p.name ?? p.id, config: p.config ?? {} });
       report.presets++;
     }
@@ -294,6 +297,8 @@ export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boole
       if (r.assets) for (const k of Object.keys(report.assets) as (keyof AssetDelta)[]) report.assets[k] += r.assets[k];
     }
     for (const d of pack.decks ?? []) {
+      // `keep` updates content only: decks and presets the learner already has stay as they set them.
+      if (opts.keep && host.db.get("SELECT 1 FROM decks WHERE name = ?", d.name)) continue;
       host.ensureDeck(d.name);
       const patch: Parameters<PackHost["updateDeck"]>[1] = {};
       if (d.preset !== undefined) patch.presetId = d.preset;
@@ -312,6 +317,11 @@ export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boole
     (pack.items ?? []).forEach((it, i) => {
       try {
         const fields = unpackMedia(store, it.fields ?? {}, !!opts.dryRun);
+        const old = opts.keep ? host.db.get<{ fields: string }>("SELECT fields FROM items WHERE id = ?", idOf(it.id)) : undefined;
+        // An update never empties a field or repoints media the collection already has.
+        if (old) for (const [k, v] of Object.entries(parse<Record<string, unknown>>(old.fields, {}))) {
+          if (v && (!fields[k] || String(v).includes("/media/"))) fields[k] = v;
+        }
         const r = host.upsertItem({ id: idOf(it.id), type: it.type, deck: it.deck, fields, tags: it.tags ?? [], source: it.source ?? "", notes: it.notes ?? "", archived: !!it.archived }, { ord: base + i });
         report.items[r]++;
       } catch (e) {
@@ -320,12 +330,16 @@ export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boole
     });
     if (report.errors.length) throw new EtudeError(`import failed:\n${report.errors.join("\n")}`);
   };
+  const suspend = (after: number) => {
+    for (const [item, face] of pack.suspended ?? []) host.db.run("UPDATE cards SET suspended = 1 WHERE item_id = ? AND face = ? AND id > ?", idOf(item), face, after);
+  };
   try {
     if (opts.dryRun) host.db.dryRunTx(run);
     else host.db.tx(() => {
       // Pack writes only append or carry existing card rows. Count the new rowids once, including type changes.
       const last = host.db.get<{ id: number }>("SELECT COALESCE(MAX(id), 0) AS id FROM cards")!.id;
       run();
+      suspend(last);
       report.cardsCreated = host.db.get<{ n: number }>("SELECT COUNT(*) AS n FROM cards WHERE id > ?", last)!.n;
     });
   } catch (e) {

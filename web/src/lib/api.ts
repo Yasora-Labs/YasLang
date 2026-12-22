@@ -1219,7 +1219,7 @@ export const api = {
   tags: () => call<{ tag: string; items: number; instructions: string | null; description: string | null }[]>("GET", "/api/tags"),
   saveTag: (tag: string, instructions: string, description = "") => call("PUT", "/api/tags", { tag, instructions, description }),
   renameTag: (from: string, to: string) => call("POST", "/api/tags/rename", { from, to }),
-  importPack: (pack: unknown, dryRun = false) => call<PackImportReport>("POST", `/api/import${dryRun ? "?dryRun=1" : ""}`, pack),
+  importPack: (pack: unknown, dryRun = false, keep = false) => call<PackImportReport>("POST", `/api/import${qs({ dryRun: dryRun ? 1 : undefined, keep: keep ? 1 : undefined })}`, pack),
   /** The package is the request body; the flags ride in the query. */
   importAnki: (pkg: Blob, opts: { dryRun?: boolean; scheduling?: boolean; deckPrefix?: string } = {}) =>
     call<AnkiImportReport>(

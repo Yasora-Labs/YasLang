@@ -15,12 +15,13 @@ command({
   description:
     "Each pack runs in one transaction: if any item fails, nothing from that pack is written. With --dry-run the import runs and is rolled back, so the report shows exactly what would be created, updated or left unchanged. Run `etude pack check` first for generator and field checks across many seeds.",
   args: [{ name: "files", description: "Pack files; `-` reads one pack from stdin.", required: true, variadic: true }],
+  flags: [{ name: "keep", type: "boolean", description: "Update content only: leave existing decks, presets, filled fields and media as they are." }],
   writes: true,
   dryRun: "self",
   examples: ["etude pack import course.pack.json --dry-run", "etude pack import course.pack.json"],
   output: "array of { file, presets, decks, types: { created, updated, unchanged }, items: { created, updated, unchanged }, tags, errors }; with --dry-run, { dryRun: true, reports: [that array] }",
   run(ctx) {
-    const reports = ctx.args.files.map((f: string) => ({ file: f, ...ctx.e.importPack(parseJson(readSource(ctx, f), f), { dryRun: ctx.dry }) }));
+    const reports = ctx.args.files.map((f: string) => ({ file: f, ...ctx.e.importPack(parseJson(readSource(ctx, f), f), { dryRun: ctx.dry, keep: !!ctx.flags.keep }) }));
     return ctx.dry ? { dryRun: true, reports } : reports;
   },
 });

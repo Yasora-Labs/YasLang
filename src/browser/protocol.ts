@@ -87,7 +87,7 @@ type Stats = {
 };
 
 interface BrowserEngineMethods {
-  importPack(pack: Cloneable, opts?: { dryRun?: boolean; ids?: Record<string, string> }): {
+  importPack(pack: Cloneable, opts?: { dryRun?: boolean; ids?: Record<string, string>; keep?: boolean }): {
     presets: number; decks: number; schedulers: Changes; types: Changes; items: Changes; cardsCreated: number; tags: number; errors: string[];
     assets: Changes & { files: number; bytes: number; removed: number };
   };

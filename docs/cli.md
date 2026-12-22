@@ -9467,6 +9467,7 @@ etude pack import <files...> [flags]
 
 | Flag | Type | Description |
 | --- | --- | --- |
+| `--keep` | boolean | Update content only: leave existing decks, presets, filled fields and media as they are. |
 | `--dry-run` | boolean | Show what would change without writing anything. |
 
 Output: array of { file, presets, decks, types: { created, updated, unchanged }, items: { created, updated, unchanged }, tags, errors }; with --dry-run, { dryRun: true, reports: [that array] }

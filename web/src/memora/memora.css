@@ -151,3 +151,12 @@ html[data-memora] .cal-rail { -webkit-backdrop-filter: blur(var(--blur)); backdr
 html[data-memora] .mm-room:has(> .screen-fill) .screen-fill { height: calc(100dvh - var(--mm-nav) - env(safe-area-inset-bottom) - 24px); min-height: 0; }
 html[data-memora] .mm-room:has(> .screen-fill) { padding-bottom: 0; }
 @media (min-width: 900px) { html[data-memora] .mm-room:has(> .screen-fill) .screen-fill { height: calc(100dvh - 64px); } }
+
+/* Learning packages */
+.mm-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.mm-check { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-bottom: 8px; font-size: 0.875rem; }
+.mm-check input { width: 20px; height: 20px; accent-color: var(--primary); }
+.mm-done { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 0.875rem; color: var(--c-green); }
+.mm-progress { width: 100%; height: 8px; accent-color: var(--primary); }
+.mm-credits { font-size: 0.75rem; }
+section.mm-section.mm-glass p svg { display: inline; vertical-align: -3px; }

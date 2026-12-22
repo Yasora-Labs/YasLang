@@ -105,7 +105,7 @@ export function settingsRoutes(app: Hono, etude: Etude) {
   });
 
   // ------------------------------------------------------- packs & anki
-  app.post("/api/import", async (c) => c.json(etude.importPack(await body(c), { dryRun: c.req.query("dryRun") === "1" })));
+  app.post("/api/import", async (c) => c.json(etude.importPack(await body(c), { dryRun: c.req.query("dryRun") === "1", keep: c.req.query("keep") === "1" })));
   // The package arrives as the raw body; flags are query parameters.
   app.post("/api/anki/import", async (c) => {
     const data = await readBody(c.req.raw, MAX_ANKI_UPLOAD, "Anki packages must be 2 GiB or smaller");

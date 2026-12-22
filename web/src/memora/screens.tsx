@@ -1,6 +1,6 @@
 // Home, Library, Progress and the navigation of YasMemora, on the same API every platform serves.
 import { useEffect, useState } from "react";
-import { CalendarDays, ChartColumn, ChevronLeft, ChevronRight, House, Languages, Library, Play, RotateCw, Search, Settings } from "lucide-react";
+import { CalendarDays, ChartColumn, ChevronLeft, ChevronRight, Download, House, Languages, Library, Play, RotateCw, Search, Settings } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { api, type DeckNode, type Stats } from "@/lib/api";
 import { navigate, useLocation } from "@/lib/router";
@@ -105,7 +105,17 @@ export function MemoraHome() {
       </header>
       {failed && <Failed retry={retry} />}
       {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
-      {data && !data.decks.length && <p className="mm-muted">{m("noDecks")}</p>}
+      {data && !data.decks.length && (
+        <div className="mm-today mm-glass">
+          <svg className="mm-meter" viewBox="10 8 88 88" aria-hidden="true">{PETALS.map((d, i) => <path key={i} d={d} />)}<circle cx="54" cy="54" r="9" /></svg>
+          <div>
+            <p className="mm-muted">{m("noDecks")}</p>
+            <button type="button" className="mm-primary" style={{ marginTop: 12 }} onClick={() => navigate("/packages")}>
+              <Download size={18} strokeWidth={1.5} aria-hidden="true" />{m("getPackages")}
+            </button>
+          </div>
+        </div>
+      )}
       {data && !!data.decks.length && (
         <>
           <div className="mm-today mm-glass">
@@ -208,7 +218,10 @@ export function MemoraLibrary() {
   }
   return (
     <div className="mm-page" dir={dir}>
-      <header className="mm-head"><h1>{m("library")}</h1></header>
+      <header className="mm-head">
+        <h1>{m("library")}</h1>
+        <button type="button" className="mm-quiet" onClick={() => navigate("/packages")}><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m("packages")}</button>
+      </header>
       <div className="mm-tools">
         <label className="mm-search">
           <Search size={18} strokeWidth={1.5} aria-hidden="true" />

@@ -228,6 +228,7 @@ const EtudexWorkbenchHost = memo(function EtudexWorkbenchHost({ active }: { acti
   );
 });
 
+const MemoraPackages = lazy(() => import("@/memora/packages-screen").then((m) => ({ default: m.MemoraPackages })));
 const LazyWinterGreetingHost = lazy(() => import("@/components/winter-greeting").then((m) => ({ default: m.WinterGreetingHost })));
 
 /** Loads the seasonal greeting chunk only when eligible to auto-open, previewed via query, or manually triggered. */
@@ -349,6 +350,7 @@ const RouteHost = memo(function RouteHost({
       // YasMemora's own screens; a deck, a search or the archive still opens the shared pages.
       if ((path === "/" && !search) || path.startsWith("/plugin/reza-study-home") || path === "/start") return <MemoraHome />;
       if (path === "/library") return <MemoraLibrary />;
+      if (path === "/packages") return <Suspense fallback={null}><MemoraPackages /></Suspense>;
       if (path === "/stats" && !params.get("deck")) return <MemoraProgress />;
     }
     if (path === "/deck") return <LazyDeckPage key={params.get("name")} name={params.get("name") ?? ""} />;

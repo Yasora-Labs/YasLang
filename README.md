@@ -12,7 +12,7 @@ YasMemora (formerly YasLang) is a fork of [Etude](https://github.com/Zibhelina/e
 - Interface in English, German or Persian (right to left).
 - FSRS-6 spaced repetition.
 
-The released installers include the German and English card collection with its audio. A build from source starts empty.
+The installers hold only the app. On first start it offers the learning packages (German B2-C1 and English B2-C1 Rich V3), downloaded from this repository's releases, checked against a SHA-256 manifest and usable offline. German voice audio is an optional download. English voice audio is not distributed: its voice was trained on research-only data. Your own Anki files can be imported as before.
 
 Upgrading from YasLang keeps your cards and progress: the Android application id and the desktop collection folder are unchanged.
 

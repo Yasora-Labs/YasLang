@@ -1195,7 +1195,7 @@ export class Etude {
   // ------------------------------------------------------------- packs
 
   /** `ids` imports some of the pack's items under another id (pack id → id here); the Market uses it for ids Sync deleted. */
-  importPack(pack: unknown, opts: { dryRun?: boolean; ids?: Record<string, string> } = {}) {
+  importPack(pack: unknown, opts: { dryRun?: boolean; ids?: Record<string, string>; keep?: boolean } = {}) {
     return importCollectionPack(this.packHost, pack, opts);
   }
 

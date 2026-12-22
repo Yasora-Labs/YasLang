@@ -1,5 +1,12 @@
 # Changelog
 
+## YasMemora 1.1.0
+
+- Installers no longer carry cards or audio. A Learning Packages screen downloads the German and English packages, with pause, resume, retry, cancel and integrity checks. Updating content keeps progress, decks and filled fields.
+- Glass design shared with YasNava, one icon and colour per topic, subtopic browsing.
+- Grade a card from its front (keys 1 to 4), swipe between cards.
+- English voice audio is no longer distributed, for licence reasons. Existing collections keep theirs.
+
 ## YasMemora 1.0.2
 
 - YasLang is now YasMemora, with a jasmine mark shared with YasNava.
