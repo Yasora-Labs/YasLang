@@ -22,3 +22,7 @@ test("every category has an icon and the generated icon module is current", asyn
   const { topicIcons } = await import("../scripts/gen-topic-icons.ts");
   assert.equal(readFileSync(join(import.meta.dirname, "..", "web", "src", "memora", "topic-icons.tsx"), "utf8"), topicIcons());
 });
+
+test("a category a learner names like an object property gets no drawing", () => {
+  assert.match(readFileSync(join(import.meta.dirname, "..", "web", "src", "memora", "topic-icons.tsx"), "utf8"), /Object\.hasOwn\(ICONS, name\)/);
+});

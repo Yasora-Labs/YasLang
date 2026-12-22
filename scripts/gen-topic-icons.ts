@@ -24,7 +24,7 @@ const ICONS: Record<string, LucideIcon | string> = {
 ${entries.join("\n")}
 };
 
-export const hasTopicIcon = (name: string) => name in ICONS;
+export const hasTopicIcon = (name: string) => Object.hasOwn(ICONS, name);
 
 export function TopicIcon({ name }: { name: string }) {
   const Icon = ICONS[name]!;

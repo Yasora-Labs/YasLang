@@ -24,6 +24,9 @@
 - Überraschung, Ärger, Freude | Surprise, Anger, Joy | A2 | PartyPopper
 - Witze & Ironie | Jokes & Irony | B2 | Laugh
 - Höflich und direkt | Polite and Direct | B1 | Scale
+- Schimpfen & Fluchen, mild | Mild Swearing & Venting | B2 | Angry
+- Abkürzungen | Abbreviations | B1 | Type
+- Körper-Redewendungen & Bilder | Body & Animal Idioms | B2 | Hand
 
 ## Gefühle & Persönlichkeit | Feelings & Personality | Smile
 - Gefühle | Feelings | A1 | Smile
@@ -32,6 +35,8 @@
 - Stress & Entspannung | Stress & Relaxation | B1 | Flower2
 - Motivation & Ziele | Motivation & Goals | B1 | Target
 - Konflikte lösen | Resolving Conflicts | B2 | Puzzle
+- Trösten & Ermutigen | Comforting & Encouraging | A2 | HandHeart
+- Träume & Wünsche | Dreams & Wishes | A2 | Star
 
 ## Wohnen & Haushalt | Home & Household | House
 - Wohnung & Zimmer | Flat & Rooms | A1 | DoorClosed
@@ -54,6 +59,10 @@
 - Café & Bar | Café & Bar | A1 | Coffee
 - Ernährung & Diät | Nutrition & Diet | B1 | Salad
 - Küchen der Welt | World Cuisines | B1 | Earth
+- Fleisch & Fisch | Meat & Fish | A2 | Beef
+- Gewürze & Zutaten | Spices & Ingredients | B1 | Leaf
+- Getränke | Drinks | A1 | CupSoda
+- Geschmack beschreiben | Describing Taste | A2 | Smile
 
 ## Einkaufen & Dienstleistungen | Shopping & Services | ShoppingBag
 - Supermarkt | Supermarket | A1 | ShoppingCart
@@ -76,6 +85,9 @@
 - Urlaub & Sehenswürdigkeiten | Holidays & Sightseeing | A2 | Camera
 - Stadt & Orientierung | City & Places | A1 | Building2
 - Zoll & Grenze | Customs & Border | B1 | Stamp
+- Führerschein & Verkehrsregeln | Driving Licence & Road Rules | B1 | TrafficCone
+- Camping & Outdoor | Camping & Outdoors | B1 | Tent
+- Schiff & Kreuzfahrt | Ships & Cruises | B1 | Ship
 
 ## Gesundheit | Health | HeartPulse
 - Körper | Body | A1 | PersonStanding
@@ -114,6 +126,10 @@
 - Ausgehen & Feiern | Going Out & Parties | A2 | PartyPopper
 - Basteln & Heimwerken | Crafts & DIY | B1 | Hammer
 - Social Media & Content | Social Media & Content | B1 | Share2
+- Angeln & Jagen | Fishing & Hunting | B1 | FishSymbol
+- Gärtnern als Hobby | Gardening as a Hobby | B1 | Shovel
+- Nähen, Stricken, Mode | Sewing, Knitting, Fashion | B1 | Scissors
+- Sammeln | Collecting | B1 | Stamp
 
 ## Arbeit & Büro | Work & Office | BriefcaseBusiness
 - Arbeitsalltag | The Working Day | A2 | CalendarClock
@@ -158,6 +174,14 @@
 - Gastronomie & Hotellerie | Hospitality Work | B1 | ConciergeBell
 - Recht & Kanzlei | Law Firm | C1 | Gavel
 - Handwerk | Skilled Trades | B1 | Hammer
+- Berufsbezeichnungen | Job Titles | A1 | IdCard
+- Automobilindustrie | Automotive | B2 | Car
+- Energie & Elektrotechnik | Energy & Electrical | B2 | Zap
+- Chemie & Pharma | Chemicals & Pharma | B2 | FlaskConical
+- Landwirtschaft | Farming | B1 | Tractor
+- Sicherheit & Reinigung | Security & Cleaning | B1 | ShieldCheck
+- Transport & Fahrdienst | Transport & Driving Jobs | B1 | Truck
+- Start-up & Selbstständigkeit | Start-ups & Self-Employment | B2 | Rocket
 
 ## Programmieren | Programming | CodeXml
 - Grundbegriffe des Programmierens | Programming Basics | B1 | Braces
@@ -222,6 +246,8 @@
 - Geschichten erzählen | Telling Stories | B1 | BookOpenText
 - Satzbausteine | Sentence Patterns | B1 | Puzzle
 - Redefluss | Fluency Phrases | B1 | AudioLines
+- Debatten & Streitgespräche | Debates | C1 | Swords
+- Offizielle Reden | Formal Speeches | C1 | Mic
 
 ## Gesellschaft & Welt | Society & World | Globe
 - Nachrichten & Medien | News & Media | B1 | Newspaper
@@ -237,6 +263,60 @@
 - Zahlen & Mengen | Numbers & Quantities | A1 | Hash
 - Uhrzeit & Datum | Time & Date | A1 | Clock
 - Wetter | Weather | A1 | CloudSun
-- Tiere | Animals | A1 | Cat
 - Pflanzen & Landschaft | Plants & Landscape | A2 | Trees
 - Farben, Formen, Materialien | Colours, Shapes, Materials | A1 | Shapes
+- Blumen & Bäume | Flowers & Trees | A2 | Flower
+- Weltall & Astronomie | Space & Astronomy | B1 | Rocket
+- Naturkatastrophen | Natural Disasters | B2 | Tornado
+- Steine, Metalle, Edelsteine | Rocks, Metals, Gems | B2 | Gem
+
+## Grammatik & Wortschatz-Basics | Grammar & Core Words | SpellCheck
+- Wichtige Verben | Essential Verbs | A1 | Zap
+- Adjektive & Gegenteile | Adjectives & Opposites | A1 | ArrowLeftRight
+- Pronomen & Fragewörter | Pronouns & Question Words | A1 | CircleHelp
+- Präpositionen | Prepositions | A1 | Move
+- Zeitformen | Tenses | A2 | History
+- Modalverben | Modal Verbs | A2 | ToggleRight
+- Verben mit Präpositionen & Phrasal Verbs | Phrasal & Prepositional Verbs | B1 | Link
+- Konnektoren & Satzbau | Connectors & Word Order | B1 | Merge
+- Passiv & Konjunktiv | Passive & Conditionals | B1 | Repeat
+- Falsche Freunde | False Friends | B1 | Shuffle
+- Wortbildung | Word Building | B2 | Blocks
+- Synonyme & Nuancen | Synonyms & Nuances | B2 | Split
+- Kollokationen | Collocations | B1 | Magnet
+
+## Tiere | Animals | PawPrint
+- Haus- & Nutztiere | Pets & Farm Animals | A1 | Dog
+- Wildtiere | Wild Animals | A2 | Squirrel
+- Vögel | Birds | A2 | Bird
+- Fische & Meerestiere | Fish & Sea Life | A2 | Fish
+- Insekten & Spinnen | Insects & Spiders | B1 | Bug
+- Reptilien & Amphibien | Reptiles & Amphibians | B1 | Turtle
+- Tierverhalten & Lebensräume | Animal Behaviour & Habitats | B2 | TreePine
+
+## Dinge & Gegenstände | Everyday Objects | Box
+- Dinge im Haus | Household Objects | A1 | Lamp
+- Küchensachen | Kitchen Items | A1 | UtensilsCrossed
+- Badezimmer & Pflege | Bathroom & Care | A1 | Bath
+- Schreibwaren & Büromaterial | Stationery & Office Supplies | A1 | Paperclip
+- Persönliche Gegenstände | Personal Belongings | A1 | Backpack
+- Werkzeug | Tools | A2 | Hammer
+- Spielzeug | Toys | A2 | ToyBrick
+- Musikinstrumente | Musical Instruments | A2 | Guitar
+- Fahrzeuge | Vehicles | A1 | Truck
+- Materialien & Eigenschaften | Materials & Properties | B1 | Layers
+
+## Kinder & Erziehung | Children & Parenting | Baby
+- Baby & Kleinkind | Baby & Toddler | A2 | Baby
+- Kindergarten | Nursery | B1 | Blocks
+- Eltern & Schule | Parents & School | B1 | Backpack
+- Spielen mit Kindern | Playing with Children | A2 | ToyBrick
+- Erziehung & Regeln | Upbringing & Rules | B2 | Scale
+
+## Länder, Sprachen & Leben im Ausland | Countries & Living Abroad | Flag
+- Länder & Nationalitäten | Countries & Nationalities | A1 | Flag
+- Geografie & Städte | Geography & Cities | A2 | Map
+- Ankommen in Deutschland | Settling in Germany | A2 | TrainFront
+- Leben in englischsprachigen Ländern | Living in English-Speaking Countries | A2 | Globe
+- Einbürgerung & Landeskunde | Citizenship & Civics | B1 | Landmark
+- Kulturunterschiede & Heimweh | Culture Shock & Homesickness | B1 | HeartHandshake
