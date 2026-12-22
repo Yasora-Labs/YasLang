@@ -2,11 +2,13 @@
 
 ## Today
 
-600 learning units per language, mirrored German and English: B2 390, C1 210. Grammar 60, Active Vocabulary 140, Idioms 70, Sentence Patterns 80, Collocations 70, Everyday & Professional 100, Discourse & Presentations 50, Personal Corrections 30. Work & SAP has 114 units, Technology & AI only 5. There is no A1, A2 or B1 content and no Persian text.
+The collection has 600 learning units per language, mirrored German and English: B2 390, C1 210. Grammar 60, Active Vocabulary 140, Idioms 70, Sentence Patterns 80, Collocations 70, Everyday & Professional 100, Discourse & Presentations 50, Personal Corrections 30. Work & SAP has 114 units, Technology & AI only 5. There is no A1, A2 or B1 content and no Persian text.
 
 ## Removing the owner's name
 
-The name is in the deck names ("Reza Deutsch B2-C1", "Reza English B2-C1" and their subdecks), the two card type names and the `Source` field of all 1,200 notes. Renaming keeps note and card ids, so progress survives. It needs a one-time rename for existing collections, new package deck names (the app detects installed packages by deck name) and package version 3.1.0. Personal Corrections holds the owner's own mistakes: decide whether to publish it at all.
+Public packages (3.0.1) hold 570: the 30 Personal Corrections units are the owner's own mistakes and are left out.
+
+The name is in the deck names ("Reza Deutsch B2-C1", "Reza English B2-C1" and their subdecks), the two card type names and the `Source` field of all 1,200 notes. Renaming keeps note and card ids, so progress survives. It needs a one-time rename for existing collections, new package deck names (the app detects installed packages by deck name) and package version 3.1.0.
 
 ## More content
 
