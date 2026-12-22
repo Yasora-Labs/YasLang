@@ -15,9 +15,6 @@ const VERSION = "3.2.0";
 const MIN_APP = "1.3.0";
 const VOICES = [
   { id: "de-thorsten", language: "de", name: "Thorsten", gender: "male", model: "de_DE-thorsten-medium" },
-  { id: "de-mls-f1", language: "de", name: "Anna", gender: "female", model: "de_DE-mls-medium", speaker: 19 },
-  { id: "de-mls-f2", language: "de", name: "Lena", gender: "female", model: "de_DE-mls-medium", speaker: 26 },
-  { id: "de-mls-m", language: "de", name: "Jonas", gender: "male", model: "de_DE-mls-medium", speaker: 1 },
   { id: "en-ljspeech", language: "en", name: "Linda (US)", gender: "female", model: "en_US-ljspeech-high" },
   { id: "en-cori", language: "en", name: "Cori (UK)", gender: "female", model: "en_GB-cori-high" },
   { id: "en-norman", language: "en", name: "Norman (US)", gender: "male", model: "en_US-norman-medium" },
@@ -102,7 +99,7 @@ const packages = PACKS.map((p) => {
     units: pack.items.length,
     cards,
     minAppVersion: MIN_APP,
-    credits: "German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict. Voices: Piper; Thorsten (CC0), MLS (CC BY 4.0), LJSpeech, Cori, Norman, John (public domain).",
+    credits: "German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict. Voices: Piper; Thorsten (CC0), LJSpeech, Cori, Norman, John (public domain).",
     ...file(`${p.id}-${VERSION}.ypack`, text),
   };
 });

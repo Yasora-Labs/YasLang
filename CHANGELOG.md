@@ -2,6 +2,7 @@
 
 ## YasMemora 1.3.2
 
+- The Anna, Lena and Jonas voices are no longer offered: they misread short phrases.
 - Several voices and packages can be downloaded at the same time.
 - The chosen voice is loaded ahead, so speech starts sooner; Listen shows when it is still preparing.
 

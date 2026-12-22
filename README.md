@@ -28,7 +28,7 @@ The installers hold only the app. On first start it offers German and English pa
 
 A speech engine in the app reads any card aloud on the device, also cards you write yourself. Voices are optional downloads (60 to 110 MB each), female and male, for German and English. After the download no connection is needed. Speaking speed can be set while studying.
 
-Credits: German IPA from Wiktionary (CC BY-SA), English IPA from ipa-dict. Voices are Piper models: Thorsten (CC0), MLS (CC BY 4.0), LJSpeech, Cori, Norman and John (public domain). The engine uses ONNX Runtime (MIT) and espeak-ng (GPL-3.0).
+Credits: German IPA from Wiktionary (CC BY-SA), English IPA from ipa-dict. Voices are Piper models: Thorsten (CC0), LJSpeech, Cori, Norman and John (public domain). The engine uses ONNX Runtime (MIT) and espeak-ng (GPL-3.0).
 
 ## Install
 
