@@ -6,7 +6,7 @@ import { api } from "@/lib/api";
 import { navigate } from "@/lib/router";
 import { APP_VERSION, compareVersions, discard, download, manifest, unpack, PACKAGES_URL, type Package, type PackFile, type Voice } from "./packages";
 import { useText } from "./strings";
-import { choose, chosen, speak, voiceKey, VOICE_CACHE } from "./tts";
+import { choose, chosen, speak, voiceKey, warm, VOICE_CACHE, type Lang } from "./tts";
 
 // This screen's own words, kept with it so they load only when it opens.
 const WORDS = {
@@ -17,6 +17,7 @@ const WORDS = {
   inUse: ["In use", "Wird verwendet", "در حال استفاده"],
   use: ["Use", "Verwenden", "انتخاب"],
   listen: ["Listen", "Anhören", "شنیدن"],
+  preparing: ["Preparing…", "Wird vorbereitet…", "در حال آماده‌سازی…"],
   download: ["Download", "Herunterladen", "دانلود"],
   offline: ["No connection", "Keine Verbindung", "اتصال برقرار نیست"],
   units: ["learning units", "Lerneinheiten", "واحد آموزشی"],
@@ -44,7 +45,7 @@ const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 type Record_ = { [id: string]: { version: string } };
 const recorded = (): Record_ => JSON.parse(localStorage.getItem(RECORD) ?? "{}");
 
-interface Job { id: string; done: number; total: number; state: "loading" | "paused" | "installing" | "failed"; error?: string }
+interface Job { done: number; total: number; state: "loading" | "paused" | "installing" | "failed"; error?: string }
 
 export function MemoraPackages() {
   const { m: common, n, dir, lang } = useText();
@@ -55,9 +56,15 @@ export function MemoraPackages() {
   const [voices, setVoices] = useState<Voice[]>([]);
   // Models already on the device switch without downloading again.
   const [onDevice, setOnDevice] = useState<string[]>([]);
-  const [job, setJob] = useState<Job | null>(null);
+  // Downloads run side by side, one job per package or voice.
+  const [preparing, setPreparing] = useState<Lang | null>(null);
+  const [jobs, setJobs] = useState<Record<string, Job>>({});
   const [space, setSpace] = useState<{ used: number; free: number; kept: boolean } | null>(null);
-  const abort = useRef<AbortController | null>(null);
+  const aborts = useRef(new Map<string, AbortController>());
+  // Installing writes to the collection, so finished downloads take turns there.
+  const applying = useRef<Promise<unknown>>(Promise.resolve());
+  const setJob = (id: string, job: Job | null) => setJobs(({ [id]: _, ...rest }) => (job ? { ...rest, [id]: job } : rest));
+  const patch = (id: string, change: Partial<Job>) => setJobs((all) => (all[id] ? { ...all, [id]: { ...all[id], ...change } } : all));
 
   const refresh = async () => {
     setOnDevice((await (await caches.open(VOICE_CACHE)).keys()).map((r) => r.url));
@@ -73,7 +80,9 @@ export function MemoraPackages() {
   useEffect(() => {
     load();
     void refresh();
-    return () => abort.current?.abort();
+    (["de", "en"] as const).forEach(warm);
+    const running = aborts.current;
+    return () => running.forEach((c) => c.abort());
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -84,23 +93,24 @@ export function MemoraPackages() {
   /** Downloads each file, hands it to `apply`, and reports progress under `id`. */
   async function run(id: string, files: PackFile[], apply: (bytes: Uint8Array<ArrayBuffer>, file: PackFile) => Promise<unknown>, finish: () => void) {
     const total = files.reduce((sum, f) => sum + f.size, 0);
-    const controller = (abort.current = new AbortController());
-    setJob({ id, done: 0, total, state: "loading" });
+    const controller = new AbortController();
+    aborts.current.set(id, controller);
+    setJob(id, { done: 0, total, state: "loading" });
     try {
       const parts = await caches.open("yasmemora-downloads");
       let before = 0;
       for (const file of files) {
-        const bytes = await download(file, parts, { signal: controller.signal, progress: (b) => setJob({ id, done: before + b, total, state: "loading" }) });
-        setJob({ id, done: before + bytes.length, total, state: "installing" });
-        await apply(bytes, file);
+        const bytes = await download(file, parts, { signal: controller.signal, progress: (b) => setJob(id, { done: before + b, total, state: "loading" }) });
+        setJob(id, { done: before + bytes.length, total, state: "installing" });
+        await (applying.current = applying.current.catch(() => {}).then(() => apply(bytes, file)));
         before += bytes.length;
       }
       for (const file of files) await discard(file, parts);
       finish();
       await navigator.storage?.persist?.();
-      setJob(null);
+      setJob(id, null);
     } catch (e) {
-      if (!controller.signal.aborted) setJob((j) => j && { ...j, state: "failed", error: (e as Error).message });
+      if (!controller.signal.aborted) patch(id, { state: "failed", error: (e as Error).message });
     }
     await refresh();
   }
@@ -110,18 +120,21 @@ export function MemoraPackages() {
     const cache = await caches.open(VOICE_CACHE);
     const missing: PackFile[] = [];
     for (const f of [v.model, v.config]) if (!(await cache.match(voiceKey(f.sha256)))) missing.push(f);
-    await run(v.id, missing, (bytes, f) => cache.put(voiceKey(f.sha256), new Response(bytes)), () => choose(v.language, { id: v.id, version: v.version, model: v.model.sha256, config: v.config.sha256, speaker: v.speaker }));
+    await run(v.id, missing, (bytes, f) => cache.put(voiceKey(f.sha256), new Response(bytes)), () => {
+      choose(v.language, { id: v.id, version: v.version, model: v.model.sha256, config: v.config.sha256, speaker: v.speaker });
+      warm(v.language);
+    });
   }
 
-  function pause() {
-    abort.current?.abort();
-    setJob((j) => j && { ...j, state: "paused" });
+  function pause(id: string) {
+    aborts.current.get(id)?.abort();
+    patch(id, { state: "paused" });
   }
-  async function cancel(files: PackFile[]) {
-    abort.current?.abort();
+  async function cancel(id: string, files: PackFile[]) {
+    aborts.current.get(id)?.abort();
     const parts = await caches.open("yasmemora-downloads");
     for (const f of files) await discard(f, parts);
-    setJob(null);
+    setJob(id, null);
   }
 
   return (
@@ -137,7 +150,7 @@ export function MemoraPackages() {
             <div key={code}>
               <h3>{m(code === "de" ? "german" : "english")}</h3>
               {voices.filter((v) => v.language === code).map((v) => {
-                const mine = job?.id === v.id ? job : null;
+                const mine = jobs[v.id];
                 const current = chosen()[code];
                 const inUse = current?.id === v.id && current.version === v.version;
                 return (
@@ -147,15 +160,15 @@ export function MemoraPackages() {
                       <span className="mm-actions">
                         <span className="mm-muted" role="status">{mine.state === "failed" ? mine.error : mine.state === "installing" ? m("installing") : `${size(mine.done)} / ${size(mine.total)}`}</span>
                         {mine.state !== "loading" && mine.state !== "installing" && <button type="button" className="mm-primary" onClick={() => speakWith(v)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
-                        {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel([v.model, v.config])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
+                        {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel(v.id, [v.model, v.config])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
                       </span>
                     ) : inUse ? (
                       <span className="mm-actions">
                         <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("inUse")}</span>
-                        <button type="button" className="mm-quiet" onClick={() => speak(code === "de" ? "Guten Tag! So klingt meine Stimme." : "Hello! This is how my voice sounds.", code)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("listen")}</button>
+                        <button type="button" className="mm-quiet" disabled={preparing === code} onClick={() => { setPreparing(code); speak(code === "de" ? "Guten Tag! So klingt meine Stimme." : "Hello! This is how my voice sounds.", code, () => setPreparing(null)); }}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m(preparing === code ? "preparing" : "listen")}</button>
                       </span>
                     ) : (
-                      <button type="button" className="mm-quiet" disabled={!!job || compareVersions(APP_VERSION, v.minAppVersion) < 0} onClick={() => speakWith(v)}><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m(onDevice.includes(voiceKey(v.model.sha256)) ? "use" : "download")}</button>
+                      <button type="button" className="mm-quiet" disabled={compareVersions(APP_VERSION, v.minAppVersion) < 0} onClick={() => speakWith(v)}>{onDevice.includes(voiceKey(v.model.sha256)) ? <><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("use")}</> : <><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m("download")}</>}</button>
                     )}
                   </div>
                 );
@@ -177,7 +190,7 @@ export function MemoraPackages() {
             </article>
           );
           const have = installed(p);
-          const mine = job?.id === p.id ? job : null;
+          const mine = jobs[p.id];
           const tooOld = compareVersions(APP_VERSION, p.minAppVersion) < 0;
           const update = !!have && compareVersions(p.version, have.version) > 0;
           return (
@@ -193,10 +206,10 @@ export function MemoraPackages() {
                     {mine.state === "installing" ? m("installing") : mine.state === "failed" ? (mine.error === "Failed to fetch" || mine.error === "Load failed" ? m("offline") : mine.error) : `${size(mine.done)} / ${size(mine.total)}`}
                   </p>
                   <div className="mm-actions">
-                    {mine.state === "loading" && <button type="button" className="mm-quiet" onClick={pause}><Pause size={18} strokeWidth={1.5} aria-hidden="true" />{m("pause")}</button>}
+                    {mine.state === "loading" && <button type="button" className="mm-quiet" onClick={() => pause(p.id)}><Pause size={18} strokeWidth={1.5} aria-hidden="true" />{m("pause")}</button>}
                     {mine.state === "paused" && <button type="button" className="mm-primary" onClick={() => install(p)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("resume")}</button>}
                     {mine.state === "failed" && <button type="button" className="mm-primary" onClick={() => install(p)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
-                    {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel([p])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
+                    {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel(p.id, [p])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
                   </div>
                 </>
               ) : have && !update ? (
@@ -204,7 +217,7 @@ export function MemoraPackages() {
                   <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("installed")}</span>
                 </div>
               ) : (
-                <button type="button" className="mm-primary" disabled={!!job || tooOld} onClick={() => install(p)}>
+                <button type="button" className="mm-primary" disabled={tooOld} onClick={() => install(p)}>
                   <Download size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tooOld ? m("appTooOld") : update ? m("update") : m("install")}
                 </button>

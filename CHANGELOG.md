@@ -1,5 +1,10 @@
 # Changelog
 
+## YasMemora 1.3.2
+
+- Several voices and packages can be downloaded at the same time.
+- The chosen voice is loaded ahead, so speech starts sooner; Listen shows when it is still preparing.
+
 ## YasMemora 1.3.1
 
 - The old Decks screen no longer appears; reopening an earlier page shows YasMemora's home.

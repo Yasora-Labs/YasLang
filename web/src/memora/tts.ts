@@ -14,28 +14,42 @@ let worker: Worker | null = null;
 let context: AudioContext | null = null;
 let playing: AudioBufferSourceNode | null = null;
 let latest = 0;
+let started: (() => void) | undefined;
 
-/** False when no voice for this language has been downloaded yet. */
-export function speak(text: string, lang: Lang): boolean {
+/** Loads a language's voice ahead of the first tap, which would otherwise wait for it. */
+export function warm(lang: Lang) {
+  const voice = chosen()[lang];
+  if (voice) engine().postMessage({ voice });
+}
+
+function engine(): Worker {
+  if (worker) return worker;
+  worker = new Worker(new URL("./tts.worker.ts", import.meta.url), { type: "module" });
+  worker.onmessage = (e: MessageEvent<{ id: number; samples?: Float32Array<ArrayBuffer>; sampleRate?: number; error?: string }>) => {
+    const { id, samples, sampleRate, error } = e.data;
+    if (error) console.error("speech:", error);
+    if (id !== latest) return;
+    started?.();
+    if (!samples || !context) return;
+    const buffer = context.createBuffer(1, samples.length, sampleRate!);
+    buffer.copyToChannel(samples, 0);
+    playing = context.createBufferSource();
+    playing.buffer = buffer;
+    playing.connect(context.destination);
+    playing.start();
+  };
+  return worker;
+}
+
+/** False when no voice for this language has been downloaded yet. `ready` runs when the sound starts. */
+export function speak(text: string, lang: Lang, ready?: () => void): boolean {
   const voice = chosen()[lang];
   if (!voice || !text.trim()) return !!voice;
   context ??= new AudioContext();
   void context.resume();
   playing?.stop();
-  if (!worker) {
-    worker = new Worker(new URL("./tts.worker.ts", import.meta.url), { type: "module" });
-    worker.onmessage = (e: MessageEvent<{ id: number; samples?: Float32Array<ArrayBuffer>; sampleRate?: number; error?: string }>) => {
-      const { id, samples, sampleRate, error } = e.data;
-      if (error) console.error("speech:", error);
-      if (id !== latest || !samples || !context) return;
-      const buffer = context.createBuffer(1, samples.length, sampleRate!);
-      buffer.copyToChannel(samples, 0);
-      playing = context.createBufferSource();
-      playing.buffer = buffer;
-      playing.connect(context.destination);
-      playing.start();
-    };
-  }
-  worker.postMessage({ id: ++latest, text, voice, rate: rate() });
+  started?.();
+  started = ready;
+  engine().postMessage({ id: ++latest, text, voice, rate: rate() });
   return true;
 }

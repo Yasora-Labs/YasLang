@@ -73,7 +73,7 @@ else {
         app.quit();
       });
   });
-  app.setAboutPanelOptions({ applicationName: "YasMemora", applicationVersion: "1.3.1", website: "https://github.com/Yasora-Labs/YasMemora" });
+  app.setAboutPanelOptions({ applicationName: "YasMemora", applicationVersion: "1.3.2", website: "https://github.com/Yasora-Labs/YasMemora" });
   app.whenReady().then(async () => {
     log(`Etude ${VERSION} starting (Electron ${process.versions.electron}, ${process.platform})`);
     // Start slow external probes (login shell env, remote server reachability) immediately so they run
