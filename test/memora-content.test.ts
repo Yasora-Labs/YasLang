@@ -17,3 +17,8 @@ test("every content line is complete and no card repeats within a level", () => 
     for (const topic of new Set(rows.map((r) => r.topics[0]))) assert.ok(rows.filter((r) => r.topics[0] === topic).length >= 50, `${level} ${topic} has under 50 cards`);
   }
 });
+
+test("every category has an icon and the generated icon module is current", async () => {
+  const { topicIcons } = await import("../scripts/gen-topic-icons.ts");
+  assert.equal(readFileSync(join(import.meta.dirname, "..", "web", "src", "memora", "topic-icons.tsx"), "utf8"), topicIcons());
+});

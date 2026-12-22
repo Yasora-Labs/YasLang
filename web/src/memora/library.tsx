@@ -11,19 +11,25 @@ const tools = () => import("./category-tools");
 const CustomIcon = lazy(() => tools().then((x) => ({ default: x.CustomIcon })));
 const CategoryActions = lazy(() => tools().then((x) => ({ default: x.CategoryActions })));
 const NewCategory = lazy(() => tools().then((x) => ({ default: x.NewCategory })));
+// The icons of the category tree are many, so they load with the library.
+const TopicIcon = lazy(() => import("./topic-icons").then((x) => ({ default: ({ name }: { name: string }) => (x.hasTopicIcon(name) ? <x.TopicIcon name={name} /> : <Tag name={name} />) })));
+const Tag = ({ name }: { name: string }) => {
+  const { icon: Icon } = topicOf(name);
+  return <Icon size={20} strokeWidth={1.5} aria-hidden="true" />;
+};
 const ICON_PREFIX = "art:lc-";
 const iconOf = (d: DeckNode) => (d.icon?.startsWith(ICON_PREFIX) ? d.icon.slice(ICON_PREFIX.length) : null);
 
 /** A category, or one of its subtopics, with its icon, progress and the count of cards in study. */
 function Tile({ deck, rows, onClick, drill, label }: { deck: DeckNode; rows: NonNullable<Stats["decks"]>; onClick(): void; drill?: boolean; label?: string }) {
   const { m, n, dir } = useText();
-  const { icon: Icon, hue } = topicOf(deck.name);
+  const { hue } = topicOf(deck.name);
   const { cards, learned } = inStudy(rows, deck.name);
   const Chevron = dir === "rtl" ? ChevronLeft : ChevronRight;
   const Action = drill ? Chevron : Play;
   return (
     <button type="button" className="mm-tile" data-hue={hue} onClick={onClick}>
-      <span className="mm-icon">{iconOf(deck) ? <Suspense fallback={null}><CustomIcon name={iconOf(deck)!} /></Suspense> : <Icon size={20} strokeWidth={1.5} aria-hidden="true" />}</span>
+      <span className="mm-icon">{iconOf(deck) ? <Suspense fallback={null}><CustomIcon name={iconOf(deck)!} /></Suspense> : <Suspense fallback={null}><TopicIcon name={short(deck.name)} /></Suspense>}</span>
       <b dir="ltr">{label ?? short(deck.name)}</b>
       <Action className="mm-go" size={16} strokeWidth={1.5} aria-hidden="true" />
       <small>{n(learned)} / {n(cards)} {m("learned")}</small>
