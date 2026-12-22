@@ -7,7 +7,7 @@
 - Sich vorstellen | Introducing Yourself | A1-B1 | IdCard
 - Smalltalk | Small Talk | A1-C2 | MessageCircle
 - Familie | Family | A1-B2 | Users
-- Freunde | Friends | A1-B2 | =🤝
+- Freunde | Friends | A1-B2 | UserRoundPlus
 - Partnerschaft & Dating | Relationships & Dating | A2-B2 | Heart
 - Nachbarn | Neighbours | A2-B2 | DoorOpen
 - Einladungen & Verabredungen | Invitations & Plans | A1-B2 | CalendarCheck
@@ -26,7 +26,7 @@
 - Höflich und direkt | Polite and Direct | A2-C2 | Scale
 - Schimpfen & Fluchen, mild | Mild Swearing & Venting | B2-C2 | Angry
 - Abkürzungen | Abbreviations | B1-C2 | Type
-- Körper-Redewendungen & Bilder | Body & Animal Idioms | B2-C2 | =🤞
+- Körper-Redewendungen & Bilder | Body & Animal Idioms | B2-C2 | HandMetal
 
 ## Gefühle & Persönlichkeit | Feelings & Personality | Smile
 - Gefühle | Feelings | A1-C1 | SmilePlus
@@ -58,11 +58,11 @@
 - Restaurant | Restaurant | A1-B2 | UtensilsCrossed
 - Café & Bar | Café & Bar | A1-B2 | Coffee
 - Ernährung & Diät | Nutrition & Diet | B1-B2 | Salad
-- Küchen der Welt | World Cuisines | B1-B2 | =🍣
+- Küchen der Welt | World Cuisines | B1-B2 | Soup
 - Fleisch & Fisch | Meat & Fish | A2-B1 | Beef
 - Gewürze & Zutaten | Spices & Ingredients | B1-B2 | Leaf
 - Getränke | Drinks | A1-B1 | CupSoda
-- Geschmack beschreiben | Describing Taste | A2-B2 | =👅
+- Geschmack beschreiben | Describing Taste | A2-B2 | Candy
 
 ## Einkaufen & Dienstleistungen | Shopping & Services | ShoppingBag
 - Supermarkt | Supermarket | A1-B2 | ShoppingCart
@@ -93,7 +93,7 @@
 - Arztbesuch | Seeing the Doctor | A1-C1 | Stethoscope
 - Symptome & Krankheiten | Symptoms & Illnesses | A2-C1 | Thermometer
 - Apotheke & Medikamente | Pharmacy & Medicine | A2-C1 | Pill
-- Zahnarzt | Dentist | A2-C1 | =🦷
+- Zahnarzt | Dentist | A2-C1 | ToothbrushIcon
 - Krankenhaus | Hospital | B1-C1 | Hospital
 - Notfall & Erste Hilfe | Emergency & First Aid | A1-C1 | Siren
 - Psychische Gesundheit | Mental Health | B2-C2 | Brain
@@ -101,7 +101,7 @@
 - Krankenkasse | Health Insurance | B1-C1 | ShieldPlus
 
 ## Sport & Fitness | Sport & Fitness | Dumbbell
-- Fußball | Football | A2-B2 | =⚽
+- Fußball | Football | A2-B2 | Goal
 - Ballsportarten | Ball Sports | B1-B2 | Volleyball
 - Laufen & Radsport | Running & Cycling | A2-B2 | Footprints
 - Schwimmen & Wassersport | Swimming & Water Sports | A2-B2 | Waves
@@ -127,8 +127,8 @@
 - Social Media & Content | Social Media & Content | B1-C2 | Share2
 - Angeln & Jagen | Fishing & Hunting | B1-C1 | FishSymbol
 - Gärtnern als Hobby | Gardening as a Hobby | B1-C1 | Shovel
-- Nähen, Stricken, Mode | Sewing, Knitting, Fashion | B1-C1 | =🧵
-- Sammeln | Collecting | B1-C1 | =🗃
+- Nähen, Stricken, Mode | Sewing, Knitting, Fashion | B1-C1 | Spool
+- Sammeln | Collecting | B1-C1 | Album
 
 ## Arbeit & Büro | Work & Office | BriefcaseBusiness
 - Arbeitsalltag | The Working Day | A2-C1 | CalendarClock
@@ -153,12 +153,12 @@
 - Gehaltsverhandlung | Salary Negotiation | B2-C2 | Coins
 - Interview: Software & IT | Interview: Software & IT | B1-C1 | Laptop
 - Interview: Ingenieurwesen | Interview: Engineering | B2-C1 | DraftingCompass
-- Interview: Pflege & Medizin | Interview: Nursing & Medicine | B1-C1 | =🩺
+- Interview: Pflege & Medizin | Interview: Nursing & Medicine | B1-C1 | BriefcaseMedical
 - Interview: Vertrieb & Kundenservice | Interview: Sales & Service | B1-C1 | Headset
 - Interview: Büro & Finanzen | Interview: Office & Finance | B1-C1 | Calculator
 - Interview: Gastronomie & Hotel | Interview: Hospitality | B1-C1 | ConciergeBell
 - Interview: Handwerk & Technik | Interview: Skilled Trades | B1-C1 | Pickaxe
-- Interview: Management | Interview: Management | B2-C2 | =🧑‍💼
+- Interview: Management | Interview: Management | B2-C2 | UserCog
 
 ## Berufe & Branchen | Professions & Industries | Factory
 - Ingenieurwesen & Fertigung | Engineering & Manufacturing | B1-C1 | Cog
@@ -174,12 +174,12 @@
 - Recht & Kanzlei | Law Firm | C1-C2 | Gavel
 - Handwerk | Skilled Trades | B1-C1 | Drill
 - Berufsbezeichnungen | Job Titles | A1-B1 | BadgeCheck
-- Automobilindustrie | Automotive | B2-C1 | =🏎
+- Automobilindustrie | Automotive | B2-C1 | Gauge
 - Energie & Elektrotechnik | Energy & Electrical | B2-C1 | Zap
 - Chemie & Pharma | Chemicals & Pharma | B2-C1 | FlaskConical
 - Landwirtschaft | Farming | B1-C1 | Tractor
 - Sicherheit & Reinigung | Security & Cleaning | B1-C1 | ShieldCheck
-- Transport & Fahrdienst | Transport & Driving Jobs | B1-C1 | =🚚
+- Transport & Fahrdienst | Transport & Driving Jobs | B1-C1 | Van
 - Start-up & Selbstständigkeit | Start-ups & Self-Employment | B2-C2 | Rocket
 
 ## Programmieren | Programming | CodeXml
@@ -219,14 +219,14 @@
 ## Behörden, Geld & Recht | Offices, Money & Law | Landmark
 - Anmeldung & Ämter | Registration & Public Offices | A2-C1 | FileCheck
 - Aufenthalt & Visum | Residence & Visa | B1-C1 | BookUser
-- Bank & Konto | Banking | A2-C1 | =🏦
+- Bank & Konto | Banking | A2-C1 | CreditCard
 - Versicherungen | Insurance | B1-C1 | Umbrella
 - Steuern | Taxes | B2-C2 | Percent
 - Sparen & Geldanlage | Saving & Investing | B2-C1 | PiggyBank
 - Post & Pakete | Post & Parcels | A2-C1 | Mailbox
 - Handy- & Internetvertrag | Phone & Internet Contracts | B1-C1 | Router
-- Polizei | Police | B1-C1 | =👮
-- Verträge & Rechte | Contracts & Rights | B2-C2 | =✍
+- Polizei | Police | B1-C1 | ShieldAlert
+- Verträge & Rechte | Contracts & Rights | B2-C2 | Signature
 
 ## Lernen & Wissenschaft | Study & Science | GraduationCap
 - Schule | School | A1-B1 | School
@@ -246,16 +246,16 @@
 - Satzbausteine | Sentence Patterns | B1-C2 | TextQuote
 - Redefluss | Fluency Phrases | B1-C2 | AudioLines
 - Debatten & Streitgespräche | Debates | C1-C2 | Vote
-- Offizielle Reden | Formal Speeches | C1-C2 | =🎤
+- Offizielle Reden | Formal Speeches | C1-C2 | MicVocal
 
 ## Gesellschaft & Welt | Society & World | Earth
 - Nachrichten & Medien | News & Media | B1-C2 | Radio
-- Politik | Politics | B2-C2 | =🗳
+- Politik | Politics | B2-C2 | Podium
 - Wirtschaft | Economy | B2-C2 | TrendingUp
 - Umwelt & Klima | Environment & Climate | B1-C2 | Recycle
-- Gesellschaft & Migration | Society & Migration | B2-C2 | =🧑‍🤝‍🧑
+- Gesellschaft & Migration | Society & Migration | B2-C2 | Blend
 - Kultur & Traditionen | Culture & Traditions | B1-C2 | Drum
-- Feste & Feiertage | Festivals & Holidays | A2-B2 | =🎄
+- Feste & Feiertage | Festivals & Holidays | A2-B2 | CalendarHeart
 - Religion & Werte | Religion & Values | B2-C2 | Church
 
 ## Natur, Zeit & Zahlen | Nature, Time & Numbers | TreePine
@@ -270,9 +270,9 @@
 - Steine, Metalle, Edelsteine | Rocks, Metals, Gems | B2-C1 | Gem
 
 ## Grammatik & Wortschatz-Basics | Grammar & Core Words | SpellCheck
-- Wichtige Verben | Essential Verbs | A1-B1 | =🏃
+- Wichtige Verben | Essential Verbs | A1-B1 | Activity
 - Adjektive & Gegenteile | Adjectives & Opposites | A1-C2 | ArrowLeftRight
-- Pronomen & Fragewörter | Pronouns & Question Words | A1-B1 | =❓
+- Pronomen & Fragewörter | Pronouns & Question Words | A1-B1 | ShieldQuestionMark
 - Präpositionen | Prepositions | A1-B2 | Move
 - Zeitformen | Tenses | A1-C2 | History
 - Modalverben | Modal Verbs | A1-C2 | ToggleRight
@@ -284,13 +284,13 @@
 - Synonyme & Nuancen | Synonyms & Nuances | B2-C2 | Split
 - Kollokationen | Collocations | B1-C2 | Magnet
 
-## Tiere | Animals | =🦁
+## Tiere | Animals | Cat
 - Wildtiere | Wild Animals | A2-B1 | Squirrel
 - Vögel | Birds | A2-B1 | Bird
 - Fische & Meerestiere | Fish & Sea Life | A2-B1 | Fish
-- Insekten & Spinnen | Insects & Spiders | B1 | =🐜
+- Insekten & Spinnen | Insects & Spiders | B1 | Worm
 - Reptilien & Amphibien | Reptiles & Amphibians | B1 | Turtle
-- Tierverhalten & Lebensräume | Animal Behaviour & Habitats | B2-C1 | =🐾
+- Tierverhalten & Lebensräume | Animal Behaviour & Habitats | B2-C1 | Shell
 
 ## Dinge & Gegenstände | Everyday Objects | Box
 - Dinge im Haus | Household Objects | A1-B1 | Lamp
@@ -303,17 +303,17 @@
 - Fahrzeuge | Vehicles | A1-B1 | Caravan
 - Materialien & Eigenschaften | Materials & Properties | B1-B2 | Layers
 
-## Kinder & Erziehung | Children & Parenting | =👨‍👧
-- Baby & Kleinkind | Baby & Toddler | A2-B2 | =🍼
-- Kindergarten | Nursery | B1-B2 | =🧸
-- Eltern & Schule | Parents & School | B1-B2 | =🏫
-- Spielen mit Kindern | Playing with Children | A2-B2 | =🪁
+## Kinder & Erziehung | Children & Parenting | Balloon
+- Baby & Kleinkind | Baby & Toddler | A2-B2 | Milk
+- Kindergarten | Nursery | B1-B2 | Rainbow
+- Eltern & Schule | Parents & School | B1-B2 | BookOpenCheck
+- Spielen mit Kindern | Playing with Children | A2-B2 | FerrisWheel
 - Erziehung & Regeln | Upbringing & Rules | B2-C2 | Ruler
 
 ## Länder, Sprachen & Leben im Ausland | Countries & Living Abroad | Flag
-- Länder & Nationalitäten | Countries & Nationalities | A1-B1 | =🌍
+- Länder & Nationalitäten | Countries & Nationalities | A1-B1 | Globe
 - Geografie & Städte | Geography & Cities | A2-B2 | Map
 - Ankommen in Deutschland | Settling in Germany | A2-B2 | TrainFront
-- Leben in englischsprachigen Ländern | Living in English-Speaking Countries | A2-B2 | =💂
-- Einbürgerung & Landeskunde | Citizenship & Civics | B1-C2 | =🛂
-- Kulturunterschiede & Heimweh | Culture Shock & Homesickness | B1-C2 | =🧳
+- Leben in englischsprachigen Ländern | Living in English-Speaking Countries | A2-B2 | Castle
+- Einbürgerung & Landeskunde | Citizenship & Civics | B1-C2 | IdCardLanyard
+- Kulturunterschiede & Heimweh | Culture Shock & Homesickness | B1-C2 | HouseHeart
