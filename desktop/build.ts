@@ -79,9 +79,14 @@ cpSync(join(ROOT, "package-lock.json"), join(APP, "package-lock.json"));
 const npm = (args: string[]) => execFileSync(process.platform === "win32" ? "npm.cmd" : "npm", args, { cwd: APP, stdio: "inherit", shell: process.platform === "win32" });
 npm(["install", "--omit=dev", "--no-audit", "--no-fund", "--loglevel=error"]);
 // One Mac build makes both apps, so both get the FSRS optimizer's native part.
-if (process.platform === "darwin") {
+if (process.platform === "darwin" && !process.argv.includes("--win")) {
   const v = read(join(APP, "node_modules", "@open-spaced-repetition", "binding", "package.json")).version;
   npm(["install", "--no-save", "--force", "--no-audit", "--no-fund", "--loglevel=error", `@open-spaced-repetition/binding-darwin-arm64@${v}`, `@open-spaced-repetition/binding-darwin-x64@${v}`]);
+}
+// A Windows installer cross-built on a Mac needs the Windows native parts.
+if (process.argv.includes("--win")) {
+  const version = (name: string) => read(join(APP, "node_modules", ...name.split("/"), "package.json")).version;
+  npm(["install", "--no-save", "--force", "--no-audit", "--no-fund", "--loglevel=error", `@open-spaced-repetition/binding-win32-x64-msvc@${version("@open-spaced-repetition/binding")}`, `@napi-rs/canvas-win32-x64-msvc@${version("@napi-rs/canvas")}`]);
 }
 rmSync(join(APP, "package-lock.json"));
 

@@ -11,6 +11,6 @@ if [ -n "$SEED" ]; then
 fi
 [ -f android/local.properties ] || echo "sdk.dir=$HOME/Library/Android/sdk" > android/local.properties
 cd android
-# Capacitor 8 needs Java 21+, so the shell's JAVA_HOME (often 17) is not used.
+# Capacitor 8 needs Java 21 (Gradle 8 cannot run on 25); set ANDROID_JAVA_HOME if Android Studio's Java is newer.
 JAVA_HOME="${ANDROID_JAVA_HOME:-/Applications/Android Studio.app/Contents/jbr/Contents/Home}" ./gradlew assembleDebug -q
 echo "android/app/build/outputs/apk/debug/app-debug.apk"
