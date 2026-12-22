@@ -1,0 +1,59 @@
+name: Linux build
+
+# Builds the AppImage and .deb from a release tag, starts the AppImage, and adds both files to that release.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag
+        required: true
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - run: npm ci
+      - run: npm ci --prefix desktop
+      - run: npm run build
+      - run: node desktop/build.ts
+      - name: Start the AppImage and check it has no cards
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -qq -y xvfb >/dev/null
+          cd desktop/dist/out
+          chmod +x YasMemora-linux-x86_64.AppImage
+          ./YasMemora-linux-x86_64.AppImage --appimage-extract >/dev/null
+          XDG_DATA_HOME="$RUNNER_TEMP/data" ETUDE_TELEMETRY=0 xvfb-run -a ./squashfs-root/AppRun --no-sandbox > app.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf -o /dev/null http://127.0.0.1:4627/ && break; sleep 3; done
+          curl -sf -o /dev/null http://127.0.0.1:4627/ || { cat app.log; exit 1; }
+          count=$(python3 -c "import sqlite3,sys; print(sqlite3.connect(sys.argv[1]).execute('select count(*) from cards').fetchone()[0])" "$RUNNER_TEMP/data/YasMemora/collection/etude.db")
+          echo "cards: $count"
+          test "$count" = 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: |
+            desktop/dist/out/YasMemora-linux-x86_64.AppImage
+            desktop/dist/out/YasMemora-linux-amd64.deb
+  # Only this job can write, and it runs nothing from the build.
+  attach:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: linux
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber YasMemora-linux-*

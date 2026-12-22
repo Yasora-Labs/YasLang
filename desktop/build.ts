@@ -154,9 +154,9 @@ const config: Configuration = {
     synopsis: "Spaced repetition with programmable card types",
     syncDesktopName: true,
   },
-  appImage: { artifactName: "Etude-linux-x86_64.AppImage" },
-  deb: { artifactName: "Etude-linux-amd64.deb", ...linuxScripts },
-  rpm: { artifactName: "Etude-linux-x86_64.rpm", ...linuxScripts },
+  appImage: { artifactName: "YasMemora-linux-x86_64.AppImage" },
+  deb: { artifactName: "YasMemora-linux-amd64.deb", ...linuxScripts },
+  rpm: { artifactName: "YasMemora-linux-x86_64.rpm", ...linuxScripts },
 };
 
 let keyDir: string | null = null;

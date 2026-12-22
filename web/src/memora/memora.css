@@ -36,6 +36,7 @@ html[data-memora] { --mm-nav: 64px; }
 .mm-nav button {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
   min-height: 56px; font-size: 0.75rem; color: var(--muted-foreground); border-radius: 20px;
+  transition: background-color 0.15s, color 0.15s;
 }
 .mm-nav button[aria-current="page"] { color: var(--foreground); background: var(--accent); }
 .mm-nav button[aria-current="page"] svg { color: var(--primary); }
@@ -127,8 +128,8 @@ html[data-memora] body::before { content: ""; position: fixed; z-index: 44; inse
 .mm-chart i[data-quiet] { background: var(--muted-foreground); opacity: 0.55; }
 .mm-axis { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted-foreground); margin-top: 4px; }
 .mm-table { width: 100%; font-size: 0.875rem; }
-.mm-table th, .mm-table td { text-align: end; padding: 8px 0 8px 8px; border-bottom: 1px solid var(--border); font-weight: 400; }
-.mm-table th:first-child, .mm-table td:first-child { text-align: start; padding-left: 0; }
+.mm-table th, .mm-table td { text-align: end; padding: 8px 0; padding-inline-start: 8px; border-bottom: 1px solid var(--border); font-weight: 400; }
+.mm-table th:first-child, .mm-table td:first-child { text-align: start; padding-inline-start: 0; }
 .mm-table thead th { color: var(--muted-foreground); }
 
 /* Grading from the front of the card. */
@@ -136,11 +137,16 @@ html[data-memora] body::before { content: ""; position: fixed; z-index: 44; inse
 .mm-grades button {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 0; min-height: 52px; padding: 4px; border-radius: 14px; font-size: 0.8125rem; font-weight: 600;
   border: 1px solid var(--glass-edge); background: var(--glass); box-shadow: inset 0 1px 1px var(--glass-lit);
+  transition: background-color 0.15s, transform 0.1s;
 }
+.mm-grades button:hover { background: var(--accent); }
+.mm-grades button:active { transform: scale(0.98); }
 .mm-grades button[data-rating="1"] { color: var(--c-coral); } .mm-grades button[data-rating="2"] { color: var(--c-amber); }
 .mm-grades button[data-rating="3"] { color: var(--c-green); } .mm-grades button[data-rating="4"] { color: var(--c-blue); }
+:is(.mm-nav button, .mm-primary, .mm-quiet, .mm-tile, .mm-seg button, .mm-grades button):focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+html[data-memora] [dir="rtl"] { letter-spacing: 0; }
 @media (min-width: 640px) { .mm-grades { max-width: 560px; width: 100%; margin-inline: auto; } }
-@media (prefers-reduced-motion: reduce) { .mm-primary, .mm-quiet, .mm-tile, .mm-meter path { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .mm-nav button, .mm-primary, .mm-quiet, .mm-tile, .mm-grades button, .mm-meter path { transition: none; } }
 
 /* The shared screens sit on the same glass. */
 html[data-memora] .st-paper { background: var(--glass) !important; border: 1px solid var(--glass-edge) !important; box-shadow: inset 0 1px 1px var(--glass-lit), var(--glass-shadow) !important; }

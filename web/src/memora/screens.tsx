@@ -240,7 +240,7 @@ export function MemoraLibrary() {
       {data && !groups.length && <p className="mm-muted">{m("none")}</p>}
       {groups.map(({ top, shown }) => (
         <section key={top.id} className="mm-section">
-          <h2 dir="ltr">{short(top.name)} · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
+          <h2><bdi dir="ltr">{short(top.name)}</bdi> · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
           <div className="mm-tiles">
             {shown.map((d) => (
               <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)}

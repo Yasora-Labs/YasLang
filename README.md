@@ -43,6 +43,10 @@ Android has no live sync. Move progress with Settings, Data, Download backup (sa
 
 The mark is the Yasora jasmine with an open book at its heart. `node brand/make_icons.mjs` regenerates every icon; vector variants are in `brand/out/`. Colours: midnight navy #101828, lavender #B6A6FA, jasmine white #F8F9FF, soft gold #E9CA82.
 
+## Development
+
+Development uses AI-assisted engineering tools alongside human design, review and testing. Verified tooling in this repository includes Orca, Unslop, Playwright, Maestro, ADB, Oxlint and `node:test`. See [SECURITY.md](SECURITY.md) for the security model and [docs/](docs/) for architecture and CLI guides.
+
 ## License
 
 [AGPL-3.0](LICENSE). Copyright of the original code belongs to the Etude contributors. The Etude name and logo are not covered by that license ([TRADEMARK.md](TRADEMARK.md)).

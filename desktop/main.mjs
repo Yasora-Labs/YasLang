@@ -23,7 +23,10 @@ const { join } = await import("node:path");
 const { existsSync, cpSync, renameSync, rmSync } = await import("node:fs");
 // This Mac's existing collection if there is one, else the app's own, filled once from the copy shipped inside it.
 const earlier = join(homedir(), "Downloads/Rich_V3_Check/Study_Home_Final");
-const support = process.platform === "win32" ? process.env.APPDATA : join(homedir(), "Library/Application Support");
+const support =
+  process.platform === "win32" ? process.env.APPDATA
+  : process.platform === "darwin" ? join(homedir(), "Library/Application Support")
+  : process.env.XDG_DATA_HOME || join(homedir(), ".local/share");
 // An install from before the rename keeps using its collection where it is.
 const renamed = join(support, "YasLang", "collection");
 const home = [earlier, renamed].find((dir) => existsSync(join(dir, "etude.db"))) ?? join(support, "YasMemora", "collection");

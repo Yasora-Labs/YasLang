@@ -25,4 +25,4 @@ With the ChatGPT plan option, the same content goes to OpenAI's Responses API (`
 
 ## Reporting a vulnerability
 
-Please report sandbox escapes, auth bypasses and anything that lets card code or a pack reach outside its frame through a [private security advisory](https://github.com/Zibhelina/etude/security/advisories/new) instead of a public issue. Include the Etude version, how you ran the server and a minimal pack or steps that reproduce it.
+Please report YasMemora-specific vulnerabilities through a [private security advisory on YasMemora](https://github.com/Yasora-Labs/YasMemora/security/advisories/new), and upstream Etude sandbox or core issues through [Etude's security advisories](https://github.com/Zibhelina/etude/security/advisories/new), instead of a public issue. Include the version, how you ran the app or server and a minimal pack or steps that reproduce it.
