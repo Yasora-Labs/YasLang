@@ -1,6 +1,6 @@
 name: Windows smoke test
 
-# Installs the Windows installer from a release (drafts included) and checks that the app serves the cards.
+# Installs the Windows installer from a release (drafts included) and checks that the app starts with no content.
 on:
   workflow_dispatch:
     inputs:
@@ -35,7 +35,7 @@ jobs:
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: installer
-      - name: Install, start and count the cards
+      - name: Install, start and check the collection is empty
         shell: pwsh
         run: |
           Start-Process .\YasMemora-Windows-setup.exe -ArgumentList '/S' -Wait
@@ -44,7 +44,7 @@ jobs:
           Start-Process $exe.FullName
           $db = "$env:APPDATA\YasMemora\collection\etude.db"
           foreach ($i in 1..60) { if (Test-Path $db) { break }; Start-Sleep 3 }
-          if (-not (Test-Path $db)) { throw 'the bundled collection was not copied' }
+          if (-not (Test-Path $db)) { throw 'no collection was created' }
           $page = $null
           foreach ($i in 1..60) {
             try { $page = Invoke-WebRequest http://127.0.0.1:4627/ -UseBasicParsing; break } catch { Start-Sleep 3 }
@@ -54,7 +54,7 @@ jobs:
           if (-not (Get-Process YasMemora -ErrorAction SilentlyContinue)) { throw 'the app stopped' }
           $count = python -c "import sqlite3,sys; c=sqlite3.connect(sys.argv[1]); print(c.execute('select count(*) from cards').fetchone()[0], c.execute('select count(*) from reviews').fetchone()[0])" $db
           "cards and reviews: $count"
-          if ($count -ne '2400 0') { throw "expected 2400 cards and no reviews" }
+          if ($count -ne '0 0') { throw 'the installer must not carry cards' }
       - name: Keep the app log
         if: always()
         shell: pwsh
