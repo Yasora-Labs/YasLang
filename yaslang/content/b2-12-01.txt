@@ -64,8 +64,6 @@ der Arbeitgeber | the employer | کارفرما
 der Bewerber | the applicant | متقاضی کار
 die Personalabteilung | the HR department | بخش منابع انسانی
 die Führungskraft | the manager | مدیر
-die Zusage | the job offer | جواب مثبت
-die Absage | the rejection | جواب رد
 die Anforderung | the requirement | الزام، شرط لازم
 die Verantwortung | the responsibility | مسئولیت
 die Herausforderung | the challenge | چالش

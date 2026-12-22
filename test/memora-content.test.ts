@@ -26,3 +26,15 @@ test("every category has an icon and the generated icon module is current", asyn
 test("a category a learner names like an object property gets no drawing", () => {
   assert.match(readFileSync(join(import.meta.dirname, "..", "web", "src", "memora", "topic-icons.tsx"), "utf8"), /Object\.hasOwn\(ICONS, name\)/);
 });
+
+test("no two categories share an icon", () => {
+  const icons = readFileSync(join(import.meta.dirname, "..", "yaslang", "content", "topics.md"), "utf8").split("\n").filter((l) => /^(## |- )/.test(l)).map((l) => l.split("|").at(-1)!.trim());
+  assert.deepEqual(icons.filter((icon, i) => icons.indexOf(icon) !== i), []);
+});
+
+test("content files use only the categories of topics.md", () => {
+  const dir = join(import.meta.dirname, "..", "yaslang", "content");
+  const known = new Set(readFileSync(join(dir, "topics.md"), "utf8").split("\n").filter((l) => /^(## |- )/.test(l)).map((l) => l.replace(/^(## |- )/, "").split("|")[0]!.trim()));
+  for (const name of readdirSync(dir).filter((f) => f.endsWith(".txt")))
+    for (const row of readContent(readFileSync(join(dir, name), "utf8"))) for (const used of [row.areas[0], row.topics[0]]) assert.ok(known.has(used), `${name}: ${used}`);
+});
