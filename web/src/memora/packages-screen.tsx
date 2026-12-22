@@ -4,13 +4,15 @@ import { Check, Download, FileUp, HardDrive, Pause, Play, RotateCw, ShieldCheck,
 import { AnkiImportButton } from "@/components/anki-import-button";
 import { api } from "@/lib/api";
 import { navigate } from "@/lib/router";
-import { APP_VERSION, compareVersions, discard, download, manifest, unpack, PACKAGES_URL, type Package, type PackFile, type Voice } from "./packages";
+import { APP_VERSION, compareVersions, discard, download, manifest, unpack, voiceFiles, PACKAGES_URL, type Package, type PackFile, type Voice } from "./packages";
 import { useText } from "./strings";
 import { choose, chosen, speak, voiceKey, warm, VOICE_CACHE, type Lang } from "./tts";
 
 // This screen's own words, kept with it so they load only when it opens.
 const WORDS = {
   voices: ["Voices", "Stimmen", "صداها"],
+  shared: ["The two Supertonic voices share one download: after the first, the other adds only 0.3 MB.", "Die beiden Supertonic-Stimmen teilen sich einen Download: Nach der ersten braucht die andere nur noch 0,3 MB.", "دو صدای Supertonic یک دانلود مشترک دارند: بعد از اولی، دومی فقط ۰٫۳ مگابایت است."],
+  license: ["Supertonic by Supertone, OpenRAIL-M licence: do not use it to impersonate anyone or to cause harm.", "Supertonic von Supertone, Lizenz OpenRAIL-M: nicht zur Nachahmung von Personen oder zum Schaden anderer verwenden.", "Supertonic ساخت Supertone با مجوز OpenRAIL-M: برای جعل صدای دیگران یا آسیب رساندن استفاده نشود."],
   voicesHint: ["Download a voice once and it reads every card aloud, also the ones you write yourself.", "Lade eine Stimme einmal: Sie liest jede Karte vor, auch deine eigenen.", "یک صدا را یک بار دانلود کن؛ همه‌ی کارت‌ها را می‌خواند، حتی کارت‌هایی که خودت می‌نویسی."],
   female: ["Female", "Weiblich", "خانم"],
   male: ["Male", "Männlich", "آقا"],
@@ -72,10 +74,22 @@ export function MemoraPackages() {
     const estimate = await navigator.storage?.estimate?.();
     if (estimate) setSpace({ used: estimate.usage ?? 0, free: (estimate.quota ?? 0) - (estimate.usage ?? 0), kept: (await navigator.storage.persisted?.()) ?? false });
   };
+  /** Frees the room taken by voices that are no longer offered. */
+  const forget = async (offered: Voice[]) => {
+    if (!offered.length) return;
+    const wanted = new Set(offered.flatMap(voiceFiles).map((f) => voiceKey(f.sha256)));
+    const cache = await caches.open(VOICE_CACHE);
+    for (const request of await cache.keys()) if (!wanted.has(request.url)) await cache.delete(request);
+    await refresh();
+  };
   const load = () => {
     setFailed(false);
     // A test build can point at another list; the page's security policy still limits where it may be.
-    manifest(localStorage.getItem("yasmemora.packagesUrl") ?? PACKAGES_URL).then((data) => (setList(data.packages), setVoices(data.voices)), () => setFailed(true));
+    manifest(localStorage.getItem("yasmemora.packagesUrl") ?? PACKAGES_URL).then((data) => {
+      setList(data.packages);
+      setVoices(data.voices);
+      void forget(data.voices);
+    }, () => setFailed(true));
   };
   useEffect(() => {
     load();
@@ -89,6 +103,12 @@ export function MemoraPackages() {
   const size = (bytes: number) => `${n(Math.round(bytes / 104_857.6) / 10)} MB`;
   /** What is installed: our record, or for a collection that came with its cards, the deck itself. */
   const installed = (p: Package) => (decks.includes(p.deck) ? (recorded()[p.id] ?? { version: "3.0.0" }) : null);
+
+  /** What the download would still cost; for a voice already here, its whole size. */
+  const toFetch = (v: Voice) => {
+    const total = (files: PackFile[]) => files.reduce((sum, f) => sum + f.size, 0);
+    return total(voiceFiles(v).filter((f) => !onDevice.includes(voiceKey(f.sha256)))) || total(voiceFiles(v));
+  };
 
   /** Downloads each file, hands it to `apply`, and reports progress under `id`. */
   async function run(id: string, files: PackFile[], apply: (bytes: Uint8Array<ArrayBuffer>, file: PackFile) => Promise<unknown>, finish: () => void) {
@@ -119,9 +139,14 @@ export function MemoraPackages() {
   async function speakWith(v: Voice) {
     const cache = await caches.open(VOICE_CACHE);
     const missing: PackFile[] = [];
-    for (const f of [v.model, v.config]) if (!(await cache.match(voiceKey(f.sha256)))) missing.push(f);
+    for (const f of voiceFiles(v)) if (!(await cache.match(voiceKey(f.sha256)))) missing.push(f);
     await run(v.id, missing, (bytes, f) => cache.put(voiceKey(f.sha256), new Response(bytes)), () => {
-      choose(v.language, { id: v.id, version: v.version, model: v.model.sha256, config: v.config.sha256, speaker: v.speaker });
+      const voice = { id: v.id, version: v.version, parts: Object.fromEntries(Object.entries(v.parts).map(([k, f]) => [k, f.sha256])) as Record<keyof typeof v.parts, string> };
+      choose(v.language, voice);
+      // A voice reads both languages, so it also fills the other one while that has none.
+      const other: Lang = v.language === "de" ? "en" : "de";
+      const twin = voices.find((o) => o.language === other && o.parts.style.sha256 === v.parts.style.sha256);
+      if (twin && !chosen()[other]) choose(other, { ...voice, id: twin.id });
       warm(v.language);
     });
   }
@@ -146,6 +171,8 @@ export function MemoraPackages() {
         <section className="mm-section mm-glass">
           <h2><Volume2 size={18} strokeWidth={1.5} aria-hidden="true" /> {m("voices")}</h2>
           <p className="mm-muted">{m("voicesHint")}</p>
+          {voices.length > 0 && <p className="mm-muted">{m("shared")}</p>}
+          {voices.length > 0 && <p className="mm-muted"><a href="https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE" target="_blank" rel="noreferrer">{m("license")}</a></p>}
           {(["de", "en"] as const).map((code) => (
             <div key={code}>
               <h3>{m(code === "de" ? "german" : "english")}</h3>
@@ -155,12 +182,12 @@ export function MemoraPackages() {
                 const inUse = current?.id === v.id && current.version === v.version;
                 return (
                   <div key={v.id} className="mm-voice">
-                    <span><b dir="ltr">{v.name}</b> <span className="mm-muted">· {m(v.gender)} · {size(v.model.size)}</span></span>
+                    <span><b dir="ltr">{v.name}</b> <span className="mm-muted">· {m(v.gender)} · {size(toFetch(v))}</span></span>
                     {mine ? (
                       <span className="mm-actions">
                         <span className="mm-muted" role="status">{mine.state === "failed" ? mine.error : mine.state === "installing" ? m("installing") : `${size(mine.done)} / ${size(mine.total)}`}</span>
                         {mine.state !== "loading" && mine.state !== "installing" && <button type="button" className="mm-primary" onClick={() => speakWith(v)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
-                        {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel(v.id, [v.model, v.config])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
+                        {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel(v.id, voiceFiles(v))}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
                       </span>
                     ) : inUse ? (
                       <span className="mm-actions">
@@ -168,7 +195,7 @@ export function MemoraPackages() {
                         <button type="button" className="mm-quiet" disabled={preparing === code} onClick={() => { setPreparing(code); speak(code === "de" ? "Guten Tag! So klingt meine Stimme." : "Hello! This is how my voice sounds.", code, () => setPreparing(null)); }}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m(preparing === code ? "preparing" : "listen")}</button>
                       </span>
                     ) : (
-                      <button type="button" className="mm-quiet" disabled={compareVersions(APP_VERSION, v.minAppVersion) < 0} onClick={() => speakWith(v)}>{onDevice.includes(voiceKey(v.model.sha256)) ? <><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("use")}</> : <><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m("download")}</>}</button>
+                      <button type="button" className="mm-quiet" disabled={compareVersions(APP_VERSION, v.minAppVersion) < 0} onClick={() => speakWith(v)}>{voiceFiles(v).every((f) => onDevice.includes(voiceKey(f.sha256))) ? <><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("use")}</> : <><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m("download")}</>}</button>
                     )}
                   </div>
                 );

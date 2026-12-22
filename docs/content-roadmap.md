@@ -24,7 +24,7 @@ An optional translation field per language (`MeaningFA`, example translations), 
 
 ## Audio
 
-German: Piper Thorsten (CC0). English needs a new voice with redistributable training data before any English audio can ship. Persian voices need a licence check.
+German and English are read by Supertonic 3 (OpenRAIL-M) on the device. Persian voices need a licence check.
 
 ## Tooling
 

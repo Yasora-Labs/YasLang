@@ -2,12 +2,20 @@
 import { rate } from "./rate";
 
 export type Lang = "de" | "en";
-export interface Chosen { id: string; version: string; model: string; config: string; speaker?: number }
+import type { Part } from "./supertonic.ts";
+
+/** A downloaded voice: the hash of each of its files. */
+export interface Chosen { id: string; version: string; parts: Record<Part, string> }
 
 const CHOICE = "yasmemora.voices";
 export const VOICE_CACHE = "yasmemora-voices";
 export const voiceKey = (sha256: string) => `https://voices.invalid/${sha256}`;
-export const chosen = (): Partial<Record<Lang, Chosen>> => JSON.parse(localStorage.getItem(CHOICE) ?? "{}");
+export const chosen = (): Partial<Record<Lang, Chosen>> => {
+  const all = JSON.parse(localStorage.getItem(CHOICE) ?? "{}") as Partial<Record<Lang, Chosen>>;
+  // Earlier Piper voices were withdrawn because they misread; a device that chose one has no voice again.
+  for (const lang of ["de", "en"] as const) if (all[lang] && !all[lang].parts) delete all[lang];
+  return all;
+};
 export const choose = (lang: Lang, voice: Chosen) => localStorage.setItem(CHOICE, JSON.stringify({ ...chosen(), [lang]: voice }));
 
 let worker: Worker | null = null;
@@ -19,7 +27,7 @@ let started: (() => void) | undefined;
 /** Loads a language's voice ahead of the first tap, which would otherwise wait for it. */
 export function warm(lang: Lang) {
   const voice = chosen()[lang];
-  if (voice) engine().postMessage({ voice });
+  if (voice) engine().postMessage({ voice, lang });
 }
 
 function engine(): Worker {
@@ -50,6 +58,6 @@ export function speak(text: string, lang: Lang, ready?: () => void): boolean {
   playing?.stop();
   started?.();
   started = ready;
-  engine().postMessage({ id: ++latest, text, voice, rate: rate() });
+  engine().postMessage({ id: ++latest, text, lang, voice, rate: rate() });
   return true;
 }

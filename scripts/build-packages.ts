@@ -1,6 +1,7 @@
 // Builds the downloadable learning packages from a clean copy of a collection (never the working one).
 // Usage: node scripts/build-packages.ts <collection dir> <voices dir> <out dir>
-// <voices dir> holds the Piper models (.onnx and .onnx.json) named below. Cards carry no recordings: the app reads them aloud.
+// <voices dir> holds, in supertonic/, the files of https://huggingface.co/Supertone/supertonic-3
+// (onnx/, voice_styles/ and LICENSE). Cards carry no recordings: the app reads them aloud.
 import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -13,13 +14,8 @@ if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <co
 
 const VERSION = "3.2.0";
 const MIN_APP = "1.3.0";
-const VOICES = [
-  { id: "de-thorsten", language: "de", name: "Thorsten", gender: "male", model: "de_DE-thorsten-medium" },
-  { id: "en-ljspeech", language: "en", name: "Linda (US)", gender: "female", model: "en_US-ljspeech-high" },
-  { id: "en-cori", language: "en", name: "Cori (UK)", gender: "female", model: "en_GB-cori-high" },
-  { id: "en-norman", language: "en", name: "Norman (US)", gender: "male", model: "en_US-norman-medium" },
-  { id: "en-john", language: "en", name: "John (US)", gender: "male", model: "en_US-john-medium" },
-];
+// Voices need the app that has their engine.
+const VOICE_APP = "1.4.0";
 const LANGUAGES = [
   { code: "de", name: "German", deck: "Deutsch", source: "Reza Deutsch B2-C1", personal: "08 Persönliche Fehler" },
   { code: "en", name: "English", deck: "English", source: "Reza English B2-C1", personal: "08 Personal Corrections" },
@@ -99,17 +95,24 @@ const packages = PACKS.map((p) => {
     units: pack.items.length,
     cards,
     minAppVersion: MIN_APP,
-    credits: "German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict. Voices: Piper; Thorsten (CC0), LJSpeech, Cori, Norman, John (public domain).",
+    credits: "German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict. Voices: Supertonic 3 by Supertone (OpenRAIL-M).",
     ...file(`${p.id}-${VERSION}.ypack`, text),
   };
 });
-const voices = VOICES.map(({ model, ...v }) => ({
-  ...v,
-  version: VERSION,
-  minAppVersion: MIN_APP,
-  model: raw(`${model}.onnx`, readFileSync(join(voicesDir, `${model}.onnx`))),
-  config: raw(`${model}.onnx.json`, readFileSync(join(voicesDir, `${model}.onnx.json`))),
-}));
+const supertonicParts = (style: string) =>
+  Object.fromEntries(
+    Object.entries({ duration: "onnx/duration_predictor.onnx", encoder: "onnx/text_encoder.onnx", estimator: "onnx/vector_estimator.onnx", vocoder: "onnx/vocoder.onnx", settings: "onnx/tts.json", indexer: "onnx/unicode_indexer.json", style: `voice_styles/${style}.json` })
+      .map(([part, path]) => [part, raw(`supertonic-${path.split("/")[1]}`, readFileSync(join(voicesDir, "supertonic", path)))]),
+  );
+// One voice reads both languages; it is listed under each. `model` and `config` are for 1.3 apps,
+// which list these voices and ask to be updated.
+const voices = (["de", "en"] as const).flatMap((language) =>
+  ([["F1", "female"], ["M1", "male"]] as const).map(([style, gender]) => {
+    const parts = supertonicParts(style);
+    return { id: `${language}-supertonic-${style.toLowerCase()}`, language, name: `Supertonic ${style}`, gender, version: VERSION, minAppVersion: VOICE_APP, model: parts.estimator, config: parts.settings, parts };
+  }),
+);
+cpSync(join(voicesDir, "supertonic", "LICENSE"), join(out, "supertonic-LICENSE.txt"));
 writeFileSync(join(out, "manifest.json"), JSON.stringify({ schema: 1, packages, voices }, null, 1) + "\n");
 etude.db.sql.close?.();
 rmSync(work, { recursive: true, force: true });

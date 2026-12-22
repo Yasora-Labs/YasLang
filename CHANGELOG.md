@@ -1,5 +1,10 @@
 # Changelog
 
+## YasMemora 1.4.0
+
+- Supertonic voices (female and male) read German and English much more accurately, one download for both.
+- The earlier Piper voices and their engine are gone: they misread some words. Their downloads are removed from the device.
+
 ## YasMemora 1.3.2
 
 - The Anna, Lena and Jonas voices are no longer offered: they misread short phrases.

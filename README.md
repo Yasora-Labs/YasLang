@@ -26,9 +26,9 @@ The installers hold only the app. On first start it offers German and English pa
 
 ## Voices
 
-A speech engine in the app reads any card aloud on the device, also cards you write yourself. Voices are optional downloads (60 to 110 MB each), female and male, for German and English. After the download no connection is needed. Speaking speed can be set while studying.
+A speech engine in the app reads any card aloud on the device, also cards you write yourself. Voices are optional downloads (60 to 400 MB), female and male, for German and English. After the download no connection is needed. Speaking speed can be set while studying.
 
-Credits: German IPA from Wiktionary (CC BY-SA), English IPA from ipa-dict. Voices are Piper models: Thorsten (CC0), LJSpeech, Cori, Norman and John (public domain). The engine uses ONNX Runtime (MIT) and espeak-ng (GPL-3.0).
+Credits: German IPA from Wiktionary (CC BY-SA), English IPA from ipa-dict. The best voices are [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) by Supertone (a female and a male voice that read both German and English, one 400 MB download), under the [OpenRAIL-M licence](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE): you may not use it to impersonate anyone or to cause harm. The engine uses ONNX Runtime (MIT).
 
 ## Install
 
