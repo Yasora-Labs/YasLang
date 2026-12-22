@@ -15,7 +15,7 @@ Strom erzeugen | to generate electricity | برق تولید کردن
 ins Netz einspeisen | to feed into the grid | به شبکه‌ی برق تزریق کردن
 eine Leitung freischalten | to isolate a line | خط را بی‌برق کردن
 die Spannung prüfen | to test for voltage | ولتاژ را چک کردن
-Kabel verdrahten | to wire up cables | سیم‌کشی کردن
+Kabel verlegen | to lay cables | کابل‌کشی کردن
 eine Solaranlage installieren | to install a solar system | پنل خورشیدی نصب کردن
 Energie speichern | to store energy | انرژی ذخیره کردن
 den Verbrauch drosseln | to curb consumption | مصرف را مهار کردن

@@ -7,7 +7,7 @@ der Fremdschlüssel | the foreign key | کلید خارجی
 die Abfrage | the query | کوئری
 der Index | the index | ایندکس
 die Transaktion | the transaction | تراکنش
-die Ansicht (View) | the database view | ویو
+die Sicht (View) | the database view | ویو
 die Normalisierung | the normalisation | نرمال‌سازی
 eine Abfrage ausführen | to execute a query | یک کوئری اجرا کردن
 Datensätze einfügen | to insert records | رکورد درج کردن
@@ -38,7 +38,7 @@ Ist NULL dasselbe wie ein leerer Text? | Is NULL the same as an empty string? | 
 Wurde das Backup jemals testweise eingespielt? | Has anyone ever tried restoring the backup? | تا حالا بازیابی نسخه‌ی پشتیبان را امتحان کرده‌اید؟
 Teste das Skript erst auf der Testdatenbank. | Test the script on the test database first. | اول اسکریپت را روی پایگاه داده‌ی آزمایشی امتحان کن.
 Für diesen Zweck reicht SQLite völlig aus. | SQLite is perfectly adequate for this. | برای این کار SQLite کاملاً کافی است.
-Eine relationale Datenbank passt hier besser als eine dokumentenorientierte. | A relational database fits better here than a document store. | این‌جا پایگاه داده‌ی رابطه‌ای از نوع سندمحور مناسب‌تر است.
+Eine relationale Datenbank passt hier besser als eine dokumentenorientierte. | A relational database fits better here than a document store. | این‌جا پایگاه داده‌ی رابطه‌ای مناسب‌تر از سندمحور است.
 Die Tabelle wächst jeden Tag um tausende Einträge. | The table grows by thousands of entries every day. | جدول هر روز هزاران ردیف بزرگ‌تر می‌شود.
 Die Verbindung zur Datenbank wurde abgelehnt. | The database connection was refused. | اتصال به پایگاه داده رد شد.
 Die E-Mail-Adresse muss eindeutig sein. | The email address has to be unique. | آدرس ایمیل باید یکتا باشد.

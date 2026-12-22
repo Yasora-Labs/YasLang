@@ -29,7 +29,7 @@ eine Leseratte sein | to be a bookworm | خوره‌ی کتاب بودن
 ein Buch verschlingen | to devour a book | کتابی را یک‌نفس خواندن
 ein dicker Wälzer | a hefty tome | کتاب قطور و سنگین
 ein Buch mit sieben Siegeln sein | to be a closed book | سر درنیاوردنی بودن
-Schmöker | a good old read | کتاب قطور سرگرم‌کننده
+der Schmöker | a good old read | کتاب قطور سرگرم‌کننده
 reden wie ein Buch | to talk nineteen to the dozen | یک‌بند حرف زدن
 Das steht auf einem anderen Blatt. | That's another story. | آن حساب دیگری دارد.
 die Lesung | the author's reading | نشست کتاب‌خوانی با حضور نویسنده
@@ -50,5 +50,5 @@ die Biografie | the biography | زندگی‌نامه
 der Buchumschlag | the dust jacket | جلد رویی کتاب
 das Inhaltsverzeichnis | the table of contents | فهرست مطالب
 die Widmung | the dedication | تقدیم‌نامه
-ein Buch signieren lassen | to get a book signed | کتاب را دادن برای امضای نویسنده
+ein Buch signieren lassen | to get a book signed | از نویسنده امضا روی کتاب گرفتن
 Darf ich mir den Band übers Wochenende mitnehmen? | May I take the volume home for the weekend? | می‌توانم این جلد را آخر هفته با خودم ببرم؟

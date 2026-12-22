@@ -2,7 +2,7 @@
 ## Insekten & Spinnen | Insects & Spiders
 das Insekt | the insect | حشره
 die Biene | the bee | زنبور عسل
-die Wespe | the wasp | زنبور معمولی
+die Wespe | the wasp | زنبور زرد
 die Hummel | the bumblebee | زنبور مخملی
 die Mücke | the mosquito | پشه
 die Ameise | the ant | مورچه
@@ -32,7 +32,6 @@ die Mücke machen | to scram | جیم زدن
 in ein Wespennest stechen | to stir up a hornets' nest | دست در لانه‌ی زنبور کردن
 keiner Fliege etwas zuleide tun | to not hurt a fly | آزار به مورچه هم نرساندن
 Spinnst du? | Are you out of your mind? | زده به سرت؟
-die Flatter machen | to clear off | فلنگ را بستن
 Mich hat heute Nacht eine Mücke wachgehalten. | A mosquito kept me awake last night. | دیشب یک پشه نگذاشت بخوابم.
 Im Schlafzimmer sitzt eine riesige Spinne. | There's a huge spider in the bedroom. | یک عنکبوت گنده در اتاق‌خواب است.
 Kannst du sie bitte nach draußen bringen? | Can you take it outside, please? | می‌شود لطفاً ببریش بیرون؟
@@ -47,7 +46,7 @@ Die Grillen zirpen die ganze Nacht. | The crickets chirp all night. | جیرجی
 Die Motten haben Löcher in den Pullover gefressen. | Moths have eaten holes in the jumper. | بید پلیور را سوراخ‌سوراخ کرده.
 Ein Marienkäfer soll Glück bringen. | A ladybird is said to bring luck. | می‌گویند کفشدوزک خوش‌یمن است.
 Heuschrecken können ganze Ernten vernichten. | Locusts can destroy entire harvests. | ملخ‌ها می‌توانند کل محصول را نابود کنند.
-Nicht alle Spinnen sind giftig für Menschen. | Not all spiders are dangerous to humans. | همه‌ی عنکبوت‌ها برای انسان سمی نیستند.
+Nicht alle Spinnen sind für Menschen gefährlich. | Not all spiders are dangerous to humans. | همهٔ عنکبوت‌ها برای انسان خطرناک نیستند.
 Glühwürmchen leuchten an warmen Sommerabenden. | Fireflies glow on warm summer evenings. | کرم‌های شب‌تاب در شب‌های گرم تابستان می‌درخشند.
 Schlag nicht nach der Wespe! | Don't swat at the wasp! | زنبور را نزن!
 Die Libelle schwebt über dem Teich. | The dragonfly hovers over the pond. | سنجاقک بالای برکه در هوا ایستاده.

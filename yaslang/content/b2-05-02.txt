@@ -27,7 +27,6 @@ ein Kilo Tomaten abwiegen lassen | to have a kilo of tomatoes weighed | دادن
 Obst in mundgerechte Stücke schneiden | to cut fruit into bite-sized pieces | میوه را لقمه‌ای خرد کردن
 Die Banane ist schon ganz braun. | The banana has gone completely brown. | موز کاملاً قهوه‌ای شده.
 Die Avocado ist noch steinhart. | The avocado is still rock hard. | آووکادو هنوز مثل سنگ سفت است.
-Damit kannst du keinen Blumentopf gewinnen. | That won't get you anywhere. | با این کار به جایی نمی‌رسی.
 Er hat mich ausgepresst wie eine Zitrone. | He squeezed me dry. | تا قطرهٔ آخر شیره‌ام را کشید.
 Das habe ich für einen Apfel und ein Ei bekommen. | I got it for next to nothing. | این را تقریباً مفت خریدم.
 Mit dem ist nicht gut Kirschen essen. | You don't want to get on the wrong side of him. | با او نمی‌شود کنار آمد.
@@ -35,7 +34,7 @@ Mit dem ist nicht gut Kirschen essen. | You don't want to get on the wrong side 
 Die Erdbeeren schmecken dieses Jahr nach nichts. | The strawberries taste of nothing this year. | توت‌فرنگی امسال هیچ مزه‌ای ندارد.
 Die Kirschen sind zuckersüß. | The cherries are sweet as sugar. | گیلاس‌ها مثل قند شیرین‌اند.
 Wann gibt es wieder deutschen Spargel? | When will there be German asparagus again? | مارچوبهٔ آلمانی دوباره کی می‌آید؟
-Spargel gibt es nur von April bis Juni. | Asparagus is only available from April to June. | مارچوبه فقط از فروردین تا خرداد پیدا می‌شود.
+Spargel gibt es nur von April bis Juni. | Asparagus is only available from April to June. | مارچوبه فقط از آوریل تا ژوئن پیدا می‌شود.
 Kartoffeln bitte dunkel lagern. | Please store potatoes in the dark. | سیب‌زمینی را لطفاً در جای تاریک نگه دارید.
 Wäschst du den Salat oder soll ich? | Are you washing the lettuce, or shall I? | کاهو را تو می‌شویی یا من بشویم؟
 Bananen sollte man getrennt von Äpfeln aufbewahren. | Bananas should be kept apart from apples. | موز را بهتر است جدا از سیب نگه داشت.

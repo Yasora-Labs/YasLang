@@ -11,7 +11,7 @@ die Verfügbarkeit | the availability | دسترس‌پذیریِ سرویس
 die Infrastruktur | the infrastructure | زیرساخت
 der Anbieter | the provider | ارائه‌دهنده
 die Instanz (Server) | the server instance | اینستنس
-das Geheimnis (Secret) | the secret | اطلاعات محرمانه (secret)
+das Secret | the secret | سکرت (اطلاعات محرمانه)
 in die Cloud migrieren | to migrate to the cloud | به ابر مهاجرت کردن
 eine Anwendung ausrollen | to roll out an application | یک برنامه را مستقر کردن
 auf die vorige Version zurückgehen | to roll back to the previous version | به نسخه‌ی قبلی برگشتن
@@ -20,7 +20,7 @@ Container orchestrieren | to orchestrate containers | کانتینرها را ه
 Ressourcen bereitstellen | to provision resources | منابع را فراهم کردن
 automatisch skalieren | to autoscale | خودکار مقیاس دادن
 Alarme einrichten | to set up alerts | هشدار تنظیم کردن
-die Kosten im Blick behalten | to keep an eye on costs | حواس‌ به هزینه‌ها بودن
+die Kosten im Blick behalten | to keep an eye on costs | حواس به هزینه‌ها بودن
 Infrastruktur als Code beschreiben | to define infrastructure as code | زیرساخت را به‌صورت کد تعریف کردن
 die Pipeline durchlaufen | to go through the pipeline | از پایپ‌لاین رد شدن
 regelmäßig Sicherungen anlegen | to take regular backups | مرتب پشتیبان گرفتن

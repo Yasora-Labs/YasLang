@@ -4,7 +4,7 @@ das Synonym | the synonym | مترادف
 die Nuance | the nuance | تفاوت ظریف
 die Bedeutung | the meaning | معنی
 der Beiklang | the connotation | بار معنایی
-die Stilebene | the level of style | سطح سبک
+die Stilebene | the level of style | سطح زبانی
 die Umgangssprache | the colloquial speech | زبان محاوره
 die Fachsprache | the technical jargon | زبان تخصصی
 die Ausdrucksweise | the way of expressing yourself | طرز بیان
@@ -20,7 +20,7 @@ durch die Stadt schlendern | to stroll through town | در شهر پرسه زد�
 die Treppe hinaufhasten | to rush up the stairs | با عجله از پله‌ها بالا رفتن
 ins Zimmer schleichen | to creep into the room | یواشکی وارد اتاق شدن
 über den Flur humpeln | to limp across the hall | لنگ‌لنگان از راهرو رد شدن
-vor sich hin murmeln | to mutter to yourself | زیر لب غرغر کردن
+vor sich hin murmeln | to mutter to yourself | زیر لب زمزمه کردن
 jemandem etwas zuflüstern | to whisper something to someone | چیزی در گوش کسی پچ‌پچ کردن
 sich maßlos ärgern | to be beside yourself with annoyance | از کوره در رفتن
 futtern | to tuck in | لمباندن

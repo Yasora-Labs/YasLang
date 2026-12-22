@@ -12,7 +12,7 @@ das Todesopfer | the fatality | قربانی جان‌باخته
 die Rettungskräfte | the rescue services | نیروهای امداد
 ein Gebiet evakuieren | to evacuate an area | منطقه‌ای را تخلیه کردن
 Alarm schlagen | to raise the alarm | زنگ خطر را به صدا درآوردن
-in Sicherheit bringen | to get to safety | به جای امن رساندن
+jemanden in Sicherheit bringen | to get someone to safety | کسی را به جای امن رساندن
 Verschüttete bergen | to recover buried people | زیرآوارمانده‌ها را بیرون کشیدن
 über die Ufer treten | to burst its banks | طغیان کردن
 in Flammen stehen | to be ablaze | در آتش سوختن

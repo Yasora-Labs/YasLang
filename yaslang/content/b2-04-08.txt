@@ -3,7 +3,7 @@
 der Welpe | the puppy | توله‌سگ
 das Kätzchen | the kitten | بچه‌گربه
 der Mischling | the crossbreed | سگ دورگه
-der Stubentiger | the house cat | ببرِ خانگی
+der Stubentiger | the house cat | پیشیِ خانگی
 das Meerschweinchen | the guinea pig | خوکچه‌ی هندی
 der Hamster | the hamster | همستر
 das Kaninchen | the rabbit | خرگوش
@@ -26,9 +26,6 @@ sich zusammenrollen | to curl up | گلوله شدن و خوابیدن
 sein Revier markieren | to mark its territory | قلمروش را علامت گذاشتن
 stubenrein werden | to become house-trained | یاد گرفتن که خانه را کثیف نکند
 Haare verlieren | to shed hair | موریزی داشتن
-Ich habe einen Frosch im Hals. | I've got a frog in my throat. | صدایم گرفته.
-Du hast wohl einen Vogel. | You must be out of your mind. | مخت تاب برداشته.
-Mein Name ist Hase, ich weiß von nichts. | Don't ask me, I know nothing about it. | من که از هیچ‌چیز خبر ندارم.
 Darf ich ihn streicheln? | May I stroke him? | می‌شود نازش کنم؟
 Welche Rasse ist das? | What breed is that? | چه نژادی است؟
 Wie alt ist Ihre Katze? | How old is your cat? | گربه‌تان چند سالش است؟

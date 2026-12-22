@@ -19,7 +19,6 @@ den Überblick über die Zahlen behalten | to keep track of the figures | حسا
 zehn Prozent ausmachen | to account for ten per cent | ده درصد را تشکیل دادن
 über den Daumen peilen | to make a rough estimate | سرانگشتی حساب کردن
 im zweistelligen Bereich | in double figures | دو رقمی
-null Komma nichts | absolutely nothing | هیچِ هیچ
 in null Komma nichts | in no time at all | در یک چشم به هم زدن
 jede Menge | loads of | یک عالمه
 fünfe gerade sein lassen | to turn a blind eye now and then | سخت نگرفتن
@@ -42,5 +41,5 @@ Zwei Komma fünf Liter reichen völlig. | Two point five litres is plenty. | د�
 Es sind nur noch wenige Plätze frei. | There are only a few places left. | فقط چند جای خالی مانده.
 Die Anzahl der Fehler hält sich in Grenzen. | The number of mistakes is within reason. | تعداد اشتباه‌ها زیاد نیست.
 Nimm ruhig ein bisschen mehr. | Go on, take a bit more. | راحت باش، کمی بیشتر بردار.
-Ich habe die Rechnung zweimal nachgerechnet. | I've checked the sums twice. | حساب را دو بار دوباره گرفتم.
+Ich habe die Rechnung zweimal nachgerechnet. | I've checked the sums twice. | صورت‌حساب را دو بار دوباره حساب کردم.
 Kopfrechnen war nie meine Stärke. | Mental arithmetic was never my strong point. | حساب ذهنی هیچ‌وقت نقطه‌قوت من نبود.

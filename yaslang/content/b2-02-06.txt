@@ -1,8 +1,7 @@
 # Umgangssprache | Colloquial Language
 ## Zustimmen & Widersprechen | Agreeing & Disagreeing
 die Zustimmung | the agreement | موافقت
-der Widerspruch | the objection | مخالفت
-der Einwand | the reservation | ایراد
+der Einwand | the objection | ایراد
 der Standpunkt | the point of view | دیدگاه
 das Gegenargument | the counterargument | استدلال مخالف
 der Kompromiss | the compromise | سازش
@@ -33,7 +32,7 @@ Da hast du nicht ganz unrecht. | You've got a point there. | بیراه هم ن�
 Du sprichst mir aus der Seele. | You're saying just what I feel. | حرف دلم را زدی.
 Darauf kannst du Gift nehmen. | You can bet your life on it. | شک نکن.
 Nie und nimmer! | Never in a million years! | عمراً!
-Das ist doch an den Haaren herbeigezogen. | That's really far-fetched. | این دیگر خیلی زورکی است.
+Das ist doch an den Haaren herbeigezogen. | That's really far-fetched. | این دیگر خیلی من‌درآوردی است.
 Ich sehe das etwas anders. | I see it a bit differently. | من کمی جور دیگری می‌بینم.
 So einfach ist das nicht. | It's not that simple. | به این سادگی هم نیست.
 Darüber lässt sich streiten. | That's debatable. | جای بحث دارد.
@@ -49,4 +48,4 @@ Ich kann beide Seiten verstehen. | I can see both sides. | هر دو طرف را
 Ich halte das für keine gute Idee. | I don't think that's a good idea. | به نظرم فکر خوبی نیست.
 Warum bist du so sicher? | What makes you so sure? | چرا این‌قدر مطمئنی؟
 Ganz genau so ist es. | That's precisely how it is. | دقیقاً همین‌طور است.
-Da bin ich skeptisch. | I have my doubts about that. | من به این خوش‌بین نیستم.
+Da bin ich skeptisch. | I have my doubts about that. | من در این مورد تردید دارم.

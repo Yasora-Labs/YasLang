@@ -26,7 +26,6 @@ ein Paket entgegennehmen | to accept a parcel | بسته را تحویل گرف�
 auf den Kauf klicken | to click to buy | دکمه‌ی خرید را زدن
 sich die Lieferung sparen | to save on delivery | از هزینه‌ی ارسال خلاص شدن
 auf einen Betrug hereinfallen | to fall for a scam | گول کلاهبرداری را خوردن
-Ich hab mir das einfach bestellt. | I just went and ordered it. | همین‌طوری سفارشش دادم.
 Die Seite ist schon wieder abgestürzt. | The site has crashed again. | سایت باز از کار افتاد.
 Da habe ich die Katze im Sack gekauft. | I bought a pig in a poke. | ندیده و نشناخته خریدم.
 Das sieht mir nach Abzocke aus. | That looks like a rip-off to me. | به نظرم کلاهبرداری است.

@@ -1,7 +1,7 @@
 # Einkaufen & Dienstleistungen | Shopping & Services
 ## Bezahlen & Preise | Paying & Prices
 das Bargeld | the cash | پول نقد
-die Girokarte | the German debit card | کارت بانکی بدهی
+die Girokarte | the German debit card | کارت بانکی (برداشت مستقیم از حساب)
 das Wechselgeld | the change | باقی‌مانده‌ی پول
 die Quittung | the receipt | رسید
 die Mehrwertsteuer | the value added tax | مالیات بر ارزش افزوده

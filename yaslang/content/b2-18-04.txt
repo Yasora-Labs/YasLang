@@ -1,7 +1,7 @@
 # Diskutieren & Vortragen | Discussing & Presenting
 ## Geschichten erzählen | Telling Stories
 die Geschichte | the story | داستان
-das Erlebnis | the experience | خاطرهٔ تجربه‌شده
+das Erlebnis | the experience | تجربه
 die Anekdote | the anecdote | حکایت کوتاه
 die Hauptfigur | the main character | شخصیت اصلی
 der Erzähler | the narrator | راوی
@@ -24,12 +24,12 @@ Halt dich fest! | Brace yourself! | محکم بنشین که نیفتی!
 Ich dachte, ich spinne. | I thought I was losing my mind. | فکر کردم دارم خیالاتی می‌شوم.
 Das war echt der Hammer. | That was truly unbelievable. | واقعاً محشر بود.
 Und dann ging der Spaß erst richtig los. | And that's when the fun really started. | و تازه ماجرا از آنجا شروع شد.
-jemandem einen Bären aufbinden | to have someone on | سر کسی کلاه گذاشتن با دروغ شاخدار
+jemandem einen Bären aufbinden | to have someone on | کسی را سر کار گذاشتن
 Es war einmal ein alter Fischer. | Once upon a time there was an old fisherman. | یکی بود یکی نبود، ماهیگیر پیری بود.
 Neulich ist mir etwas Merkwürdiges passiert. | Something strange happened to me the other day. | تازگی‌ها اتفاق عجیبی برایم افتاد.
 Also, das war folgendermaßen. | Right, this is how it went. | خب، ماجرا از این قرار بود.
 Ich war gerade auf dem Heimweg, als plötzlich das Licht ausging. | I was just on my way home when the lights suddenly went out. | داشتم برمی‌گشتم خانه که یکهو برق رفت.
-Zuerst habe ich mir nichts dabei gedacht. | At first I didn't think anything of it. | اولش چیزی به دلم نیامد.
+Zuerst habe ich mir nichts dabei gedacht. | At first I didn't think anything of it. | اولش اهمیتی ندادم.
 Auf einmal stand ein Fremder vor der Tür. | All of a sudden there was a stranger at the door. | ناگهان یک غریبه جلوی در ایستاده بود.
 Kurz darauf klingelte das Telefon. | Shortly afterwards the phone rang. | کمی بعد تلفن زنگ خورد.
 Zum Glück ist nichts Schlimmes passiert. | Luckily, nothing bad happened. | خوشبختانه اتفاق بدی نیفتاد.

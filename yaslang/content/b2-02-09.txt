@@ -27,7 +27,6 @@ um Verzeihung bitten | to ask for forgiveness | طلب بخشش کردن
 jemandem ins Gesicht sagen, was man denkt | to tell someone to their face | رودررو نظر خود را گفتن
 eine Grenze setzen | to set a boundary | حد و مرز گذاشتن
 Dürfte ich Sie kurz stören? | Might I trouble you for a moment? | می‌شود یک لحظه مزاحمتان شوم؟
-Mach das Fenster zu! | Shut the window! | پنجره را ببند!
 Ich wollte fragen, ob das möglich wäre. | I wanted to ask whether that would be possible. | می‌خواستم بپرسم امکانش هست یا نه.
 Das wäre wirklich sehr nett von Ihnen. | That would be really very kind of you. | واقعاً لطف می‌کنید.
 Ich bin ganz ehrlich zu dir: Das reicht nicht. | I'll be quite honest with you: it's not good enough. | رک و راست بهت بگویم: کافی نیست.
@@ -41,7 +40,7 @@ Hä? | Huh? | ها؟
 Gib mal das Salz rüber. | Pass the salt, will you. | نمک را بده این‌ور.
 Sie könnten ruhig etwas leiser sein. | You could perfectly well be a bit quieter. | می‌توانستید کمی آرام‌تر باشید.
 Ich will ehrlich sein, mir hat es nicht geschmeckt. | To be honest, I didn't like the food. | راستش از غذا خوشم نیامد.
-Da ist Ihnen ein Fehler unterlaufen. | A mistake has crept in on your side. | اشتباه کوچکی از طرف شما پیش آمده.
+Da ist Ihnen ein Fehler unterlaufen. | I think a mistake has slipped past you. | فکر می‌کنم اشتباهی از دستتان در رفته.
 Das hättest du auch netter sagen können. | You could have put that more nicely. | می‌توانستی مهربان‌تر بگویی.
 Deutsche wirken auf viele sehr direkt. | Germans strike many people as very direct. | آلمانی‌ها به نظر خیلی‌ها بسیار رک‌اند.
 Nein danke heißt hier wirklich nein. | "No thanks" really means no here. | اینجا «نه ممنون» واقعاً یعنی نه.

@@ -2,7 +2,7 @@
 ## Friseur & Kosmetik | Hairdresser & Beauty
 der Friseursalon | the hair salon | آرایشگاه
 das Kosmetikstudio | the beauty salon | سالن زیبایی
-die Stufen | the layers in a haircut | خُرد کردن لایه‌ای مو
+die Stufen | the layers in a haircut | لایه‌های مو
 die Spitzen | the ends of the hair | نوک موها
 der Spliss | the split ends | موخوره
 der Ansatz | the roots | ریشه‌ی مو
@@ -14,8 +14,8 @@ der Vollbart | the full beard | ریش پُر
 die Koteletten | the sideburns | خط ریش
 die Wimpern | the eyelashes | مژه‌ها
 einen Termin vereinbaren | to make an appointment | وقت گرفتن
-sich die Haare färben lassen | to have your hair dyed | موها را دادن برای رنگ
-sich den Bart stutzen lassen | to have your beard trimmed | ریش را دادن برای مرتب کردن
+sich die Haare färben lassen | to have your hair dyed | موها را به آرایشگر سپردن برای رنگ کردن
+sich den Bart stutzen lassen | to have your beard trimmed | ریش را به آرایشگر سپردن برای مرتب کردن
 sich schminken | to put on make-up | آرایش کردن
 sich abschminken | to take off your make-up | آرایش را پاک کردن
 sich eine neue Frisur verpassen lassen | to get a whole new hairstyle | مدل موی تازه زدن

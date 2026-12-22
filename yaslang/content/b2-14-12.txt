@@ -25,8 +25,6 @@ die App plattformübergreifend entwickeln | to develop the app cross-platform | 
 den Speicherbedarf verringern | to reduce the storage footprint | حجم مورد نیاز را کم کردن
 die Absturzberichte auswerten | to analyse the crash reports | گزارش‌های کرش را بررسی کردن
 ein Update schrittweise ausrollen | to roll out an update gradually | آپدیت را مرحله‌به‌مرحله پخش کردن
-in der Hosentasche | in your pocket | توی جیب
-rund um die Uhr | round the clock | شبانه‌روزی
 Der Akku ist im Nu leer. | The battery's flat in no time. | باتری زود خالی می‌شود.
 sich die Finger wund tippen | to type your fingers to the bone | آن‌قدر تایپ کردن که انگشت‌ها درد بگیرد
 ein Fass ohne Boden | a bottomless pit | چاه ویل

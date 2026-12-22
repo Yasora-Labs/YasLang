@@ -13,14 +13,13 @@ die Vitalwerte überwachen | to monitor vital signs | علائم حیاتی را
 den Dienstplan erstellen | to draw up the duty roster | برنامه‌ی شیفت نوشتن
 jemanden umlagern | to reposition a patient | وضعیت خوابیدن بیمار را عوض کردن
 eine Übergabe machen | to do a shift handover | تحویل شیفت دادن
-Wunden versorgen | to treat wounds | رسیدگی به زخم
+Wunden versorgen | to treat wounds | به زخم‌ها رسیدگی کردن
 Ich bin völlig auf dem Zahnfleisch. | I'm completely worn out. | از خستگی دارم از پا می‌افتم.
 Heute ist auf Station die Hölle los. | It's absolute chaos on the ward today. | امروز بخش قیامت است.
 Er ist noch nicht über den Berg. | He isn't out of the woods yet. | هنوز خطر از سرش نگذشته.
 Sie ist dem Tod von der Schippe gesprungen. | She had a brush with death and survived. | از دم مرگ برگشت.
-Mir schwirrt der Kopf. | My head is spinning. | سرم دارد گیج می‌رود از شلوغی.
+Mir schwirrt der Kopf. | My head is spinning. | از شلوغی سرم دارد می‌ترکد.
 Ich springe für die Kollegin ein. | I'm covering for my colleague. | به‌جای همکارم شیفت می‌ایستم.
-Der Patient ist schwer von Begriff, was die Diät angeht. | The patient just doesn't get it about the diet. | بیمار موضوع رژیم را اصلاً نمی‌گیرد.
 Wie fühlen Sie sich heute Morgen? | How are you feeling this morning? | امروز صبح حالتان چطور است؟
 Wo genau haben Sie Schmerzen? | Where exactly does it hurt? | دقیقاً کجایتان درد می‌کند؟
 Haben Sie Allergien gegen bestimmte Medikamente? | Are you allergic to any medication? | به داروی خاصی حساسیت دارید؟

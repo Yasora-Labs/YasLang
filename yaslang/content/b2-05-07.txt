@@ -5,7 +5,7 @@ der Milchschaum | the milk froth | فوم شیر
 die Hafermilch | the oat milk | شیر جو دوسر
 der Filterkaffee | the filter coffee | قهوهٔ دمی
 der koffeinfreie Kaffee | the decaf coffee | قهوهٔ بدون کافئین
-die Bohne | the bean | دانهٔ قهوه
+die Kaffeebohne | the coffee bean | دانهٔ قهوه
 die Röstung | the roast | برشته‌کاری
 der Siebträger | the portafilter | دستهٔ دستگاه اسپرسو
 die Theke | the counter | پیشخوان
@@ -48,5 +48,5 @@ Nachmittags ist es hier proppenvoll. | It's packed in the afternoons. | بعدا
 Er hat sich beim Barkeeper ausgeweint. | He poured his heart out to the bartender. | پیش متصدی بار درد دل کرد.
 Wir haben noch eine Karaffe Wasser bestellt. | We've ordered another jug of water. | یک پارچ آب دیگر سفارش دادیم.
 Mein Tee ist nur noch lauwarm. | My tea is only lukewarm now. | چایم دیگر ولرم شده.
-Treffen wir uns um vier beim Italiener? | Shall we meet at the Italian place at four? | ساعت چهار رستوران ایتالیایی ببینیم؟
+Treffen wir uns um vier beim Italiener? | Shall we meet at the Italian place at four? | ساعت چهار در رستوران ایتالیایی همدیگر را ببینیم؟
 Wir wollten gerade schließen. | We were just about to close. | داشتیم تعطیل می‌کردیم.

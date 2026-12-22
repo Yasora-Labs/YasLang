@@ -18,7 +18,7 @@ den Artikel ableiten | to work out the article | حرف تعریف را تشخی
 die Arbeitslosigkeit bekämpfen | to fight unemployment | با بیکاری مبارزه کردن
 die Erreichbarkeit verbessern | to improve availability | دسترس‌پذیری را بهتر کردن
 die Umweltverschmutzung verringern | to reduce pollution | آلودگی محیط‌زیست را کم کردن
-eine Zumutung sein | to be unreasonable | غیرقابل‌تحمل بودن
+eine Zumutung sein | to be unreasonable | توقع بی‌جایی بودن
 Gewohnheiten entwickeln | to develop habits | عادت‌هایی پیدا کردن
 die Unsicherheit überwinden | to overcome uncertainty | بر تردید غلبه کردن
 etwas unwiderruflich verändern | to change something irreversibly | چیزی را برگشت‌ناپذیر تغییر دادن
@@ -44,5 +44,5 @@ Die Endung „-ung“ macht das Wort weiblich. | The ending "-ung" makes the wor
 Das letzte Wort bestimmt den Artikel. | The last word determines the article. | آخرین کلمه حرف تعریف را تعیین می‌کند.
 Wie nennt man so etwas in einem Wort? | What's the single word for that? | به چنین چیزی در یک کلمه چه می‌گویند؟
 Die Behandlung ist völlig schmerzfrei. | The treatment is completely painless. | درمان کاملاً بدون درد است.
-Sein Verhalten ist kinderfreundlich und geduldig. | His manner is child-friendly and patient. | رفتارش با بچه‌ها مهربان و صبورانه است.
+Er ist sehr kinderfreundlich und geduldig. | He's great with children and very patient. | خیلی بچه‌دوست و صبور است.
 Deutsch liebt lange Wörter. | German loves long words. | آلمانی عاشق کلمه‌های طولانی است.

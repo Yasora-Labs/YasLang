@@ -3,7 +3,6 @@
 die Datenstruktur | the data structure | ساختمان داده
 das Feld (Array) | the array | آرایه
 die verkettete Liste | the linked list | لیست پیوندی
-der Stapel | the stack structure | پشته
 der Baum | the tree | درخت
 der Knoten | the node | گره
 der Graph | the graph | گراف
@@ -25,12 +24,10 @@ die Abbruchbedingung festlegen | to define the base case | شرط توقف را 
 linear mit der Eingabe wachsen | to grow linearly with the input | خطی با اندازه‌ی ورودی رشد کردن
 eine Heuristik anwenden | to apply a heuristic | از یک روش ابتکاری استفاده کردن
 alle Möglichkeiten durchprobieren | to try every possibility | همه‌ی حالت‌ها را امتحان کردن
-der Reihe nach | one after the other | به ترتیب
-ohne Umschweife | straight to the point | بی‌مقدمه
 eine harte Nuss | a tough nut to crack | مسئله‌ی سخت
 mit roher Gewalt | by brute force | با زور و امتحان کردن همه‌چیز
 das Pferd von hinten aufzäumen | to put the cart before the horse | کار را از ته شروع کردن
-Teile und herrsche. | Divide and conquer. | تفرقه بینداز و حکومت کن؛ مسئله را خرد کن و حل کن.
+Teile und herrsche. | Divide and conquer. | تقسیم و حل (مسئله را خرد کن و حل کن).
 Die binäre Suche setzt sortierte Daten voraus. | Binary search requires sorted data. | جست‌وجوی دودویی به داده‌ی مرتب نیاز دارد.
 Der Zugriff auf die Hashtabelle ist im Schnitt konstant. | Access to a hash table is constant on average. | دسترسی به جدول درهم‌سازی به‌طور متوسط زمان ثابت دارد.
 Ein Stapel arbeitet nach dem LIFO-Prinzip. | A stack works on the last in, first out principle. | پشته بر اساس اصل «آخرین ورودی، اولین خروجی» کار می‌کند.

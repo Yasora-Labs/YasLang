@@ -5,11 +5,9 @@ der Fluch | the curse | ناسزا
 die Beschimpfung | the insult | دشنام
 der Mist | the rubbish | گند، چرت
 der Quatsch | the nonsense | مزخرف
-der Blödsinn | the stupidity | حرف بی‌ربط
 der Schrott | the junk | آشغال
 das Gemecker | the moaning | غرغر
 der Nörgler | the grumbler | آدم نق‌نقو
-der Idiot | the idiot | احمق
 der Depp | the dope | خنگ
 der Trottel | the fool | کودن
 vor sich hin fluchen | to swear under your breath | زیر لب فحش دادن
@@ -20,7 +18,6 @@ jemanden zur Schnecke machen | to tear someone off a strip | کسی را شست�
 jemandem die Meinung geigen | to give someone a piece of your mind | حساب کسی را کف دستش گذاشتن
 Dampf ablassen | to let off steam | خود را خالی کردن
 jemanden zusammenstauchen | to haul someone over the coals | کسی را توپیدن
-sich Luft machen | to get it off your chest | دل خود را خالی کردن
 herumnörgeln | to nitpick | نق زدن
 jemanden beschimpfen | to call someone names | به کسی ناسزا گفتن
 einen Anschiss bekommen | to get a rocket | توبیخ حسابی شدن
@@ -29,14 +26,14 @@ jemandem den Vogel zeigen | to tap your forehead at someone | با دست نشا
 Mist! | Damn! | اَه!
 Verflixt noch mal! | Oh, blast it! | ای بابا، لعنت به این شانس!
 Zum Kuckuck! | What the dickens! | ای بر پدرش!
-Donnerwetter! Jetzt aber los! | For crying out loud, get a move on! | د بجنب دیگر!
+Jetzt mach aber mal hin! | Come on, get a move on! | د بجنب دیگر!
 Du Blödmann! | You twit! | ای خنگ خدا!
 Hau ab! | Clear off! | برو گم شو!
 Mir reicht's für heute! | I've had enough for today! | برای امروز دیگر بس است!
 Der Drucker treibt mich in den Wahnsinn. | The printer is driving me crazy. | این چاپگر دیوانه‌ام کرده.
 Was für ein Scheißtag. | What a lousy day. | عجب روز مزخرفی.
 Das Ding ist doch nur Schrott. | That thing's just junk. | این که فقط آهن‌قراضه است.
-Muss das jetzt sein? | Does this have to happen now? | حالا حتماً باید الان باشد؟
+Muss das jetzt sein? | Does this have to happen now? | حالا حتماً همین الان باید باشد؟
 Kannst du nicht aufpassen? | Can't you watch out? | مگر چشم نداری؟
 Der fährt ja wie ein Henker! | He drives like a maniac! | مثل دیوانه‌ها رانندگی می‌کند!
 Behalt deine Kommentare für dich. | Keep your comments to yourself. | نظرت را برای خودت نگه دار.

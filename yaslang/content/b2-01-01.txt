@@ -15,7 +15,7 @@ Lass uns bald mal wieder telefonieren. | Let's have another phone call soon. | �
 Mach's gut! | Take it easy! | خوش باشی!
 Halt die Ohren steif! | Keep your chin up! | قوی باش!
 Gib Bescheid, wenn du zu Hause bist. | Let me know when you get home. | رسیدی خانه خبر بده.
-Einen guten Rutsch ins neue Jahr! | Have a great start to the new year! | سال نو را خوش آغاز کنی!
+Einen guten Rutsch ins neue Jahr! | Have a great start to the new year! | آغاز سال نو خوش!
 Bis die Tage! | See you around! | همین روزها می‌بینمت!
 Ich verabschiede mich für heute. | I'll say goodbye for today. | برای امروز خداحافظی می‌کنم.
 Es war mir ein Vergnügen. | It's been a pleasure. | باعث افتخار بود.
@@ -56,13 +56,11 @@ Entschuldige, ich habe ein schlechtes Namensgedächtnis. | Sorry, I'm terrible w
 Darf ich Ihnen meine Kollegin vorstellen? | May I introduce my colleague to you? | اجازه بدهید همکارم را معرفی کنم.
 Ihr zwei solltet euch unbedingt kennenlernen. | You two really should meet. | شما دو تا حتماً باید با هم آشنا شوید.
 Ich verwechsle Sie bestimmt. | I must be mistaking you for someone else. | حتماً اشتباه گرفته‌ام.
-Ich füge dich gleich hinzu. | I'll add you right now. | همین الان اضافه‌ات می‌کنم.
 der erste Eindruck | the first impression | برخورد اول
 der Spitzname | the nickname | لقب
 der Nachname | the surname | نام خانوادگی
 der Vorname | the first name | نام کوچک
 die Herkunft | the background | اصل و نسب
-der Lebenslauf in Kurzform | a short life story | خلاصه‌ی زندگی‌نامه
 der Gastgeber | the host | میزبان
 der Bekannte | the acquaintance | آشنا
 die Visitenkarte | the business card | کارت ویزیت
@@ -95,15 +93,14 @@ Gleich um die Ecke. | Just round the corner. | همین نبش.
 Kennst du hier ein gutes Café? | Do you know a good café round here? | این دور و بر کافه‌ی خوبی سراغ داری؟
 Schon wieder Freitag, Gott sei Dank. | Friday again, thank goodness. | خدا را شکر باز جمعه شد.
 Und, viel zu tun zurzeit? | So, busy at the moment? | خب، این روزها سرت شلوغ است؟
-Frag lieber nicht. | Better not ask. | نپرس که دلم خون است.
+Frag lieber nicht. | Better not ask. | بهتر است نپرسی.
 Kannst du eine gute Serie empfehlen? | Can you recommend a good series? | سریال خوب سراغ داری؟
 Verrat bloß nicht das Ende! | Don't you dare give away the ending! | مبادا آخرش را لو بدهی!
-Die Musik ist echt angenehm. | The music's really pleasant. | موسیقی‌اش خیلی دلنشین است.
 Das kenne ich nur zu gut. | I know that all too well. | خیلی خوب درکت می‌کنم.
 Das ist ja spannend! | That's fascinating! | چه جالب!
 Und wie ging's dann weiter? | And what happened next? | خب بعدش چه شد؟
 Wo waren wir stehen geblieben? | Where were we? | کجای حرف بودیم؟
-der Smalltalk | the small talk | گپ کوتاه
+der Smalltalk | small talk | گپ کوتاه
 der Gesprächsstoff | the topic of conversation | سوژه‌ی صحبت
 der Tratsch | the gossip | غیبت
 die Neuigkeit | the piece of news | خبر تازه
@@ -139,7 +136,7 @@ der Halbbruder | the half-brother | برادر ناتنی
 die Schwägerin | the sister-in-law | خواهرزن، خواهرشوهر، زن‌برادر
 der Schwager | the brother-in-law | برادرزن، شوهرخواهر
 die Schwiegermutter | the mother-in-law | مادرزن، مادرشوهر
-die Urgroßeltern | the great-grandparents | پدربزرگ و مادربزرگ بزرگ
+die Urgroßeltern | the great-grandparents | پدر و مادرِ پدربزرگ و مادربزرگ
 der Patenonkel | the godfather | پدرخوانده (تعمیدی)
 der Zwilling | the twin | دوقلو
 der Nachwuchs | the offspring | فرزندان
@@ -199,7 +196,7 @@ Kannst du mir einen Gefallen tun? | Could you do me a favour? | می‌توان�
 Wir haben die halbe Nacht gequatscht. | We chatted half the night. | تا نصف شب گپ زدیم.
 Er sagt mir immer ehrlich seine Meinung. | He always tells me honestly what he thinks. | همیشه رک نظرش را می‌گوید.
 Wir wollten uns ewig mal wieder treffen. | We've been meaning to meet up for ages. | مدت‌هاست قرار است دوباره دور هم جمع شویم.
-jemanden ins Herz schließen | to take someone to your heart | مهر کسی به دل افتادن
+jemanden ins Herz schließen | to take someone to your heart | مهر کسی را به دل گرفتن
 jemandem die Treue halten | to stand by someone | به کسی وفادار ماندن
 jemandem sein Herz ausschütten | to pour your heart out to someone | با کسی درد دل کردن
 Freundschaften pflegen | to nurture friendships | دوستی‌ها را زنده نگه داشتن

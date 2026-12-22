@@ -22,7 +22,7 @@ sich mit Wasser vollsaugen | to soak up water | آب به خود کشیدن
 hart wie Stein | rock hard | مثل سنگ سفت
 federleicht | as light as a feather | مثل پر سبک
 aus anderem Holz geschnitzt sein | to be cut from a different cloth | از قماش دیگری بودن
-nicht aus Zucker sein | not to be made of sugar | از برف نبودن که آب شوی
+nicht aus Zucker sein | not to be made of sugar | با دو قطره باران آب نشدن
 Ist die Jacke aus echtem Leder? | Is the jacket real leather? | این کت چرم طبیعی است؟
 Der Stoff kratzt auf der Haut. | The fabric is itchy against the skin. | پارچه پوست را می‌خاراند.
 Diese Tasse ist praktisch unzerbrechlich. | This mug is practically unbreakable. | این لیوان تقریباً نشکن است.
@@ -35,7 +35,6 @@ Ist das Glas hitzebeständig? | Is the glass heatproof? | این شیشه نسو
 Der Teller ist durchsichtig und hauchdünn. | The plate is transparent and wafer-thin. | بشقاب شفاف و بسیار نازک است.
 Nach dem Regen war alles klitschnass. | After the rain everything was soaking wet. | بعد از باران همه چیز خیس آب بود.
 Das Metall ist an einigen Stellen angelaufen. | The metal has tarnished in places. | فلز بعضی جاها کدر شده.
-rau | rough | زبر
 biegsam | flexible | انعطاف‌پذیر
 wasserdicht | waterproof | ضدآب
 zerbrechlich | fragile | شکستنی

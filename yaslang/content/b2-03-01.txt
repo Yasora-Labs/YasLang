@@ -6,7 +6,7 @@ die Sehnsucht | longing | دلتنگی
 das Heimweh | homesickness | غم غربت
 die Wehmut | wistfulness | حسرتِ آمیخته به اندوه
 die Abneigung | aversion | بیزاری
-die Rührung | emotion at being touched | تحت تأثیر قرار گرفتن
+die Rührung | the feeling of being moved | تأثر
 die Gelassenheit | composure | خونسردی
 der Groll | resentment | کینه
 die Reue | remorse | پشیمانی
@@ -32,7 +32,7 @@ Das war mir so was von peinlich. | I was absolutely mortified. | از خجالت
 Sie ist heute mit dem falschen Fuß aufgestanden. | She got out of the wrong side of the bed today. | امروز از دنده‌ی چپ بلند شده.
 Mir geht das Herz auf. | It warms my heart. | دلم باز می‌شود.
 Das lässt mich völlig kalt. | That leaves me completely cold. | اصلاً برایم مهم نیست.
-Mir reicht's langsam. | I'm getting fed up. | دیگر دارد بس می‌شود.
+Mir reicht's langsam. | I'm getting fed up. | کم‌کم دارم کلافه می‌شوم.
 Was geht gerade in dir vor? | What's going on inside you right now? | الان توی دلت چه می‌گذرد؟
 Ich weiß selbst nicht, warum ich so gereizt bin. | I don't know myself why I'm so irritable. | خودم هم نمی‌دانم چرا این‌قدر زودرنج شده‌ام.
 Ich freue mich riesig, dass du da bist. | I'm really thrilled you're here. | خیلی خیلی خوشحالم که اینجایی.
@@ -43,7 +43,7 @@ Das hat mich ganz schön mitgenommen. | That really took it out of me. | این 
 Von Freude kann keine Rede sein. | Joy is hardly the word. | خوشحالی که چه عرض کنم.
 Sie war sichtlich gekränkt. | She was visibly hurt. | معلوم بود که رنجیده است.
 Im Saal herrschte eine angespannte Stimmung. | There was a tense atmosphere in the hall. | فضای سالن پرتنش بود.
-Ich habe mich noch nie so willkommen gefühlt. | I've never felt so welcome. | هیچ‌وقت این‌قدر احساس خودمانی بودن نکرده بودم.
+Ich habe mich noch nie so willkommen gefühlt. | I've never felt so welcome. | هیچ‌وقت این‌قدر احساس نکرده بودم که با آغوش باز پذیرفته شده‌ام.
 Lass uns darüber reden, bevor sich der Frust anstaut. | Let's talk before the frustration builds up. | بیا تا دلخوری روی هم جمع نشده، حرف بزنیم.
 Mir ist ganz mulmig zumute. | I feel really uneasy. | دلم شور می‌زند.
 Am liebsten würde ich im Boden versinken. | I wish the ground would swallow me up. | دلم می‌خواهد زمین دهن باز کند و بروم تویش.

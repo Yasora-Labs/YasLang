@@ -3,7 +3,6 @@
 der Kleiderschrank | the wardrobe | کمد لباس
 die Kommode | the chest of drawers | دراور
 das Regal | the shelving unit | قفسه
-der Schubladenschrank | the drawer cabinet | کمد کشویی
 der Sessel | the armchair | مبل تک‌نفره
 das Schlafsofa | the sofa bed | مبل تختخواب‌شو
 der Lattenrost | the slatted bed base | کفی تخت
@@ -23,10 +22,9 @@ Strom fressen | to guzzle electricity | برق زیادی خوردن
 den Geist aufgeben | to give up the ghost | از کار افتادن
 auf Raten kaufen | to buy in instalments | قسطی خریدن
 etwas gebraucht erstehen | to pick something up second-hand | چیزی را دست‌دوم خریدن
-ein Sofa zur Probe sitzen | to try out a sofa before buying | قبل از خرید روی کاناپه نشستن و امتحانش کردن
+ein Sofa probesitzen | to try out a sofa before buying | قبل از خرید روی کاناپه نشستن و امتحانش کردن
 eine Garantie in Anspruch nehmen | to claim under warranty | از ضمانت استفاده کردن
 gut zur Einrichtung passen | to go well with the decor | به دکوراسیون خوردن
-Er hat zwei linke Hände. | He's all thumbs. | دست‌وپاچلفتی است.
 Das Teil pfeift auf dem letzten Loch. | That thing is on its last legs. | این دستگاه نفس‌های آخرش را می‌کشد.
 Der Fernseher hat keinen Saft. | The TV has no power. | تلویزیون برق ندارد.
 Wir haben es für einen Appel und ein Ei bekommen. | We got it for next to nothing. | مفت خریدیمش.
@@ -41,12 +39,11 @@ Lässt sich die Höhe verstellen? | Is the height adjustable? | ارتفاعش �
 Wie lange ist die Lieferzeit? | How long is the delivery time? | تحویلش چقدر طول می‌کشد؟
 Wird bis in die Wohnung geliefert? | Is it delivered right into the flat? | تا داخل خانه تحویل می‌دهید؟
 Gibt es den Bezug auch in Grau? | Does the cover come in grey too? | روکشش رنگ طوسی هم دارد؟
-Wie laut ist der Geschirrspüler im Betrieb? | How loud is the dishwasher when it's running? | ظرف‌شویی موقع کار چقدر صدا دارد؟
+Wie laut ist der Geschirrspüler im Betrieb? | How loud is the dishwasher when it's running? | ماشین ظرف‌شویی موقع کار چقدر صدا دارد؟
 Könntest du mir beim Aufbauen helfen? | Could you help me put it together? | کمکم می‌کنی سرهمش کنم؟
 Wo ist denn der Inbusschlüssel? | Where on earth is the Allen key? | آچار آلن کجاست؟
 Lass das Bügeleisen nie unbeaufsichtigt. | Never leave the iron unattended. | هیچ‌وقت اتو را به حال خود رها نکن.
 Das Gerät zeigt eine Fehlermeldung an. | The appliance is showing an error message. | دستگاه پیغام خطا نشان می‌دهد.
 Die Reparatur lohnt sich nicht mehr. | It's not worth repairing any more. | دیگر تعمیرش نمی‌صرفد.
 Die Lampe gibt ein warmes Licht. | The lamp gives off a warm light. | چراغ نور گرمی می‌دهد.
-Weniger Möbel, mehr Luft zum Atmen. | Less furniture, more room to breathe. | وسیله‌ی کمتر، فضای نفس کشیدن بیشتر.
 Das Sofa ist ein Erbstück von meiner Oma. | The sofa is an heirloom from my gran. | این کاناپه یادگار مادربزرگم است.

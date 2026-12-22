@@ -26,7 +26,6 @@ eine Klasse definieren | to define a class | یک کلاس تعریف کردن
 von einer Basisklasse erben | to inherit from a base class | از کلاس پایه ارث‌بری کردن
 Typannotationen ergänzen | to add type hints | نوع‌نویسی اضافه کردن
 etwas aus dem Ärmel schütteln | to do something off the cuff | چیزی را مثل آب خوردن انجام دادن
-kurz und bündig | short and sweet | مختصر و مفید
 Das ist ein Klacks. | That's a piece of cake. | مثل آب خوردن است.
 Da bin ich überfragt. | You've got me there. | جوابش را بلد نیستم.
 Nicht lange fackeln, einfach ausprobieren! | Don't dither, just try it! | معطل نکن، امتحانش کن!

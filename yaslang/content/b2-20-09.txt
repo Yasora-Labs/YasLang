@@ -18,7 +18,7 @@ Erz abbauen | to mine ore | سنگ معدن استخراج کردن
 Metall schmelzen | to melt metal | فلز را ذوب کردن
 Edelsteine schleifen | to cut gemstones | جواهر تراش دادن
 vergoldet sein | to be gold-plated | آب طلا داده شدن
-in Gold fassen | to set in gold | روی طلا سوار کردن
+in Gold fassen | to set in gold | در طلا نشاندن
 Rost ansetzen | to start to rust | زنگ زدن
 Silber polieren | to polish silver | نقره را برق انداختن
 Bleche verschweißen | to weld metal sheets | ورق‌ها را جوش دادن
@@ -27,11 +27,11 @@ in Stein meißeln | to carve in stone | روی سنگ حک کردن
 nach Gold graben | to dig for gold | دنبال طلا کندن
 hart wie Granit sein | to be as hard as granite | مثل سنگ سخت بودن
 steinreich sein | to be filthy rich | خرپول بودن
-bei jemandem auf Granit beißen | to get nowhere with someone | آب در هاون کوبیدن پیش کسی
-zum alten Eisen gehören | to be on the scrap heap | از دور خارج شده بودن
+bei jemandem auf Granit beißen | to get nowhere with someone | از پس سرسختی کسی برنیامدن
+zum alten Eisen gehören | to be on the scrap heap | از رده خارج بودن
 Reden ist Silber, Schweigen ist Gold. | Speech is silver, silence is golden. | اگر سخن نقره است، سکوت طلاست.
 Man muss das Eisen schmieden, solange es heiß ist. | Strike while the iron is hot. | تا تنور داغ است باید نان را چسباند.
-keinen Stein auf dem anderen lassen | to leave no stone standing | همه‌چیز را زیرورو کردن
+keinen Stein auf dem anderen lassen | to leave no stone standing | سنگ روی سنگ باقی نگذاشتن
 Ist der Ring aus echtem Gold? | Is the ring real gold? | انگشتر طلای اصل است؟
 Sie trägt eine Kette aus Weißgold. | She's wearing a white gold necklace. | گردنبند طلای سفید انداخته.
 Der schönste Türkis kommt aus Nischapur. | The finest turquoise comes from Nishapur. | مرغوب‌ترین فیروزه از نیشابور است.
@@ -40,14 +40,14 @@ Kupfer leitet Strom besonders gut. | Copper conducts electricity particularly we
 Die Küchenplatte ist aus schwarzem Granit. | The worktop is black granite. | صفحهٔ کابینت از گرانیت مشکی است.
 Aluminium ist leicht und rostet nicht. | Aluminium is light and doesn't rust. | آلومینیوم سبک است و زنگ نمی‌زند.
 Der Goldpreis ist auf einem Rekordhoch. | The price of gold is at a record high. | قیمت طلا به بالاترین حد خود رسیده.
-Diese Münze besteht aus einer Messinglegierung. | This coin is made of a brass alloy. | این سکه از آلیاژ برنج است.
+Diese Münze besteht aus Messing. | This coin is made of brass. | این سکه از برنج است.
 Am Strand habe ich ein Stück Bernstein gefunden. | I found a piece of amber on the beach. | در ساحل یک تکه کهربا پیدا کردم.
 Quecksilber ist bei Raumtemperatur flüssig. | Mercury is liquid at room temperature. | جیوه در دمای اتاق مایع است.
 Die Perle ist genau genommen kein Stein. | Strictly speaking, a pearl isn't a stone. | مروارید در واقع سنگ نیست.
 Blei ist giftig und sehr schwer. | Lead is toxic and very heavy. | سرب سمی و خیلی سنگین است.
 Der Achat hat wunderschöne Streifen. | The agate has beautiful bands. | عقیق رگه‌های خیلی قشنگی دارد.
 Kalkstein enthält oft Fossilien. | Limestone often contains fossils. | سنگ آهک اغلب فسیل دارد.
-Zinn wird seit der Antike verarbeitet. | Tin has been worked since ancient times. | از دوران باستان روی قلع کار می‌کنند.
+Zinn wird seit der Antike verarbeitet. | Tin has been worked since ancient times. | قلع از دوران باستان فرآوری می‌شود.
 Der Juwelier hat den Stein unter der Lupe geprüft. | The jeweller examined the stone with a loupe. | جواهرفروش سنگ را با ذره‌بین بررسی کرد.
 Das Besteck ist leider nur versilbert. | Unfortunately the cutlery is only silver-plated. | متأسفانه قاشق‌وچنگال فقط آب‌نقره دارد.
 der Edelstahl | stainless steel | فولاد زنگ‌نزن

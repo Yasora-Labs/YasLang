@@ -13,11 +13,11 @@ das Führungszeugnis | the certificate of good conduct | گواهی عدم سو�
 den Wohnsitz ummelden | to change your registered address | تغییر نشانی سکونت را ثبت کردن
 sich ins Ausland abmelden | to deregister when moving abroad | خروج از کشور را ثبت کردن
 Unterlagen einreichen | to hand in documents | مدارک تحویل دادن
-eine Urkunde übersetzen lassen | to have a certificate translated | مدرک را دادن برای ترجمه
+eine Urkunde übersetzen lassen | to have a certificate translated | مدرک را برای ترجمه دادن
 eine Gebühr entrichten | to pay a fee | هزینه را پرداخت کردن
 persönlich erscheinen | to appear in person | حضوری مراجعه کردن
 der Papierkram | the paperwork | کاغذبازی
-Amtsschimmel wiehert mal wieder. | It's red tape all over again. | باز هم کاغذبازی اداری شروع شد.
+Der Amtsschimmel wiehert mal wieder. | It's red tape all over again. | باز هم کاغذبازی اداری شروع شد.
 Endlich habe ich das hinter mir. | I've finally got that out of the way. | بالاخره از شرش خلاص شدم.
 Ich möchte mich anmelden. | I'd like to register my address. | می‌خواهم نشانی‌ام را ثبت کنم.
 Welche Unterlagen muss ich mitbringen? | Which documents do I need to bring? | چه مدارکی باید بیاورم؟
@@ -32,7 +32,7 @@ Bitte ziehen Sie eine Nummer. | Please take a number. | لطفاً نوبت بگ
 Könnten Sie mir das bitte erklären? | Could you please explain that to me? | می‌شود لطفاً این را برایم توضیح دهید؟
 Muss ich die Urkunde beglaubigen lassen? | Do I need to have the certificate certified? | لازم است مدرک را تأیید رسمی کنم؟
 Ich bin vor zwei Wochen umgezogen. | I moved two weeks ago. | دو هفته پیش اسباب‌کشی کردم.
-Der Ausweis ist nächsten Monat abgelaufen. | The ID card will have expired by next month. | ماه بعد اعتبار کارت تمام شده است.
+Mein Ausweis läuft nächsten Monat ab. | My ID card expires next month. | کارت شناسایی‌ام ماه بعد منقضی می‌شود.
 Ich warte seit Wochen auf eine Antwort. | I've been waiting for a reply for weeks. | هفته‌هاست منتظر جوابم.
 Können Sie mir den Eingang bestätigen? | Could you confirm that you've received it? | می‌شود دریافتش را تأیید کنید؟
 Das Amt hat heute geschlossen. | The office is closed today. | اداره امروز تعطیل است.

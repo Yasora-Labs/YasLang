@@ -7,7 +7,6 @@ der Gebäudereiniger | the building cleaner | نظافتچی تخصصی ساخت
 ## Versicherungen | Insurance
 die Wartezeit bis zum Versicherungsschutz | the waiting period before cover starts | دوره‌ی انتظار تا شروع پوشش بیمه
 einen Schadensfall dokumentieren | to document a claim incident | مستند کردن حادثه‌ی بیمه‌ای
-Ist Glasbruch in meinem Tarif mitversichert? | Is broken glass covered by my plan? | شکستن شیشه هم در طرح من پوشش دارد؟
 ## Verträge & Rechte | Contracts & Rights
 die salvatorische Klausel | the severability clause | بند تفکیک‌پذیری قرارداد
 eine Frist verstreichen lassen | to let a deadline lapse | مهلتی را از دست دادن
@@ -15,7 +14,7 @@ Diese Klausel benachteiligt mich unangemessen. | This clause puts me at an unfai
 Ich behalte mir rechtliche Schritte vor. | I reserve the right to take legal action. | حق اقدام قانونی را برای خودم محفوظ می‌دارم.
 # Gesellschaft & Welt | Society & World
 ## Nachrichten & Medien | News & Media
-die Pressemitteilung dementiert das Gerücht | the press release denies the rumour | بیانیه‌ی مطبوعاتی شایعه را تکذیب می‌کند
+ein Gerücht dementieren | to deny a rumour | شایعه‌ای را تکذیب کردن
 eine Meldung gegenprüfen | to cross-check a news item | راستی‌آزمایی متقابل یک خبر
 Der Sender berichtet live vom Unglücksort. | The station is reporting live from the scene of the accident. | شبکه از محل حادثه زنده گزارش می‌دهد.
 ## Religion & Werte | Religion & Values

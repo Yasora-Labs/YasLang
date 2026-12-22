@@ -27,7 +27,6 @@ die JVM konfigurieren | to configure the JVM | JVM را تنظیم کردن
 einen Thread starten | to start a thread | یک ریسه را راه انداختن
 viel Aufwand für wenig Ertrag | a lot of effort for little return | زحمت زیاد برای نتیجه‌ی کم
 mit Kanonen auf Spatzen schießen | to use a sledgehammer to crack a nut | برای کار کوچک لشکرکشی کردن
-alte Hasen | old hands | کهنه‌کارها
 Das ist der reinste Boilerplate. | That's pure boilerplate. | همه‌اش کدِ تکراریِ قالبی است.
 über den Tellerrand schauen | to look beyond your own patch | فراتر از دایره‌ی خود را دیدن
 Schon wieder eine NullPointerException! | Yet another NullPointerException! | باز هم NullPointerException!

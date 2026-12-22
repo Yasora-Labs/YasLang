@@ -48,5 +48,5 @@ Die Wartezeit auf einen Therapieplatz ist lang. | There's a long wait for a ther
 Ich stehe seit drei Monaten auf der Warteliste. | I've been on the waiting list for three months. | سه ماه است در فهرست انتظارم.
 Bewegung an der frischen Luft hilft mir abzuschalten. | Exercise in the fresh air helps me switch off. | ورزش در هوای آزاد کمک می‌کند ذهنم آرام شود.
 Ich versuche, weniger am Handy zu hängen. | I'm trying to spend less time glued to my phone. | سعی می‌کنم کمتر سرم توی گوشی باشد.
-Psychische Erkrankungen kann jeden treffen. | Mental illness can affect anyone. | بیماری روانی ممکن است سراغ هر کسی بیاید.
+Psychische Erkrankungen können jeden treffen. | Mental illness can affect anyone. | بیماری روانی ممکن است سراغ هر کسی بیاید.
 Bei Selbstmordgedanken sollte man sofort Hilfe holen. | Anyone having suicidal thoughts should get help immediately. | کسی که فکر خودکشی دارد باید فوراً کمک بگیرد.

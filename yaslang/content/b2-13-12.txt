@@ -2,7 +2,7 @@
 ## Handwerk | Skilled Trades
 der Handwerker | the tradesperson | استادکار
 der Schraubenschlüssel | the spanner | آچار
-die Anfahrt | the call-out journey | هزینه و مسیر ایاب‌وذهاب
+die Anfahrt | the call-out journey | رفت‌وآمد تعمیرکار تا محل
 ein Rohr abdichten | to seal a pipe | درز لوله را گرفتن
 Holz abschleifen | to sand wood | چوب را سمباده زدن
 die Wand streichen | to paint the wall | دیوار را رنگ زدن
@@ -11,7 +11,6 @@ Möbel nach Maß anfertigen | to make furniture to measure | مبلمان سفا
 die Heizung entlüften | to bleed the radiators | هوای رادیاتور را گرفتن
 eine Reparatur veranschlagen | to quote for a repair | قیمت تعمیر را برآورد کردن
 Das hält bombenfest. | That'll hold rock solid. | محکمِ محکم است.
-Zwei linke Hände haben. | To be all thumbs. | دست‌وپاچلفتی بودن.
 Das ist Handarbeit vom Feinsten. | That's craftsmanship at its finest. | کار دستِ درجه‌یک است.
 Der pfuscht nur herum. | He just botches things. | فقط سرهم‌بندی می‌کند.
 Ich habe den Dreh raus. | I've got the hang of it. | قلقش دستم آمده.

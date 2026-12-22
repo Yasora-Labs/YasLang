@@ -18,8 +18,8 @@ ein brav erzogenes Kind | a well-behaved child | بچه‌ی خوب و باتر�
 die ordinäre Sprache | vulgar language | حرف‌های رکیک
 ein genialer Einfall | a brilliant idea | فکر بکر
 ein pathetischer Ton | an overly emotional tone | لحن پرآب‌وتاب
-das Angebot kontrollieren lassen | to have the offer checked | پیشنهاد را دادن برای بررسی
-sich über etwas irritiert zeigen | to appear puzzled by something | از چیزی گیج و متعجب نشان دادن
+das Angebot kontrollieren lassen | to have the offer checked | پیشنهاد را برای بررسی دادن
+sich über etwas irritiert zeigen | to appear puzzled by something | از چیزی متعجب و سردرگم به نظر رسیدن
 in Rente gehen und eine Pension beziehen | to retire and draw a pension | بازنشسته شدن و مستمری گرفتن
 etwas in den falschen Hals bekommen | to take something the wrong way | از حرفی به اشتباه دلخور شدن
 Da hast du dich geschnitten. | You've got another think coming. | کور خوانده‌ای.
@@ -27,7 +27,6 @@ ein Missverständnis aus der Welt schaffen | to clear up a misunderstanding | س
 Denglisch reden | to mix German and English | آلمانی و انگلیسی قاطی حرف زدن
 Bekommst du heute noch ein Paket? | Are you getting a parcel today? | امروز بسته‌ای به دستت می‌رسد؟
 Er will Arzt werden. | He wants to become a doctor. | می‌خواهد پزشک شود.
-Ich lese gerade die Speisekarte, nicht die Landkarte. | I'm reading the menu, not the map. | دارم منوی غذا را می‌خوانم، نه نقشه را.
 Also gut, fangen wir an. | Right then, let's start. | خب، شروع کنیم.
 Das ist mir zu eng, ich nehme eine Nummer größer. | It's too tight for me; I'll take a size up. | برایم تنگ است، یک سایز بزرگ‌تر برمی‌دارم.
 Sie ist eine gute Kollegin, aber nicht meine Freundin. | She's a good colleague but not my friend. | همکار خوبی است، ولی دوستم نیست.
@@ -40,7 +39,6 @@ Was kostet die Miete ohne Nebenkosten? | What's the rent without the extra charg
 Bitte keine Werbung einwerfen. | No junk mail, please. | لطفاً تبلیغات نیندازید.
 Nach dem Essen war ich ganz schön satt. | I was really full after the meal. | بعد از غذا حسابی سیر بودم.
 Der Kellner bringt gleich die Rechnung. | The waiter will bring the bill in a moment. | پیشخدمت الان صورت‌حساب را می‌آورد.
-Sie hat mir einen Rat gegeben, kein Rad. | She gave me advice, not a wheel. | به من مشورت داد، نه چرخ.
 Meinst du das wörtlich oder im übertragenen Sinn? | Do you mean that literally or figuratively? | منظورت معنی لفظی است یا مجازی؟
 Heißt das auf Englisch wirklich dasselbe? | Does that really mean the same in English? | واقعاً در انگلیسی هم همین معنی را می‌دهد؟
 Dieses Wort führt leicht in die Irre. | This word is easily misleading. | این کلمه راحت آدم را به اشتباه می‌اندازد.

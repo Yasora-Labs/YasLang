@@ -46,7 +46,7 @@ Können Sie mir das bitte verständlich erklären? | Could you explain that in p
 Muss ich dafür nüchtern sein? | Do I need to fast for that? | باید برای این کار ناشتا باشم؟
 Könnten Sie mir das Folgerezept ausstellen? | Could you write me a repeat prescription? | می‌شود نسخه‌ام را تمدید کنید؟
 Ich traue mich kaum zu fragen. | I hardly dare ask. | رویم نمی‌شود بپرسم.
-Mir wird beim Anblick von Spritzen ganz anders. | I come over all funny at the sight of needles. | از دیدن آمپول حالم دگرگون می‌شود.
+Mir wird beim Anblick von Spritzen ganz anders. | I come over all funny at the sight of needles. | آمپول که می‌بینم حالم بد می‌شود.
 Drücken Sie hier bitte fest auf den Tupfer. | Press the swab firmly here, please. | لطفاً پنبه را اینجا محکم فشار دهید.
 Die Praxis ist wegen Urlaubs geschlossen. | The practice is closed for the holidays. | مطب به‌خاطر مرخصی تعطیل است.
 Ich rufe wegen meiner Laborergebnisse an. | I'm calling about my lab results. | برای جواب آزمایشم زنگ زده‌ام.

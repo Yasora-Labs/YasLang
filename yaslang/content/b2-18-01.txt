@@ -2,7 +2,7 @@
 ## Meinung äußern | Giving Opinions
 die Meinung | the opinion | نظر
 die Einschätzung | the assessment | ارزیابی
-die Haltung | the attitude | طرز برخورد
+die Haltung | the stance | موضع
 der Eindruck | the impression | برداشت
 die Stellungnahme | the official comment | اظهارنظر رسمی
 das Vorurteil | the prejudice | پیش‌داوری

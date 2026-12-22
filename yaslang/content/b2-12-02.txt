@@ -33,8 +33,8 @@ sich ins rechte Licht rücken | to show yourself to best advantage | خود را
 auf dem Stapel landen | to end up on the pile | در انبوه پرونده‌ها ماندن
 der letzte Schliff | the finishing touches | آخرین دستکاری‌ها
 abgeschrieben klingen | to sound copied | رونویسی‌شده به نظر آمدن
-mit großem Interesse habe ich Ihre Anzeige gelesen | I read your advertisement with great interest | آگهی شما را با علاقهٔ بسیار خواندم
-hiermit bewerbe ich mich um die Stelle als Buchhalterin | I am writing to apply for the position of accountant | بدین‌وسیله برای موقعیت حسابداری درخواست می‌دهم
+Mit großem Interesse habe ich Ihre Anzeige gelesen. | I read your advertisement with great interest. | آگهی شما را با علاقهٔ بسیار خواندم.
+Hiermit bewerbe ich mich um die Stelle als Buchhalterin. | I am writing to apply for the position of accountant. | بدین‌وسیله برای موقعیت حسابداری درخواست می‌دهم.
 Derzeit bin ich als Entwickler bei einer kleinen Firma tätig. | I currently work as a developer at a small company. | در حال حاضر به‌عنوان برنامه‌نویس در شرکتی کوچک مشغولم.
 Zu meinen Stärken zählt eine strukturierte Arbeitsweise. | One of my strengths is a structured way of working. | کار منظم و ساختارمند از نقاط قوت من است.
 Über eine Einladung zum Gespräch würde ich mich sehr freuen. | I would welcome the opportunity to come for an interview. | بسیار خوشحال می‌شوم به مصاحبه دعوت شوم.
@@ -49,6 +49,6 @@ Mein Diplom wird gerade übersetzt. | My degree certificate is being translated.
 Ich habe schon dreißig Bewerbungen verschickt. | I've already sent off thirty applications. | تا حالا سی درخواست فرستاده‌ام.
 Bisher kam keine einzige Antwort. | I haven't had a single reply so far. | تا حالا حتی یک جواب هم نیامده.
 Vielen Dank für die Prüfung meiner Unterlagen. | Thank you for considering my application. | از بررسی مدارکم سپاسگزارم.
-Ich spreche fließend Persisch und gutes Englisch. | I speak fluent Persian and good English. | فارسی را روان و انگلیسی را خوب صحبت می‌کنم.
+Ich spreche fließend Persisch und gut Englisch. | I speak fluent Persian and good English. | فارسی را روان و انگلیسی را خوب صحبت می‌کنم.
 Passe jedes Anschreiben an die Stelle an. | Tailor each cover letter to the job. | هر نامهٔ همراه را با همان شغل تطبیق بده.
 Die Unterlagen sind leider unvollständig. | I'm afraid the documents are incomplete. | متأسفانه مدارک ناقص است.

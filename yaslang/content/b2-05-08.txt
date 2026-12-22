@@ -13,7 +13,6 @@ der Stoffwechsel | the metabolism | سوخت‌وساز
 der Blutzuckerspiegel | the blood sugar level | قند خون
 das Cholesterin | the cholesterol | کلسترول
 auf Diät sein | to be on a diet | رژیم داشتن
-abnehmen wollen | to want to lose weight | خواستن وزن کم کردن
 auf Zucker verzichten | to give up sugar | قند را کنار گذاشتن
 sich ausgewogen ernähren | to eat a balanced diet | تغذیهٔ متعادل داشتن
 den Fleischkonsum einschränken | to cut down on meat | مصرف گوشت را کم کردن
@@ -31,7 +30,6 @@ Der innere Schweinehund hat gewonnen. | My lazy side won. | تنبلی‌ام ز
 Ich habe mir ein paar Kilos angefuttert. | I've eaten myself a few extra kilos. | چند کیلو با پرخوری بالا رفتم.
 Die Pfunde purzeln. | The pounds are dropping off. | کیلوها دارند می‌ریزند.
 Ich muss den Gürtel ein Loch weiter schnallen. | I've had to let my belt out a notch. | باید کمربندم را یک سوراخ بازتر ببندم.
-Gesund ist relativ. | Healthy is relative. | سالم بودن نسبی است.
 Das ist doch alles Werbegewäsch. | That's all just advertising waffle. | این‌ها همه‌اش چرت تبلیغاتی است.
 Ich will in diesem Jahr gesünder leben. | I want to live more healthily this year. | امسال می‌خواهم سالم‌تر زندگی کنم.
 Seit der Umstellung fühle ich mich fitter. | I've felt fitter since changing my diet. | از وقتی تغذیه‌ام عوض شده سرحال‌ترم.

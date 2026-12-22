@@ -3,7 +3,7 @@
 die Anmeldung | the registration of residence | ثبت محل سکونت
 der Integrationskurs | the integration course | دوره‌ی ادغام اجتماعی
 der Rundfunkbeitrag | the broadcasting fee | هزینه‌ی رادیو و تلویزیون
-die Anerkennung | the recognition of qualifications | به‌رسمیت‌شناسی مدرک
+die Anerkennung | the recognition of qualifications | ارزشیابی مدرک
 einen Termin buchen | to book an appointment | وقت قبلی گرفتن
 in einer WG unterkommen | to find a room in a shared flat | در خانه‌ی اشتراکی جا پیدا کردن
 den Führerschein umschreiben lassen | to have your licence exchanged | گواهینامه را تبدیل کردن

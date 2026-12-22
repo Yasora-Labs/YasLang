@@ -7,7 +7,7 @@ das Geflügel | the poultry | گوشت ماکیان
 die Hähnchenbrust | the chicken breast | سینهٔ مرغ
 die Hähnchenkeule | the chicken leg | ران مرغ
 das Hackfleisch | the minced meat | گوشت چرخ‌کرده
-das Kotelett | the chop | گوشت دنده‌دار
+das Kotelett | the chop | دنده (برش گوشت با استخوان)
 das Filet | the fillet | فیله
 die Haxe | the knuckle | ماهیچه
 die Leber | the liver | جگر
@@ -19,13 +19,12 @@ Frikadellen formen | to shape meatballs | کوفته‌قلقلی درست کر�
 rohes Fleisch getrennt lagern | to store raw meat separately | گوشت خام را جدا نگه داشتن
 Fleisch auftauen lassen | to let the meat defrost | گذاشتن تا یخ گوشت باز شود
 den Fisch räuchern | to smoke fish | ماهی را دودی کردن
-artgerecht gehalten werden | to be raised in species-appropriate conditions | در شرایط مناسب گونه پرورش یافتن
+artgerecht gehalten werden | to be raised in species-appropriate conditions | در شرایطی سازگار با طبیعت حیوان نگهداری شدن
 aus Wildfang stammen | to be wild-caught | صید طبیعی بودن
 aus Zuchtbetrieben kommen | to come from fish farms | پرورشی بودن
 ein Tier schächten | to slaughter an animal ritually | دام را ذبح شرعی کردن
 zart wie Butter sein | to be as tender as butter | مثل حلوا نرم بودن
 Das Fleisch ist zäh wie Leder. | The meat is as tough as old boots. | گوشت مثل لاستیک سفت است.
-Das ist mir wurscht. | I don't give a hoot. | برایم مهم نیست.
 Da ist er wie ein Fisch im Wasser. | He's in his element there. | آنجا مثل ماهی در آب است.
 Sie ist stumm wie ein Fisch. | She won't say a word. | لام تا کام حرف نمی‌زند.
 kleine Fische sein | to be small fry | خرده‌پا بودن

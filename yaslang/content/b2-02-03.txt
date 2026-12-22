@@ -8,10 +8,8 @@ die Überlieferung | the tradition handed down | سنت سینه‌به‌سین
 die Binsenweisheit | the truism | حرف بدیهی
 das Zitat | the quotation | نقل‌قول
 der Leitspruch | the motto | شعار زندگی
-die Bauernregel | the country weather saying | قاعده‌ی هواشناسی روستایی
 die Weisheit | wisdom | خرد
 der Volksmund | popular parlance | زبان مردم
-die Sprichwörtersammlung | the collection of proverbs | مجموعه‌ی امثال
 ein Sprichwort zitieren | to quote a proverb | ضرب‌المثلی نقل کردن
 eine Lehre aus etwas ziehen | to learn a lesson from something | از چیزی درس گرفتن
 sich etwas zu Herzen nehmen | to take something to heart | چیزی را آویزه‌ی گوش کردن
@@ -20,7 +18,6 @@ einen guten Rat befolgen | to follow good advice | به نصیحت خوب عمل
 einen Rat in den Wind schlagen | to ignore advice | نصیحتی را پشت گوش انداختن
 sich bewahrheiten | to prove true | درست از آب درآمدن
 ins Blaue hinein raten | to guess blindly | تیر در تاریکی انداختن
-etwas nach gründlicher Überlegung tun | to do something after careful thought | سنجیده عمل کردن
 seinen eigenen Weg gehen | to go your own way | راه خود را رفتن
 Geduld aufbringen | to muster patience | صبر به خرج دادن
 den ersten Schritt wagen | to dare the first step | قدم اول را برداشتن
@@ -40,7 +37,7 @@ Der Klügere gibt nach. | The wiser one gives in. | آدم عاقل کوتاه �
 Ein Unglück kommt selten allein. | Misfortunes never come singly. | بدبختی که می‌آید تنها نمی‌آید.
 Wer rastet, der rostet. | If you rest, you rust. | آبی که بماند می‌گندد.
 Vorsicht ist die Mutter der Porzellankiste. | Better safe than sorry. | احتیاط شرط عقل است.
-Man lernt nie aus. | You never stop learning. | ز گهواره تا گور دانش بجوی.
+Man lernt nie aus. | You never stop learning. | آدمی تا زنده است می‌آموزد.
 Wie man in den Wald hineinruft, so schallt es heraus. | What goes around comes around. | از هر دست بدهی از همان دست می‌گیری.
 Besser spät als nie. | Better late than never. | دیر رسیدن بهتر از هرگز نرسیدن است.
 Hochmut kommt vor dem Fall. | Pride comes before a fall. | غرور آدم را زمین می‌زند.
@@ -48,5 +45,4 @@ Irren ist menschlich. | To err is human. | انسان جایزالخطاست.
 Den Letzten beißen die Hunde. | The devil take the hindmost. | آخرین نفر چوبش را می‌خورد.
 Ehrlich währt am längsten. | Honesty is the best policy. | راستی مایه‌ی رستگاری است.
 Gibt es dieses Sprichwort auch auf Persisch? | Is there a Persian version of this proverb? | این ضرب‌المثل در فارسی هم هست؟
-Jedem das Seine. | To each their own. | هر کسی را بهر کاری ساختند.
 Lieber ein Ende mit Schrecken als ein Schrecken ohne Ende. | Better a painful end than endless pain. | مرگ یک بار، شیون یک بار.

@@ -32,7 +32,7 @@ Bitte räumen Sie das Zimmer bis elf Uhr. | Please vacate the room by eleven. | 
 Soll ich Ihnen ein Taxi rufen? | Shall I call you a taxi? | برایتان تاکسی خبر کنم؟
 Die Suppe ist leider kalt. | I'm afraid the soup is cold. | متأسفانه سوپ سرد است.
 Wir sind bis auf das letzte Bett belegt. | We're completely booked up. | یک تخت خالی هم نداریم.
-Wann ist Ihr Zimmer frei zum Putzen? | When is your room free to be cleaned? | کی می‌شود اتاقتان را نظافت کنیم؟
+Wann dürfen wir Ihr Zimmer reinigen? | When may we clean your room? | کی می‌توانیم اتاقتان را نظافت کنیم؟
 Der Koch ist krank geworden. | The chef has fallen ill. | سرآشپز مریض شده.
 Bitte vor Arbeitsbeginn die Hände desinfizieren. | Please disinfect your hands before starting work. | لطفاً قبل از شروع کار دست‌ها را ضدعفونی کنید.
 Am Wochenende arbeite ich in einer Bar. | At weekends I work in a bar. | آخر هفته‌ها در یک بار کار می‌کنم.

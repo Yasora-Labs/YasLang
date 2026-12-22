@@ -61,7 +61,7 @@ der Strafzettel | the parking or speeding ticket | برگه‌ی جریمه
 eine Vermisstenanzeige aufgeben | to file a missing person report | مفقود شدن کسی را به پلیس اطلاع دادن
 # Lernen & Wissenschaft | Study & Science
 ## Sprachen lernen | Learning Languages
-die Aussprache schleifen | to polish your pronunciation | تلفظ خود را صیقل دادن
+an der Aussprache feilen | to work on your pronunciation | تلفظ خود را صیقل دادن
 # Diskutieren & Vortragen | Discussing & Presenting
 ## Argumentieren | Arguing a Point
 die Gegenthese | the counter-thesis | تز مخالف
@@ -74,7 +74,7 @@ das Richtfest | the topping-out ceremony | جشن اتمام سقف ساختما
 # Grammatik & Wortschatz-Basics | Grammar & Core Words
 ## Kollokationen | Collocations
 Hilfe leisten | to render assistance | کمک‌رسانی کردن
-ein Versprechen ablegen | to make a solemn promise | عهد بستن
+ein Versprechen abgeben | to make a promise | قول دادن
 Unruhe stiften | to stir up trouble | آشوب به پا کردن
 Vorsorge treffen | to take precautions | پیش‌بینی‌های لازم را کردن
 zur Sprache kommen | to come up for discussion | مطرح شدن
@@ -118,10 +118,8 @@ die Bratsche | the viola | ویولا
 die Planierraupe | the bulldozer | بولدوزر
 das Cabrio | the convertible | ماشین کروکی
 der Beiwagen | the sidecar | سایدکار
-die Draisine | the rail trolley | درزین
 der Tankwagen | the tanker lorry | تانکر
 das Schlauchboot | the inflatable dinghy | قایق بادی
-der Leiterwagen | the handcart | گاری دستی
 die Schneefräse | the snow blower | برف‌روب موتوری
 der Kipplaster | the tipper truck | کامیون کمپرسی
 das Gespann | the car and trailer combination | خودرو با یدک
@@ -135,6 +133,6 @@ die Hausaufgabenbetreuung | supervised homework sessions | کلاس رسیدگی
 # Länder, Sprachen & Leben im Ausland | Countries & Living Abroad
 ## Geografie & Städte | Geography & Cities
 das Hochland | the highlands | سرزمین مرتفع
-die Landzunge | the headland spit | زبانه‌ی خشکی
+die Landzunge | the spit of land | زبانهٔ خشکی
 ## Einbürgerung & Landeskunde | Citizenship & Civics
 die Einbürgerungsurkunde | the certificate of naturalisation | سند تابعیت

@@ -6,7 +6,7 @@ Code auskommentieren | to comment out code | کد را به کامنت تبدی�
 die Nullzeigerausnahme | the null pointer exception | خطای اشاره‌گر تهی
 In Kotlin sind Klassen standardmäßig nicht vererbbar. | In Kotlin, classes are final by default. | در کاتلین کلاس‌ها به‌طور پیش‌فرض قابل ارث‌بری نیستند.
 ## Swift & iOS | Swift & iOS
-das Bereitstellungsprofil | the provisioning profile | پروفایل تأمین (Provisioning Profile)
+das Bereitstellungsprofil | the provisioning profile | پروفایل پرویژنینگ
 einen Referenzzyklus vermeiden | to avoid a retain cycle | از چرخه‌ی ارجاع جلوگیری کردن
 die Ansichtshierarchie | the view hierarchy | سلسله‌مراتب ویوها
 ## SQL & Datenbanken | SQL & Databases
@@ -41,7 +41,7 @@ den Verlauf löschen | to clear the browsing history | تاریخچه‌ی مر�
 Der Bestätigungslink ist abgelaufen. | The confirmation link has expired. | لینک تأیید منقضی شده است.
 ein Konto sperren | to lock an account | حساب کاربری را مسدود کردن
 Die Seite lädt nicht richtig. | The page isn't loading properly. | صفحه درست بارگذاری نمی‌شود.
-Ich habe mich aus Versehen ausgesperrt. | I've accidentally locked myself out. | اشتباهی خودم را از حسابم بیرون انداختم.
+Ich habe mich aus Versehen ausgesperrt. | I've accidentally locked myself out. | اشتباهی دسترسی خودم را قفل کردم.
 ## IT-Sicherheit | IT Security
 auf eine Phishing-Mail hereinfallen | to fall for a phishing email | فریب ایمیل فیشینگ را خوردن
 die Zugriffsrechte einschränken | to restrict access rights | سطح دسترسی را محدود کردن
@@ -163,7 +163,7 @@ Selbst wenn dem so wäre, änderte das nichts. | Even if that were so, it would 
 Worauf stützt du diese Behauptung? | What do you base that claim on? | این ادعا را بر چه اساسی می‌گویی؟
 ## Vortrag halten | Giving a Talk
 die nächste Folie | the next slide | اسلاید بعدی
-Ich möchte mein Referat in drei Teile gliedern. | I'd like to divide my talk into three parts. | ارائه‌ام را در سه بخش تنظیم کرده‌ام.
+Ich möchte mein Referat in drei Teile gliedern. | I'd like to divide my talk into three parts. | می‌خواهم ارائه‌ام را در سه بخش تنظیم کنم.
 Darauf komme ich gleich noch zurück. | I'll come back to that in a moment. | کمی جلوتر به این برمی‌گردم.
 Wie Sie dieser Grafik entnehmen können, stagniert der Wert. | As you can see from this chart, the figure is stagnating. | همان‌طور که در این نمودار می‌بینید، مقدار ثابت مانده است.
 Vor lauter Lampenfieber zitterten mir die Hände. | My hands were shaking with stage fright. | از اضطراب صحنه دست‌هایم می‌لرزید.
@@ -171,7 +171,7 @@ Damit übergebe ich an meine Kollegin. | With that I'll hand over to my colleagu
 ## Geschichten erzählen | Telling Stories
 Du wirst nicht glauben, was mir passiert ist. | You won't believe what happened to me. | باورت نمی‌شود چه بلایی سرم آمد.
 Um es kurz zu machen: Der Zug war weg. | To cut a long story short, the train had gone. | خلاصه‌اش کنم: قطار رفته بود.
-ein Seemannsgarn spinnen | to spin a yarn | داستان‌بافی کردن
+Seemannsgarn spinnen | to spin a yarn | داستان‌بافی کردن
 Plötzlich ging das Licht aus. | Suddenly the light went out. | یک‌دفعه چراغ خاموش شد.
 Und dann kam das dicke Ende. | And then came the nasty surprise. | و تازه اصل ماجرا بعدش بود.
 Ich fiel aus allen Wolken. | I was completely flabbergasted. | از تعجب شاخ درآوردم.
@@ -213,12 +213,10 @@ die Ausgaben kürzen | to cut spending | هزینه‌ها را کاهش داد�
 einen Betrieb verstaatlichen | to nationalise a company | شرکتی را دولتی کردن
 Die Preise schießen in die Höhe. | Prices are shooting up. | قیمت‌ها سر به فلک کشیده‌اند.
 Die Wirtschaft erholt sich nur schleppend. | The economy is recovering only sluggishly. | اقتصاد خیلی کند دارد جان می‌گیرد.
-Die Löhne halten mit der Teuerung nicht Schritt. | Wages aren't keeping pace with rising prices. | دستمزدها پابه‌پای گرانی بالا نمی‌رود.
 die Staatsverschuldung | the national debt | بدهی دولت
 der Mindestlohn | the minimum wage | حداقل دستمزد
 die Aktiengesellschaft | the public limited company | شرکت سهامی
 die Nachfrage ankurbeln | to stimulate demand | تقاضا را تحریک کردن
-Der Konzern verlagert die Produktion ins Ausland. | The group is moving production abroad. | این شرکت بزرگ تولید را به خارج منتقل می‌کند.
 ## Umwelt & Klima | Environment & Climate
 der Treibhauseffekt | the greenhouse effect | اثر گلخانه‌ای
 den ökologischen Fußabdruck verringern | to reduce your ecological footprint | ردپای زیست‌محیطی خود را کم کردن
@@ -226,44 +224,32 @@ Die Pegel sind bedrohlich gestiegen. | Water levels have risen alarmingly. | س�
 das Einwegplastik | single-use plastic | پلاستیک یک‌بارمصرف
 ## Gesellschaft & Migration | Society & Migration
 die Chancengleichheit | equal opportunities | برابری فرصت‌ها
-in einer neuen Heimat Fuß fassen | to find your feet in a new homeland | در وطن تازه جا افتادن
 jemanden wegen seiner Herkunft benachteiligen | to disadvantage someone because of their origin | کسی را به خاطر اصل و نسبش مورد تبعیض قرار دادن
 Die Gesellschaft altert zusehends. | Society is visibly ageing. | جامعه آشکارا دارد پیر می‌شود.
 das Ehrenamt | voluntary work | فعالیت داوطلبانه
 Die Debatte spaltet das Land. | The debate is dividing the country. | این بحث کشور را دوقطبی کرده است.
 ## Kultur & Traditionen | Culture & Traditions
 das Kulturerbe | the cultural heritage | میراث فرهنگی
-von Generation zu Generation weitergegeben werden | to be passed down the generations | نسل به نسل منتقل شدن
 Bei uns zieht man vor der Tür die Schuhe aus. | Where I come from, you take your shoes off at the door. | پیش ما دم در کفش‌ها را درمی‌آورند.
 ## Feste & Feiertage | Festivals & Holidays
 der Brückentag | the bridging day | تعطیلی بین‌التعطیلین
-Frohes neues Jahr und einen guten Start! | Happy New Year and all the best for the start! | سال نو مبارک، شروع خوبی داشته باشید!
-den Christbaum schmücken | to decorate the Christmas tree | درخت کریسمس را تزئین کردن
+Frohes neues Jahr und einen guten Start! | Happy New Year, and may it get off to a good start! | سال نو مبارک، شروع خوبی داشته باشید!
 An Nouruz decken wir den Haft-Sin-Tisch. | At Nowruz we lay the Haft-Sin table. | نوروز سفره‌ی هفت‌سین می‌چینیم.
 # Natur, Zeit & Zahlen | Nature, Time & Numbers
 ## Zahlen & Mengen | Numbers & Quantities
-anderthalb Liter | one and a half litres | یک لیتر و نیم
 die Zahl aufrunden | to round the figure up | عدد را رو به بالا گرد کردن
 sich mehr als verdoppeln | to more than double | بیش از دو برابر شدن
-jeder dritte Haushalt | one household in three | از هر سه خانوار یکی
-eine Handvoll Nüsse | a handful of nuts | یک مشت آجیل
 Unzählige Male habe ich das erklärt. | I've explained that countless times. | هزار بار این را توضیح داده‌ام.
 Das sind gerade mal zwei Prozent. | That's only two per cent. | فقط دو درصد است.
 Es waren schätzungsweise zweihundert Leute da. | There were an estimated two hundred people there. | تخمیناً دویست نفر آنجا بودند.
 ## Uhrzeit & Datum | Time & Date
 der Zeitraum | the period of time | بازه‌ی زمانی
-übermorgen | the day after tomorrow | پس‌فردا
-vorgestern | the day before yesterday | پریروز
-Meine Uhr geht fünf Minuten nach. | My watch is five minutes slow. | ساعتم پنج دقیقه عقب است.
-Wir treffen uns Punkt acht. | We're meeting at eight sharp. | سر ساعت هشت قرار داریم.
 Es ist kurz vor knapp. | We're cutting it very fine. | دقیقه‌ی نود است.
 Heute in vierzehn Tagen fliege ich. | I fly two weeks today. | دو هفته‌ی دیگر همین امروز پرواز دارم.
-Der wievielte ist heute? | What's the date today? | امروز چندم است؟
 Die Frist endet am Monatsletzten. | The deadline is the last day of the month. | مهلت تا روز آخر ماه است.
 Das war irgendwann Mitte der Neunziger. | That was some time in the mid-nineties. | حدود اواسط دهه‌ی نود بود.
 Zwischen den Jahren haben wir geschlossen. | We're closed between Christmas and New Year. | بین کریسمس و سال نو تعطیلیم.
 Er kam erst gegen Viertel vor zwölf. | He didn't arrive until around a quarter to twelve. | تازه حدود یک ربع به دوازده رسید.
-Das hat eine halbe Ewigkeit gedauert. | That took an eternity. | یک عمر طول کشید.
 werktags von neun bis siebzehn Uhr | weekdays from nine to five | روزهای کاری از نه تا هفده
 im Laufe der nächsten Woche | in the course of next week | در طول هفته‌ی آینده
 ## Wetter | Weather
@@ -280,22 +266,18 @@ das Dickicht | the thicket | بیشه‌ی انبوه
 die Quelle des Flusses | the source of the river | سرچشمه‌ی رود
 sich durch das Tal schlängeln | to wind through the valley | مارپیچ از میان دره گذشتن
 Die Wiese steht in voller Blüte. | The meadow is in full bloom. | چمنزار غرق گل است.
-Von hier oben hat man einen herrlichen Weitblick. | There's a wonderful panoramic view from up here. | از این بالا چشم‌انداز فوق‌العاده‌ای دارد.
 Der Boden hier ist sehr karg. | The soil here is very barren. | خاک اینجا خیلی بی‌حاصل است.
 Die Klippen fallen steil zum Meer ab. | The cliffs drop steeply to the sea. | صخره‌ها با شیب تند به دریا می‌رسند.
 ## Farben, Formen, Materialien | Colours, Shapes, Materials
 türkisfarben | turquoise-coloured | فیروزه‌ای
 Die Farbe ist mit der Zeit verblasst. | The colour has faded over time. | رنگ به مرور زمان پریده است.
-aus massivem Eichenholz | made of solid oak | از چوب بلوط توپر
 ein leicht gewölbter Deckel | a slightly curved lid | دری با کمی برآمدگی
-Das Rot beißt sich mit dem Orange. | The red clashes with the orange. | این قرمز با نارنجی جور درنمی‌آید.
 ## Blumen & Bäume | Flowers & Trees
 die Trauerweide | the weeping willow | بید مجنون
-das Maiglöckchen | the lily of the valley | گل برف (موگه)
+das Maiglöckchen | the lily of the valley | گل موگه
 die Pfingstrose | the peony | گل صدتومانی
 der Flieder | the lilac | یاس بنفش
 das Gänseblümchen | the daisy | گل مروارید
 die Baumkrone | the treetop | تاج درخت
-Die Kirschbäume blühen dieses Jahr früh. | The cherry trees are blossoming early this year. | درخت‌های گیلاس امسال زود شکوفه داده‌اند.
 Der Strauß ist schon verwelkt. | The bouquet has already wilted. | دسته‌گل پژمرده شده است.
 Die Platane wirft ihre Rinde ab. | The plane tree is shedding its bark. | چنار دارد پوست می‌اندازد.

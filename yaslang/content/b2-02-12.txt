@@ -7,10 +7,9 @@ der Glückspilz | the lucky devil | آدم خوش‌شانس
 die Rabenmutter | the uncaring mother | مادر بی‌مهر
 der Angsthase | the scaredy-cat | ترسو
 das Schlitzohr | the crafty devil | آدم ناقلا
-der Ohrenschmaus | the treat for the ears | خوراک گوش
-die Augenweide | the feast for the eyes | چشم‌نوازی
+der Ohrenschmaus | the treat for the ears | لذتی برای گوش
+die Augenweide | the feast for the eyes | منظره‌ی چشم‌نواز
 der Katzensprung | the stone's throw | دو قدم راه
-die Schnapsnase | the boozer's red nose | دماغ سرخ الکلی
 der Bärenhunger | the ravenous hunger | گرسنگی شدید
 jemandem die Haare vom Kopf fressen | to eat someone out of house and home | دار و ندار کسی را خوردن
 ein Auge zudrücken | to turn a blind eye | چشم‌پوشی کردن
@@ -26,7 +25,7 @@ jemandem auf der Nase herumtanzen | to walk all over someone | از سر و کو
 Haare auf den Zähnen haben | to have a sharp tongue | زبان تند و تیز داشتن
 jemandem aus den Augen gehen | to get out of someone's sight | از جلوی چشم کسی دور شدن
 sein blaues Wunder erleben | to get a nasty surprise | پدر کسی درآمدن
-Wie ein Elefant im Porzellanladen benehmen Sie sich. | You behave like a bull in a china shop. | مثل فیل در مغازه‌ی چینی‌فروشی رفتار می‌کنید.
+Sie benehmen sich wie ein Elefant im Porzellanladen. | You behave like a bull in a china shop. | مثل فیل در مغازه‌ی چینی‌فروشی رفتار می‌کنید.
 Da beißt sich die Katze in den Schwanz. | It's a vicious circle. | مثل دور تسلسل می‌ماند.
 Du hast Muskelkater, oder? | Your muscles are sore, aren't they? | عضله‌هایت گرفته، نه؟
 Sie ist ein bunter Hund in der Stadt. | Everyone in town knows her. | گاو پیشانی‌سفید شهر است.
@@ -44,9 +43,9 @@ Das liegt mir schwer im Magen. | That's weighing heavily on me. | روی دلم 
 Er hat sich die Finger verbrannt. | He got his fingers burnt. | دستش سوخت و عبرت گرفت.
 Lass den Kopf nicht hängen. | Don't be downhearted. | غصه نخور و سرت را بالا بگیر.
 Er hat mir das Ohr abgekaut. | He talked my ear off. | سرم را برد.
-Du siehst aus wie ein begossener Pudel. | You look like a drowned rat. | مثل موش آب‌کشیده شده‌ای.
+Du stehst da wie ein begossener Pudel. | You look thoroughly crestfallen. | بدجوری پکر و سرافکنده شده‌ای.
 Da ist was faul, das rieche ich drei Meilen gegen den Wind. | Something's fishy, I can smell it a mile off. | یک کاسه‌ای زیر نیم‌کاسه است، از دور بویش می‌آید.
 Ich musste eine Kröte schlucken. | I had to swallow a bitter pill. | مجبور شدم زیر بار چیز ناخوشایندی بروم.
 Sie hört die Flöhe husten. | She sees problems where there are none. | زیادی بدگمان و حساس است.
 Der hat doch einen an der Waffel. | He's clearly off his rocker. | پاک خل شده است.
-Man hat uns ins Bockshorn gejagt. | They had us scared into a corner. | ما را ترساندند و دست‌وپایمان را گم کردیم.
+Lass dich nicht ins Bockshorn jagen. | Don't let yourself be intimidated. | نگذار بترسانندت.

@@ -4,7 +4,6 @@ das ERP-System | the ERP system | سیستم ERP
 der Buchungskreis | the company code | کد شرکت
 das Werk | the plant | پلنت (کارخانه)
 der Lagerort | the storage location | محل انبارش
-die Transaktion (SAP) | the transaction code screen | تراکنش SAP
 der Transaktionscode | the transaction code | کد تراکنش
 die Stammdaten (Plural) | the master data | داده‌های پایه
 die Bewegungsdaten (Plural) | the transaction data | داده‌های تراکنشی

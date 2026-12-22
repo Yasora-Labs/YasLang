@@ -8,7 +8,7 @@ der Krankenwagen | the ambulance | آمبولانس
 die Straßenbahn | the tram | تراموا
 der Gebrauchtwagen | the used car | خودروی دست‌دوم
 ein Auto anmelden | to register a car | خودرو را شماره‌گذاری کردن
-eine Probefahrt machen | to go for a test drive | آزمایشی راندن
+eine Probefahrt machen | to go for a test drive | ماشین را برای امتحان راندن
 die Winterreifen aufziehen | to put on winter tyres | لاستیک زمستانی انداختن
 ein Fahrzeug abschleppen | to tow away a vehicle | خودرو را بکسل کردن
 in die Werkstatt bringen | to take to the garage | به تعمیرگاه بردن
@@ -16,7 +16,7 @@ den Wagen mieten | to hire the car | ماشین کرایه کردن
 den Gang einlegen | to put it into gear | دنده را جا انداختن
 eine alte Klapperkiste | an old banger | ابوقراضه
 ein fahrbarer Untersatz | a set of wheels | وسیله‌ای زیر پا
-das fünfte Rad am Wagen sein | to feel like a gooseberry | وصله‌ی ناجور بودن
+das fünfte Rad am Wagen sein | to feel like a third wheel | وصلهٔ ناجور بودن
 in die Eisen steigen | to slam on the brakes | محکم زدن روی ترمز
 Mein Wagen springt nicht an. | My car won't start. | ماشینم روشن نمی‌شود.
 Die Bremsen quietschen seit gestern. | The brakes have been squealing since yesterday. | ترمزها از دیروز جیرجیر می‌کنند.

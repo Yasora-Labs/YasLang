@@ -37,10 +37,10 @@ Ich kenne diese Abbuchung nicht. | I don't recognise this debit. | این برد
 Bitte sperren Sie sofort meine Karte. | Please block my card immediately. | لطفاً فوراً کارتم را مسدود کنید.
 Nehmen Sie auch Bargeld an? | Do you accept cash as well? | پول نقد هم قبول می‌کنید؟
 Wie ist Ihre IBAN? | What's your IBAN? | شماره‌ی شبای شما چیست؟
-Das Gehalt wird am Monatsende gebucht. | The salary is credited at the end of the month. | حقوق آخر ماه واریز می‌شود.
+Das Gehalt wird am Monatsende gutgeschrieben. | The salary is credited at the end of the month. | حقوق آخر ماه واریز می‌شود.
 Die Bank verlangt eine Schufa-Auskunft. | The bank requires a credit check. | بانک گزارش اعتباری می‌خواهد.
 Ich möchte mein tägliches Limit erhöhen. | I'd like to raise my daily limit. | می‌خواهم سقف برداشت روزانه را بالا ببرم.
 Online-Banking ist bei dem Konto inklusive. | Online banking is included with the account. | اینترنت‌بانک همراه حساب است.
 Geben Sie nie Ihre TAN weiter. | Never pass on your transaction code. | رمز پویا را هرگز به کسی ندهید.
-Das war eine betrügerische E-Mail. | That was a phishing email. | آن یک ایمیل کلاهبرداری بود.
+Das war eine betrügerische E-Mail. | That was a fraudulent email. | آن یک ایمیل کلاهبرداری بود.
 Ich habe mich beim Betrag vertippt. | I mistyped the amount. | مبلغ را اشتباه تایپ کردم.

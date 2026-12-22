@@ -5,7 +5,7 @@ die Rose | the rose | گل رز
 die Tulpe | the tulip | لاله
 die Sonnenblume | the sunflower | آفتابگردان
 die Eiche | the oak | بلوط
-die Tanne | the fir | صنوبر نوئل
+die Tanne | the fir | درخت نراد
 die Birke | the birch | توس
 die Zypresse | the cypress | سرو
 die Platane | the plane tree | چنار
@@ -28,7 +28,7 @@ Die Kirschbäume blühen dieses Jahr besonders früh. | The cherry trees are blo
 Unter der alten Linde steht eine Bank. | There's a bench under the old lime tree. | زیر درخت نمدار قدیمی یک نیمکت هست.
 Was sind das für Blumen? | What kind of flowers are those? | آن‌ها چه گلی هستند؟
 Ich hätte gern einen bunten Strauß für zwanzig Euro. | I'd like a mixed bouquet for twenty euros. | یک دسته‌گل رنگارنگ بیست‌یورویی می‌خواهم.
-Die Schneeglöckchen kündigen den Frühling an. | The snowdrops herald spring. | گل‌های حسرت خبر آمدن بهار را می‌دهند.
+Die Schneeglöckchen kündigen den Frühling an. | The snowdrops herald spring. | گل‌های برفی خبر آمدن بهار را می‌دهند.
 Gegen Lilien bin ich allergisch. | I'm allergic to lilies. | به گل سوسن حساسیت دارم.
 Die Nadeln rieseln schon vom Weihnachtsbaum. | The needles are already dropping off the Christmas tree. | برگ‌های سوزنی درخت کریسمس دارند می‌ریزند.
 Ein Ast ist beim Sturm abgebrochen. | A branch snapped off in the storm. | یک شاخه در طوفان شکسته.

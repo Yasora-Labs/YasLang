@@ -1,6 +1,6 @@
 # Unterhaltung & Hobbys | Entertainment & Hobbies
 ## Theater & Bühne | Theatre & Stage
-das Theaterstück | the play | نمایشنامه‌ی اجراشده
+das Theaterstück | the play | نمایشنامه
 die Aufführung | the performance | اجرای نمایش
 die Premiere | the premiere | نخستین اجرا
 die Generalprobe | the dress rehearsal | تمرین نهایی
@@ -29,7 +29,7 @@ Theater machen | to make a fuss | الم‌شنگه راه انداختن
 eine Szene machen | to make a scene | آبروریزی راه انداختن
 im Rampenlicht stehen | to be in the limelight | زیر ذره‌بین توجه بودن
 hinter den Kulissen | behind the scenes | پشت پرده
-jemandem die Schau stehlen | to steal the show from someone | گوی سبقت را در جلب توجه ربودن
+jemandem die Schau stehlen | to steal the show from someone | توجه همه را از کسی دزدیدن
 aus der Rolle fallen | to step out of line | رفتار ناشایست کردن
 Vorhang auf! | Let the show begin! | نمایش شروع شد!
 Hast du Lust, mit ins Theater zu kommen? | Would you like to come to the theatre? | دوست داری با هم برویم تئاتر؟

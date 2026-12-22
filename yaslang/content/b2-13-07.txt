@@ -18,7 +18,7 @@ ein Budget überschreiten | to exceed a budget | از بودجه فراتر رف
 die Kasse abrechnen | to cash up | صندوق را بستن
 Rücklagen bilden | to build up reserves | اندوخته کنار گذاشتن
 eine Zahlung anweisen | to authorise a payment | دستور پرداخت دادن
-die Konten abstimmen | to reconcile the accounts | مغایرت‌گیری حساب‌ها
+die Konten abstimmen | to reconcile the accounts | حساب‌ها را مغایرت‌گیری کردن
 Unterm Strich bleibt nicht viel übrig. | At the end of the day there's not much left. | آخرِ کار چیز زیادی نمی‌ماند.
 Wir schreiben rote Zahlen. | We're in the red. | داریم ضرر می‌دهیم.
 Endlich sind wir in den schwarzen Zahlen. | We're finally in the black. | بالاخره به سوددهی رسیدیم.
@@ -40,7 +40,7 @@ Die Kostenstelle stimmt nicht. | The cost centre is wrong. | مرکز هزینه
 Bitte geben Sie die Rechnungsnummer als Verwendungszweck an. | Please quote the invoice number as the payment reference. | لطفاً شماره‌ی فاکتور را در شرح واریز بنویسید.
 Wir haben den Fehler in der Abrechnung gefunden. | We've found the error in the statement. | اشتباه صورت‌حساب را پیدا کردیم.
 Die Aufbewahrungsfrist beträgt mehrere Jahre. | The records must be kept for several years. | اسناد باید چند سال نگهداری شود.
-Das Unternehmen ist zahlungsunfähig. | The company is insolvent. | شرکت ورشکسته و ناتوان از پرداخت است.
+Das Unternehmen ist zahlungsunfähig. | The company is insolvent. | شرکت از پرداخت بدهی‌هایش ناتوان است.
 Wie hoch ist die Gewinnspanne? | What's the profit margin? | حاشیه‌ی سود چقدر است؟
 Ich prüfe gerade die Spesenabrechnung. | I'm just checking the expense claim. | دارم صورت‌هزینه‌ی مأموریت را بررسی می‌کنم.
 Die Anschaffung lässt sich steuerlich absetzen. | The purchase is tax-deductible. | این خرید را می‌شود از مالیات کسر کرد.

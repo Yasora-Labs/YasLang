@@ -9,7 +9,7 @@ die Knoblauchpresse | the garlic press | سیرله‌کن
 der Schöpflöffel | the ladle | ملاقه
 der Pfannenwender | the spatula | کفگیر
 der Kochlöffel | the wooden spoon | قاشق چوبی
-die Schöpfkelle | the skimming ladle | کفگیر سوراخ‌دار
+der Schaumlöffel | the skimmer | کفگیر سوراخ‌دار
 der Dosenöffner | the tin opener | دربازکن کنسرو
 der Flaschenöffner | the bottle opener | دربازکن بطری
 der Korkenzieher | the corkscrew | چوب‌پنبه‌کش
@@ -22,8 +22,7 @@ Töpfe auskratzen | to scrape out the pots | ته قابلمه را تراشید
 nicht spülmaschinenfest sein | not to be dishwasher-safe | قابل شستن در ماشین نبودن
 Das Messer ist total stumpf. | The knife is completely blunt. | چاقو کاملاً کند شده.
 Die Pfanne ist hinüber. | The pan has had it. | تابه دیگر به درد نمی‌خورد.
-Da kocht jemand auf Sparflamme. | Someone's just ticking over. | یکی فقط دارد وقت می‌گذراند.
-Sie hat alle Töpfe auf dem Herd. | She's got every pot on the go. | همهٔ قابلمه‌ها را روی گاز گذاشته.
+Er arbeitet heute nur auf Sparflamme. | He's only working at half throttle today. | امروز نصفه‌نیمه کار می‌کند.
 nicht alle Tassen im Schrank haben | to have a screw loose | یک تخته‌اش کم بودن
 Er hat sie nicht mehr alle. | He's lost the plot. | پاک عقلش را از دست داده.
 die Weisheit mit Löffeln gefressen haben | to think one knows it all | خود را علامهٔ دهر دانستن

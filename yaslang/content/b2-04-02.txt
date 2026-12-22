@@ -21,7 +21,7 @@ den Zuschlag bekommen | to be chosen | انتخاب شدن برای خانه
 in die engere Wahl kommen | to make the shortlist | به مرحله‌ی نهایی رسیدن
 eine Bürgschaft vorlegen | to provide a guarantor's statement | ضمانت‌نامه ارائه کردن
 einen Suchauftrag anlegen | to set up a search alert | هشدار جست‌وجو تنظیم کردن
-zur Untermiete wohnen | to rent as a subtenant | دست‌دوم اجاره‌نشین بودن
+zur Untermiete wohnen | to rent as a subtenant | از مستأجر اصلی اجاره کردن
 Abstriche machen müssen | to have to compromise | مجبور به کوتاه آمدن شدن
 sich im besten Licht zeigen | to present yourself in the best light | خود را به بهترین شکل نشان دادن
 eine Wohnung an Land ziehen | to land a flat | خانه‌ای را جور کردن
@@ -48,5 +48,4 @@ Am Ende waren dreißig Leute bei der Besichtigung. | In the end thirty people tu
 Die Wohnung wird provisionsfrei vermietet. | The flat is let with no agent's fee. | خانه بدون کمیسیون اجاره داده می‌شود.
 Lies das Kleingedruckte genau. | Read the small print carefully. | ریزنوشته‌های قرارداد را با دقت بخوان.
 Könnten wir einen anderen Termin finden? | Could we find another time? | می‌شود وقت دیگری هماهنگ کنیم؟
-Ist das Schwarze Brett noch voller Gesuche? | Is the notice board still full of wanted ads? | تابلوی اعلانات هنوز پر از آگهی متقاضیان است؟
 Wir nehmen, was wir kriegen können. | We'll take what we can get. | هرچه گیرمان بیاید می‌گیریم.

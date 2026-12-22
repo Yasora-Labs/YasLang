@@ -1,6 +1,6 @@
 # Dinge & Gegenstände | Everyday Objects
 ## Spielzeug | Toys
-das Kuscheltier | the soft toy | عروسک پارچه‌ای حیوان
+das Kuscheltier | the soft toy | عروسک حیوانی پشمالو
 der Bauklotz | the building block | مکعب خانه‌سازی
 die Puppe | the doll | عروسک
 das Puppenhaus | the doll's house | خانه‌ی عروسکی
@@ -38,7 +38,6 @@ Holzspielzeug hält meistens länger. | Wooden toys usually last longer. | اس�
 Teilt euch die Buntstifte, bitte. | Share the coloured pencils, please. | لطفاً مدادرنگی‌ها را با هم استفاده کنید.
 Wer nicht verlieren kann, sollte nicht spielen. | If you can't bear losing, don't play. | کسی که طاقت باختن ندارد بهتر است بازی نکند.
 Die Kinder haben sich aus Kartons eine Burg gebaut. | The children built themselves a castle out of boxes. | بچه‌ها با کارتن برای خودشان قلعه ساختند.
-das Stofftier zum Aufziehen | the wind-up cuddly toy | عروسک کوکی پارچه‌ای
 der Roller | the scooter | اسکوتر
 die Knete | the play dough | خمیر بازی
 das Planschbecken | the paddling pool | استخر بادی

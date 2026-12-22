@@ -7,7 +7,7 @@ der Auftraggeber | the client | کارفرما
 der Stakeholder | the stakeholder | ذی‌نفع
 das Risiko | the risk | ریسک
 der Projektumfang | the project scope | محدوده‌ی پروژه
-die Projektleitung | the project management lead | مدیریت پروژه
+die Projektleitung | the project leadership | مدیریت پروژه
 ein Projekt leiten | to run a project | مدیریت یک پروژه را بر عهده داشتن
 das Budget überschreiten | to exceed the budget | از بودجه بیشتر خرج کردن
 Risiken einschätzen | to assess risks | ریسک‌ها را ارزیابی کردن
@@ -15,11 +15,11 @@ den Stand berichten | to report on progress | وضعیت پیشرفت را گز�
 Ressourcen einplanen | to allocate resources | منابع در نظر گرفتن
 das Ergebnis abnehmen | to sign off the deliverable | نتیجه‌ی کار را تحویل گرفتن و تأیید کردن
 ins Hintertreffen geraten | to fall behind | عقب ماندن
-unter Dach und Fach bringen | to get something wrapped up | کار را سرانجام دادن
+unter Dach und Fach bringen | to get something wrapped up | کار را به سرانجام رساندن
 Die Zeit drängt. | Time is pressing. | وقت تنگ است.
 jemanden ins Boot holen | to bring someone on board | کسی را در کار شریک کردن
 in die Hose gehen | to go pear-shaped | خراب از آب درآمدن
-am gleichen Strang vorbeireden | to talk at cross purposes | حرف همدیگر را نفهمیدن
+aneinander vorbeireden | to talk at cross purposes | حرف همدیگر را نفهمیدن
 Wir liegen zwei Wochen hinter dem Plan. | We're two weeks behind schedule. | دو هفته از برنامه عقبیم.
 Bis wann brauchen Sie das Angebot? | By when do you need the quote? | تا کی پیشنهاد قیمت را لازم دارید؟
 Wer ist dafür zuständig? | Who's responsible for that? | مسئول این کار کیست؟

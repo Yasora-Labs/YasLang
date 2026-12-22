@@ -3,7 +3,7 @@
 die Umkleidekabine | the fitting room | اتاق پرو
 die Konfektionsgröße | the clothing size | سایز لباس
 der Schnitt | the cut | برش لباس
-die Passform | the fit | خوش‌فرمیِ لباس روی تن
+die Passform | the fit | فرم نشستن لباس روی تن
 das Schaufenster | the shop window | ویترین
 die Kleiderstange | the clothes rail | رگال لباس
 der Kleiderbügel | the hanger | چوب‌لباسی
@@ -31,7 +31,7 @@ Das ist überhaupt nicht mein Stil. | That's not my style at all. | این اص�
 Die Farbe macht dich blass. | That colour washes you out. | این رنگ صورتت را بی‌روح نشان می‌دهد.
 Sie ist immer top gestylt. | She's always immaculately styled. | همیشه خوش‌تیپِ تمام‌عیار است.
 Die Hose zwickt ein bisschen. | The trousers are a bit tight. | شلوار یک کم تنگ است.
-Das Teil ist mein absolutes Lieblingsstück. | That piece is my absolute favourite. | این تکه عزیزترین لباس من است.
+Das Teil ist mein absolutes Lieblingsstück. | That piece is my absolute favourite. | این محبوب‌ترین لباس من است.
 Das sieht aus wie aus Omas Zeiten. | That looks like something from granny's day. | انگار مال عهد بوق است.
 Das ist mir eine Spur zu gewagt. | That's a touch too daring for me. | این برای من کمی زیادی جسورانه است.
 Das Hemd spannt an den Schultern. | The shirt is tight across the shoulders. | پیراهن روی شانه‌ها می‌کشد.

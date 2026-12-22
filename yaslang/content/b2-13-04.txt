@@ -27,7 +27,7 @@ ein Praktikum im Kindergarten absolvieren | to do a placement at a kindergarten 
 Die Kinder tanzen mir auf der Nase herum. | The children walk all over me. | بچه‌ها سوارم شده‌اند.
 Bei ihm ist der Groschen gefallen. | The penny has dropped for him. | تازه دوزاریش افتاد.
 Ich habe Nerven wie Drahtseile. | I have nerves of steel. | اعصابم فولادی است.
-Sie ist ein Überflieger. | She's a real high-flyer. | بچه‌ی نابغه‌ای است.
+Sie ist ein Überflieger. | She's a real high-flyer. | او فوق‌العاده بااستعداد و موفق است.
 Er schwänzt ständig. | He's always skipping class. | مدام از کلاس جیم می‌شود.
 Die Rasselbande ist kaum zu bändigen. | That rowdy bunch is hard to handle. | این دارودسته‌ی شلوغ را نمی‌شود مهار کرد.
 Da muss man ein dickes Fell haben. | You need a thick skin for that. | برای این کار باید پوست‌کلفت بود.
@@ -43,7 +43,7 @@ Gibt es eine Warteliste für die Kita? | Is there a waiting list for the daycare
 Die Kinder dürfen bei Regen drinnen spielen. | The children can play indoors when it rains. | بچه‌ها وقتی باران می‌آید می‌توانند داخل بازی کنند.
 Ich unterrichte Mathe in der Mittelstufe. | I teach maths to the middle years. | در دوره‌ی متوسطه‌ی اول ریاضی درس می‌دهم.
 Hat er irgendwelche Unverträglichkeiten? | Does he have any food intolerances? | به غذای خاصی حساسیت دارد؟
-Die Versetzung ist gefährdet. | He may not be moved up to the next year. | ممکن است پایه را رد شود.
+Die Versetzung ist gefährdet. | He may not be moved up to the next year. | ممکن است مردود شود.
 Wir arbeiten viel in kleinen Gruppen. | We do a lot of work in small groups. | بیشتر در گروه‌های کوچک کار می‌کنیم.
 Sie braucht beim Lesen noch Unterstützung. | She still needs help with reading. | هنوز در خواندن به کمک احتیاج دارد.
 Morgen fällt die erste Stunde aus. | The first lesson is cancelled tomorrow. | فردا زنگ اول تشکیل نمی‌شود.

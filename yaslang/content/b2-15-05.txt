@@ -18,7 +18,6 @@ einen Port freigeben | to open a port | یک پورت را باز کردن
 den Datenverkehr überwachen | to monitor traffic | ترافیک شبکه را زیر نظر گرفتن
 die Verbindung trennen | to disconnect | اتصال را قطع کردن
 einen Server anpingen | to ping a server | سرور را پینگ کردن
-Kabel verlegen | to lay cables | کابل‌کشی کردن
 das Netz segmentieren | to segment the network | شبکه را به بخش‌ها تقسیم کردن
 über einen Proxy laufen | to go through a proxy | از طریق پروکسی رد شدن
 eine Domain auflösen | to resolve a domain | دامنه را به آدرس تبدیل کردن
@@ -31,7 +30,6 @@ ein Funkloch | a dead spot | نقطه‌ی بدون آنتن
 im Schneckentempo | at a snail's pace | لاک‌پشتی
 Jetzt steht die Verbindung. | Now we're connected. | حالا وصل شد.
 Da kommt nichts an. | Nothing's getting through. | هیچ چیزی نمی‌رسد.
-den Wackelkandidaten austauschen | to replace the dodgy part | قطعه‌ی مشکوک را عوض کردن
 Das Gerät bekommt keine IP-Adresse. | The device isn't getting an IP address. | دستگاه آدرس IP نمی‌گیرد.
 DHCP verteilt die Adressen automatisch. | DHCP hands out addresses automatically. | ‏DHCP آدرس‌ها را خودکار تخصیص می‌دهد.
 Die Firewall blockiert diesen Port. | The firewall is blocking this port. | فایروال این پورت را مسدود کرده است.

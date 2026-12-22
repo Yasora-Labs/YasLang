@@ -1,6 +1,6 @@
 # Programmieren | Programming
 ## JavaScript & TypeScript | JavaScript & TypeScript
-das Versprechen | the promise | پرامیس
+das Promise | the promise | پرامیس
 das Ereignis | the event | رویداد
 der Geltungsbereich | the scope | دامنه‌ی دسترسی
 die Pfeilfunktion | the arrow function | تابع پیکانی
@@ -29,7 +29,7 @@ auf den Zug aufspringen | to jump on the bandwagon | دنبال موج رفتن
 Jeden Tag ein neues Framework! | A new framework every day! | هر روز یک فریم‌ورک تازه!
 Da blickt keiner mehr durch. | Nobody can make head or tail of it any more. | دیگر هیچ‌کس از آن سر در نمی‌آورد.
 Das ist mit heißer Nadel gestrickt. | That's been cobbled together in a rush. | سرهم‌بندی‌شده و عجله‌ای است.
-typisch JavaScript! | typical JavaScript! | از دست این جاوااسکریپت!
+Typisch JavaScript! | Typical JavaScript! | از دست این جاوااسکریپت!
 den Überblick verlieren | to lose track | سررشته‌ی کار از دست رفتن
 Bei mir klappt's, keine Ahnung, warum. | It works for me, no idea why. | برای من کار می‌کند، نمی‌دانم چرا.
 Die Funktion gibt undefined zurück. | The function returns undefined. | تابع مقدار undefined برمی‌گرداند.

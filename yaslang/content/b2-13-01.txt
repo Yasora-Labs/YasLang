@@ -7,7 +7,7 @@ das Pflichtenheft | the requirements specification | سند الزامات فن�
 die Baugruppe | the assembly | مجموعه‌ی مونتاژی
 die Stückzahl | the output quantity | تیراژ تولید
 der Schichtleiter | the shift supervisor | سرشیفت
-eine Maschine einrichten | to set up a machine | تنظیم کردن دستگاه
+eine Maschine einrichten | to set up a machine | دستگاه را تنظیم کردن
 Bauteile montieren | to assemble components | قطعات را مونتاژ کردن
 die Vorgaben einhalten | to meet the specifications | الزامات را رعایت کردن
 einen Fehler eingrenzen | to narrow down a fault | محدوده‌ی خطا را مشخص کردن
@@ -15,7 +15,7 @@ die Produktion hochfahren | to ramp up production | تولید را بالا ب�
 die Anlage stilllegen | to shut the plant down | از کار انداختن دستگاه
 in Serie gehen | to go into series production | به تولید انبوه رسیدن
 einen Belastungstest durchführen | to carry out a load test | آزمون بارگذاری انجام دادن
-Messwerte protokollieren | to log readings | ثبت کردن مقادیر اندازه‌گیری‌شده
+Messwerte protokollieren | to log readings | مقادیر اندازه‌گیری‌شده را ثبت کردن
 ein Ersatzteil nachbestellen | to reorder a spare part | قطعه‌ی یدکی را دوباره سفارش دادن
 die Arbeitsabläufe optimieren | to optimise workflows | فرایندهای کاری را بهینه کردن
 eine Schwachstelle beheben | to fix a weak point | نقطه‌ضعف را برطرف کردن

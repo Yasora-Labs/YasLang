@@ -25,7 +25,7 @@ eine Schwachstelle aufdecken | to uncover a weak point | نقطه‌ضعفی ر�
 die Serienfertigung anlaufen lassen | to start series production | تولید انبوه را آغاز کردن
 ein Gutachten erstellen | to prepare an expert report | گزارش کارشناسی تهیه کردن
 die Statik prüfen | to check the structural calculations | محاسبات ایستایی سازه را بررسی کردن
-mit CAD arbeiten | to work with CAD | با نرم‌افزار کد کار کردن
+mit CAD arbeiten | to work with CAD | با نرم‌افزار CAD کار کردن
 Stillstandzeiten verringern | to reduce downtime | زمان توقف دستگاه را کم کردن
 ein Praktiker sein | to be a hands-on person | آدم اهل عمل بودن
 auf Herz und Nieren prüfen | to put through its paces | موبه‌مو آزمودن

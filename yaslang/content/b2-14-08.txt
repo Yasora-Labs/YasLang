@@ -22,7 +22,7 @@ eine Betaversion verteilen | to distribute a beta | نسخه‌ی آزمایشی
 die Oberfläche deklarativ beschreiben | to describe the UI declaratively | رابط کاربری را اعلانی توصیف کردن
 ein Zertifikat erneuern | to renew a certificate | یک گواهی را تمدید کردن
 den Dunkelmodus unterstützen | to support dark mode | از حالت تاریک پشتیبانی کردن
-Auslöser für Haptik einbauen | to add haptic feedback | بازخورد لرزشی اضافه کردن
+haptisches Feedback einbauen | to add haptic feedback | بازخورد لرزشی اضافه کردن
 grünes Licht bekommen | to get the green light | چراغ سبز گرفتن
 Da heißt es Daumen drücken. | Time to keep our fingers crossed. | حالا باید دعا کنیم.
 pingelig sein | to be picky | وسواسی و سخت‌گیر بودن

@@ -114,7 +114,7 @@ die Angehörigen behutsam informieren | to inform the relatives sensitively | م
 Meine Approbation ist beantragt. | I have applied for my medical licence. | درخواست پروانه‌ی پزشکی‌ام را داده‌ام.
 Bei Unsicherheit hole ich lieber eine zweite Meinung ein. | If I'm unsure, I'd rather get a second opinion. | اگر مطمئن نباشم ترجیح می‌دهم نظر دوم بگیرم.
 ## Interview: Handwerk & Technik | Interview: Skilled Trades
-der Gesellenbrief | the journeyman's certificate | گواهی‌نامه‌ی استادکاری مقدماتی
+der Gesellenbrief | the journeyman's certificate | گواهی‌نامهٔ پایان کارآموزی فنی
 Ich kann Schaltpläne sicher lesen. | I'm confident reading circuit diagrams. | نقشه‌های مدار را خوب می‌خوانم.
 Haben Sie schon auf Montage gearbeitet? | Have you worked on installation jobs away from home? | تا حالا کار نصب خارج از شهر انجام داده‌اید؟
 Arbeitssicherheit steht für mich an erster Stelle. | Safety at work comes first for me. | ایمنی کار برای من در اولویت است.
@@ -140,7 +140,7 @@ Klingeln Sie, wenn Sie beim Aufstehen Hilfe brauchen. | Ring if you need help ge
 Wir behalten Sie zur Beobachtung über Nacht hier. | We'll keep you in overnight for observation. | امشب شما را تحت نظر نگه می‌داریم.
 Der Arzt hat ihn gestern krankgeschrieben. | The doctor signed him off sick yesterday. | دکتر دیروز برایش گواهی استعلاجی نوشت.
 ## Bildung & Erziehung | Teaching & Childcare
-ein Kind individuell fördern | to support a child individually | به کودک متناسب با خودش کمک رشد دادن
+ein Kind individuell fördern | to support a child individually | به رشد کودک متناسب با خودش کمک کردن
 einen Streit zwischen Kindern schlichten | to settle a quarrel between children | دعوای بچه‌ها را فیصله دادن
 Die Klasse ist heute kaum zu bändigen. | The class is almost impossible to control today. | امروز اصلاً نمی‌شود کلاس را آرام کرد.
 ## Vertrieb & Marketing | Sales & Marketing
@@ -192,7 +192,7 @@ Tisch sieben wartet schon ewig aufs Essen. | Table seven has been waiting ages f
 Darf es noch etwas zum Nachtisch sein? | Would you like anything for dessert? | دسر هم میل دارید؟
 Frühstück gibt es von sieben bis halb elf. | Breakfast is served from seven to half past ten. | صبحانه از هفت تا ده و نیم سرو می‌شود.
 Wir sind für heute Abend restlos ausgebucht. | We're fully booked for this evening. | امشب همه‌ی جاها رزرو شده است.
-Ist jemandem an diesem Tisch eine Unverträglichkeit bekannt? | Does anyone at this table have a food intolerance? | کسی سر این میز به غذایی حساسیت دارد؟
+Hat jemand am Tisch eine Unverträglichkeit? | Does anyone at the table have a food intolerance? | کسی سر این میز به غذایی حساسیت دارد؟
 Ich übernehme morgen deine Schicht. | I'll cover your shift tomorrow. | فردا من به جای تو شیفت می‌ایستم.
 ## Handwerk | Skilled Trades
 der Sicherungskasten | the fuse box | جعبه‌فیوز

@@ -3,7 +3,7 @@
 das Lager | the warehouse | انبار
 der Gabelstapler | the forklift truck | لیفتراک
 die Palette | the pallet | پالت
-der Lieferschein | the delivery note | حواله‌ی تحویل
+der Lieferschein | the delivery note | برگه‌ی تحویل کالا
 der Wareneingang | incoming goods | بخش دریافت کالا
 die Inventur | the stocktaking | انبارگردانی
 der Lagerbestand | the stock level | موجودی انبار
@@ -35,7 +35,7 @@ Der Artikel ist zurzeit nicht vorrätig. | The item is currently out of stock. |
 Der Fahrer steht schon an der Rampe. | The driver is already waiting at the ramp. | راننده کنار سکو منتظر است.
 Die Sendung wird morgen zugestellt. | The shipment will be delivered tomorrow. | مرسوله فردا تحویل می‌شود.
 Bitte prüfen Sie die Ware auf Schäden. | Please check the goods for damage. | لطفاً کالا را از نظر آسیب بررسی کنید.
-Die Stückzahl stimmt nicht mit dem Schein überein. | The quantity doesn't match the note. | تعداد با حواله نمی‌خواند.
+Die Stückzahl stimmt nicht mit dem Schein überein. | The quantity doesn't match the note. | تعداد با برگه‌ی تحویل نمی‌خواند.
 Vorsicht, zerbrechlich! | Careful, fragile! | احتیاط، شکستنی!
 Die Container hängen im Hafen fest. | The containers are stuck at the port. | کانتینرها در بندر گیر کرده‌اند.
 Wann trifft die nächste Lieferung ein? | When does the next delivery arrive? | محموله‌ی بعدی کی می‌رسد؟

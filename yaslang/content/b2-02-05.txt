@@ -15,7 +15,7 @@ der Verlauf | the chat history | تاریخچه‌ی گفتگو
 eine Nachricht tippen | to type a message | پیام تایپ کردن
 jemandem kurz schreiben | to drop someone a line | یک پیام کوتاه به کسی دادن
 eine Nachricht löschen | to delete a message | پیامی را پاک کردن
-jemanden in eine Gruppe hinzufügen | to add someone to a group | کسی را به گروه اضافه کردن
+jemanden zu einer Gruppe hinzufügen | to add someone to a group | کسی را به گروه اضافه کردن
 einen Chat stummschalten | to mute a chat | گفتگویی را بی‌صدا کردن
 eine Nummer blockieren | to block a number | شماره‌ای را مسدود کردن
 jemandem den Standort schicken | to send someone your location | موقعیت مکانی را برای کسی فرستادن

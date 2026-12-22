@@ -2,7 +2,7 @@
 ## Post & Pakete | Post & Parcels
 die Sendung | the consignment | مرسوله
 das Einschreiben | the registered letter | نامه‌ی سفارشی
-der Zusteller | the delivery person | پستچی تحویل‌دهنده
+der Zusteller | the delivery person | مأمور تحویل مرسوله
 die Benachrichtigungskarte | the delivery notice card | برگه‌ی اطلاع مراجعه‌ی پست
 der Rücksendeschein | the returns label | برچسب مرجوعی
 ein Paket aufgeben | to post a parcel | بسته‌ای را پست کردن
@@ -32,7 +32,7 @@ Wann kommt die Lieferung an? | When will the delivery arrive? | بسته کی م
 Laut Sendungsverfolgung wurde es zugestellt. | According to tracking it was delivered. | طبق رهگیری تحویل داده شده.
 Mein Paket ist nicht angekommen. | My parcel hasn't arrived. | بسته‌ام نرسیده.
 Können Sie nachforschen, wo es ist? | Can you trace where it is? | می‌توانید پیگیری کنید کجاست؟
-Bitte ausweisen, wenn Sie abholen. | Please show ID when collecting. | موقع تحویل گرفتن کارت شناسایی نشان دهید.
+Bitte weisen Sie sich bei der Abholung aus. | Please show ID when collecting. | لطفاً موقع تحویل گرفتن کارت شناسایی نشان دهید.
 Die Abholfrist beträgt sieben Tage. | You have seven days to collect it. | مهلت تحویل گرفتن هفت روز است.
 Der Inhalt ist beschädigt. | The contents are damaged. | محتویات آسیب دیده.
 Ich habe die falsche Größe geliefert bekommen. | I was sent the wrong size. | سایز اشتباه برایم فرستاده‌اند.

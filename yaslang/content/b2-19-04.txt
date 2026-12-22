@@ -6,7 +6,7 @@ die Erderwärmung | global warming | گرمایش زمین
 das Treibhausgas | the greenhouse gas | گاز گلخانه‌ای
 die Luftverschmutzung | air pollution | آلودگی هوا
 die Mülltrennung | waste separation | تفکیک زباله
-die Solaranlage | the solar panel system | سیستم خورشیدی
+die Solaranlage | the solar panel system | سامانهٔ پنل خورشیدی
 der Artenschutz | species protection | حفاظت از گونه‌ها
 der CO2-Fußabdruck | the carbon footprint | ردپای کربن
 die Umwelt schützen | to protect the environment | از محیط زیست محافظت کردن
@@ -25,13 +25,13 @@ das Greenwashing | greenwashing | سبزشویی
 Es ist fünf vor zwölf. | It's almost too late. | وقت تقریباً تمام شده است.
 ein Tropfen auf den heißen Stein | a drop in the ocean | یک قطره در برابر دریا
 Nach mir die Sintflut. | I'll be gone, so who cares. | بعد از من دنیا را آب ببرد.
-ein Umweltmuffel sein | to not care about green issues | به محیط زیست بی‌خیال بودن
+ein Umweltmuffel sein | to not care about green issues | نسبت به محیط زیست بی‌خیال بودن
 die Augen vor etwas verschließen | to turn a blind eye to something | چشم روی چیزی بستن
 Jeder Einzelne kann etwas beitragen. | Every individual can contribute. | هر کسی می‌تواند سهمی داشته باشد.
 Die Sommer werden immer heißer und trockener. | Summers are getting hotter and drier. | تابستان‌ها هر سال گرم‌تر و خشک‌تر می‌شوند.
 Die Gletscher schmelzen schneller als erwartet. | The glaciers are melting faster than expected. | یخچال‌ها سریع‌تر از انتظار آب می‌شوند.
 Der Meeresspiegel steigt langsam, aber stetig. | Sea level is rising slowly but steadily. | سطح دریا آرام ولی پیوسته بالا می‌آید.
-In welche Tonne gehört der Joghurtbecher? | Which bin does the yoghurt pot go in? | لیوان ماست را توی کدام سطل بیندازم؟
+In welche Tonne gehört der Joghurtbecher? | Which bin does the yoghurt pot go in? | ظرف خالی ماست را توی کدام سطل بیندازم؟
 Ich fahre lieber mit dem Rad, das ist klimafreundlicher. | I prefer to cycle; it's better for the climate. | ترجیح می‌دهم با دوچرخه بروم، برای اقلیم بهتر است.
 Kurzstreckenflüge sollte man möglichst vermeiden. | Short-haul flights should be avoided where possible. | بهتر است تا می‌شود از پروازهای کوتاه پرهیز کرد.
 Die Stadt will bis 2040 klimaneutral werden. | The city aims to be climate-neutral by 2040. | شهر می‌خواهد تا ۲۰۴۰ کربن‌خنثی شود.

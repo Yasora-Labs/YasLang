@@ -2,15 +2,13 @@
 ## Abkürzungen | Abbreviations
 die Abkürzung | the abbreviation | کوته‌نوشت
 das Akronym | the acronym | سرواژه
-der Kurzbegriff | the short term | واژه‌ی کوتاه‌شده
 die Langform | the full form | شکل کامل
-der Punkt hinter der Abkürzung | the full stop after the abbreviation | نقطه‌ی بعد از کوته‌نوشت
 z. B. (zum Beispiel) | e.g. (for example) | مثلاً
 d. h. (das heißt) | i.e. (that is) | یعنی
 usw. (und so weiter) | etc. (and so on) | و غیره
 bzw. (beziehungsweise) | or rather, respectively | یا به عبارتی، به ترتیب
 ggf. (gegebenenfalls) | if applicable | در صورت لزوم
-evtl. (eventuell) | possibly | احتمالاً
+evtl. (eventuell) | possibly | شاید
 ca. (circa) | approx. (approximately) | تقریباً
 inkl. (inklusive) | incl. (including) | شاملِ
 exkl. (exklusive) | excl. (excluding) | بدون احتساب
@@ -29,7 +27,7 @@ der Lkw (Lastkraftwagen) | the lorry | کامیون
 Was heißt diese Abkürzung? | What does this abbreviation mean? | این مخفف یعنی چه؟
 Wofür steht „ggf.“? | What does "ggf." stand for? | «ggf.» مخفف چیست؟
 Könnten Sie das bitte ausschreiben? | Could you write that out, please? | می‌شود لطفاً کاملش را بنویسید؟
-Die Miete ist inkl. Nebenkosten. | The rent includes the service charges. | اجاره با هزینه‌های جانبی است.
+Die Miete ist inkl. Nebenkosten. | The rent includes the service charges. | هزینه‌های جانبی توی اجاره حساب شده.
 Bitte z. Hd. Frau Weber schicken. | Please send it for the attention of Ms Weber. | لطفاً به دست خانم وبر بفرستید.
 Das Büro ist im 2. OG. | The office is on the second floor. | دفتر در طبقه‌ی دوم است.
 Die Fahrt dauert ca. drei Std. | The journey takes approx. three hours. | سفر تقریباً سه ساعت طول می‌کشد.

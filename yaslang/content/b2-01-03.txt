@@ -14,8 +14,7 @@ jemandem die Tür aufhalten | to hold the door for someone | در را برای 
 mit jemandem auf gutem Fuß stehen | to be on good terms with someone | با کسی رابطه‌ی خوبی داشتن
 sich beim Vermieter melden | to contact the landlord | به صاحبخانه خبر دادن
 Stellen Sie das bitte nicht in den Flur. | Please don't leave that in the hallway. | لطفاً آن را در راهرو نگذارید.
-Könnten Sie den Briefkasten leeren? | Could you empty our letterbox? | می‌شود صندوق پستمان را خالی کنید؟
-Ein Stück Kuchen für Sie. | A slice of cake for you. | یک تکه کیک برای شما.
+Könnten Sie den Briefkasten leeren? | Could you empty the letterbox? | می‌شود صندوق پست را خالی کنید؟
 ## Einladungen & Verabredungen | Invitations & Plans
 Hast du Lust, mitzukommen? | Fancy coming along? | حوصله داری بیایی؟
 Wir würden uns freuen, wenn du kommst. | We'd be delighted if you came. | خوشحال می‌شویم بیایی.
@@ -37,11 +36,10 @@ die Zusage | the acceptance | پاسخ مثبت
 die Absage | the refusal | پاسخ منفی
 die Verabredung zum Essen | the dinner arrangement | قرار شام
 der Treffpunkt | the meeting point | محل قرار
-die Uhrzeit | the time of day | ساعت
 die Einweihungsparty | the housewarming party | مهمانی خانه‌ی نو
 der Ehrengast | the guest of honour | مهمان ویژه
 die Gästeliste | the guest list | فهرست مهمانان
-das Mitbringsel | the little present for the host | سوغات کوچک
+das Mitbringsel | the little present for the host | هدیه‌ی کوچک برای میزبان
 der Terminkalender | the appointment diary | دفتر قرارها
 jemanden einladen | to invite someone | کسی را دعوت کردن
 eine Einladung annehmen | to accept an invitation | دعوت را پذیرفتن
@@ -134,7 +132,6 @@ Ich wollte dich nicht verletzen. | I didn't mean to hurt you. | نمی‌خوا�
 Schon vergessen. | Already forgotten. | فراموشش کن.
 Kann jedem mal passieren. | It could happen to anyone. | برای هر کسی پیش می‌آید.
 die Bitte | the request | خواهش
-der Gefallen auf Gegenseitigkeit | the mutual favour | لطف متقابل
 der Dank | the thanks | سپاس
 die Dankbarkeit | the gratitude | قدردانی
 die Entschuldigung | the apology | پوزش

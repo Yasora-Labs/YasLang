@@ -17,7 +17,7 @@ den Hörer auflegen | to hang up the receiver | گوشی را گذاشتن
 eine Nachricht hinterlassen | to leave a message | پیغام گذاشتن
 jemandem etwas ausrichten | to pass a message on to someone | پیغامی را به کسی رساندن
 sich verwählen | to dial the wrong number | شماره را اشتباه گرفتن
-jemanden zurückrufen | to call someone back | به کسی زنگ برگشتی زدن
+jemanden zurückrufen | to call someone back | دوباره به کسی زنگ زدن
 jemanden erreichen | to get hold of someone | با کسی تماس گرفتن و پیدایش کردن
 das Gespräch beenden | to end the call | مکالمه را تمام کردن
 in der Leitung bleiben | to hold the line | پشت خط ماندن

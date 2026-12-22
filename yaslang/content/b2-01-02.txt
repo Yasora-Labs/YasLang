@@ -16,13 +16,13 @@ Ich bin ein eingefleischter Fußballfan. | I'm a die-hard football fan. | طرف
 Ich bin eher der praktische Typ. | I'm more the practical type. | من بیشتر آدم عملی‌ام.
 Ich bin nah am Wasser gebaut. | I cry easily. | اشکم دم مشکم است.
 sich einen Namen machen | to make a name for yourself | اسمی برای خود دست‌وپا کردن
-kein unbeschriebenes Blatt sein | to be no stranger | ناشناخته نبودن
+kein unbeschriebenes Blatt sein | to already have a reputation | از قبل سابقه‌ای داشتن
 der Quereinsteiger | the career changer | کسی که از رشته‌ی دیگر آمده
 ## Smalltalk | Small Talk
 Der Sommer lässt auf sich warten. | Summer is taking its time. | تابستان ناز می‌کند.
 Alles beim Alten. | Nothing's changed. | همان آش و همان کاسه.
 Was treibst du so? | What have you been up to? | این روزها چه می‌کنی؟
-Die Baustelle nimmt auch kein Ende. | Those roadworks go on for ever. | این کارگاه هم تمامی ندارد.
+Die Baustelle nimmt auch kein Ende. | Those roadworks go on for ever. | این عملیات ساختمانی هم تمامی ندارد.
 Man kommt ja zu nichts mehr. | There's no time for anything any more. | دیگر به هیچ کاری نمی‌رسیم.
 Da ist was dran. | There's something in that. | بی‌راه هم نمی‌گویی.
 ## Familie | Family
@@ -31,7 +31,7 @@ Wir feiern Silvester im engsten Kreis. | We're seeing in the new year with close
 Über Geld wird bei uns nicht gesprochen. | We don't talk about money at home. | در خانه‌ی ما حرف پول زده نمی‌شود.
 Wir haben das Haus von den Großeltern geerbt. | We inherited the house from our grandparents. | خانه از پدربزرگ و مادربزرگ به ما ارث رسید.
 ein Kind zur Welt bringen | to give birth to a child | بچه به دنیا آوردن
-jemandem den Rücken freihalten | to hold the fort for someone | پشت کسی را خالی نگذاشتن
+jemandem den Rücken freihalten | to hold the fort for someone | بارِ کارها را از دوش کسی برداشتن
 ## Freunde | Friends
 Er nimmt nie ein Blatt vor den Mund. | He never minces his words. | هیچ‌وقت حرفش را نمی‌خورد.
 Du bist mir ja ein schöner Freund! | A fine friend you are! | عجب رفیقی هستی تو!
@@ -46,7 +46,7 @@ alte Zeiten aufleben lassen | to relive old times | یاد ایام کردن
 Ich habe mich Hals über Kopf verliebt. | I've fallen head over heels in love. | یک دل نه صد دل عاشق شدم.
 Liebe auf den ersten Blick | love at first sight | عشق در نگاه اول
 Schmetterlinge im Bauch haben | to have butterflies in your stomach | دل توی دل نبودن
-ein Auge auf jemanden werfen | to have your eye on someone | چشم کسی را گرفتن
+ein Auge auf jemanden werfen | to have your eye on someone | گلوی آدم پیش کسی گیر کردن
 mit jemandem flirten | to flirt with someone | با کسی لاس زدن
 jemanden nach einem Date fragen | to ask someone out | کسی را به قرار دعوت کردن
 Darf ich dich auf einen Kaffee einladen? | Can I buy you a coffee? | یک قهوه مهمانم می‌شوی؟
@@ -56,7 +56,7 @@ Wir sind jetzt fest zusammen. | We're officially together now. | دیگر رسم
 Du bedeutest mir sehr viel. | You mean a lot to me. | برایم خیلی ارزش داری.
 Du fehlst mir jede Minute. | I miss you every minute. | هر لحظه دلم برایت تنگ است.
 der Lebensgefährte | the life partner | شریک زندگی
-die bessere Hälfte | the better half | نیمه‌ی گمشده
+die bessere Hälfte | the better half | نیمه‌ی بهتر (همسر)
 der Schwarm | the crush | کسی که دلت پیشش است
 die Fernbeziehung | the long-distance relationship | رابطه‌ی راه دور
 die Verlobung | the engagement | نامزدی
@@ -84,7 +84,7 @@ Händchen halten | to hold hands | دست در دست بودن
 die rosarote Brille tragen | to see everything through rose-tinted glasses | با عینک خوش‌بینی عاشقانه دیدن
 Alte Liebe rostet nicht. | Old love never dies. | عشق قدیمی کهنه نمی‌شود.
 Gegensätze ziehen sich an. | Opposites attract. | ضدها همدیگر را جذب می‌کنند.
-der Korb | the rejection from a date | جواب رد عاطفی
+jemandem einen Korb geben | to turn someone down | به کسی جواب رد دادن
 Er trägt sie auf Händen. | He treats her like a queen. | او را روی چشمش می‌گذارد.
 ## Nachbarn | Neighbours
 die Nachbarschaft | the neighbourhood | همسایگی

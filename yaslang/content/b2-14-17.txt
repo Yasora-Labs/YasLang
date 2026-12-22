@@ -30,7 +30,6 @@ ein Kartenhaus | a house of cards | خانه‌ی پوشالی
 über das Ziel hinausschießen | to overshoot the mark | زیاده‌روی کردن
 die eierlegende Wollmilchsau | the all-singing, all-dancing solution | چیزی که همه‌کاره باشد و همه‌چیز را یک‌جا داشته باشد
 Spaghetticode | spaghetti code | کد درهم‌وبرهم
-Stück für Stück | bit by bit | ذره‌ذره
 Das rächt sich später. | That'll come back to bite you. | بعداً تاوانش را می‌دهی.
 Die Geschäftslogik gehört nicht in die Oberfläche. | Business logic doesn't belong in the UI. | منطق کسب‌وکار جایش در رابط کاربری نیست.
 Wir sollten nicht gleich überkonstruieren. | We shouldn't over-engineer it from the start. | از همان اول نباید زیادی پیچیده‌اش کنیم.

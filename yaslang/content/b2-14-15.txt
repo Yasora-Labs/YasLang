@@ -31,7 +31,7 @@ an einem Strang ziehen | to pull together | همه یک‌صدا و هم‌جه�
 Sieht gut aus, rein damit! | Looks good, ship it! | خوب است، بزن برود!
 kurz mal drüberschauen | to give it a quick once-over | یک نگاه گذرا انداختن
 das Kind beim Namen nennen | to call a spade a spade | بی‌پرده اسمِ چیزها را گفتن
-jemandem auf die Füße treten | to tread on someone's toes | به کسی برخوردن
+jemandem auf die Füße treten | to tread on someone's toes | کسی را رنجاندن
 Kannst du dir meinen Pull Request ansehen? | Can you look at my pull request? | می‌توانی پول‌ریکوئست من را ببینی؟
 Ich habe ein paar kleine Anmerkungen. | I've got a few minor comments. | چند تا نکته‌ی کوچک دارم.
 Der Commit ist viel zu groß zum Prüfen. | The commit is far too big to review. | این کامیت برای بازبینی خیلی بزرگ است.

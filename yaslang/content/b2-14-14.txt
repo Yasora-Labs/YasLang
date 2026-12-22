@@ -32,7 +32,7 @@ Dieser Test ist wackelig und muss repariert werden. | This test is flaky and nee
 Hohe Abdeckung bedeutet nicht automatisch gute Tests. | High coverage doesn't automatically mean good tests. | پوشش بالا لزوماً به معنی تست خوب نیست.
 Schreib zuerst einen Test, der den Fehler nachstellt. | First write a test that reproduces the bug. | اول تستی بنویس که همان خطا را نشان بدهد.
 Wer hat die Funktion vor dem Release getestet? | Who tested the feature before the release? | چه کسی این قابلیت را قبل از انتشار تست کرده؟
-Dafür fehlt uns leider die Zeit, ist aber keine Ausrede. | We don't have time for it, unfortunately, but that's no excuse. | متأسفانه وقتش را نداریم، ولی این بهانه نمی‌شود.
+Zeitmangel ist keine Ausrede, um Tests wegzulassen. | Lack of time is no excuse for skipping tests. | کمبود وقت بهانه‌ای برای ننوشتن تست نیست.
 Die Testdaten dürfen keine echten Kundendaten enthalten. | The test data mustn't contain real customer data. | داده‌ی آزمایشی نباید اطلاعات واقعی مشتری‌ها را داشته باشد.
 Was passiert, wenn jemand eine negative Zahl eingibt? | What happens if someone enters a negative number? | اگر کسی عدد منفی وارد کند چه می‌شود؟
 Ein guter Test ist unabhängig von den anderen. | A good test is independent of the others. | تست خوب به تست‌های دیگر وابسته نیست.

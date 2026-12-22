@@ -28,7 +28,7 @@ den Wein dekantieren | to decant the wine | شراب را در تنگ ریختن
 Ich sterbe vor Durst. | I'm dying of thirst. | دارم از تشنگی هلاک می‌شوم.
 Die Cola ist schon abgestanden. | The cola's gone flat. | کولا گازش پریده.
 Darauf trinken wir! | We'll drink to that! | به افتخارش می‌نوشیم!
-Er trinkt wie ein Loch. | He drinks like a fish. | مثل اسفنج می‌خورد.
+Er säuft wie ein Loch. | He drinks like a fish. | مثل اسفنج می‌خورد.
 Abwarten und Tee trinken. | Let's wait and see. | صبر کنیم ببینیم چه می‌شود.
 Das ist nur ein Tropfen auf den heißen Stein. | It's only a drop in the ocean. | قطره‌ای در برابر دریاست.
 Ich hole uns schnell was zu trinken. | I'll quickly get us something to drink. | سریع یک نوشیدنی برایمان می‌آورم.
@@ -47,6 +47,6 @@ Alkoholische Getränke gibt es erst ab 16 oder 18. | Alcohol is only sold to peo
 Selbstgemachte Limonade schmeckt viel besser. | Home-made lemonade tastes much better. | لیموناد خانگی خیلی خوشمزه‌تر است.
 Ein heißer Kakao tut bei Kälte gut. | A hot cocoa is nice when it's cold. | در سرما یک کاکائوی داغ می‌چسبد.
 Bring bitte zwei Kisten Wasser vom Getränkemarkt mit. | Please bring two crates of water from the drinks store. | لطفاً دو جعبه آب از فروشگاه نوشیدنی بیاور.
-Die Kanne ist leer, ich koche neuen. | The pot's empty, I'll make some more. | قوری خالی است، دوباره دم می‌کنم.
+Die Kanne ist leer, ich koche neuen Tee. | The pot's empty, I'll make more tea. | قوری خالی است، دوباره چای دم می‌کنم.
 eisgekühlt servieren | to serve ice-cold | تگری سرو کردن
 Trink aus, wir müssen los. | Drink up, we've got to go. | سر بکش، باید برویم.

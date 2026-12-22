@@ -14,7 +14,7 @@ der Blinker | the indicator | چراغ راهنما
 der Tankdeckel | the fuel cap | درِ باک
 auf den toten Winkel achten | to watch the blind spot | حواس به نقطه‌ی کور بودن
 den Motor anlassen | to start the engine | ماشین را روشن کردن
-den Motor abwürgen | to stall the engine | ماشین را خاموش کردنِ ناخواسته
+den Motor abwürgen | to stall the engine | ماشین را ناخواسته خاموش کردن
 einen Gang höher schalten | to shift up a gear | دنده را بالا بردن
 in den Rückwärtsgang schalten | to put it into reverse | دنده‌عقب گرفتن
 rückwärts einparken | to reverse into a parking space | دنده‌عقب پارک کردن

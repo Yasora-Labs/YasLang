@@ -6,11 +6,11 @@ die Kuh | the cow | گاو ماده
 das Schaf | the sheep | گوسفند
 die Ziege | the goat | بز
 das Huhn | the hen | مرغ
-die Leine | the lead | قلاده و بند
+die Leine | the lead | بند قلاده
 die Katze füttern | to feed the cat | به گربه غذا دادن
 das Katzenklo reinigen | to clean the litter tray | خاک گربه را تمیز کردن
 ein Haustier halten | to keep a pet | حیوان خانگی نگه داشتن
-den Hund an die Leine nehmen | to put the dog on the lead | قلاده‌ی سگ را بستن
+den Hund an die Leine nehmen | to put the dog on the lead | بند قلادهٔ سگ را بستن
 den Hund erziehen | to train the dog | سگ را تربیت کردن
 ein Tier impfen lassen | to have an animal vaccinated | به حیوان واکسن زدن
 eine Katze kastrieren lassen | to have a cat neutered | گربه را عقیم کردن
@@ -36,7 +36,7 @@ Der Hund gehorcht aufs Wort. | The dog obeys every command. | سگ حرف‌شن
 Ich bin gegen Katzenhaare allergisch. | I'm allergic to cat hair. | به موی گربه حساسیت دارم.
 Die Hühner laufen bei uns frei herum. | Our hens roam freely. | مرغ‌های ما آزاد می‌گردند.
 Der Hahn kräht schon vor Sonnenaufgang. | The cockerel crows before sunrise. | خروس پیش از طلوع آفتاب می‌خواند.
-Ist der Hund gechipt und versichert? | Is the dog microchipped and insured? | سگ میکروچیپ و بیمه دارد؟
+Ist der Hund gechippt und versichert? | Is the dog microchipped and insured? | سگ میکروچیپ و بیمه دارد؟
 Ein Hund braucht viel Auslauf. | A dog needs plenty of exercise. | سگ به تحرک زیادی نیاز دارد.
 Das Pferd scheut vor lauten Geräuschen. | The horse shies at loud noises. | اسب از صدای بلند رم می‌کند.
 Wir haben den Hund einschläfern lassen müssen. | We had to have the dog put down. | مجبور شدیم سگ را خلاص کنیم.

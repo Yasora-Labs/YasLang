@@ -38,7 +38,7 @@ Gib den Variablen sprechende Namen. | Give your variables meaningful names. | ب
 Der Index beginnt bei null. | The index starts at zero. | اندیس از صفر شروع می‌شود.
 Welche Programmiersprache würdest du Anfängern empfehlen? | Which programming language would you recommend to beginners? | کدام زبان برنامه‌نویسی را به مبتدی‌ها پیشنهاد می‌کنی؟
 Ich habe mir das Programmieren selbst beigebracht. | I taught myself to program. | برنامه‌نویسی را خودم یاد گرفته‌ام.
-Kannst du mir Rekursion an einem Beispiel erklären? | Can you explain recursion to me with an example? | می‌توانی بازگشت را با یک مثال برایم توضیح بدهی؟
+Kannst du mir Rekursion an einem Beispiel erklären? | Can you explain recursion to me with an example? | می‌توانی فراخوانی بازگشتی را با یک مثال برایم توضیح بدهی؟
 Der Compiler meldet einen Syntaxfehler. | The compiler is reporting a syntax error. | کامپایلر خطای نحوی می‌دهد.
 Am Anfang sieht alles komplizierter aus, als es ist. | At first everything looks more complicated than it is. | اولش همه‌چیز پیچیده‌تر از چیزی که هست به نظر می‌رسد.
 Die Konstante darf nicht nachträglich geändert werden. | The constant mustn't be changed afterwards. | ثابت را نباید بعداً تغییر داد.

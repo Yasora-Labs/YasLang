@@ -2,7 +2,7 @@
 ## Kochen & Rezepte | Cooking & Recipes
 die Zubereitung | the preparation | طرز تهیه
 die Garzeit | the cooking time | زمان پخت
-die Prise | the pinch | نوک قاشق
+die Prise | the pinch | یک سرانگشت
 der Esslöffel | the tablespoon | قاشق غذاخوری
 der Teelöffel | the teaspoon | قاشق چای‌خوری
 die Messerspitze | the knife tip | سر چاقو
@@ -14,7 +14,7 @@ die Beilage | the side dish | مخلفات کنار غذا
 die Vorspeise | the starter | پیش‌غذا
 Wasser zum Kochen bringen | to bring water to the boil | آب را به جوش آوردن
 auf kleiner Flamme köcheln lassen | to let it simmer on a low heat | با شعلهٔ کم ملایم پختن
-mit Brühe ablöschen | to deglaze with stock | با آب گوشت دیگ را نم زدن
+mit Brühe ablöschen | to deglaze with stock | ته قابلمه را با آب گوشت حل کردن
 gut umrühren | to stir well | خوب هم زدن
 etwas abschmecken | to season to taste | چشیدن و مزه را تنظیم کردن
 etwas über Nacht ziehen lassen | to leave something to marinate overnight | چیزی را شب تا صبح خواباندن
@@ -25,9 +25,8 @@ Das brennt gleich an! | That's about to burn! | الان ته می‌گیرد!
 Mir ist das Essen total missraten. | The meal turned out a total disaster. | غذایم حسابی خراب شد.
 Ich habe das aus dem Ärmel geschüttelt. | I just whipped that up. | سرپایی سرهمش کردم.
 Das schmeckt wie bei Muttern. | It tastes just like mum's cooking. | مزهٔ دستپخت مامان را می‌دهد.
-Das ist ein gefundenes Fressen. | That's a real gift. | این لقمهٔ آماده است.
+Das ist ein gefundenes Fressen. | That's a real gift. | عجب لقمهٔ چرب و نرمی!
 Jetzt haben wir die Suppe auszulöffeln. | Now we have to face the consequences. | حالا باید تاوانش را بدهیم.
-seinen Senf dazugeben | to put in one's two pence worth | اظهار فضل کردن
 Wie lange muss das noch köcheln? | How much longer does this need to simmer? | این چقدر دیگر باید بجوشد؟
 Hast du schon Salz drangemacht? | Have you added salt yet? | نمک زدی؟
 Misch das Mehl erst mit etwas kaltem Wasser an. | Mix the flour with a little cold water first. | اول آرد را با کمی آب سرد حل کن.

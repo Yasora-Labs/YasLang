@@ -24,12 +24,10 @@ der Europäischen Union angehören | to belong to the European Union | عضو ا
 eine Sprache verlernen | to forget a language | زبانی را از یاد بردن
 die Wurzeln in Griechenland haben | to have Greek roots | ریشه‌ی یونانی داشتن
 ein Weltenbummler | a globetrotter | جهانگرد دوره‌گرد
-andere Länder, andere Sitten | when in Rome | هر جا رسمی دارد
+andere Länder, andere Sitten | other countries, other customs | هر جا رسمی دارد
 Das kommt mir spanisch vor. | That strikes me as fishy. | یک کاسه‌ای زیر نیم‌کاسه است.
-polnische Wurzeln | Polish ancestry | اصل و نسب لهستانی
 in aller Herren Länder | all over the world | در چهارگوشه‌ی دنیا
 ein echter Berliner | a true Berliner | برلینی اصیل
-Ich verstehe nur Spanisch. | It's all double Dutch to me. | انگار دارند چینی حرف می‌زنند.
 Woher kommen Sie ursprünglich? | Where are you from originally? | اصالتاً اهل کجا هستید؟
 Welche Sprachen sprechen Sie zu Hause? | Which languages do you speak at home? | در خانه به چه زبانی حرف می‌زنید؟
 Ich bin in Teheran geboren und in Köln aufgewachsen. | I was born in Tehran and grew up in Cologne. | در تهران به دنیا آمده‌ام و در کلن بزرگ شده‌ام.
@@ -44,8 +42,6 @@ Er hat einen deutschen und einen iranischen Pass. | He has a German and an Irani
 In welchem Land hast du studiert? | Which country did you study in? | در کدام کشور درس خواندی؟
 Vorurteile über Nationalitäten nerven mich. | Stereotypes about nationalities annoy me. | کلیشه‌ها درباره‌ی ملیت‌ها کلافه‌ام می‌کند.
 die Amtssprache | the official language | زبان رسمی
-die Einwanderin | the female immigrant | زن مهاجر
 der Staatenlose | the stateless person | فرد بی‌تابعیت
 der Nachbarstaat | the neighbouring country | کشور همسایه
-das Morgenland | the Orient, in old-fashioned usage | مشرق‌زمین
 Ägypten liegt größtenteils in Afrika. | Most of Egypt is in Africa. | بیشتر خاک مصر در آفریقاست.

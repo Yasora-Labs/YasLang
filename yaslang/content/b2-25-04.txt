@@ -15,16 +15,15 @@ sich beim Hausarzt registrieren | to register with a GP | پیش پزشک خان
 höflich Schlange stehen | to queue politely | مؤدبانه در صف ایستادن
 zur Miete wohnen | to rent your home | اجاره‌نشین بودن
 in Fuß und Zoll rechnen | to work in feet and inches | با فوت و اینچ حساب کردن
-das Zeitgefühl umstellen | to adjust to the time difference | خود را با اختلاف ساعت وفق دادن
+sich an die Zeitverschiebung gewöhnen | to adjust to the time difference | خود را با اختلاف ساعت وفق دادن
 nach Hause telefonieren | to ring home | به خانه زنگ زدن
 Geld in die Heimat überweisen | to send money back home | به وطن پول فرستادن
 ein Visum sponsern | to sponsor a visa | اسپانسر ویزا شدن
 für eine Firma in der Heimat remote arbeiten | to work remotely for a company back home | دورکاری برای شرکتی در وطن
 sich auf Small Talk einlassen | to join in the small talk | وارد گپ سرسری شدن
-beim Rechtsabbiegen umdenken | to rethink how you turn at junctions | سر پیچ‌ها طور دیگری فکر کردن
 ein Konto ohne Adresse beantragen | to apply for an account with no fixed address | بدون آدرس ثابت درخواست حساب دادن
 die Sprachbarriere überwinden | to overcome the language barrier | از سد زبان گذشتن
-nicht mein Bier | not my cup of tea or my business | به من مربوط نیست
+nicht mein Bier | none of my business | به من مربوط نیست
 sich wie ein Fisch auf dem Trockenen fühlen | to feel like a fish out of water | مثل ماهی بیرون از آب بودن
 „Wie geht's?“ ist dort oft nur eine Begrüßung. | "How are you?" is often just a greeting there. | آنجا «حالت چطوره؟» اغلب فقط سلام است.
 Kannst du das bitte buchstabieren? | Can you spell that, please? | می‌شود لطفاً هجی‌اش کنی؟
@@ -40,9 +39,7 @@ Die Uni verlangt einen Sprachtest. | The university requires a language test. | 
 Welche Behörde ist für das Visum zuständig? | Which authority deals with visas? | کدام اداره مسئول ویزاست؟
 In der Kneipe bestellt man direkt am Tresen. | In a pub you order straight at the bar. | در میخانه مستقیم سر پیشخوان سفارش می‌دهند.
 Manche Witze verstehe ich immer noch nicht. | Some jokes still go over my head. | بعضی شوخی‌ها را هنوز نمی‌گیرم.
-der Feiertag am Montag | the bank holiday | تعطیلی دوشنبه
 die Zeitzone | the time zone | منطقه‌ی زمانی
-der Akzent aus dem Norden | the northern accent | لهجه‌ی شمالی
 die Anzahlung auf die Wohnung | the holding deposit on a flat | بیعانه‌ی خانه
 die Referenz vom Vorvermieter | the landlord reference | معرفی‌نامه از صاحب‌خانه‌ی قبلی
 die Meile | the mile | مایل

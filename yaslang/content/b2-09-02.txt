@@ -10,12 +10,12 @@ die Mannschaftsaufstellung | the team line-up | ترکیب تیم
 der Spielstand | the score | نتیجه‌ی لحظه‌ای بازی
 das Turnier | the tournament | تورنمنت
 der Tischtennisball | the table tennis ball | توپ پینگ‌پنگ
-den Aufschlag haben | to be serving | سرویس زدن در دست کسی بودن
+den Aufschlag haben | to be serving | نوبت سرویس داشتن
 einen Korb werfen | to shoot a basket | توپ را در سبد انداختن
 den Ball ins Aus schlagen | to hit the ball out | توپ را به بیرون زدن
 den Ball übers Netz spielen | to play the ball over the net | توپ را از روی تور فرستادن
 einen Satz verlieren | to lose a set | یک ست را باختن
-den Schläger bespannen lassen | to have a racket restrung | دادن راکت برای زه‌کشی
+den Schläger bespannen lassen | to have a racket restrung | راکت را برای زه‌کشی دادن
 eine Auszeit nehmen | to call a time-out | تقاضای وقت استراحت کردن
 die Regeln einhalten | to stick to the rules | قوانین را رعایت کردن
 einen Platz reservieren | to book a court | زمین رزرو کردن

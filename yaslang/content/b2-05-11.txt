@@ -14,7 +14,7 @@ die Minze | the mint | نعناع
 der Bockshornklee | the fenugreek | شنبلیله
 großzügig würzen | to season generously | حسابی ادویه زدن
 mit Salz und Pfeffer würzen | to season with salt and pepper | با نمک و فلفل مزه‌دار کردن
-eine Prise Zucker dazugeben | to add a pinch of sugar | یک نوک قاشق شکر اضافه کردن
+eine Prise Zucker dazugeben | to add a pinch of sugar | یک ذره شکر اضافه کردن
 Safran in heißem Wasser auflösen | to steep saffron in hot water | زعفران را در آب داغ دم کردن
 Gewürze im Öl anrösten | to toast spices in oil | ادویه را در روغن تفت دادن
 Pfeffer frisch mahlen | to grind pepper fresh | فلفل تازه آسیاب کردن
@@ -29,7 +29,7 @@ eine Zutat weglassen | to leave out an ingredient | یک ماده را حذف ک
 Da fehlt noch das gewisse Etwas. | It lacks that certain something. | یک چیزی کم دارد که به آن جان بدهد.
 Da hat sich der Koch verliebt. | The cook must be in love, it's oversalted. | آشپز عاشق شده که این‌قدر شور کرده.
 Er gibt immer seinen Senf dazu. | He always has to have his say. | همیشه باید نظرش را بپراند.
-Die Sache ist gepfeffert. | It's a hefty business. | قضیه حسابی تند و سنگین است.
+gepfefferte Preise | steep prices | قیمت‌های گزاف
 Sie hat Pfeffer im Hintern. | She's got ants in her pants. | یک جا بند نمی‌شود.
 Geh doch hin, wo der Pfeffer wächst! | Go and jump in a lake! | برو گمشو آن‌جا که عرب نی انداخت!
 Kein Salz in die Wunde streuen. | Don't rub salt into the wound. | نمک روی زخم نپاش.

@@ -5,7 +5,7 @@ die Konserve | the tinned food | کنسرو
 die Tiefkühlkost | the frozen food | مواد غذایی منجمد
 das Mindesthaltbarkeitsdatum | the best-before date | تاریخ «بهترین زمان مصرف»
 das Verbrauchsdatum | the use-by date | تاریخ انقضا
-das Haltbarmittel | the preservative | مادهٔ نگهدارنده
+das Konservierungsmittel | the preservative | مادهٔ نگهدارنده
 der Zusatzstoff | the additive | مادهٔ افزودنی
 die Zutatenliste | the list of ingredients | فهرست مواد تشکیل‌دهنده
 das Vollkornprodukt | the wholegrain product | محصول سبوس‌دار
@@ -47,6 +47,5 @@ Darf es ein bisschen mehr sein? | Is it all right if it's a bit over? | کمی �
 Ich würde das gern reklamieren, die Dose ist verbeult. | I'd like to return this; the tin is dented. | می‌خواهم این را برگردانم، قوطی‌اش قُر شده.
 Frische Ware kommt immer dienstags rein. | Fresh stock always comes in on Tuesdays. | جنس تازه همیشه سه‌شنبه‌ها می‌آید.
 Die Butter ist schon wieder teurer geworden. | Butter has gone up again. | کره باز گران‌تر شده.
-Ich habe die Hälfte im Laden vergessen. | I left half of it in the shop. | نصف خریدها را در مغازه جا گذاشتم.
 Ohne Liste vergesse ich die Hälfte. | Without a list I forget half of it. | بدون لیست نصف چیزها یادم می‌رود.
 Riech mal an der Sahne, ist die noch gut? | Smell the cream, is it still all right? | خامه را بو کن ببین هنوز سالم است؟

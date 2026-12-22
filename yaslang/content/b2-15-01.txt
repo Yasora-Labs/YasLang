@@ -10,7 +10,7 @@ das Betriebssystem | the operating system | سیستم‌عامل
 die externe Festplatte | the external drive | هارد اکسترنال
 den Rechner hochfahren | to boot up the computer | کامپیوتر را روشن کردن
 den Computer herunterfahren | to shut down the computer | کامپیوتر را خاموش کردن
-in den Ruhezustand versetzen | to put into hibernation | به حالت خواب زمستانی بردن
+in den Ruhezustand versetzen | to put into hibernation | به حالت هایبرنیت بردن
 ein Programm deinstallieren | to uninstall a program | یک برنامه را حذف کردن
 die Treiber aktualisieren | to update the drivers | درایورها را به‌روز کردن
 einen Stick einstecken | to plug in a USB stick | فلش را وصل کردن

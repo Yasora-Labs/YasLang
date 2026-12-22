@@ -2,7 +2,7 @@
 ## Social Media & Content | Social Media & Content
 die Reichweite | the reach | میزان دیده شدن
 der Kanal | the channel | کانال
-der Abonnent | the subscriber | دنبال‌کننده‌ی مشترک
+der Abonnent | the subscriber | مشترک کانال
 der Kommentar | the comment | نظر
 die Privatsphäre | privacy | حریم خصوصی
 der Algorithmus | the algorithm | الگوریتم

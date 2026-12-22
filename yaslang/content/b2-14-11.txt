@@ -40,7 +40,7 @@ Die Zugangsdaten gehören nicht in den Code. | Credentials don't belong in the c
 Der Aufruf läuft in eine Zeitüberschreitung. | The call is timing out. | فراخوانی به مهلت زمانی می‌خورد.
 Die Schnittstelle liefert höchstens hundert Einträge pro Seite. | The API returns at most a hundred entries per page. | این API در هر صفحه حداکثر صد مورد برمی‌گرداند.
 Habt ihr euch für REST oder GraphQL entschieden? | Have you gone for REST or GraphQL? | ‏REST را انتخاب کرده‌اید یا GraphQL؟
-Die Anfrage darf ruhig mehrfach ausgeführt werden, sie ist idempotent. | It's fine to run the request more than once, it's idempotent. | درخواست را می‌شود چند بار اجرا کرد، چون خاصیت idempotent دارد.
+Die Anfrage darf ruhig mehrfach ausgeführt werden, sie ist idempotent. | It's fine to run the request more than once, it's idempotent. | درخواست را می‌شود چند بار اجرا کرد، چون idempotent است.
 Wir müssen den Dienst kurz neu starten. | We need to restart the service briefly. | باید سرویس را یک لحظه راه‌اندازی دوباره کنیم.
 In den Logs steht nichts Auffälliges. | There's nothing unusual in the logs. | در لاگ‌ها چیز مشکوکی نیست.
 Bei hoher Last bricht die Datenbankverbindung ab. | The database connection drops under heavy load. | زیر بار سنگین اتصال پایگاه داده قطع می‌شود.

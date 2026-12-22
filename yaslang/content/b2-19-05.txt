@@ -16,7 +16,7 @@ Fuß fassen | to gain a foothold | جا افتادن
 jemanden diskriminieren | to discriminate against someone | علیه کسی تبعیض قائل شدن
 die Heimat verlassen | to leave one's homeland | وطن را ترک کردن
 sich ehrenamtlich engagieren | to do voluntary work | داوطلبانه فعالیت کردن
-den Aufenthalt verlängern | to extend one's residence | اقامت را تمدید کردن
+den Aufenthalt verlängern | to extend one's stay | اقامت را تمدید کردن
 zwischen zwei Kulturen aufwachsen | to grow up between two cultures | میان دو فرهنگ بزرگ شدن
 Vorurteile abbauen | to break down prejudice | پیش‌داوری‌ها را از بین بردن
 am öffentlichen Leben teilhaben | to take part in public life | در زندگی اجتماعی مشارکت داشتن
@@ -29,7 +29,7 @@ alle über einen Kamm scheren | to tar everyone with the same brush | همه ر�
 Seit wann leben Sie in Deutschland? | How long have you been living in Germany? | از کی در آلمان زندگی می‌کنید؟
 Mein Visum läuft nächsten Monat ab. | My visa expires next month. | ویزایم ماه بعد تمام می‌شود.
 Ohne Sprachkenntnisse ist der Einstieg sehr schwer. | Without the language, getting started is very hard. | بدون بلد بودن زبان، شروع خیلی سخت است.
-Ich besuche zurzeit einen Integrationskurs. | I'm currently attending an integration course. | الان دارم کلاس ادغام می‌روم.
+Ich besuche zurzeit einen Integrationskurs. | I'm currently attending an integration course. | الان دارم دورهٔ ادغام می‌گذرانم.
 Bei der Ausländerbehörde muss man lange auf Termine warten. | At the immigration office you wait ages for appointments. | در ادارهٔ اتباع خارجی باید مدت‌ها منتظر وقت ماند.
 Die Bevölkerung wird immer älter. | The population is getting older and older. | جمعیت روزبه‌روز پیرتر می‌شود.
 Viele Fachkräfte kommen aus dem Ausland. | Many skilled workers come from abroad. | خیلی از نیروهای متخصص از خارج می‌آیند.

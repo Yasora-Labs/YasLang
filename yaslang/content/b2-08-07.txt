@@ -28,7 +28,7 @@ in Lebensgefahr schweben | to be in mortal danger | در خطر مرگ بودن
 erste Anzeichen erkennen | to recognise the first signs | نشانه‌های اولیه را تشخیص دادن
 Er ist umgekippt. | He keeled over. | یکهو ولو شد روی زمین.
 Sie hat sich böse wehgetan. | She's hurt herself badly. | بدجوری آسیب دیده.
-Er blutet wie verrückt. | He's bleeding like mad. | خونش بند نمی‌آید.
+Er blutet wie verrückt. | He's bleeding like mad. | خیلی شدید خونریزی دارد.
 Rufen Sie sofort einen Krankenwagen! | Call an ambulance immediately! | فوراً آمبولانس خبر کنید!
 Die Notrufnummer ist in ganz Europa die 112. | The emergency number throughout Europe is 112. | شماره‌ی اضطراری در سراسر اروپا ۱۱۲ است.
 Wo genau sind Sie? | Where exactly are you? | دقیقاً کجا هستید؟
@@ -44,7 +44,7 @@ Drücken Sie fest auf die Wunde. | Press hard on the wound. | محکم روی ز
 Das Kind hat etwas Giftiges verschluckt. | The child has swallowed something poisonous. | بچه چیز سمی قورت داده.
 Sie hat eine heftige allergische Reaktion. | She's having a severe allergic reaction. | واکنش حساسیتی شدیدی نشان داده.
 Sein Gesicht hängt auf einer Seite herunter. | One side of his face is drooping. | یک طرف صورتش افتاده.
-Mir ist jemand ins Auto gefahren. | Someone has driven into my car. | یک نفر با ماشین به من زد.
+Mir ist jemand ins Auto gefahren. | Someone has driven into my car. | یک نفر زد به ماشینم.
 Ich glaube, mein Handgelenk ist gebrochen. | I think my wrist is broken. | فکر کنم مچ دستم شکسته.
 Die Wunde muss wahrscheinlich genäht werden. | The wound will probably need stitches. | زخم احتمالاً بخیه لازم دارد.
 Bei Feuer keinen Aufzug benutzen. | In case of fire, do not use the lift. | هنگام آتش‌سوزی از آسانسور استفاده نکنید.

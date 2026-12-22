@@ -46,5 +46,5 @@ die Babyschale | the infant car seat | کریر خودرویی نوزاد
 das Mutterschaftsgeld | the maternity pay | حقوق ایام زایمان
 die Wundschutzcreme | the nappy rash cream | کرم سوختگی پوشک
 der Nabel | the belly button | ناف
-die Rückbildung | the postnatal exercise course | ورزش‌های بعد از زایمان
+der Rückbildungskurs | the postnatal exercise class | کلاس ورزش بعد از زایمان
 Unser Sohn ist pünktlich zum Termin gekommen. | Our son arrived right on his due date. | پسرمان درست سر موعد به دنیا آمد.

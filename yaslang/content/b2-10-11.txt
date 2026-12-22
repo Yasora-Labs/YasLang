@@ -15,7 +15,7 @@ der Baumarkt | the DIY store | فروشگاه ابزار و مصالح
 einen Nagel einschlagen | to hammer in a nail | میخ کوبیدن
 eine Schraube festziehen | to tighten a screw | پیچ را سفت کردن
 die Wände streichen | to paint the walls | دیوارها را رنگ زدن
-ein Regal anbringen | to put up a shelf | طاقچه نصب کردن
+ein Regal anbringen | to put up a shelf | قفسه‌ی دیواری نصب کردن
 die Kanten abschleifen | to sand down the edges | لبه‌ها را سمباده زدن
 den Boden abkleben | to mask off the floor | کف را با چسب کاغذی پوشاندن
 ein Möbelstück zusammenbauen | to assemble a piece of furniture | مبلمان را سرهم کردن
@@ -32,7 +32,7 @@ Nach fest kommt ab. | Overtighten it and it snaps. | زیادی سفتش کنی 
 wie am Schnürchen klappen | to go like clockwork | مثل ساعت پیش رفتن
 Kannst du mir mal die Leiter halten? | Can you hold the ladder for me? | می‌شود نردبان را برایم نگه داری؟
 Die Schranktür klemmt. | The cupboard door is stuck. | در کمد گیر می‌کند.
-Der Wasserhahn tropft schon wieder. | The tap is dripping again. | شیر آب باز دارد چکه می‌کند.
+Der Wasserhahn tropft schon wieder. | The tap is dripping again. | شیر آب دوباره دارد چکه می‌کند.
 Wo finde ich hier passende Schrauben? | Where can I find matching screws here? | پیچ مناسبش را اینجا کجا پیدا کنم؟
 Lass die Farbe über Nacht trocknen. | Let the paint dry overnight. | بگذار رنگ شب تا صبح خشک شود.
 Stell vorher unbedingt den Strom ab. | Be sure to switch off the power first. | حتماً اول برق را قطع کن.

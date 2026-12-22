@@ -13,10 +13,10 @@ die Signatur | the email signature | امضای ایمیل
 die Empfangsbestätigung | the acknowledgement of receipt | رسید دریافت
 eine Datei anhängen | to attach a file | فایلی را پیوست کردن
 jemanden in Kopie setzen | to copy someone in | کسی را در رونوشت گذاشتن
-eine E-Mail weiterleiten | to forward an email | ایمیلی را هدایت کردن برای دیگری
+eine E-Mail weiterleiten | to forward an email | ایمیلی را فوروارد کردن
 allen antworten | to reply to all | به همه پاسخ دادن
 einen Termin bestätigen | to confirm an appointment | قرار را تأیید کردن
-um Rückmeldung bitten | to ask for a response | درخواست پاسخ کردن
+um Rückmeldung bitten | to ask for a response | خواستن که جواب بدهند
 Unterlagen nachreichen | to send documents later | مدارک را بعداً فرستادن
 Bezug nehmen auf | to refer to | اشاره کردن به
 sich für die Nachricht bedanken | to thank someone for the message | بابت پیام تشکر کردن

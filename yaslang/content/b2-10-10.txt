@@ -1,6 +1,6 @@
 # Unterhaltung & Hobbys | Entertainment & Hobbies
 ## Ausgehen & Feiern | Going Out & Parties
-die Kneipe | the pub | پاتوق نوشیدنی
+die Kneipe | the pub | میخانه
 die Disco | the club | دیسکو
 der Türsteher | the bouncer | مأمور دم در
 die Tanzfläche | the dance floor | سالن رقص
@@ -25,7 +25,7 @@ ein Partymuffel sein | to be a party pooper | اهل مهمانی نبودن
 blau sein | to be plastered | مست و پاتیل بودن
 sich verdrücken | to slip away | جیم شدن
 Das war eine Bombenstimmung! | The atmosphere was fantastic! | مجلس ترکانده بود!
-Stimmungskanone sein | to be the life and soul of the party | گرم‌کننده‌ی مجلس بودن
+eine Stimmungskanone sein | to be the life and soul of the party | گرم‌کننده‌ی مجلس بودن
 Hast du am Freitag schon was vor? | Have you got plans for Friday? | جمعه برنامه‌ای داری؟
 Kommst du heute Abend mit auf ein Bier? | Coming for a beer tonight? | امشب می‌آیی برویم یک چیزی بنوشیم؟
 Ich bin heute der Fahrer, ich trinke nichts. | I'm driving tonight, so I'm not drinking. | امشب راننده منم، چیزی نمی‌نوشم.

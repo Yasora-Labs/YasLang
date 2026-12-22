@@ -37,7 +37,7 @@ Die meisten Schlangen greifen nur an, wenn sie sich bedroht fühlen. | Most snak
 Am Abend quaken die Frösche am See. | In the evening the frogs croak by the lake. | غروب قورباغه‌ها کنار دریاچه قورقور می‌کنند.
 Aus Kaulquappen werden Frösche. | Tadpoles turn into frogs. | بچه‌قورباغه‌ها تبدیل به قورباغه می‌شوند.
 An der Wand klebt ein Gecko. | There's a gecko clinging to the wall. | یک مارمولک گکو به دیوار چسبیده.
-Ein Chamäleon passt sich seiner Stimmung farblich an. | A chameleon changes colour with its mood. | آفتاب‌پرست با حال‌وهوایش رنگ عوض می‌کند.
+Ein Chamäleon wechselt je nach Stimmung die Farbe. | A chameleon changes colour with its mood. | آفتاب‌پرست با حال‌وهوایش رنگ عوض می‌کند.
 Manche Schildkröten werden über hundert Jahre alt. | Some tortoises live for more than a hundred years. | بعضی لاک‌پشت‌ها بیش از صد سال عمر می‌کنند.
 Die Kobra richtet sich auf. | The cobra rears up. | کبرا سرش را بالا می‌آورد.
 Eine Python erwürgt ihre Opfer. | A python strangles its victims. | مار پیتون طعمه‌اش را خفه می‌کند.
