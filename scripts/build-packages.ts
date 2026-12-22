@@ -10,10 +10,10 @@ import { Etude } from "../src/core/engine.ts";
 const [source, out] = process.argv.slice(2);
 if (!source || !out) throw new Error("usage: build-packages.ts <collection dir> <out dir>");
 
-const VERSION = "3.0.0";
+const VERSION = "3.0.1";
 const PACKS = [
-  { id: "de-b2c1", language: "de", name: "German B2-C1 Rich V3", deck: "Reza Deutsch B2-C1" },
-  { id: "en-b2c1", language: "en", name: "English B2-C1 Rich V3", deck: "Reza English B2-C1" },
+  { id: "de-b2c1", language: "de", name: "German B2-C1 Rich V3", deck: "Reza Deutsch B2-C1", personal: "08 Persönliche Fehler" },
+  { id: "en-b2c1", language: "en", name: "English B2-C1 Rich V3", deck: "Reza English B2-C1", personal: "08 Personal Corrections" },
 ];
 // The English voice was trained on research-only data, so its recordings are never published.
 const UNLICENSED_AUDIO = "rls3_en_";
@@ -27,6 +27,9 @@ for (const row of etude.db.all<{ id: string; fields: string }>("SELECT id, field
   etude.db.run("UPDATE items SET fields = ? WHERE id = ?", JSON.stringify(fields), row.id);
 }
 
+// The learner's own mistakes are private and never published.
+for (const p of PACKS) etude.deleteDeck(`${p.deck}::${p.personal}`, { items: true });
+
 mkdirSync(out, { recursive: true });
 function file(name: string, pack: object) {
   const data = gzipSync(JSON.stringify(pack), { level: 9 });
@@ -34,7 +37,7 @@ function file(name: string, pack: object) {
   return { url: name, size: data.length, sha256: createHash("sha256").update(data).digest("hex") };
 }
 
-const packages = PACKS.map((p) => {
+const packages = PACKS.map(({ personal, ...p }) => {
   const { mediaFiles = {}, ...pack } = etude.exportPack({ deck: p.deck, name: p.name });
   const media = Object.entries(mediaFiles as Record<string, string>);
   // Sorted, so both languages share one voice file when they use the same recordings.
