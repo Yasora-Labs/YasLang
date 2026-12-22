@@ -11,7 +11,7 @@ import { ActionSheet, Tally } from "@/components/phone-shell";
 import { IconButton, modKey, StudyTop, Track } from "@/components/study-shell";
 import { useI18n } from "@/lib/i18n";
 import { formatTimer, type Phase } from "./session";
-import { Speed, VoiceSwitch } from "@/memora/speed";
+import { PersianSwitch, Speed, VoiceSwitch } from "@/memora/speed";
 import type { SettingsDraft } from "@/components/settings-model";
 
 interface StudyActions {
@@ -86,6 +86,7 @@ export function StudyHeader({
     <StudyTop title={title} crumb={deckPath} onBack={exit} backLabel={batch ? t("reviewGuide.openDeck") : undefined}>
       {__YASLANG__ && <VoiceSwitch />}
       {__YASLANG__ && <Speed deck={card?.deck} />}
+      {__YASLANG__ && <PersianSwitch />}
       {card && phase !== "done" && typeLabel(card.type) && <span className="st-tag max-md:hidden">{typeLabel(card.type)}</span>}
       {studyPrefs.showCardTimer && card && phase !== "done" && phase !== "loading" && (
         <CardElapsedTimer

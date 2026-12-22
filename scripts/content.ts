@@ -14,11 +14,11 @@ export function readContent(source: string): { areas: [string, string]; topics: 
 }
 
 /** topics.md by German subcategory name: the names of its category and itself, German then English. */
-export function readTopics(source: string): Map<string, { areas: [string, string]; topics: [string, string] }> {
+export function readTopics(source: string): Map<string, { areas: [string, string]; topics: [string, string]; levels: string }> {
   let areas: [string, string] = ["", ""];
   return new Map(source.split("\n").flatMap((line) => {
-    const [de = "", en = ""] = line.replace(/^(##|-) /, "").split("|").map((p) => p.trim());
+    const [de = "", en = "", levels = ""] = line.replace(/^(##|-) /, "").split("|").map((p) => p.trim());
     if (line.startsWith("## ")) areas = [de, en];
-    return line.startsWith("- ") ? [[de, { areas, topics: [de, en] as [string, string] }] as const] : [];
+    return line.startsWith("- ") ? [[de, { areas, topics: [de, en] as [string, string], levels }] as const] : [];
   }));
 }

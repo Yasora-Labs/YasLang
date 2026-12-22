@@ -5,7 +5,7 @@ import { navigate, useLocation } from "@/lib/router";
 import { topicOf } from "./icons";
 import { say, hush } from "./say";
 import { useText } from "./strings";
-import { useLoaded, Failed, tops, languageOf, short, inStudy, study } from "./screens";
+import { useLoaded, Failed, languageOf, short, inStudy, study } from "./screens";
 
 const tools = () => import("./category-tools");
 const CustomIcon = lazy(() => tools().then((x) => ({ default: x.CustomIcon })));
@@ -80,7 +80,9 @@ export function MemoraLibrary() {
   };
   const chosen = topic ? all.find((d) => d.name === topic) : undefined;
   const q = query.trim().toLowerCase();
-  const groups = tops(data ?? [])
+  // A level whose folders are still empty is listed too, after the ones with cards.
+  const groups = (data ?? []).filter((d) => d.depth === 0 && !d.archived && (d.cards > 0 || childrenOf(d).length))
+    .sort((a, b) => Number(!a.cards) - Number(!b.cards))
     .filter((top) => filter === "all" || languageOf(top.name) === filter)
     .map((top) => ({
       top,
@@ -137,7 +139,7 @@ export function MemoraLibrary() {
         <section key={top.id} className="mm-section">
           <h2><bdi dir="ltr">{short(top.name)}</bdi> · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-            <button type="button" className="mm-quiet" onClick={() => study(top.name)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}</button>
+            {top.cards > 0 && <button type="button" className="mm-quiet" onClick={() => study(top.name)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}</button>}
             <Suspense fallback={null}><NewCategory parent={top.name} changed={retry} /></Suspense>
           </div>
           <div className="mm-tiles">

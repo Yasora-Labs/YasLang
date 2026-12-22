@@ -14,7 +14,7 @@ import { readContent, readTopics } from "./content.ts";
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
 
-const VERSION = "3.5.0";
+const VERSION = "3.6.0";
 const MIN_APP = "1.3.0";
 // Voices need the app that has their engine.
 const VOICE_APP = "1.4.0";
@@ -89,6 +89,22 @@ for (const name of readdirSync(content).filter((f) => f.endsWith(".txt")).sort()
     }
   }
 }
+// A level with no written cards yet still gets its folders, to be filled later.
+const filled = new Set(PACKS.map((p) => p.level));
+/** An export leaves out decks without cards, so an empty level names its folders itself. */
+const folders = new Map<string, { name: string }[]>();
+for (const [i, l] of LANGUAGES.entries()) for (const [at, level] of LEVELS.entries()) {
+  if (filled.has(level)) continue;
+  for (const { areas, topics, levels } of tree.values()) {
+    const [from = "", to = from] = levels.split("-");
+    if (at < LEVELS.indexOf(from) || at > LEVELS.indexOf(to)) continue;
+    const name = `${l.deck} ${level}::${areas[i]}::${topics[i]}`;
+    etude.ensureDeck(name);
+    const id = `${l.code}-${level.toLowerCase()}`;
+    folders.set(id, [...(folders.get(id) ?? []), { name }]);
+  }
+  PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
+}
 PACKS.sort((a, b) => a.id.localeCompare(b.id));
 
 mkdirSync(out, { recursive: true });
@@ -121,7 +137,7 @@ const packages = PACKS.map((p) => {
     p.deck,
   ).map((c) => [c.item_id, c.face]);
   const cards = etude.db.get<{ n: number }>("SELECT COUNT(*) AS n FROM cards WHERE item_id IN (SELECT i.id FROM items i JOIN decks d ON d.id = i.deck_id WHERE d.name = ? OR d.name LIKE ? || '::%')", p.deck, p.deck)!.n;
-  const text = { ...pack, suspended, mediaFiles };
+  const text = { ...pack, decks: folders.get(p.id) ?? pack.decks, suspended, mediaFiles };
   return {
     ...p,
     version: VERSION,

@@ -937,6 +937,7 @@ export function boot(main, templateHtml, assets) {
     else if (msg.type === "midi-message") api?._midiMessage(msg);
     else if (msg.type === "media") retryMedia();
     else if (msg.type === "rate") setPlaybackRate(msg.rate);
+    else if (msg.type === "fa") document.body.dataset.fa = msg.show ? "on" : "off";
     else if (msg.type === "media-state") setMediaPending(!!msg.pending);
     else if (msg.type === "audio") {
       if (msg.action === "stop") stopCardAudio();

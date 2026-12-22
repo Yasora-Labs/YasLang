@@ -1,6 +1,6 @@
 // Which voice reads and how fast. Kept on this device.
 import { useEffect, useState } from "react";
-import { rate, setRate } from "./rate";
+import { persian, rate, setPersian, setRate } from "./rate";
 import { hush, setDeck } from "./say";
 import { choose, chosen, downloaded } from "./tts";
 import { navigate } from "@/lib/router";
@@ -38,5 +38,17 @@ export function VoiceSwitch() {
       {voices.map((v) => <option key={v.voice.parts.style} value={v.voice.parts.style}>{v.female ? t("♀ Female", "♀ Frau", "♀ زن") : t("♂ Male", "♂ Mann", "♂ مرد")}</option>)}
       <option value="more">{t("Download voices…", "Stimmen laden…", "دانلود صدا…")}</option>
     </select>
+  );
+}
+
+/** Shows or hides the Persian line under answers. */
+export function PersianSwitch() {
+  const { lang } = useText();
+  const [show, setShow] = useState(persian);
+  const label = lang === "de" ? "Persische Übersetzung" : lang === "fa" ? "ترجمه‌ی فارسی" : "Persian translation";
+  return (
+    <button type="button" className="mm-speed" aria-pressed={show} aria-label={label} title={label} style={show ? undefined : { opacity: 0.45, textDecoration: "line-through" }} onClick={() => { setPersian(!show); setShow(!show); }}>
+      فا
+    </button>
   );
 }
