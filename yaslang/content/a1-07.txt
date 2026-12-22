@@ -1,0 +1,62 @@
+# Lernen | Learning
+## Schule & Lernen | School & Learning
+die Schule | the school | مدرسه
+die Universität | the university | دانشگاه
+der Kurs | the course | دوره
+das Klassenzimmer | the classroom | کلاس درس
+der Schüler | the pupil | دانش‌آموز
+die Studentin | the student | دانشجو (زن)
+das Buch | the book | کتاب
+das Heft | the exercise book | دفتر
+der Stift | the pen | خودکار
+der Bleistift | the pencil | مداد
+der Radiergummi | the rubber | پاک‌کن
+das Papier | the paper | کاغذ
+die Tafel | the board | تخته
+die Hausaufgabe | the homework | تکلیف
+die Prüfung | the exam | امتحان
+die Note | the grade | نمره
+die Frage | the question | سؤال
+die Antwort | the answer | جواب
+das Wort | the word | کلمه
+der Satz | the sentence | جمله
+Ich gehe in den Deutschkurs. | I go to a German class. | به کلاس آلمانی می‌روم.
+Der Unterricht beginnt um neun. | The lesson starts at nine. | کلاس ساعت نه شروع می‌شود.
+Ich habe eine Frage. | I have a question. | یک سؤال دارم.
+Ich weiß es nicht. | I don't know. | نمی‌دانم.
+Ich habe es vergessen. | I've forgotten it. | فراموش کرده‌ام.
+Das ist richtig. | That's correct. | درست است.
+Das ist falsch. | That's wrong. | غلط است.
+Das ist schwer. | That's difficult. | سخت است.
+Das ist ganz einfach. | That's very easy. | خیلی آسان است.
+Lesen Sie bitte den Text. | Please read the text. | لطفاً متن را بخوانید.
+Schreiben Sie den Satz auf. | Write down the sentence. | جمله را بنویسید.
+Hören Sie gut zu. | Listen carefully. | خوب گوش کنید.
+Sprechen Sie mir nach. | Repeat after me. | بعد از من تکرار کنید.
+Öffnen Sie Seite zehn. | Open page ten. | صفحه‌ی ده را باز کنید.
+Wer fängt an? | Who wants to start? | کی شروع می‌کند؟
+Du bist dran. | It's your turn. | نوبت توست.
+Ich bin fertig mit der Aufgabe. | I've finished the task. | تمرین را تمام کرده‌ام.
+Ich muss für die Prüfung lernen. | I have to study for the exam. | باید برای امتحان درس بخوانم.
+Ich habe die Prüfung bestanden. | I passed the exam. | امتحان را قبول شدم.
+Er ist durchgefallen. | He failed. | او رد شد.
+Kannst du mir das erklären? | Can you explain that to me? | می‌توانی این را برایم توضیح بدهی؟
+Wie schreibt man das? | How do you write that? | این را چطور می‌نویسند؟
+Wie spricht man das aus? | How do you pronounce that? | این را چطور تلفظ می‌کنند؟
+Ich übe jeden Tag. | I practise every day. | هر روز تمرین می‌کنم.
+Übung macht den Meister. | Practice makes perfect. | کار نیکو کردن از پر کردن است.
+Ich mache Fortschritte. | I'm making progress. | دارم پیشرفت می‌کنم.
+das Alphabet | the alphabet | الفبا
+der Buchstabe | the letter | حرف (الفبا)
+die Zahl | the number | عدد
+das Wörterbuch | the dictionary | فرهنگ لغت
+die Übung | the exercise | تمرین
+der Fehler | the mistake | اشتباه
+die Lösung | the solution | راه‌حل
+das Beispiel | the example | مثال
+die Pause | the break | زنگ تفریح
+die Ferien | the school holidays | تعطیلات مدرسه
+das Zeugnis | the school report | کارنامه
+das Studium | the degree course | تحصیل دانشگاهی
+die Bibliothek | the library | کتابخانه
+der Rucksack | the rucksack | کوله‌پشتی

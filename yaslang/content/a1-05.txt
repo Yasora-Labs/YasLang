@@ -1,0 +1,69 @@
+# Gesundheit | Health
+## Gesundheit | Health
+der Kopf | the head | سر
+das Auge | the eye | چشم
+das Ohr | the ear | گوش
+die Nase | the nose | بینی
+der Mund | the mouth | دهان
+der Zahn | the tooth | دندان
+der Hals | the throat | گلو
+der Arm | the arm | دست (بازو)
+die Hand | the hand | دست
+der Finger | the finger | انگشت
+das Bein | the leg | پا (ساق)
+der Fuß | the foot | پا
+der Bauch | the stomach | شکم
+der Rücken | the back | کمر
+das Herz | the heart | قلب
+die Haut | the skin | پوست
+die Haare | the hair | مو
+das Gesicht | the face | صورت
+die Praxis | the doctor's surgery | مطب
+das Krankenhaus | the hospital | بیمارستان
+das Rezept | the prescription | نسخه
+die Tablette | the tablet | قرص
+das Pflaster | the plaster | چسب زخم
+die Versichertenkarte | the insurance card | کارت بیمه
+Ich bin krank. | I'm ill. | مریضم.
+Mir ist schlecht. | I feel sick. | حالم به هم می‌خورد.
+Mir ist kalt. | I'm cold. | سردم است.
+Mir ist warm. | I'm warm. | گرمم است.
+Ich habe Kopfschmerzen. | I have a headache. | سرم درد می‌کند.
+Ich habe Bauchschmerzen. | I have a stomach ache. | دلم درد می‌کند.
+Ich habe Halsschmerzen. | I have a sore throat. | گلویم درد می‌کند.
+Ich habe Zahnschmerzen. | I have toothache. | دندانم درد می‌کند.
+Mein Rücken tut weh. | My back hurts. | کمرم درد می‌کند.
+Ich habe Fieber. | I have a fever. | تب دارم.
+Ich habe Husten. | I have a cough. | سرفه می‌کنم.
+Ich habe Schnupfen. | I have a runny nose. | آبریزش بینی دارم.
+Ich habe mich erkältet. | I've caught a cold. | سرما خورده‌ام.
+Was fehlt Ihnen? | What seems to be the problem? | چه ناراحتی‌ای دارید؟
+Wo tut es weh? | Where does it hurt? | کجایتان درد می‌کند؟
+Seit wann? | Since when? | از کی؟
+Seit gestern. | Since yesterday. | از دیروز.
+Ich brauche einen Termin. | I need an appointment. | وقت می‌خواهم.
+Haben Sie morgen noch etwas frei? | Do you have anything free tomorrow? | فردا وقت خالی دارید؟
+Bitte nehmen Sie Platz. | Please take a seat. | لطفاً بنشینید.
+Atmen Sie tief ein. | Breathe in deeply. | نفس عمیق بکشید.
+Machen Sie den Mund auf. | Open your mouth. | دهانتان را باز کنید.
+Nehmen Sie das dreimal täglich. | Take this three times a day. | روزی سه بار مصرف کنید.
+Vor dem Essen oder danach? | Before or after meals? | قبل از غذا یا بعدش؟
+Bleiben Sie im Bett. | Stay in bed. | در رختخواب استراحت کنید.
+Trinken Sie viel Tee. | Drink plenty of tea. | زیاد چای بنوشید.
+Ich bin allergisch gegen Nüsse. | I'm allergic to nuts. | به آجیل حساسیت دارم.
+Rufen Sie einen Krankenwagen! | Call an ambulance! | آمبولانس خبر کنید!
+Hilfe! | Help! | کمک!
+Es ist ein Notfall. | It's an emergency. | اورژانسی است.
+Ich habe mich geschnitten. | I've cut myself. | دستم را بریدم.
+Er ist hingefallen. | He fell down. | او زمین خورد.
+Mir geht es schon besser. | I'm feeling better now. | حالم بهتر شده.
+Rauchen ist ungesund. | Smoking is unhealthy. | سیگار کشیدن برای سلامتی مضر است.
+Ich brauche etwas gegen Husten. | I need something for a cough. | دارویی برای سرفه می‌خواهم.
+die Erkältung | the cold | سرماخوردگی
+die Grippe | the flu | آنفلوانزا
+der Schmerz | the pain | درد
+die Salbe | the ointment | پماد
+die Spritze | the injection | آمپول
+der Verband | the bandage | باند
+die Untersuchung | the examination | معاینه
+gesund | healthy | سالم

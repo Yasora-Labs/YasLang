@@ -2,12 +2,14 @@
 // Usage: node scripts/build-packages.ts <collection dir> <voices dir> <out dir>
 // <voices dir> holds, in supertonic/, the files of https://huggingface.co/Supertone/supertonic-3
 // (onnx/, voice_styles/ and LICENSE). Cards carry no recordings: the app reads them aloud.
+// Levels written for this app are text files in yaslang/content.
 import { createHash } from "node:crypto";
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
 import { Etude } from "../src/core/engine.ts";
+import { readContent } from "./content.ts";
 
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
@@ -59,6 +61,23 @@ for (const l of LANGUAGES) {
   }
 }
 
+// One sentence in three languages serves both courses: each shows its own language first.
+const written = new Set<string>();
+const content = join(import.meta.dirname, "..", "yaslang", "content");
+for (const name of readdirSync(content).filter((f) => f.endsWith(".txt")).sort()) {
+  const level = name.split("-")[0]!.toUpperCase();
+  for (const { areas, topics, de, en, fa } of readContent(readFileSync(join(content, name), "utf8"))) {
+    for (const [i, l] of LANGUAGES.entries()) {
+      const [front, back] = i ? [en, de] : [de, en];
+      const id = `ym-${level.toLowerCase()}-${l.code}-${createHash("sha256").update(`${topics[i]}|${front}`).digest("hex").slice(0, 12)}`;
+      etude.upsertItem({ id, type: "basic", deck: `${l.deck} ${level}::${areas[i]}::${topics[i]}`, fields: { front, back, extra: fa } });
+      if (!written.has(`${l.code}-${level}`)) PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
+      written.add(`${l.code}-${level}`);
+    }
+  }
+}
+PACKS.sort((a, b) => a.id.localeCompare(b.id));
+
 mkdirSync(out, { recursive: true });
 function file(name: string, pack: object) {
   return raw(name, gzipSync(JSON.stringify(pack), { level: 9 }));
@@ -71,7 +90,8 @@ function raw(name: string, data: Uint8Array) {
 const packages = PACKS.map((p) => {
   const { mediaFiles = {}, ...pack } = etude.exportPack({ deck: p.deck, name: p.name });
   // Lists show the word being learned, not the record code in the first field.
-  for (const type of (pack.types ?? []) as { name?: string; titleField?: string; prepare?: string }[]) {
+  for (const type of (pack.types ?? []) as { id?: string; name?: string; titleField?: string; prepare?: string }[]) {
+    if (!type.id?.startsWith("anki-")) continue;
     // These types were converted before {{tts}} became a speak button.
     type.prepare = type.prepare?.replace("  out = out.replace(/\\{\\{hint:", () => `  out = out.replace(/\\{\\{tts ([a-z]{2})[^:{}]*:([^{}]+?)\\}\\}/g, function (m, lang, name) {
     var text = plain(field(String(name).trim()));
@@ -95,7 +115,7 @@ const packages = PACKS.map((p) => {
     units: pack.items.length,
     cards,
     minAppVersion: MIN_APP,
-    credits: "German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict. Voices: Supertonic 3 by Supertone (OpenRAIL-M).",
+    credits: (written.has(`${p.language}-${p.level}`) ? "Written for YasMemora." : "German IPA from Wiktionary (CC BY-SA). English IPA from ipa-dict.") + " Voices: Supertonic 3 by Supertone (OpenRAIL-M).",
     ...file(`${p.id}-${VERSION}.ypack`, text),
   };
 });

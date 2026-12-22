@@ -1,0 +1,69 @@
+# Welt | The World
+## Wetter & Natur | Weather & Nature
+Wie ist das Wetter? | What's the weather like? | هوا چطور است؟
+Die Sonne scheint. | The sun is shining. | آفتاب است.
+Es regnet. | It's raining. | باران می‌بارد.
+Es schneit. | It's snowing. | برف می‌بارد.
+Es ist windig. | It's windy. | باد می‌آید.
+Es ist bewölkt. | It's cloudy. | هوا ابری است.
+Es ist neblig. | It's foggy. | هوا مه‌آلود است.
+Es ist heiß. | It's hot. | هوا داغ است.
+Es ist kalt. | It's cold. | هوا سرد است.
+Heute ist es schön. | It's lovely today. | امروز هوا عالی است.
+So ein Mistwetter! | What awful weather! | عجب هوای بدی!
+Es sind zwanzig Grad. | It's twenty degrees. | بیست درجه است.
+Morgen soll es regnen. | It's supposed to rain tomorrow. | می‌گویند فردا باران می‌آید.
+Nimm einen Regenschirm mit. | Take an umbrella with you. | چتر با خودت ببر.
+Zieh dich warm an. | Dress warmly. | لباس گرم بپوش.
+der Regen | the rain | باران
+der Schnee | the snow | برف
+die Sonne | the sun | خورشید
+der Mond | the moon | ماه
+der Stern | the star | ستاره
+der Himmel | the sky | آسمان
+die Wolke | the cloud | ابر
+der Wind | the wind | باد
+das Gewitter | the thunderstorm | رعدوبرق
+der Regenbogen | the rainbow | رنگین‌کمان
+die Temperatur | the temperature | دما
+der Baum | the tree | درخت
+die Blume | the flower | گل
+das Gras | the grass | چمن
+das Blatt | the leaf | برگ
+der Wald | the forest | جنگل
+der Berg | the mountain | کوه
+der Fluss | the river | رودخانه
+der See | the lake | دریاچه
+das Meer | the sea | دریا
+der Strand | the beach | ساحل
+die Insel | the island | جزیره
+das Feld | the field | مزرعه
+die Wiese | the meadow | علفزار
+der Stein | the stone | سنگ
+der Sand | the sand | ماسه
+die Erde | the earth | زمین
+die Luft | the air | هوا
+das Tier | the animal | حیوان
+der Hund | the dog | سگ
+die Katze | the cat | گربه
+der Vogel | the bird | پرنده
+das Pferd | the horse | اسب
+die Kuh | the cow | گاو
+das Schaf | the sheep | گوسفند
+die Maus | the mouse | موش
+der Bär | the bear | خرس
+der Löwe | the lion | شیر (حیوان)
+der Elefant | the elephant | فیل
+der Schmetterling | the butterfly | پروانه
+die Biene | the bee | زنبور
+Die Vögel singen. | The birds are singing. | پرنده‌ها آواز می‌خوانند.
+Die Blumen blühen. | The flowers are blooming. | گل‌ها شکوفا شده‌اند.
+Die Blätter fallen. | The leaves are falling. | برگ‌ها می‌ریزند.
+Wir gehen im Wald spazieren. | We're going for a walk in the forest. | در جنگل قدم می‌زنیم.
+Das Meer ist ruhig. | The sea is calm. | دریا آرام است.
+Ich liebe die Natur. | I love nature. | من عاشق طبیعتم.
+Der Hund bellt. | The dog is barking. | سگ پارس می‌کند.
+Die Katze schläft. | The cat is sleeping. | گربه خواب است.
+Hast du ein Haustier? | Do you have a pet? | حیوان خانگی داری؟
+Vorsicht, der Hund beißt! | Careful, the dog bites! | مواظب باش، سگ گاز می‌گیرد!
+Es wird langsam dunkel. | It's getting dark. | هوا دارد تاریک می‌شود.

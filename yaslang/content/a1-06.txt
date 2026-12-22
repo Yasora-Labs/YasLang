@@ -1,0 +1,62 @@
+# Arbeit | Work
+## Arbeit | Work
+die Arbeit | the work | کار
+der Beruf | the profession | شغل
+die Firma | the company | شرکت
+das Büro | the office | دفتر کار
+der Chef | the boss | رئیس
+die Kollegin | the colleague | همکار (زن)
+der Arzt | the doctor | دکتر
+die Krankenschwester | the nurse | پرستار
+der Lehrer | the teacher | معلم
+der Ingenieur | the engineer | مهندس
+der Verkäufer | the shop assistant | فروشنده
+der Koch | the cook | آشپز
+der Fahrer | the driver | راننده
+die Friseurin | the hairdresser | آرایشگر
+der Computer | the computer | کامپیوتر
+der Drucker | the printer | چاپگر
+der Termin | the appointment | قرار، وقت
+die Besprechung | the meeting | جلسه
+der Urlaub | the holiday | مرخصی
+das Gehalt | the salary | حقوق
+Wo arbeitest du? | Where do you work? | کجا کار می‌کنی؟
+Ich arbeite bei einer Bank. | I work for a bank. | در یک بانک کار می‌کنم.
+Ich bin Programmiererin. | I'm a programmer. | من برنامه‌نویس هستم.
+Ich arbeite von zu Hause. | I work from home. | از خانه کار می‌کنم.
+Ich suche eine Stelle. | I'm looking for a job. | دنبال کار می‌گردم.
+Ich habe einen neuen Job. | I have a new job. | کار جدیدی پیدا کرده‌ام.
+Ich arbeite in Teilzeit. | I work part-time. | پاره‌وقت کار می‌کنم.
+Ich arbeite in Vollzeit. | I work full-time. | تمام‌وقت کار می‌کنم.
+Wann fängst du an? | When do you start? | کی شروع می‌کنی؟
+Ich habe um fünf Feierabend. | I finish work at five. | ساعت پنج کارم تمام می‌شود.
+Schönen Feierabend! | Enjoy your evening! | خسته نباشی!
+Ich habe heute frei. | I have today off. | امروز تعطیلم.
+Ich bin im Urlaub. | I'm on holiday. | در مرخصی هستم.
+Ich bin heute krank. | I'm ill today. | امروز مریضم.
+Die Besprechung beginnt um zehn. | The meeting starts at ten. | جلسه ساعت ده شروع می‌شود.
+Ich habe gleich einen Termin. | I have an appointment shortly. | تا چند دقیقه‌ی دیگر قرار دارم.
+Kann ich kurz stören? | Can I interrupt for a moment? | می‌شود یک لحظه مزاحم شوم؟
+Schick mir bitte die Datei. | Please send me the file. | لطفاً فایل را برایم بفرست.
+Ich schreibe eine E-Mail. | I'm writing an email. | دارم ایمیل می‌نویسم.
+Der Computer funktioniert nicht. | The computer isn't working. | کامپیوتر کار نمی‌کند.
+Wie ist dein Passwort? | What's your password? | رمز عبورت چیست؟
+Ich telefoniere gerade. | I'm on the phone. | دارم تلفنی صحبت می‌کنم.
+Herr Weber ist nicht da. | Mr Weber isn't in. | آقای وبر تشریف ندارند.
+Kann ich eine Nachricht hinterlassen? | Can I leave a message? | می‌توانم پیغام بگذارم؟
+Ich rufe später zurück. | I'll call back later. | بعداً دوباره زنگ می‌زنم.
+Meine Kollegen sind nett. | My colleagues are nice. | همکارانم خوب‌اند.
+Die Arbeit macht mir Spaß. | I enjoy the work. | از کارم لذت می‌برم.
+Heute ist viel los. | It's very busy today. | امروز خیلی شلوغ است.
+Ich schaffe das nicht allein. | I can't manage it alone. | تنهایی از پسش برنمی‌آیم.
+Gute Arbeit! | Good job! | کارت عالی بود!
+die Mittagspause | the lunch break | وقت ناهار
+das Praktikum | the internship | کارآموزی
+die Bewerbung | the application | درخواست کار
+der Lebenslauf | the CV | رزومه
+das Vorstellungsgespräch | the job interview | مصاحبه‌ی شغلی
+der Arbeitsvertrag | the employment contract | قرارداد کار
+die Überstunden | the overtime | اضافه‌کاری
+die Schicht | the shift | شیفت
+die Werkstatt | the workshop | کارگاه، تعمیرگاه
+die Fabrik | the factory | کارخانه

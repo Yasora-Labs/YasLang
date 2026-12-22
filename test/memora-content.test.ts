@@ -1,0 +1,19 @@
+import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { test } from "node:test";
+import { readContent } from "../scripts/content.ts";
+
+test("every content line is complete and no card repeats within a level", () => {
+  const dir = join(import.meta.dirname, "..", "yaslang", "content");
+  const levels = new Map<string, ReturnType<typeof readContent>>();
+  for (const name of readdirSync(dir).filter((f) => f.endsWith(".txt"))) {
+    const level = name.split("-")[0]!;
+    levels.set(level, [...(levels.get(level) ?? []), ...readContent(readFileSync(join(dir, name), "utf8"))]);
+  }
+  assert.ok(levels.size);
+  for (const [level, rows] of levels) {
+    for (const lang of ["de", "en"] as const) assert.equal(new Set(rows.map((r) => r[lang].toLowerCase())).size, rows.length, `${level} repeats a ${lang} card`);
+    for (const topic of new Set(rows.map((r) => r.topics[0]))) assert.ok(rows.filter((r) => r.topics[0] === topic).length >= 50, `${level} ${topic} has under 50 cards`);
+  }
+});

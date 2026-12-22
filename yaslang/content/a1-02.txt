@@ -1,0 +1,183 @@
+# Alltag & Zuhause | Daily Life & Home
+## Alltag | Daily routine
+Ich stehe um sieben Uhr auf. | I get up at seven o'clock. | ساعت هفت از خواب بیدار می‌شوم.
+Ich wache früh auf. | I wake up early. | زود بیدار می‌شوم.
+Ich dusche jeden Morgen. | I take a shower every morning. | هر روز صبح دوش می‌گیرم.
+Ich putze mir die Zähne. | I brush my teeth. | دندان‌هایم را مسواک می‌زنم.
+Ich ziehe mich an. | I get dressed. | لباس می‌پوشم.
+Ich frühstücke um acht. | I have breakfast at eight. | ساعت هشت صبحانه می‌خورم.
+Ich trinke einen Kaffee. | I drink a coffee. | یک قهوه می‌نوشم.
+Dann gehe ich zur Arbeit. | Then I go to work. | بعد سر کار می‌روم.
+Ich fahre mit dem Bus. | I go by bus. | با اتوبوس می‌روم.
+Ich arbeite bis fünf. | I work until five. | تا ساعت پنج کار می‌کنم.
+Mittags esse ich in der Kantine. | At lunchtime I eat in the canteen. | ظهرها در سلف غذا می‌خورم.
+Nach der Arbeit kaufe ich ein. | After work I do the shopping. | بعد از کار خرید می‌کنم.
+Ich komme um sechs nach Hause. | I get home at six. | ساعت شش به خانه می‌رسم.
+Ich koche das Abendessen. | I cook dinner. | شام می‌پزم.
+Wir essen um halb acht. | We eat at half past seven. | ساعت هفت و نیم غذا می‌خوریم.
+Ich wasche das Geschirr ab. | I wash the dishes. | ظرف‌ها را می‌شویم.
+Abends sehe ich fern. | In the evening I watch TV. | شب‌ها تلویزیون تماشا می‌کنم.
+Ich lese ein Buch. | I read a book. | کتاب می‌خوانم.
+Ich höre Musik. | I listen to music. | موسیقی گوش می‌دهم.
+Ich gehe um elf ins Bett. | I go to bed at eleven. | ساعت یازده می‌خوابم.
+Ich schlafe acht Stunden. | I sleep for eight hours. | هشت ساعت می‌خوابم.
+Ich bin müde. | I'm tired. | خسته‌ام.
+Ich habe Hunger. | I'm hungry. | گرسنه‌ام.
+Ich habe Durst. | I'm thirsty. | تشنه‌ام.
+Ich habe es eilig. | I'm in a hurry. | عجله دارم.
+Ich habe verschlafen. | I overslept. | خواب ماندم.
+Am Wochenende schlafe ich lange. | At the weekend I sleep in. | آخر هفته تا دیروقت می‌خوابم.
+Ich räume die Wohnung auf. | I tidy up the flat. | خانه را مرتب می‌کنم.
+Ich putze das Bad. | I clean the bathroom. | حمام را تمیز می‌کنم.
+Ich wasche die Wäsche. | I do the laundry. | لباس‌ها را می‌شویم.
+Ich bringe den Müll raus. | I take out the rubbish. | زباله را بیرون می‌برم.
+Ich gieße die Blumen. | I water the flowers. | گل‌ها را آب می‌دهم.
+Ich gehe mit dem Hund spazieren. | I walk the dog. | سگ را برای پیاده‌روی می‌برم.
+Ich mache Sport. | I do sport. | ورزش می‌کنم.
+Ich lade mein Handy auf. | I charge my phone. | گوشی‌ام را شارژ می‌کنم.
+Ich checke meine E-Mails. | I check my emails. | ایمیل‌هایم را نگاه می‌کنم.
+Ich stelle den Wecker. | I set the alarm clock. | ساعت زنگ‌دار را کوک می‌کنم.
+Ich mache das Licht an. | I turn on the light. | چراغ را روشن می‌کنم.
+Mach bitte die Tür zu. | Please close the door. | لطفاً در را ببند.
+Mach das Fenster auf. | Open the window. | پنجره را باز کن.
+Wo ist mein Schlüssel? | Where is my key? | کلیدم کجاست؟
+Ich finde mein Handy nicht. | I can't find my phone. | گوشی‌ام را پیدا نمی‌کنم.
+Ich muss los. | I have to go. | باید بروم.
+Ich bin fertig. | I'm ready. | آماده‌ام.
+Einen Moment, bitte. | One moment, please. | یک لحظه، لطفاً.
+Was machst du gerade? | What are you doing right now? | الان چه کار می‌کنی؟
+Ich habe viel zu tun. | I have a lot to do. | کلی کار دارم.
+Ich mache eine Pause. | I'm taking a break. | استراحت می‌کنم.
+Heute bleibe ich zu Hause. | Today I'm staying at home. | امروز در خانه می‌مانم.
+Ich gehe raus. | I'm going out. | بیرون می‌روم.
+Ich bin gleich zurück. | I'll be right back. | زود برمی‌گردم.
+Wie war dein Tag? | How was your day? | روزت چطور بود؟
+Mein Tag war anstrengend. | My day was exhausting. | روزم خسته‌کننده بود.
+Alles wie immer. | Same as always. | همان همیشگی.
+Schlaf gut! | Sleep well! | خوب بخوابی!
+Träum was Schönes! | Sweet dreams! | خواب‌های خوب ببینی!
+der Wecker | the alarm clock | ساعت زنگ‌دار
+die Zahnbürste | the toothbrush | مسواک
+das Handtuch | the towel | حوله
+die Seife | the soap | صابون
+## Wohnen | Home
+die Wohnung | the flat | آپارتمان
+das Haus | the house | خانه
+das Zimmer | the room | اتاق
+das Wohnzimmer | the living room | اتاق نشیمن
+das Schlafzimmer | the bedroom | اتاق خواب
+die Küche | the kitchen | آشپزخانه
+das Bad | the bathroom | حمام
+der Balkon | the balcony | بالکن
+der Garten | the garden | باغچه، حیاط
+der Keller | the cellar | زیرزمین
+die Treppe | the stairs | پله
+der Aufzug | the lift | آسانسور
+die Tür | the door | در
+das Fenster | the window | پنجره
+der Tisch | the table | میز
+der Stuhl | the chair | صندلی
+das Bett | the bed | تخت
+der Schrank | the cupboard | کمد
+das Sofa | the sofa | کاناپه
+die Lampe | the lamp | چراغ
+der Teppich | the carpet | فرش
+der Spiegel | the mirror | آینه
+der Kühlschrank | the fridge | یخچال
+der Herd | the cooker | اجاق گاز
+die Waschmaschine | the washing machine | ماشین لباسشویی
+die Heizung | the heating | شوفاژ
+die Miete | the rent | اجاره
+der Vermieter | the landlord | صاحب‌خانه
+Ich suche eine Wohnung. | I'm looking for a flat. | دنبال آپارتمان می‌گردم.
+Die Wohnung hat drei Zimmer. | The flat has three rooms. | آپارتمان سه اتاق دارد.
+Wie hoch ist die Miete? | How much is the rent? | اجاره چقدر است؟
+Sind die Nebenkosten inklusive? | Are the bills included? | هزینه‌های جانبی هم جزو اجاره است؟
+Ich wohne im zweiten Stock. | I live on the second floor. | طبقه‌ی دوم زندگی می‌کنم.
+Die Wohnung ist hell und ruhig. | The flat is bright and quiet. | آپارتمان روشن و ساکت است.
+Das Zimmer ist klein, aber gemütlich. | The room is small but cosy. | اتاق کوچک اما دنج است.
+Wir ziehen nächsten Monat um. | We're moving next month. | ماه بعد اسباب‌کشی می‌کنیم.
+Kann ich die Wohnung besichtigen? | Can I view the flat? | می‌توانم آپارتمان را ببینم؟
+Ab wann ist sie frei? | When is it available from? | از کی خالی است؟
+Die Heizung ist kaputt. | The heating is broken. | شوفاژ خراب است.
+Das Wasser läuft nicht. | There's no water. | آب قطع است.
+Der Aufzug funktioniert nicht. | The lift isn't working. | آسانسور کار نمی‌کند.
+Die Nachbarn sind sehr laut. | The neighbours are very loud. | همسایه‌ها خیلی سروصدا می‌کنند.
+Fühl dich wie zu Hause. | Make yourself at home. | خانه‌ی خودت است، راحت باش.
+Komm rein! | Come in! | بیا تو!
+Zieh bitte die Schuhe aus. | Please take off your shoes. | لطفاً کفشت را دربیاور.
+Setz dich doch! | Have a seat! | بفرما بنشین!
+Wo ist die Toilette? | Where is the toilet? | دستشویی کجاست؟
+Das Bad ist rechts. | The bathroom is on the right. | حمام سمت راست است.
+Die Schlüssel liegen auf dem Tisch. | The keys are on the table. | کلیدها روی میزند.
+Die Jacke hängt an der Tür. | The jacket is hanging on the door. | کاپشن به در آویزان است.
+Die Katze liegt unter dem Bett. | The cat is under the bed. | گربه زیر تخت است.
+Das Bild hängt an der Wand. | The picture is on the wall. | تابلو روی دیوار است.
+die Wand | the wall | دیوار
+der Boden | the floor | کف
+die Decke | the blanket | پتو
+das Kissen | the pillow | بالش
+der Vorhang | the curtain | پرده
+das Regal | the shelf | قفسه
+der Sessel | the armchair | مبل تک‌نفره
+## Zeit & Datum | Time & Dates
+Wie spät ist es? | What time is it? | ساعت چند است؟
+Es ist drei Uhr. | It's three o'clock. | ساعت سه است.
+Es ist halb vier. | It's half past three. | ساعت سه و نیم است.
+Es ist Viertel nach zwei. | It's a quarter past two. | دو و ربع است.
+Es ist Viertel vor sechs. | It's a quarter to six. | یک ربع به شش است.
+Es ist zehn nach eins. | It's ten past one. | یک و ده دقیقه است.
+Um wie viel Uhr? | At what time? | چه ساعتی؟
+Um neun Uhr. | At nine o'clock. | ساعت نه.
+Montag | Monday | دوشنبه
+Dienstag | Tuesday | سه‌شنبه
+Mittwoch | Wednesday | چهارشنبه
+Donnerstag | Thursday | پنج‌شنبه
+Freitag | Friday | جمعه
+Samstag | Saturday | شنبه
+Sonntag | Sunday | یکشنبه
+Januar | January | ژانویه
+Februar | February | فوریه
+März | March | مارس
+April | April | آوریل
+Mai | May | مه
+Juni | June | ژوئن
+Juli | July | ژوئیه
+August | August | اوت
+September | September | سپتامبر
+Oktober | October | اکتبر
+November | November | نوامبر
+Dezember | December | دسامبر
+der Frühling | the spring | بهار
+der Sommer | the summer | تابستان
+der Herbst | the autumn | پاییز
+der Winter | the winter | زمستان
+heute | today | امروز
+morgen | tomorrow | فردا
+gestern | yesterday | دیروز
+übermorgen | the day after tomorrow | پس‌فردا
+vorgestern | the day before yesterday | پریروز
+jetzt | now | الان
+später | later | بعداً
+früher | earlier | زودتر
+bald | soon | به‌زودی
+immer | always | همیشه
+oft | often | اغلب
+manchmal | sometimes | گاهی
+selten | rarely | به‌ندرت
+nie | never | هرگز
+am Morgen | in the morning | صبح
+am Nachmittag | in the afternoon | بعدازظهر
+in der Nacht | at night | شب‌هنگام
+nächste Woche | next week | هفته‌ی بعد
+letztes Jahr | last year | پارسال
+Welcher Tag ist heute? | What day is it today? | امروز چندشنبه است؟
+Der Wievielte ist heute? | What's the date today? | امروز چندم است؟
+Heute ist der erste Mai. | Today is the first of May. | امروز اول ماه مه است.
+Wann hast du Geburtstag? | When is your birthday? | تولدت کی است؟
+Ich habe im Juni Geburtstag. | My birthday is in June. | تولدم ماه ژوئن است.
+Wie lange dauert das? | How long does it take? | چقدر طول می‌کشد؟
+Eine halbe Stunde. | Half an hour. | نیم ساعت.
+Ich komme in fünf Minuten. | I'll be there in five minutes. | پنج دقیقه‌ی دیگر می‌رسم.
+Vor zwei Tagen. | Two days ago. | دو روز پیش.
+Es ist schon spät. | It's already late. | دیگر دیر شده.

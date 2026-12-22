@@ -1,0 +1,59 @@
+# Freizeit & Kultur | Leisure & Culture
+## Freizeit & Hobbys | Free time & Hobbies
+Was machst du in deiner Freizeit? | What do you do in your free time? | در وقت آزادت چه کار می‌کنی؟
+Mein Hobby ist Fotografieren. | My hobby is photography. | سرگرمی من عکاسی است.
+Ich spiele Fußball. | I play football. | فوتبال بازی می‌کنم.
+Ich spiele Gitarre. | I play the guitar. | گیتار می‌زنم.
+Ich schwimme gern. | I like swimming. | شنا کردن را دوست دارم.
+Ich fahre gern Rad. | I like cycling. | دوچرخه‌سواری را دوست دارم.
+Ich tanze gern. | I like dancing. | رقصیدن را دوست دارم.
+Ich singe im Chor. | I sing in a choir. | در گروه کر آواز می‌خوانم.
+Ich male Bilder. | I paint pictures. | نقاشی می‌کشم.
+Ich koche am liebsten. | I like cooking best. | آشپزی را از همه بیشتر دوست دارم.
+Ich gehe gern wandern. | I enjoy hiking. | کوه‌پیمایی را دوست دارم.
+Ich gehe joggen. | I go jogging. | می‌روم دویدن.
+Ich gehe ins Fitnessstudio. | I go to the gym. | به باشگاه می‌روم.
+Ich sammle Briefmarken. | I collect stamps. | تمبر جمع می‌کنم.
+Wir spielen Karten. | We're playing cards. | ورق بازی می‌کنیم.
+Spielst du Schach? | Do you play chess? | شطرنج بازی می‌کنی؟
+Ich sehe gern Filme. | I like watching films. | فیلم دیدن را دوست دارم.
+Welche Musik magst du? | What music do you like? | چه موسیقی‌ای دوست داری؟
+Das ist mein Lieblingslied. | That's my favourite song. | این آهنگ مورد علاقه‌ی من است.
+Der Film war spannend. | The film was exciting. | فیلم هیجان‌انگیز بود.
+Das war langweilig. | That was boring. | خسته‌کننده بود.
+Das macht Spaß. | That's fun. | کیف می‌دهد.
+Ich interessiere mich für Kunst. | I'm interested in art. | به هنر علاقه دارم.
+Wer hat gewonnen? | Who won? | کی برد؟
+Wir haben verloren. | We lost. | ما باختیم.
+Machen wir ein Foto! | Let's take a photo! | یک عکس بگیریم!
+Gehen wir spazieren? | Shall we go for a walk? | برویم قدم بزنیم؟
+Heute Abend gehen wir tanzen. | Tonight we're going dancing. | امشب می‌رویم برقصیم.
+das Kino | the cinema | سینما
+das Theater | the theatre | تئاتر
+das Museum | the museum | موزه
+das Konzert | the concert | کنسرت
+der Park | the park | پارک
+das Schwimmbad | the swimming pool | استخر
+die Mannschaft | the team | تیم
+das Spiel | the game | بازی
+der Ball | the ball | توپ
+das Lied | the song | آهنگ
+der Film | the film | فیلم
+die Zeitung | the newspaper | روزنامه
+die Zeitschrift | the magazine | مجله
+der Roman | the novel | رمان
+die Kamera | the camera | دوربین
+das Instrument | the instrument | ساز
+das Klavier | the piano | پیانو
+die Eintrittskarte | the entrance ticket | بلیت ورودی
+der Verein | the club | باشگاه، انجمن
+das Festival | the festival | جشنواره
+die Ausstellung | the exhibition | نمایشگاه
+der Ausflug | the outing | گردش
+das Picknick | the picnic | پیک‌نیک
+das Zelt | the tent | چادر
+das Videospiel | the video game | بازی ویدیویی
+die Serie | the series | سریال
+die Nachrichten | the news | اخبار
+das Radio | the radio | رادیو
+der Fernseher | the television | تلویزیون

@@ -1,0 +1,198 @@
+# Essen & Einkaufen | Food & Shopping
+## Essen & Trinken | Food & Drink
+das Brot | the bread | نان
+das Brötchen | the bread roll | نان گرد کوچک
+die Butter | the butter | کره
+der Käse | the cheese | پنیر
+die Wurst | the sausage | سوسیس
+das Ei | the egg | تخم‌مرغ
+die Milch | the milk | شیر
+der Joghurt | the yoghurt | ماست
+der Reis | the rice | برنج
+die Nudeln | the pasta | ماکارونی
+die Kartoffel | the potato | سیب‌زمینی
+das Fleisch | the meat | گوشت
+das Hähnchen | the chicken | مرغ
+der Fisch | the fish | ماهی
+das Gemüse | the vegetables | سبزیجات
+das Obst | the fruit | میوه
+der Apfel | the apple | سیب
+die Banane | the banana | موز
+die Orange | the orange | پرتقال
+die Tomate | the tomato | گوجه‌فرنگی
+die Gurke | the cucumber | خیار
+die Zwiebel | the onion | پیاز
+der Salat | the salad | سالاد
+die Suppe | the soup | سوپ
+der Kuchen | the cake | کیک
+die Schokolade | the chocolate | شکلات
+das Eis | the ice cream | بستنی
+der Zucker | the sugar | شکر
+das Salz | the salt | نمک
+der Pfeffer | the pepper | فلفل
+das Öl | the oil | روغن
+das Wasser | the water | آب
+der Tee | the tea | چای
+der Saft | the juice | آبمیوه
+Ich esse gern Reis. | I like eating rice. | برنج خوردن را دوست دارم.
+Ich mag keinen Fisch. | I don't like fish. | ماهی دوست ندارم.
+Ich esse kein Fleisch. | I don't eat meat. | گوشت نمی‌خورم.
+Ich bin Vegetarier. | I'm a vegetarian. | من گیاه‌خوارم.
+Das schmeckt lecker! | That tastes delicious! | خیلی خوشمزه است!
+Das ist zu salzig. | That's too salty. | زیادی شور است.
+Die Suppe ist zu heiß. | The soup is too hot. | سوپ خیلی داغ است.
+Der Kaffee ist kalt. | The coffee is cold. | قهوه سرد است.
+Möchtest du etwas trinken? | Would you like something to drink? | چیزی می‌نوشی؟
+Ein Glas Wasser, bitte. | A glass of water, please. | یک لیوان آب، لطفاً.
+Tee oder Kaffee? | Tea or coffee? | چای یا قهوه؟
+Mit Milch und ohne Zucker. | With milk and without sugar. | با شیر و بدون شکر.
+Guten Appetit! | Enjoy your meal! | نوش جان!
+Prost! | Cheers! | به سلامتی!
+Ich bin satt. | I'm full. | سیر شدم.
+Noch ein bisschen, bitte. | A little more, please. | کمی دیگر، لطفاً.
+Nein danke, ich habe genug. | No thanks, I've had enough. | نه ممنون، کافی است.
+Was gibt es zum Mittagessen? | What's for lunch? | ناهار چه داریم؟
+Kannst du kochen? | Can you cook? | آشپزی بلدی؟
+Ich backe einen Kuchen. | I'm baking a cake. | دارم کیک می‌پزم.
+Gib mir bitte das Salz. | Please pass me the salt. | لطفاً نمک را بده.
+das Frühstück | the breakfast | صبحانه
+das Mittagessen | the lunch | ناهار
+das Abendessen | the dinner | شام
+die Gabel | the fork | چنگال
+der Löffel | the spoon | قاشق
+## Restaurant & Café | Restaurant & Café
+Haben Sie einen Tisch für zwei? | Do you have a table for two? | میز دونفره دارید؟
+Ich habe einen Tisch reserviert. | I've reserved a table. | میز رزرو کرده‌ام.
+Ist hier noch frei? | Is this free? | اینجا خالی است؟
+Die Speisekarte, bitte. | The menu, please. | منو را لطفاً.
+Was möchten Sie trinken? | What would you like to drink? | چه می‌نوشید؟
+Ich hätte gern einen Kaffee. | I'd like a coffee. | یک قهوه می‌خواستم.
+Ich nehme die Suppe. | I'll have the soup. | من سوپ می‌خورم.
+Für mich den Salat, bitte. | The salad for me, please. | برای من سالاد، لطفاً.
+Was empfehlen Sie? | What do you recommend? | چه پیشنهاد می‌کنید؟
+Gibt es etwas Vegetarisches? | Is there anything vegetarian? | غذای گیاهی دارید؟
+Ist das scharf? | Is it spicy? | تند است؟
+Ohne Zwiebeln, bitte. | No onions, please. | بدون پیاز، لطفاً.
+Noch eine Cola, bitte. | Another cola, please. | یک نوشابه‌ی دیگر، لطفاً.
+Hat es Ihnen geschmeckt? | Did you enjoy your meal? | غذا به دلتان نشست؟
+Es war sehr gut, danke. | It was very good, thanks. | خیلی خوب بود، ممنون.
+Die Rechnung, bitte. | The bill, please. | صورت‌حساب، لطفاً.
+Zusammen oder getrennt? | Together or separately? | یکجا حساب کنم یا جدا؟
+Zusammen, bitte. | Together, please. | یکجا، لطفاً.
+Stimmt so. | Keep the change. | بقیه‌اش مال خودتان.
+Zum Hieressen oder zum Mitnehmen? | Eat in or take away? | همین‌جا میل می‌کنید یا می‌برید؟
+Zum Mitnehmen, bitte. | To take away, please. | می‌برم، لطفاً.
+Eine Kugel Vanilleeis. | One scoop of vanilla ice cream. | یک اسکوپ بستنی وانیلی.
+Ein Stück Apfelkuchen, bitte. | A piece of apple cake, please. | یک برش کیک سیب، لطفاً.
+Das habe ich nicht bestellt. | I didn't order that. | من این را سفارش نداده‌ام.
+Das Essen ist kalt. | The food is cold. | غذا سرد است.
+Können wir noch Brot haben? | Could we have some more bread? | می‌شود کمی دیگر نان بیاورید؟
+die Speisekarte | the menu | منو
+die Rechnung | the bill | صورت‌حساب
+das Trinkgeld | the tip | انعام
+der Kellner | the waiter | پیشخدمت (مرد)
+die Kellnerin | the waitress | پیشخدمت (زن)
+die Vorspeise | the starter | پیش‌غذا
+das Hauptgericht | the main course | غذای اصلی
+der Nachtisch | the dessert | دسر
+das Getränk | the drink | نوشیدنی
+die Tasse | the cup | فنجان
+das Glas | the glass | لیوان
+die Flasche | the bottle | بطری
+der Teller | the plate | بشقاب
+das Messer | the knife | چاقو
+die Serviette | the napkin | دستمال سفره
+die Imbissbude | the snack stall | دکه‌ی اغذیه
+die Pommes | the chips | سیب‌زمینی سرخ‌کرده
+die Pizza | the pizza | پیتزا
+das Sandwich | the sandwich | ساندویچ
+die Bratwurst | the grilled sausage | سوسیس کبابی
+das Mineralwasser | the mineral water | آب معدنی
+mit Kohlensäure | sparkling | گازدار
+ohne Kohlensäure | still | بدون گاز
+der Orangensaft | the orange juice | آب پرتقال
+die Sahne | the cream | خامه
+der Honig | the honey | عسل
+die Marmelade | the jam | مربا
+der Senf | the mustard | خردل
+die Soße | the sauce | سس
+die Kerze | the candle | شمع
+die Reservierung | the reservation | رزرو
+## Einkaufen | Shopping
+der Supermarkt | the supermarket | سوپرمارکت
+die Bäckerei | the bakery | نانوایی
+die Apotheke | the pharmacy | داروخانه
+das Geschäft | the shop | مغازه
+der Markt | the market | بازار
+die Kasse | the checkout | صندوق
+der Preis | the price | قیمت
+das Geld | the money | پول
+die Tüte | the bag | کیسه
+der Einkaufswagen | the shopping trolley | چرخ خرید
+das Angebot | the special offer | حراج، پیشنهاد ویژه
+die Quittung | the receipt | رسید
+die Größe | the size | اندازه
+die Hose | the trousers | شلوار
+das Hemd | the shirt | پیراهن
+die Jacke | the jacket | کاپشن
+das Kleid | the dress | لباس زنانه
+die Schuhe | the shoes | کفش
+Ich gehe einkaufen. | I'm going shopping. | می‌روم خرید.
+Kann ich Ihnen helfen? | Can I help you? (formal) | می‌توانم کمکتان کنم؟
+Ich schaue nur. | I'm just looking. | فقط نگاه می‌کنم.
+Ich suche eine Jacke. | I'm looking for a jacket. | دنبال کاپشن می‌گردم.
+Wo finde ich die Milch? | Where can I find the milk? | شیر کجاست؟
+Haben Sie Eier? | Do you have eggs? | تخم‌مرغ دارید؟
+Was kostet das? | How much is this? | این چند است؟
+Wie viel kostet die Hose? | How much are the trousers? | شلوار چند است؟
+Das kostet fünf Euro. | That costs five euros. | پنج یورو می‌شود.
+Das ist zu teuer. | That's too expensive. | خیلی گران است.
+Das ist sehr billig. | That's very cheap. | خیلی ارزان است.
+Haben Sie etwas Billigeres? | Do you have anything cheaper? | ارزان‌ترش را دارید؟
+Ich nehme das. | I'll take it. | همین را برمی‌دارم.
+Ein Kilo Äpfel, bitte. | A kilo of apples, please. | یک کیلو سیب، لطفاً.
+Ein halbes Kilo Tomaten. | Half a kilo of tomatoes. | نیم کیلو گوجه.
+Hundert Gramm Käse, bitte. | A hundred grams of cheese, please. | صد گرم پنیر، لطفاً.
+Eine Flasche Wasser. | A bottle of water. | یک بطری آب.
+Eine Packung Reis. | A packet of rice. | یک بسته برنج.
+Sonst noch etwas? | Anything else? | چیز دیگری هم می‌خواهید؟
+Das ist alles, danke. | That's all, thanks. | همین است، ممنون.
+Das macht zwölf Euro. | That comes to twelve euros. | می‌شود دوازده یورو.
+Kann ich mit Karte bezahlen? | Can I pay by card? | می‌توانم با کارت پرداخت کنم؟
+Nur bar, bitte. | Cash only, please. | فقط نقد، لطفاً.
+Hier ist Ihr Wechselgeld. | Here's your change. | بفرمایید، بقیه‌ی پولتان.
+Brauchen Sie eine Tüte? | Do you need a bag? | کیسه لازم دارید؟
+Kann ich das anprobieren? | Can I try this on? | می‌توانم این را امتحان کنم؟
+Wo ist die Umkleidekabine? | Where is the changing room? | اتاق پرو کجاست؟
+Die Hose ist zu klein. | The trousers are too small. | شلوار خیلی کوچک است.
+Haben Sie das eine Nummer größer? | Do you have this a size bigger? | یک سایز بزرگ‌تر دارید؟
+Die Farbe gefällt mir. | I like the colour. | از رنگش خوشم می‌آید.
+Das steht dir gut. | That suits you. | بهت می‌آید.
+Ich möchte das umtauschen. | I'd like to exchange this. | می‌خواهم این را عوض کنم.
+Kann ich das zurückgeben? | Can I return this? | می‌توانم این را پس بدهم؟
+Wann öffnet der Laden? | When does the shop open? | مغازه کی باز می‌شود؟
+Wir schließen um acht. | We close at eight. | ساعت هشت می‌بندیم.
+Sonntags ist alles zu. | Everything is closed on Sundays. | یکشنبه‌ها همه‌جا تعطیل است.
+Heute ist es im Angebot. | It's on offer today. | امروز حراج است.
+Ich habe kein Kleingeld. | I don't have any small change. | پول خرد ندارم.
+Wir brauchen Brot. | We need bread. | نان لازم داریم.
+Die Milch ist alle. | We're out of milk. | شیر تمام شده.
+Schreib eine Einkaufsliste. | Write a shopping list. | لیست خرید بنویس.
+Stellen Sie sich bitte hinten an. | Please queue at the back. | لطفاً ته صف بایستید.
+rot | red | قرمز
+blau | blue | آبی
+grün | green | سبز
+gelb | yellow | زرد
+schwarz | black | سیاه
+weiß | white | سفید
+grau | grey | خاکستری
+braun | brown | قهوه‌ای
+der Mantel | the coat | پالتو
+der Rock | the skirt | دامن
+der Pullover | the jumper | پلیور
+die Socken | the socks | جوراب
+die Mütze | the hat | کلاه
+der Gürtel | the belt | کمربند
+die Tasche | the handbag | کیف
+die Brille | the glasses | عینک
+die Uhr | the watch | ساعت

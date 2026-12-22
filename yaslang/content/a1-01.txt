@@ -1,0 +1,183 @@
+# Menschen & Kontakt | People & Contact
+## Begrüßung & Kennenlernen | Greetings & Introductions
+Hallo! | Hello! | سلام!
+Guten Morgen! | Good morning! | صبح بخیر!
+Guten Tag! | Good afternoon! | روز بخیر!
+Guten Abend! | Good evening! | عصر بخیر!
+Gute Nacht! | Good night! | شب بخیر!
+Auf Wiedersehen! | Goodbye! | خداحافظ!
+Tschüss! | Bye! | خداحافظ! (خودمانی)
+Bis später! | See you later! | تا بعد!
+Bis morgen! | See you tomorrow! | تا فردا!
+Bis bald! | See you soon! | به امید دیدار!
+Schönes Wochenende! | Have a nice weekend! | آخر هفته‌ی خوبی داشته باشی!
+Wie geht es dir? | How are you? | حالت چطور است؟
+Wie geht es Ihnen? | How are you? (formal) | حال شما چطور است؟
+Mir geht es gut, danke. | I'm fine, thanks. | خوبم، ممنون.
+Nicht so gut. | Not so good. | خیلی خوب نیستم.
+Und dir? | And you? | تو چطوری؟
+Na, alles klar? | Hey, everything okay? | چه خبر، همه‌چیز روبه‌راه است؟
+Alles bestens! | All great! | همه‌چیز عالی است!
+Wie heißt du? | What's your name? | اسمت چیست؟
+Ich heiße Sara. | My name is Sara. | اسم من سارا است.
+Wie ist Ihr Name? | May I have your name? | اسم شما چیست؟
+Freut mich! | Nice to meet you! | از آشنایی خوشوقتم!
+Woher kommst du? | Where are you from? | اهل کجایی؟
+Ich komme aus dem Iran. | I'm from Iran. | من اهل ایرانم.
+Wo wohnst du? | Where do you live? | کجا زندگی می‌کنی؟
+Ich wohne in Berlin. | I live in Berlin. | من در برلین زندگی می‌کنم.
+Wie alt bist du? | How old are you? | چند سالت است؟
+Ich bin dreißig Jahre alt. | I'm thirty years old. | من سی سالم است.
+Was machst du beruflich? | What do you do for a living? | شغلت چیست؟
+Ich bin Student. | I'm a student. | من دانشجو هستم.
+Sprichst du Deutsch? | Do you speak German? | آلمانی حرف می‌زنی؟
+Sprechen Sie Englisch? | Do you speak English? | انگلیسی صحبت می‌کنید؟
+Ein bisschen. | A little. | کمی.
+Ich lerne Deutsch. | I'm learning German. | دارم آلمانی یاد می‌گیرم.
+Ich verstehe nicht. | I don't understand. | متوجه نمی‌شوم.
+Wie bitte? | Pardon? | ببخشید، چی گفتید؟
+Können Sie das wiederholen? | Can you repeat that? | می‌توانید تکرار کنید؟
+Bitte sprechen Sie langsam. | Please speak slowly. | لطفاً آهسته صحبت کنید.
+Wie sagt man das auf Deutsch? | How do you say that in German? | این به آلمانی چه می‌شود؟
+Was bedeutet das? | What does that mean? | این یعنی چه؟
+Können Sie das buchstabieren? | Can you spell that? | می‌توانید هجی کنید؟
+Danke schön! | Thank you very much! | خیلی ممنون!
+Gern geschehen. | You're welcome. | خواهش می‌کنم.
+Kein Problem. | No problem. | مشکلی نیست.
+Entschuldigung! | Excuse me! | ببخشید!
+Es tut mir leid. | I'm sorry. | متأسفم.
+Macht nichts. | It doesn't matter. | اشکالی ندارد.
+Darf ich mich vorstellen? | May I introduce myself? | اجازه هست خودم را معرفی کنم؟
+Das ist mein Freund Ali. | This is my friend Ali. | این دوستم علی است.
+Wer ist das? | Who is that? | این کیست؟
+Bist du neu hier? | Are you new here? | اینجا تازه‌واردی؟
+Ja, seit einer Woche. | Yes, for one week. | بله، یک هفته است.
+Schön, dich zu sehen. | Good to see you. | خوشحالم می‌بینمت.
+Lange nicht gesehen! | Long time no see! | خیلی وقت است ندیدمت!
+Was gibt's Neues? | What's new? | تازه چه خبر؟
+Nicht viel. | Not much. | خبر خاصی نیست.
+Herzlich willkommen! | Welcome! | خوش آمدید!
+Komm gut nach Hause! | Get home safe! | به سلامت به خانه برسی!
+Einen schönen Tag noch! | Have a nice day! | روز خوبی داشته باشید!
+Danke, gleichfalls! | Thanks, you too! | ممنون، شما هم همین‌طور!
+## Familie | Family
+die Familie | the family | خانواده
+die Mutter | the mother | مادر
+der Vater | the father | پدر
+die Eltern | the parents | والدین
+die Schwester | the sister | خواهر
+der Bruder | the brother | برادر
+die Geschwister | the siblings | خواهر و برادرها
+die Tochter | the daughter | دختر (فرزند)
+der Sohn | the son | پسر (فرزند)
+das Kind | the child | بچه
+das Baby | the baby | نوزاد
+die Oma | the grandma | مادربزرگ
+der Opa | the grandpa | پدربزرگ
+die Tante | the aunt | خاله، عمه
+der Onkel | the uncle | دایی، عمو
+die Ehefrau | the wife | همسر (زن)
+der Ehemann | the husband | همسر (مرد)
+Ich habe eine große Familie. | I have a big family. | من خانواده‌ی بزرگی دارم.
+Ich habe zwei Kinder. | I have two children. | دو بچه دارم.
+Hast du Geschwister? | Do you have any siblings? | خواهر و برادر داری؟
+Ich bin Einzelkind. | I'm an only child. | من تک‌فرزندم.
+Mein Bruder ist älter als ich. | My brother is older than me. | برادرم از من بزرگ‌تر است.
+Meine Schwester ist jünger. | My sister is younger. | خواهرم کوچک‌تر است.
+Meine Eltern wohnen in Teheran. | My parents live in Tehran. | والدینم در تهران زندگی می‌کنند.
+Bist du verheiratet? | Are you married? | ازدواج کرده‌ای؟
+Ich bin ledig. | I'm single. | من مجردم.
+Wir sind seit fünf Jahren verheiratet. | We've been married for five years. | پنج سال است ازدواج کرده‌ایم.
+Sie sind geschieden. | They are divorced. | آن‌ها طلاق گرفته‌اند.
+Wie alt ist dein Sohn? | How old is your son? | پسرت چند ساله است؟
+Er geht schon in die Schule. | He already goes to school. | دیگر مدرسه می‌رود.
+Das Baby schläft. | The baby is sleeping. | بچه خواب است.
+Meine Mutter kocht sehr gut. | My mother cooks very well. | مادرم خیلی خوب آشپزی می‌کند.
+Mein Vater arbeitet viel. | My father works a lot. | پدرم زیاد کار می‌کند.
+Ich rufe meine Mutter an. | I'm calling my mother. | دارم به مادرم زنگ می‌زنم.
+Wir besuchen Oma am Sonntag. | We visit grandma on Sunday. | یکشنبه به دیدن مادربزرگ می‌رویم.
+Opa erzählt Geschichten. | Grandpa tells stories. | پدربزرگ قصه می‌گوید.
+Die Kinder spielen im Garten. | The children are playing in the garden. | بچه‌ها در حیاط بازی می‌کنند.
+Ich vermisse meine Familie. | I miss my family. | دلم برای خانواده‌ام تنگ شده.
+Grüß deine Eltern von mir! | Say hi to your parents for me! | به والدینت سلام برسان!
+Sie bekommt ein Baby. | She's having a baby. | او دارد بچه‌دار می‌شود.
+Herzlichen Glückwunsch zum Geburtstag, Mama! | Happy birthday, Mom! | تولدت مبارک، مامان!
+Meine Tante lebt im Ausland. | My aunt lives abroad. | خاله‌ام خارج از کشور زندگی می‌کند.
+Mein Onkel hat einen Hund. | My uncle has a dog. | داییم سگ دارد.
+Er ist mein Cousin. | He is my cousin. | او پسرخاله‌ی من است.
+Sie ist meine Cousine. | She is my cousin. | او دخترخاله‌ی من است.
+Wir essen zusammen zu Abend. | We have dinner together. | با هم شام می‌خوریم.
+Wer passt auf die Kinder auf? | Who's looking after the children? | کی مواظب بچه‌هاست؟
+Mein Sohn heißt Arman. | My son's name is Arman. | اسم پسرم آرمان است.
+Du siehst deiner Mutter ähnlich. | You look like your mother. | شبیه مادرت هستی.
+Wir verstehen uns gut. | We get along well. | رابطه‌مان با هم خوب است.
+Die ganze Familie kommt. | The whole family is coming. | همه‌ی خانواده می‌آیند.
+die Hochzeit | the wedding | عروسی
+der Geburtstag | the birthday | تولد
+die Verwandten | the relatives | فامیل
+der Enkel | the grandson | نوه (پسر)
+die Enkelin | the granddaughter | نوه (دختر)
+der Neffe | the nephew | برادرزاده، خواهرزاده (پسر)
+die Nichte | the niece | برادرزاده، خواهرزاده (دختر)
+die Schwiegereltern | the parents-in-law | پدرزن و مادرزن، پدرشوهر و مادرشوهر
+## Freunde | Friends
+Er ist mein bester Freund. | He is my best friend. | او بهترین دوست من است.
+Sie ist eine gute Freundin. | She is a good friend. | او دوست خوبی است.
+Ich habe viele Freunde. | I have many friends. | دوستان زیادی دارم.
+Ich kenne ihn gut. | I know him well. | او را خوب می‌شناسم.
+Wir sind Nachbarn. | We are neighbours. | ما همسایه‌ایم.
+Hast du heute Zeit? | Are you free today? | امروز وقت داری؟
+Heute Abend habe ich Zeit. | I'm free tonight. | امشب وقت دارم.
+Leider kann ich nicht. | Unfortunately I can't. | متأسفانه نمی‌توانم.
+Vielleicht morgen? | Maybe tomorrow? | شاید فردا؟
+Wollen wir ins Kino gehen? | Shall we go to the cinema? | برویم سینما؟
+Gute Idee! | Good idea! | فکر خوبی است!
+Ja, gerne! | Yes, I'd love to! | بله، با کمال میل!
+Keine Lust. | I don't feel like it. | حوصله ندارم.
+Wann treffen wir uns? | When shall we meet? | کی همدیگر را ببینیم؟
+Wo treffen wir uns? | Where shall we meet? | کجا همدیگر را ببینیم؟
+Um sieben vor dem Bahnhof. | At seven in front of the station. | ساعت هفت جلوی ایستگاه.
+Ich komme etwas später. | I'll be a bit late. | کمی دیر می‌رسم.
+Bin gleich da! | I'll be right there! | الان می‌رسم!
+Wo bist du? | Where are you? | کجایی؟
+Ich warte auf dich. | I'm waiting for you. | منتظرت هستم.
+Ruf mich an! | Call me! | به من زنگ بزن!
+Schreib mir eine Nachricht. | Send me a message. | برایم پیام بده.
+Wie ist deine Telefonnummer? | What's your phone number? | شماره تلفنت چند است؟
+Komm doch vorbei! | Why don't you come over? | یک سر بیا پیشم!
+Ich lade dich ein. | It's my treat. | مهمان من.
+Ich mache eine Party. | I'm having a party. | مهمانی می‌گیرم.
+Kommst du auch? | Are you coming too? | تو هم می‌آیی؟
+Ich bringe einen Kuchen mit. | I'll bring a cake. | یک کیک می‌آورم.
+Das war ein schöner Abend. | That was a lovely evening. | شب خیلی خوبی بود.
+Danke für die Einladung. | Thanks for the invitation. | ممنون بابت دعوت.
+Viel Spaß! | Have fun! | خوش بگذرد!
+Viel Glück! | Good luck! | موفق باشی!
+Gute Besserung! | Get well soon! | زود خوب شوی!
+Alles Gute! | All the best! | بهترین‌ها را برایت آرزو دارم!
+Du bist echt nett. | You're really nice. | تو واقعاً مهربانی.
+Er ist sehr lustig. | He is very funny. | او خیلی بامزه است.
+Sie ist immer freundlich. | She is always friendly. | او همیشه خوش‌برخورد است.
+Wir lachen viel zusammen. | We laugh a lot together. | با هم زیاد می‌خندیم.
+Kann ich dir helfen? | Can I help you? | می‌توانم کمکت کنم؟
+Hilfst du mir bitte? | Will you help me, please? | لطفاً کمکم می‌کنی؟
+Na klar! | Of course! | معلومه!
+Keine Sorge. | Don't worry. | نگران نباش.
+Was ist los? | What's wrong? | چی شده؟
+Alles in Ordnung? | Is everything all right? | حالت خوب است؟
+Ich bin ein bisschen traurig. | I'm a bit sad. | کمی ناراحتم.
+Das freut mich für dich. | I'm happy for you. | برایت خوشحالم.
+Schade! | What a pity! | حیف!
+Echt? | Really? | جدی؟
+Stimmt. | That's right. | درست است.
+Genau! | Exactly! | دقیقاً!
+Ich glaube nicht. | I don't think so. | فکر نمی‌کنم.
+Ist mir egal. | I don't mind. | برایم فرقی ندارد.
+Mal sehen. | We'll see. | ببینیم چه می‌شود.
+Bis dann! | See you then! | تا آن موقع!
+Melde dich! | Get in touch! | خبری از خودت بده!
+Ich habe dich vermisst. | I missed you. | دلم برایت تنگ شده بود.
+Wir sehen uns oft. | We see each other often. | زیاد همدیگر را می‌بینیم.
+Kennst du meinen Freund? | Do you know my friend? | دوستم را می‌شناسی؟
+Er wohnt nebenan. | He lives next door. | خانه‌اش کنار خانه‌ی ماست.
+Pass auf dich auf! | Take care! | مراقب خودت باش!

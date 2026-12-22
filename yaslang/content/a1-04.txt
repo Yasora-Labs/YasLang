@@ -1,0 +1,61 @@
+# Unterwegs | Getting Around
+## Reisen & Verkehr | Travel & Transport
+der Zug | the train | قطار
+der Bus | the bus | اتوبوس
+die U-Bahn | the underground | مترو
+die Straßenbahn | the tram | تراموا
+das Auto | the car | ماشین
+das Fahrrad | the bicycle | دوچرخه
+das Flugzeug | the plane | هواپیما
+das Taxi | the taxi | تاکسی
+der Bahnhof | the railway station | ایستگاه قطار
+die Haltestelle | the bus stop | ایستگاه اتوبوس
+der Flughafen | the airport | فرودگاه
+das Gleis | the platform | سکو
+die Fahrkarte | the ticket | بلیت
+der Koffer | the suitcase | چمدان
+der Reisepass | the passport | گذرنامه
+das Hotel | the hotel | هتل
+die Straße | the street | خیابان
+die Ampel | the traffic light | چراغ راهنما
+die Kreuzung | the crossroads | چهارراه
+die Brücke | the bridge | پل
+Entschuldigung, wo ist der Bahnhof? | Excuse me, where is the station? | ببخشید، ایستگاه قطار کجاست؟
+Wie komme ich zum Flughafen? | How do I get to the airport? | چطور به فرودگاه بروم؟
+Ist es weit? | Is it far? | دور است؟
+Zehn Minuten zu Fuß. | Ten minutes on foot. | ده دقیقه پیاده.
+Gehen Sie geradeaus. | Go straight on. | مستقیم بروید.
+Biegen Sie links ab. | Turn left. | بپیچید سمت چپ.
+Die zweite Straße rechts. | The second street on the right. | خیابان دوم سمت راست.
+Es ist gegenüber der Post. | It's opposite the post office. | روبه‌روی اداره‌ی پست است.
+Es ist neben der Bank. | It's next to the bank. | کنار بانک است.
+Ich habe mich verlaufen. | I'm lost. | راه را گم کرده‌ام.
+Welcher Bus fährt ins Zentrum? | Which bus goes to the centre? | کدام اتوبوس به مرکز شهر می‌رود؟
+Wann fährt der nächste Zug? | When does the next train leave? | قطار بعدی کی حرکت می‌کند؟
+Einmal nach Hamburg, bitte. | One ticket to Hamburg, please. | یک بلیت هامبورگ، لطفاً.
+Hin und zurück? | Return? | رفت و برگشت؟
+Nur hin, bitte. | One way, please. | فقط رفت، لطفاً.
+Von welchem Gleis? | From which platform? | از کدام سکو؟
+Der Zug hat Verspätung. | The train is delayed. | قطار تأخیر دارد.
+Ich habe den Bus verpasst. | I missed the bus. | به اتوبوس نرسیدم.
+Muss ich umsteigen? | Do I have to change? | باید خط عوض کنم؟
+Steigen Sie hier aus. | Get off here. | اینجا پیاده شوید.
+Ist der Platz frei? | Is this seat free? | این صندلی خالی است؟
+Die Fahrkarten, bitte. | Tickets, please. | بلیت‌ها، لطفاً.
+Ich möchte ein Zimmer reservieren. | I'd like to book a room. | می‌خواهم اتاق رزرو کنم.
+Ein Doppelzimmer für zwei Nächte. | A double room for two nights. | یک اتاق دونفره برای دو شب.
+Ist das Frühstück inklusive? | Is breakfast included? | صبحانه هم جزو قیمت است؟
+Wie ist das WLAN-Passwort? | What's the Wi-Fi password? | رمز وای‌فای چیست؟
+Ich fahre nach Österreich. | I'm going to Austria. | دارم به اتریش می‌روم.
+Gute Reise! | Have a good trip! | سفر بخیر!
+links | left | چپ
+rechts | right | راست
+geradeaus | straight ahead | مستقیم
+die Ecke | the corner | گوشه، نبش
+der Stadtplan | the city map | نقشه‌ی شهر
+die Abfahrt | the departure | حرکت
+die Ankunft | the arrival | رسیدن
+die Tankstelle | the petrol station | پمپ بنزین
+der Parkplatz | the car park | پارکینگ
+der Führerschein | the driving licence | گواهی‌نامه
+das Gepäck | the luggage | بار سفر
