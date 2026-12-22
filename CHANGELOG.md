@@ -1,5 +1,10 @@
 # Changelog
 
+## YasMemora 1.1.1
+
+- Desktop apps no longer send usage or error reports (the Android and web builds already did not).
+- Linux AppImage and .deb, and an unsigned Android app bundle.
+
 ## YasMemora 1.1.0
 
 - Installers no longer carry cards or audio. A Learning Packages screen downloads the German and English packages, with pause, resume, retry, cancel and integrity checks. Updating content keeps progress, decks and filled fields.

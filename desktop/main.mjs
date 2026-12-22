@@ -42,4 +42,6 @@ if (!existsSync(db) && existsSync(join(seed, "etude.db"))) {
 process.env.ETUDE_HOME = home;
 process.env.ETUDE_DB = db;
 process.env.ETUDE_PORT = "4627";
+// YasMemora sends no usage or error reports, as in the Android and web builds.
+process.env.ETUDE_TELEMETRY = "0";
 await import("./app.ts");
