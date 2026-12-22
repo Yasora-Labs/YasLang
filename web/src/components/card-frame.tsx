@@ -1,5 +1,7 @@
 // Hosts a card in a sandboxed iframe. The card's code runs with an opaque origin and talks to
 // the app only through postMessage, so a shared deck can't touch your data.
+import { rate } from "@/memora/rate";
+import { say } from "@/memora/say";
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { api, type Grade } from "@/lib/api";
@@ -246,6 +248,13 @@ const FrameInstance = forwardRef<CardFrameHandle, Props>(function FrameInstance(
     iframe.current?.contentWindow?.postMessage({ etude: 1, ...msg }, "*", transfer);
   }, []);
 
+  useEffect(() => {
+    if (typeof __YASLANG__ === "undefined" || !__YASLANG__) return;
+    const send = () => post({ type: "rate", rate: rate() });
+    window.addEventListener("yasmemora:rate", send);
+    return () => window.removeEventListener("yasmemora:rate", send);
+  }, [post]);
+
   // The height left on screen from the frame's top to the bottom of the window (less a margin), or null.
   const screenHeight = useCallback(() => {
     const el = iframe.current;
@@ -356,7 +365,11 @@ const FrameInstance = forwardRef<CardFrameHandle, Props>(function FrameInstance(
       if (!msg || msg.etude !== 1) return;
       const p = latest.current;
       switch (msg.type) {
+        case "say":
+          if (typeof __YASLANG__ !== "undefined" && __YASLANG__) say(String(msg.text ?? ""), msg.lang, msg.auto === true);
+          break;
         case "loaded":
+          if (typeof __YASLANG__ !== "undefined" && __YASLANG__) post({ type: "rate", rate: rate() });
           prefsFor(typeOfSrc(p.src))
             .catch(() => ({}))
             .then((prefs) => {

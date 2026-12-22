@@ -34,7 +34,8 @@ export type { AppOptions };
  */
 export const APP_CSP = [
   "default-src 'self'",
-  "script-src 'self'",
+  // Speech runs as WebAssembly on the device.
+  "script-src 'self' 'wasm-unsafe-eval'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https:",
   "media-src 'self' data: blob: https:",

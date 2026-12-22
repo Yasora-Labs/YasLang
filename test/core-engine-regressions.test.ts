@@ -336,6 +336,13 @@ describe("P1-3, P2-6, P3-6: Anki importer fixes", () => {
 
     const plan = convertCollection(col, { scheduling: true, media });
     assert.equal(plan.types.length, 1);
+    // {{tts}} becomes a button that asks the app to speak the field.
+    const spoken = runScript<{ view: { html: string } }>(plan.types[0].prepare!.replace("var MAP = CFG.map,", `var MAP = { Word: "Word" },`).replace("TPL = CFG.tpl,", `TPL = [{ q: "{{tts en_US voices=x:Word}}", a: "", n: "c" }],`), {
+      params: ["fields", "face"],
+      args: { fields: { Word: 'say "this"' }, face: "t0" },
+      where: "anki-test/tts",
+    });
+    assert.match(spoken.view.html, /data-say="say &quot;this&quot;" data-lang="en"/);
     // Execute generated prepare script in QuickJS to verify $$/$' did not corrupt JS syntax or output.
     const out = runScript<{ view: { html: string } }>(plan.types[0].prepare!, {
       params: ["fields", "face"],

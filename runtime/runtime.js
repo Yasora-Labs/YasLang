@@ -7,6 +7,14 @@ import { cardAudio, markFrontAudio, selectCardAudio } from "./audio.js";
 import { installDock, installStickyPrompt } from "./dock.js";
 import { applyCardI18n } from "./i18n.js";
 
+// The learner's speaking speed, for every recording a card plays.
+let playbackRate = 1;
+function setPlaybackRate(value) {
+  playbackRate = value > 0 ? Math.min(Math.max(value, 0.5), 2) : 1;
+  for (const el of document.querySelectorAll("audio, video")) el.playbackRate = playbackRate;
+}
+globalThis.document?.addEventListener("play", (e) => { e.target.playbackRate = playbackRate; }, true);
+
 // Sound: etude.play(), and in Chromium every <audio> routed through Web Audio (see audio.js for why).
 const audio = cardAudio(window);
 
@@ -580,6 +588,18 @@ function isEmptyField(el) {
   return "value" in el && !el.value;
 }
 
+/** What to read aloud when the learner asks: their selection, else the card's main line. */
+function readableText() {
+  const picked = String(window.getSelection() ?? "").trim();
+  const main = document.querySelector(".target, h1, h2, .front, p") ?? document.body;
+  return (picked || main.innerText || "").trim().slice(0, 600);
+}
+// A 🔊 button on a card ({{tts}} in imported templates) asks the app to speak its text.
+globalThis.document?.addEventListener("click", (e) => {
+  const button = e.target instanceof Element && e.target.closest("[data-say]");
+  if (button) send("say", { text: button.dataset.say, lang: button.dataset.lang });
+});
+
 function forwardKeys() {
   // A sideways swipe on the card moves between cards. Controls, drawings and text selection keep their own gestures.
   let from = null;
@@ -697,7 +717,13 @@ export function boot(main, templateHtml, assets) {
       frontSrcs: frontAudioSrcs,
       skipSrcs: Array.isArray(opts.skipSrcs) ? opts.skipSrcs : undefined,
     });
-    if (!els.length) return;
+    if (!els.length) {
+      // No recording on the card: ask the app to speak it.
+      const button = root.querySelector("[data-say]");
+      const text = button?.dataset.say ?? (scope === "all" ? readableText() : "");
+      if (text) send("say", { text, lang: button?.dataset.lang, auto: scope === "answer" });
+      return;
+    }
     stopCardAudio();
     const token = audioPlayToken;
     for (const el of els) {
@@ -910,6 +936,7 @@ export function boot(main, templateHtml, assets) {
     else if (msg.type === "midi-state") api?._midiState(msg);
     else if (msg.type === "midi-message") api?._midiMessage(msg);
     else if (msg.type === "media") retryMedia();
+    else if (msg.type === "rate") setPlaybackRate(msg.rate);
     else if (msg.type === "media-state") setMediaPending(!!msg.pending);
     else if (msg.type === "audio") {
       if (msg.action === "stop") stopCardAudio();

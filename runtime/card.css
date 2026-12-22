@@ -126,3 +126,7 @@ kbd { font: 0.75rem var(--font-mono); border: 1px solid var(--border); border-bo
 
 /* Answer previews (browsing, editing): show the key without marking anything wrong. */
 [data-preview="1"] .is-wrong { border-color: var(--border) !important; background: transparent !important; }
+
+/* Speak button that imported cards get for {{tts}} */
+button[data-say] { min-width: 44px; min-height: 36px; border-radius: 10px; border: 1px solid color-mix(in srgb, currentColor 25%, transparent); background: transparent; color: inherit; cursor: pointer; }
+button[data-say]:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }

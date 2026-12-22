@@ -1,5 +1,11 @@
 # Changelog
 
+## YasMemora 1.3.0
+
+- A speech engine in the app reads any card aloud, also your own, without a connection.
+- Voices are a separate, optional download: female and male speakers for German and English, on the Learning packages screen.
+- Speaking speed can be set while studying.
+
 ## YasMemora 1.2.0
 
 - Add your own categories under German or English, add cards to them, copy or move cards from other categories, rename or delete a category and pick one of 135 icons for it.

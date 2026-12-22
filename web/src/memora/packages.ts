@@ -1,23 +1,25 @@
 // Downloads learning packages: in resumable parts that survive a restart, checked against the manifest before use.
-export const APP_VERSION = "1.2.0";
+export const APP_VERSION = "1.3.0";
 export const PACKAGES_URL = "https://yasora-labs.github.io/YasMemora/packages/manifest.json";
 
 export interface PackFile { url: string; size: number; sha256: string }
 export interface Package extends PackFile {
   id: string; version: string; language: "de" | "en"; level: string; name: string; deck: string; units: number; cards: number;
-  minAppVersion: string; credits?: string; audio?: PackFile & { voice: string; files: number };
+  minAppVersion: string; credits?: string;
 }
+/** One speaker for a language; the learner downloads the one they like. */
+export interface Voice { id: string; language: "de" | "en"; name: string; gender: "female" | "male"; version: string; minAppVersion: string; speaker?: number; model: PackFile; config: PackFile }
 
 /** Numeric version order: negative when a is older than b. */
 export const compareVersions = (a: string, b: string) => a.localeCompare(b, "en", { numeric: true });
 
-export async function manifest(url: string = PACKAGES_URL): Promise<Package[]> {
+export async function manifest(url: string = PACKAGES_URL): Promise<{ packages: Package[]; voices: Voice[] }> {
   const res = await fetch(url, { cache: "no-cache" });
   if (!res.ok) throw new Error(`package list: HTTP ${res.status}`);
-  const data = (await res.json()) as { schema: number; packages: Package[] };
+  const data = (await res.json()) as { schema: number; packages: Package[]; voices?: Voice[] };
   if (data.schema !== 1) throw new Error("unknown package list format");
   const abs = <T extends PackFile>(f: T) => ({ ...f, url: new URL(f.url, res.url || url).href });
-  return data.packages.map((p) => ({ ...abs(p), ...(p.audio && { audio: abs(p.audio) }) }));
+  return { packages: data.packages.map(abs), voices: (data.voices ?? []).map((v) => ({ ...v, model: abs(v.model), config: abs(v.config) })) };
 }
 
 export type PartStore = Pick<Cache, "match" | "put" | "delete">;

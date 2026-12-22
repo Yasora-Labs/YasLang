@@ -18,7 +18,7 @@ test("app page has a strict CSP; card documents (saved and unsaved) are sandboxe
   const app = createApp(e, { webDist: dist });
 
   const csp = (await app.request("/decks")).headers.get("content-security-policy") ?? "";
-  assert.match(csp, /script-src 'self'(;|$)/, "no inline or eval scripts on the app page");
+  assert.match(csp, /script-src 'self' 'wasm-unsafe-eval'(;|$)/, "no inline or eval scripts on the app page; WebAssembly (speech) may compile");
   assert.match(csp, /object-src 'none'/);
   assert.equal((await app.request("/assets/a.js")).headers.get("content-security-policy"), null);
 

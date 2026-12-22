@@ -4,15 +4,22 @@ import { Check, Download, FileUp, HardDrive, Pause, Play, RotateCw, ShieldCheck,
 import { AnkiImportButton } from "@/components/anki-import-button";
 import { api } from "@/lib/api";
 import { navigate } from "@/lib/router";
-import { APP_VERSION, compareVersions, discard, download, manifest, unpack, PACKAGES_URL, type Package, type PackFile } from "./packages";
+import { APP_VERSION, compareVersions, discard, download, manifest, unpack, PACKAGES_URL, type Package, type PackFile, type Voice } from "./packages";
 import { useText } from "./strings";
+import { choose, chosen, speak, voiceKey, VOICE_CACHE } from "./tts";
 
 // This screen's own words, kept with it so they load only when it opens.
 const WORDS = {
+  voices: ["Voices", "Stimmen", "صداها"],
+  voicesHint: ["Download a voice once and it reads every card aloud, also the ones you write yourself.", "Lade eine Stimme einmal: Sie liest jede Karte vor, auch deine eigenen.", "یک صدا را یک بار دانلود کن؛ همه‌ی کارت‌ها را می‌خواند، حتی کارت‌هایی که خودت می‌نویسی."],
+  female: ["Female", "Weiblich", "خانم"],
+  male: ["Male", "Männlich", "آقا"],
+  inUse: ["In use", "Wird verwendet", "در حال استفاده"],
+  use: ["Use", "Verwenden", "انتخاب"],
+  listen: ["Listen", "Anhören", "شنیدن"],
+  download: ["Download", "Herunterladen", "دانلود"],
   offline: ["No connection", "Keine Verbindung", "اتصال برقرار نیست"],
   units: ["learning units", "Lerneinheiten", "واحد آموزشی"],
-  withAudio: ["Include German audio", "Deutsches Audio mitladen", "همراه با صدای آلمانی"],
-  addAudio: ["Add audio", "Audio hinzufügen", "افزودن صدا"],
   install: ["Install", "Installieren", "نصب"],
   update: ["Update", "Aktualisieren", "به‌روزرسانی"],
   installed: ["Installed", "Installiert", "نصب شده"],
@@ -34,7 +41,7 @@ const WORDS = {
 
 const RECORD = "yasmemora.packages";
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
-type Record_ = { [id: string]: { version: string; audio: boolean } };
+type Record_ = { [id: string]: { version: string } };
 const recorded = (): Record_ => JSON.parse(localStorage.getItem(RECORD) ?? "{}");
 
 interface Job { id: string; done: number; total: number; state: "loading" | "paused" | "installing" | "failed"; error?: string }
@@ -45,12 +52,15 @@ export function MemoraPackages() {
   const [list, setList] = useState<Package[] | null>(null);
   const [decks, setDecks] = useState<string[]>([]);
   const [failed, setFailed] = useState(false);
-  const [audio, setAudio] = useState(true);
+  const [voices, setVoices] = useState<Voice[]>([]);
+  // Models already on the device switch without downloading again.
+  const [onDevice, setOnDevice] = useState<string[]>([]);
   const [job, setJob] = useState<Job | null>(null);
   const [space, setSpace] = useState<{ used: number; free: number; kept: boolean } | null>(null);
   const abort = useRef<AbortController | null>(null);
 
   const refresh = async () => {
+    setOnDevice((await (await caches.open(VOICE_CACHE)).keys()).map((r) => r.url));
     setDecks((await api.decks()).filter((d) => d.cards > 0).map((d) => d.name));
     const estimate = await navigator.storage?.estimate?.();
     if (estimate) setSpace({ used: estimate.usage ?? 0, free: (estimate.quota ?? 0) - (estimate.usage ?? 0), kept: (await navigator.storage.persisted?.()) ?? false });
@@ -58,7 +68,7 @@ export function MemoraPackages() {
   const load = () => {
     setFailed(false);
     // A test build can point at another list; the page's security policy still limits where it may be.
-    manifest(localStorage.getItem("yasmemora.packagesUrl") ?? PACKAGES_URL).then(setList, () => setFailed(true));
+    manifest(localStorage.getItem("yasmemora.packagesUrl") ?? PACKAGES_URL).then((data) => (setList(data.packages), setVoices(data.voices)), () => setFailed(true));
   };
   useEffect(() => {
     load();
@@ -69,27 +79,24 @@ export function MemoraPackages() {
 
   const size = (bytes: number) => `${n(Math.round(bytes / 104_857.6) / 10)} MB`;
   /** What is installed: our record, or for a collection that came with its cards, the deck itself. */
-  const installed = (p: Package) => (decks.includes(p.deck) ? (recorded()[p.id] ?? { version: "3.0.0", audio: true }) : null);
+  const installed = (p: Package) => (decks.includes(p.deck) ? (recorded()[p.id] ?? { version: "3.0.0" }) : null);
 
-  async function install(p: Package, withAudio: boolean) {
-    const files: PackFile[] = [...(installed(p)?.version === p.version ? [] : [p]), ...(withAudio && p.audio ? [p.audio] : [])];
-    const total = files.reduce((s, f) => s + f.size, 0);
+  /** Downloads each file, hands it to `apply`, and reports progress under `id`. */
+  async function run(id: string, files: PackFile[], apply: (bytes: Uint8Array<ArrayBuffer>, file: PackFile) => Promise<unknown>, finish: () => void) {
+    const total = files.reduce((sum, f) => sum + f.size, 0);
     const controller = (abort.current = new AbortController());
-    setJob({ id: p.id, done: 0, total, state: "loading" });
+    setJob({ id, done: 0, total, state: "loading" });
     try {
       const parts = await caches.open("yasmemora-downloads");
       let before = 0;
       for (const file of files) {
-        const bytes = await download(file, parts, { signal: controller.signal, progress: (b) => setJob({ id: p.id, done: before + b, total, state: "loading" }) });
-        setJob({ id: p.id, done: before + bytes.length, total, state: "installing" });
-        // `keep`: progress, settings and anything already filled in stay as they are.
-        await api.importPack(await unpack(bytes), false, true);
-        await discard(file, parts);
+        const bytes = await download(file, parts, { signal: controller.signal, progress: (b) => setJob({ id, done: before + b, total, state: "loading" }) });
+        setJob({ id, done: before + bytes.length, total, state: "installing" });
+        await apply(bytes, file);
         before += bytes.length;
-        const record = recorded();
-        record[p.id] = { version: p.version, audio: file === p.audio || (record[p.id]?.audio ?? false) };
-        localStorage.setItem(RECORD, JSON.stringify(record));
       }
+      for (const file of files) await discard(file, parts);
+      finish();
       await navigator.storage?.persist?.();
       setJob(null);
     } catch (e) {
@@ -97,15 +104,23 @@ export function MemoraPackages() {
     }
     await refresh();
   }
+  // `keep`: progress, settings and anything already filled in stay as they are.
+  const install = (p: Package) => run(p.id, [p], async (bytes) => api.importPack(await unpack(bytes), false, true), () => localStorage.setItem(RECORD, JSON.stringify({ ...recorded(), [p.id]: { version: p.version } })));
+  async function speakWith(v: Voice) {
+    const cache = await caches.open(VOICE_CACHE);
+    const missing: PackFile[] = [];
+    for (const f of [v.model, v.config]) if (!(await cache.match(voiceKey(f.sha256)))) missing.push(f);
+    await run(v.id, missing, (bytes, f) => cache.put(voiceKey(f.sha256), new Response(bytes)), () => choose(v.language, { id: v.id, version: v.version, model: v.model.sha256, config: v.config.sha256, speaker: v.speaker }));
+  }
 
   function pause() {
     abort.current?.abort();
     setJob((j) => j && { ...j, state: "paused" });
   }
-  async function cancel(p: Package) {
+  async function cancel(files: PackFile[]) {
     abort.current?.abort();
     const parts = await caches.open("yasmemora-downloads");
-    for (const f of [p, p.audio]) if (f) await discard(f, parts);
+    for (const f of files) await discard(f, parts);
     setJob(null);
   }
 
@@ -114,13 +129,6 @@ export function MemoraPackages() {
       <header className="mm-head"><h1>{m("packages")}</h1></header>
       {failed && <button type="button" className="mm-quiet" onClick={load}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("failed")}</button>}
       {!list && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
-      {list && (
-        <label className="mm-check">
-          <input type="checkbox" checked={audio} onChange={(e) => setAudio(e.target.checked)} />
-          <Volume2 size={18} strokeWidth={1.5} aria-hidden="true" />
-          {m("withAudio")}
-        </label>
-      )}
       {list && (["de", "en"] as const).map((code) => (
         <section key={code} className="mm-section">
           <h2>{m(code === "de" ? "german" : "english")}</h2>
@@ -137,12 +145,11 @@ export function MemoraPackages() {
           const mine = job?.id === p.id ? job : null;
           const tooOld = compareVersions(APP_VERSION, p.minAppVersion) < 0;
           const update = !!have && compareVersions(p.version, have.version) > 0;
-          const needsAudio = !!have && !have.audio && !!p.audio;
           return (
             <article key={p.id} className="mm-queue mm-glass">
               <h3 dir="ltr">{level}</h3>
               <p className="mm-muted">
-                {n(p.units)} {m("units")} · {n(p.cards)} {m("cards")} · {size(p.size + (audio && p.audio ? p.audio.size : 0))}
+                {n(p.units)} {m("units")} · {n(p.cards)} {m("cards")} · {size(p.size)}
               </p>
               {mine ? (
                 <>
@@ -152,18 +159,17 @@ export function MemoraPackages() {
                   </p>
                   <div className="mm-actions">
                     {mine.state === "loading" && <button type="button" className="mm-quiet" onClick={pause}><Pause size={18} strokeWidth={1.5} aria-hidden="true" />{m("pause")}</button>}
-                    {mine.state === "paused" && <button type="button" className="mm-primary" onClick={() => install(p, audio)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("resume")}</button>}
-                    {mine.state === "failed" && <button type="button" className="mm-primary" onClick={() => install(p, audio)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
-                    {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel(p)}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
+                    {mine.state === "paused" && <button type="button" className="mm-primary" onClick={() => install(p)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("resume")}</button>}
+                    {mine.state === "failed" && <button type="button" className="mm-primary" onClick={() => install(p)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
+                    {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel([p])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
                   </div>
                 </>
               ) : have && !update ? (
                 <div className="mm-actions">
                   <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("installed")}</span>
-                  {needsAudio && <button type="button" className="mm-quiet" disabled={!!job} onClick={() => install(p, true)}><Volume2 size={18} strokeWidth={1.5} aria-hidden="true" />{m("addAudio")}</button>}
                 </div>
               ) : (
-                <button type="button" className="mm-primary" disabled={!!job || tooOld} onClick={() => install(p, audio)}>
+                <button type="button" className="mm-primary" disabled={!!job || tooOld} onClick={() => install(p)}>
                   <Download size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tooOld ? m("appTooOld") : update ? m("update") : m("install")}
                 </button>
@@ -174,6 +180,41 @@ export function MemoraPackages() {
           </div>
         </section>
       ))}
+      {voices.length > 0 && (
+        <section className="mm-section mm-glass">
+          <h2><Volume2 size={18} strokeWidth={1.5} aria-hidden="true" /> {m("voices")}</h2>
+          <p className="mm-muted">{m("voicesHint")}</p>
+          {(["de", "en"] as const).map((code) => (
+            <div key={code}>
+              <h3>{m(code === "de" ? "german" : "english")}</h3>
+              {voices.filter((v) => v.language === code).map((v) => {
+                const mine = job?.id === v.id ? job : null;
+                const current = chosen()[code];
+                const inUse = current?.id === v.id && current.version === v.version;
+                return (
+                  <div key={v.id} className="mm-voice">
+                    <span><b dir="ltr">{v.name}</b> <span className="mm-muted">· {m(v.gender)} · {size(v.model.size)}</span></span>
+                    {mine ? (
+                      <span className="mm-actions">
+                        <span className="mm-muted" role="status">{mine.state === "failed" ? mine.error : mine.state === "installing" ? m("installing") : `${size(mine.done)} / ${size(mine.total)}`}</span>
+                        {mine.state !== "loading" && mine.state !== "installing" && <button type="button" className="mm-primary" onClick={() => speakWith(v)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
+                        {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel([v.model, v.config])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
+                      </span>
+                    ) : inUse ? (
+                      <span className="mm-actions">
+                        <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("inUse")}</span>
+                        <button type="button" className="mm-quiet" onClick={() => speak(code === "de" ? "Guten Tag! So klingt meine Stimme." : "Hello! This is how my voice sounds.", code)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("listen")}</button>
+                      </span>
+                    ) : (
+                      <button type="button" className="mm-quiet" disabled={!!job || compareVersions(APP_VERSION, v.minAppVersion) < 0} onClick={() => speakWith(v)}><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m(onDevice.includes(voiceKey(v.model.sha256)) ? "use" : "download")}</button>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          ))}
+        </section>
+      )}
       {list && <p className="mm-muted mm-credits" dir="ltr">{[...new Set(list.map((p) => p.credits).filter(Boolean))].join(" ")}</p>}
       <section className="mm-section mm-glass">
         <h2>{m("storage")}</h2>

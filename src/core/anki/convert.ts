@@ -287,6 +287,10 @@ function renderSide(tpl, side, frontside) {
   out = out.replace(/\{\{cloze:([^{}]+?)\}\}/g, function (m, name) {
     return CLOZE ? clozePass(field(String(name).trim()), ACTIVE, side === "a" || frontside) : field(String(name).trim());
   });
+  out = out.replace(/\{\{tts ([a-z]{2})[^:{}]*:([^{}]+?)\}\}/g, function (m, lang, name) {
+    var text = plain(field(String(name).trim()));
+    return text ? '<button type="button" class="anki-tts" data-say="' + esc(text) + '" data-lang="' + lang + '">🔊</button>' : "";
+  });
   out = out.replace(/\{\{hint:([^{}]+?)\}\}/g, function (m, name) {
     return '<details class="anki-hint"><summary>' + esc("Hint") + '</summary><div class="anki-hint-body">' + field(String(name).trim()) + "</div></details>";
   });
