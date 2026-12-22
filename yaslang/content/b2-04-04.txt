@@ -12,31 +12,11 @@ das Etagenbett | the bunk bed | تخت دوطبقه
 der Beistelltisch | the side table | میز عسلی
 die Garderobe | the coat stand | جالباسی
 die Stehlampe | the floor lamp | آباژور ایستاده
-der Vorhang | the curtain | پرده
-der Teppich | the rug | فرش
-die Spülmaschine | the dishwasher | ماشین ظرف‌شویی
-der Gefrierschrank | the freezer | فریزر
-der Induktionsherd | the induction cooker | اجاق القایی
-die Dunstabzugshaube | the extractor hood | هود آشپزخانه
-der Wäschetrockner | the tumble dryer | خشک‌کن لباس
-der Heizlüfter | the fan heater | بخاری برقی فن‌دار
-der Luftentfeuchter | the dehumidifier | دستگاه رطوبت‌گیر
-die Verlängerungsschnur | the extension lead | سیم رابط
-die Bedienungsanleitung | the instruction manual | دفترچه‌ی راهنما
-die Energieeffizienzklasse | the energy rating | رده‌ی مصرف انرژی
-die Garantiezeit | the warranty period | مدت ضمانت
 ein Möbelstück zusammenschrauben | to screw a piece of furniture together | قطعات مبلمان را با پیچ سر هم کردن
-die Schrauben nachziehen | to retighten the screws | پیچ‌ها را دوباره سفت کردن
 ein Regal an die Wand dübeln | to anchor a shelf to the wall | قفسه را با رول‌پلاک به دیوار وصل کردن
-die Möbel umstellen | to rearrange the furniture | چیدمان مبلمان را عوض کردن
-das Sofa ausziehen | to pull out the sofa bed | تخت کاناپه را باز کردن
 den Tisch ausklappen | to fold out the table | میز تاشو را باز کردن
 ein Gerät an den Strom anschließen | to plug in an appliance | دستگاه را به برق زدن
 den Stecker ziehen | to pull the plug | دوشاخه را کشیدن
-das Gerät auf Werkseinstellungen zurücksetzen | to reset the device to factory settings | دستگاه را به تنظیمات کارخانه برگرداندن
-die Spülmaschine einräumen | to load the dishwasher | ظرف‌ها را توی ماشین ظرف‌شویی چیدن
-die Spülmaschine ausräumen | to unload the dishwasher | ماشین ظرف‌شویی را خالی کردن
-das Gefrierfach abtauen | to defrost the freezer compartment | برفک فریزر را آب کردن
 den Ofen vorheizen | to preheat the oven | فر را از قبل گرم کردن
 im Stand-by-Modus sein | to be on standby | در حالت آماده‌به‌کار بودن
 Strom fressen | to guzzle electricity | برق زیادی خوردن
@@ -44,68 +24,29 @@ den Geist aufgeben | to give up the ghost | از کار افتادن
 auf Raten kaufen | to buy in instalments | قسطی خریدن
 etwas gebraucht erstehen | to pick something up second-hand | چیزی را دست‌دوم خریدن
 ein Sofa zur Probe sitzen | to try out a sofa before buying | قبل از خرید روی کاناپه نشستن و امتحانش کردن
-die Maße ausmessen | to take the measurements | ابعاد را اندازه گرفتن
 eine Garantie in Anspruch nehmen | to claim under warranty | از ضمانت استفاده کردن
 gut zur Einrichtung passen | to go well with the decor | به دکوراسیون خوردن
-ein Möbelstück aufarbeiten | to restore a piece of furniture | یک تکه مبلمان را نو کردن
-eine alte Klapperkiste | an old rattletrap | یک قراضه‌ی پرسروصدا
-ein echtes Schmuckstück | a real gem | یک تکه‌ی واقعاً ناب
-ein Staubfänger | a dust collector | چیزی که فقط خاک می‌گیرد
-alles Schrott | all junk | همه‌اش آشغال
 Er hat zwei linke Hände. | He's all thumbs. | دست‌وپاچلفتی است.
 Das Teil pfeift auf dem letzten Loch. | That thing is on its last legs. | این دستگاه نفس‌های آخرش را می‌کشد.
-Die Waschmaschine spinnt wieder. | The washing machine's playing up again. | لباس‌شویی باز قاطی کرده.
 Der Fernseher hat keinen Saft. | The TV has no power. | تلویزیون برق ندارد.
-Das war ein Fehlkauf. | That was a bad buy. | خرید اشتباهی بود.
 Wir haben es für einen Appel und ein Ei bekommen. | We got it for next to nothing. | مفت خریدیمش.
 Ohne Kaffeemaschine läuft bei mir nichts. | I can't function without the coffee machine. | بدون قهوه‌ساز کارم راه نمی‌افتد.
-Die Anleitung versteht kein Mensch. | Nobody can make sense of these instructions. | هیچ‌کس از این راهنما سر درنمی‌آورد.
 Es fehlt eine Schraube. | There's a screw missing. | یک پیچ کم است.
-Am Ende blieben drei Teile übrig. | There were three parts left over at the end. | آخرش سه قطعه اضافه ماند.
 Der Stuhl wackelt. | The chair is wobbly. | صندلی لق می‌زند.
 Die Schublade klemmt. | The drawer is stuck. | کشو گیر کرده.
-Die Schranktür schließt nicht richtig. | The cupboard door doesn't shut properly. | درِ کمد درست بسته نمی‌شود.
 Der Kühlschrank brummt die ganze Nacht. | The fridge hums all night. | یخچال تمام شب وزوز می‌کند.
-Auf der Matratze schläft man wie auf Wolken. | Sleeping on this mattress is like floating on a cloud. | روی این تشک آدم انگار روی ابر می‌خوابد.
 Die Couch ist total durchgesessen. | The sofa has completely sagged. | کاناپه کاملاً گود افتاده.
 Das Regal biegt sich unter den Büchern. | The shelf is bending under the books. | قفسه زیر سنگینی کتاب‌ها خم شده.
-Passt die Kommode in die Ecke? | Will the chest of drawers fit in the corner? | دراور توی آن گوشه جا می‌شود؟
 Lässt sich die Höhe verstellen? | Is the height adjustable? | ارتفاعش قابل تنظیم است؟
-Wird das fertig montiert geliefert? | Is it delivered ready assembled? | آماده و سرهم‌شده تحویل داده می‌شود؟
 Wie lange ist die Lieferzeit? | How long is the delivery time? | تحویلش چقدر طول می‌کشد؟
 Wird bis in die Wohnung geliefert? | Is it delivered right into the flat? | تا داخل خانه تحویل می‌دهید؟
-Nehmen Sie das Altgerät mit? | Will you take the old appliance away? | دستگاه کهنه را هم می‌برید؟
 Gibt es den Bezug auch in Grau? | Does the cover come in grey too? | روکشش رنگ طوسی هم دارد؟
-Ist der Bezug abnehmbar und waschbar? | Is the cover removable and washable? | روکش جدا و قابل شست‌وشو است؟
 Wie laut ist der Geschirrspüler im Betrieb? | How loud is the dishwasher when it's running? | ظرف‌شویی موقع کار چقدر صدا دارد؟
 Könntest du mir beim Aufbauen helfen? | Could you help me put it together? | کمکم می‌کنی سرهمش کنم؟
-Halt mal kurz die Seitenwand fest. | Hold the side panel for a second. | یک لحظه دیواره‌ی کناری را نگه دار.
 Wo ist denn der Inbusschlüssel? | Where on earth is the Allen key? | آچار آلن کجاست؟
-Hast du den Herd ausgeschaltet? | Did you turn the cooker off? | اجاق را خاموش کردی؟
 Lass das Bügeleisen nie unbeaufsichtigt. | Never leave the iron unattended. | هیچ‌وقت اتو را به حال خود رها نکن.
 Das Gerät zeigt eine Fehlermeldung an. | The appliance is showing an error message. | دستگاه پیغام خطا نشان می‌دهد.
-Hast du schon aus- und wieder eingeschaltet? | Have you tried turning it off and on again? | یک بار خاموش و روشنش کرده‌ای؟
 Die Reparatur lohnt sich nicht mehr. | It's not worth repairing any more. | دیگر تعمیرش نمی‌صرفد.
-Wir schaffen uns bald einen neuen Herd an. | We're getting a new cooker soon. | به‌زودی اجاق نو می‌خریم.
 Die Lampe gibt ein warmes Licht. | The lamp gives off a warm light. | چراغ نور گرمی می‌دهد.
 Weniger Möbel, mehr Luft zum Atmen. | Less furniture, more room to breathe. | وسیله‌ی کمتر، فضای نفس کشیدن بیشتر.
-die Einbauküche | the fitted kitchen | آشپزخانه با کابینت ثابت
-die Arbeitsplatte | the worktop | صفحه‌ی کابینت
-der Nachttisch | the bedside table | پاتختی
-die Vitrine | the display cabinet | ویترین
-der Hocker | the stool | چهارپایه
-das Scharnier | the hinge | لولا
-die Möbelgarnitur | the furniture suite | سرویس مبلمان
-der Saugroboter | the robot vacuum cleaner | جاروبرقی رباتی
-das Haushaltsgerät | the household appliance | لوازم خانگی
-die Fernbedienung | the remote control | کنترل از راه دور
-die Sicherung | the fuse | فیوز
-der Mehrfachstecker | the multi-plug adapter | چندراهی برق
-der Schaukelstuhl | the rocking chair | صندلی گهواره‌ای
-der Schreibtischstuhl | the desk chair | صندلی میز کار
-das Gefrierfach | the freezer compartment | جایخی
-die Mikrowelle entkalken und reinigen | to descale and clean the microwave | مایکروویو را تمیز و رسوب‌زدایی کردن
-das Gerät einschalten | to switch the appliance on | دستگاه را روشن کردن
-Die Sicherung fliegt jedes Mal raus. | The fuse blows every time. | فیوز هر بار می‌پرد.
 Das Sofa ist ein Erbstück von meiner Oma. | The sofa is an heirloom from my gran. | این کاناپه یادگار مادربزرگم است.
-Hier würde sich eine Sitzecke gut machen. | A seating area would look good here. | این‌جا یک گوشه‌ی نشستن خوب درمی‌آید.

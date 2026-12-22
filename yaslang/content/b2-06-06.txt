@@ -12,90 +12,41 @@ der Materialfehler | the fault in the material | عیب جنس
 die Fehllieferung | the wrong delivery | ارسال اشتباه
 der Kundendienst | the customer service | خدمات مشتریان
 die Beschwerdestelle | the complaints office | دفتر رسیدگی به شکایات
-der Filialleiter | the branch manager | مدیر شعبه
-die Entschädigung | the compensation | غرامت
-der Preisnachlass | the price reduction | کسر قیمت
-die Ersatzlieferung | the replacement delivery | ارسال کالای جایگزین
-die Nachbesserung | the rectification | رفع عیب توسط فروشنده
-die Verbraucherzentrale | the consumer advice centre | مرکز حمایت از مصرف‌کننده
-der Originalbeleg | the original receipt | رسید اصلی
 eine Reklamation einreichen | to file a complaint | اعتراض رسمی ثبت کردن
 sich beschweren | to complain | شکایت کردن
 den Kaufpreis erstatten | to refund the purchase price | پول خرید را برگرداندن
 vom Kaufvertrag zurücktreten | to withdraw from the purchase contract | معامله را فسخ کردن
 eine Frist setzen | to set a deadline | مهلت تعیین کردن
-die Frist versäumen | to miss the deadline | مهلت را از دست دادن
 Anspruch auf Ersatz haben | to be entitled to a replacement | حق دریافت جایگزین داشتن
 den Schaden dokumentieren | to document the damage | خسارت را مستند کردن
 ein Foto beifügen | to attach a photo | عکس پیوست کردن
 den Fall weiterleiten | to pass on the case | پرونده را ارجاع دادن
 sich an den Hersteller wenden | to contact the manufacturer | به سازنده مراجعه کردن
 auf sein Recht bestehen | to insist on your rights | روی حق خود پافشاری کردن
-die Unannehmlichkeiten entschuldigen | to apologise for the inconvenience | بابت دردسر عذرخواهی کردن
 eine Lösung anbieten | to offer a solution | راه‌حل پیشنهاد دادن
 einen Gutschein statt Geld bekommen | to get a voucher instead of money | به‌جای پول کوپن خرید گرفتن
-die Ware prüfen | to inspect the goods | کالا را بررسی کردن
 jemanden abwimmeln | to fob someone off | کسی را دست‌به‌سر کردن
-in der Warteschleife hängen | to be stuck on hold | پشت خط معطل ماندن
-ein Ticket eröffnen | to open a support ticket | درخواست پشتیبانی ثبت کردن
-Ärger machen | to kick up a fuss | دردسر درست کردن
-die Sache auf sich beruhen lassen | to let the matter drop | قضیه را رها کردن
-recht behalten | to turn out to be right | حق با آدم از آب درآمدن
 Das lasse ich mir nicht bieten. | I won't put up with that. | من زیر بار این نمی‌روم.
 Ich fühle mich für dumm verkauft. | I feel I'm being taken for a fool. | حس می‌کنم مرا احمق فرض کرده‌اند.
-Da beißt man auf Granit. | It's like talking to a brick wall. | انگار با دیوار حرف می‌زنی.
 Die stellen sich quer. | They're being difficult. | دارند سنگ می‌اندازند.
-Der hat mich nach Strich und Faden belogen. | He told me a pack of lies. | سر تا پا بهم دروغ گفت.
 Ich werde von Pontius zu Pilatus geschickt. | I'm being sent from pillar to post. | مرا از این‌جا به آن‌جا پاس می‌دهند.
-Das ist der Gipfel! | That takes the biscuit! | این دیگر آخرش است!
 Die reden sich nur raus. | They're just making excuses. | فقط دارند بهانه می‌آورند.
-Ich lass mich nicht abspeisen. | I won't be fobbed off. | با وعده‌ی سرخرمن ساکت نمی‌شوم.
 Da hat jemand Mist gebaut. | Someone's messed up. | یک نفر گند زده.
-Das Gerät ist der reinste Schrott. | The device is complete junk. | این دستگاه آشغالِ محض است.
 Sie haben sich sehr kulant gezeigt. | They were very accommodating. | خیلی با ما راه آمدند.
-Es hat alles reibungslos geklappt. | It all went smoothly. | همه‌چیز بی‌دردسر انجام شد.
 Irgendwo ist der Wurm drin. | Something's gone wrong somewhere. | یک جای کار می‌لنگد.
-Ich möchte das gern umtauschen. | I'd like to exchange this, please. | می‌خواهم این را عوض کنم.
 Ich hätte gern mein Geld zurück. | I'd like my money back. | لطفاً پولم را پس بدهید.
 Den Kassenbon habe ich leider verlegt. | I'm afraid I've mislaid the receipt. | متأسفانه قبضش را گم کرده‌ام.
-Schon nach zwei Tagen ging es kaputt. | It broke after just two days. | بعد از فقط دو روز خراب شد.
 Das war beim Auspacken schon beschädigt. | It was already damaged when I unpacked it. | وقتی از بسته درآوردم خراب بود.
-Die Ware entspricht nicht der Beschreibung. | The item doesn't match the description. | کالا با توضیحاتش نمی‌خواند.
 Ich habe das so nicht bestellt. | That's not what I ordered. | من این را سفارش نداده‌ام.
-Bis wann kann ich es zurückgeben? | How long do I have to return it? | تا کی می‌توانم پسش بدهم؟
 Wer übernimmt die Rücksendekosten? | Who pays the return postage? | هزینه‌ی پس فرستادن با کیست؟
-Wann wird mir das Geld gutgeschrieben? | When will the money be credited to me? | پول کی به حسابم برمی‌گردد؟
 Könnte ich bitte mit Ihrem Vorgesetzten sprechen? | Could I speak to your supervisor, please? | می‌شود با مسئول بالاتر صحبت کنم؟
-Ich warte seit drei Wochen auf eine Antwort. | I've been waiting three weeks for a reply. | سه هفته است منتظر جوابم.
 So kann das nicht weitergehen. | This can't go on. | این‌طوری نمی‌شود ادامه داد.
-Ich erwarte eine schriftliche Bestätigung. | I expect written confirmation. | انتظار تأییدیه‌ی کتبی دارم.
 Mir wurde etwas anderes zugesagt. | I was promised something different. | به من قول دیگری داده بودند.
-Sehr geehrte Damen und Herren, ich möchte folgenden Mangel melden. | Dear Sir or Madam, I wish to report the following defect. | با سلام و احترام، می‌خواهم عیب زیر را گزارش دهم.
 Andernfalls werde ich rechtliche Schritte einleiten. | Otherwise I will take legal action. | در غیر این صورت اقدام قانونی خواهم کرد.
 Wir bitten vielmals um Entschuldigung. | We sincerely apologise. | از صمیم قلب پوزش می‌طلبیم.
-Haben Sie den Beleg dabei? | Do you have the receipt with you? | رسید همراهتان است؟
 Was genau funktioniert denn nicht? | What exactly isn't working? | دقیقاً چه چیزی کار نمی‌کند؟
-Wir schicken das zur Prüfung ein. | We'll send it in for inspection. | برای بررسی می‌فرستیمش.
 Das fällt leider nicht unter die Garantie. | I'm afraid that isn't covered by the warranty. | متأسفانه این شامل ضمانت نمی‌شود.
-Das ist eindeutig ein Bedienungsfehler. | That's clearly user error. | این واضح است که از استفاده‌ی نادرست است.
 Als Entschuldigung erhalten Sie einen Rabatt. | As an apology, you'll get a discount. | برای عذرخواهی به شما تخفیف می‌دهیم.
-Ich kümmere mich persönlich darum. | I'll deal with it personally. | خودم شخصاً پیگیری می‌کنم.
 Bleiben Sie bitte am Apparat. | Please stay on the line. | لطفاً گوشی را نگه دارید.
-Unsere Leitungen sind derzeit alle belegt. | All our lines are busy at the moment. | در حال حاضر همه‌ی خطوط ما اشغال است.
 Geöffnete Hygieneartikel nehmen wir nicht zurück. | We don't take back opened hygiene products. | کالای بهداشتیِ بازشده را پس نمی‌گیریم.
-die Bearbeitungszeit | the processing time | زمان رسیدگی
-die Seriennummer | the serial number | شماره‌ی سریال
-der Garantieanspruch | the warranty claim | حق استفاده از ضمانت
-der Schadensfall | the case of damage | مورد خسارت
-einwandfrei | flawless | بی‌عیب
-mangelhaft | defective | معیوب
-unzumutbar | unacceptable | غیرقابل‌تحمل
-fristgerecht | within the deadline | در مهلت مقرر
-unverzüglich | without delay | فوراً و بدون تأخیر
-das Beschwerdeschreiben verfassen | to write a letter of complaint | نامه‌ی شکایت نوشتن
-höflich, aber bestimmt bleiben | to stay polite but firm | مؤدب ولی قاطع ماندن
-die Ausrede | the excuse | بهانه
-etwas schriftlich festhalten | to put something in writing | چیزی را کتبی ثبت کردن
-Könnten Sie ein Auge zudrücken? | Could you make an exception just this once? | می‌شود این دفعه چشم‌پوشی کنید؟
 Die Naht ist nach einmal Tragen aufgegangen. | The seam came apart after one wear. | با یک بار پوشیدن درزش باز شد.
-Wir erstatten Ihnen den vollen Betrag. | We'll refund you the full amount. | تمام مبلغ را به شما برمی‌گردانیم.

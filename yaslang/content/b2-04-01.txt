@@ -12,14 +12,6 @@ der Altbau | the period building | ساختمان قدیمی‌ساز
 der Neubau | the new build | ساختمان نوساز
 das Dachgeschoss | the top floor under the roof | طبقه‌ی زیر شیروانی
 das Erdgeschoss | the ground floor | طبقه‌ی همکف
-das Souterrain | the basement flat level | طبقه‌ی نیمه‌زیرزمین
-die Raumaufteilung | the room layout | تقسیم‌بندی فضا
-die Deckenhöhe | the ceiling height | ارتفاع سقف
-der Parkettboden | the parquet floor | کف پارکت
-die Fliese | the tile | کاشی
-die Wohnküche | the kitchen-diner | آشپزخانه‌ی نشیمن‌دار
-das Durchgangszimmer | the walk-through room | اتاق رابط
-die Einliegerwohnung | the granny flat | واحد مستقل داخل خانه
 nach Süden ausgerichtet sein | to face south | رو به جنوب بودن
 auf den Hof hinausgehen | to look out onto the courtyard | رو به حیاط بودن
 viel Tageslicht bekommen | to get plenty of daylight | نور طبیعی زیادی داشتن
@@ -28,82 +20,33 @@ ineinander übergehen | to flow into one another | به هم راه داشتن �
 ein Zimmer als Büro nutzen | to use a room as a study | از یک اتاق به‌عنوان دفتر کار استفاده کردن
 eine Wand durchbrechen | to knock through a wall | دیوار را برداشتن
 ein Zimmer unterteilen | to partition a room | اتاقی را تقسیم کردن
-die Räume hell streichen | to paint the rooms in light colours | اتاق‌ها را رنگ روشن زدن
 sich häuslich einrichten | to make yourself at home | جا خوش کردن
 jeden Quadratmeter ausnutzen | to use every square metre | از هر متر فضا استفاده کردن
 den Raum optisch vergrößern | to make the room look bigger | فضا را بزرگ‌تر نشان دادن
 einzeln begehbar sein | to have separate access | ورودی جداگانه داشتن
 über zwei Etagen gehen | to be spread over two floors | دوطبقه بودن
 unter dem Dach wohnen | to live in the attic flat | زیر شیروانی زندگی کردن
-ebenerdig erreichbar sein | to be accessible without steps | بدون پله در دسترس بودن
-zur Straße liegen | to face the street | رو به خیابان بودن
-ins Zimmer ragen | to jut into the room | توی اتاق پیش‌آمده بودن
-genug Stauraum bieten | to offer enough storage | جای کافی برای وسایل داشتن
-eine Nische sinnvoll nutzen | to make good use of an alcove | از تورفتگی دیوار خوب استفاده کردن
-die Tür nur anlehnen | to leave the door ajar | در را نیمه‌باز گذاشتن
-die eigenen vier Wände | your own four walls | چاردیواری خودمان
-klein, aber fein | small but lovely | کوچک ولی دلنشین
-eine Bruchbude | a dump | خرابه
-ein Schuhkarton von Zimmer | a shoebox of a room | اتاقی قد یک قوطی کبریت
-die gute Stube | the best room | اتاق مهمان‌خانه
 Hier kann man sich kaum umdrehen. | There's hardly room to swing a cat here. | این‌جا جای سوزن انداختن نیست.
 Bei uns ist es richtig gemütlich. | Our place is really cosy. | خانه‌ی ما خیلی دنج و راحت است.
-Fühl dich wie zu Hause. | Make yourself at home. | خانه‌ی خودت است، راحت باش.
 Mir fällt die Decke auf den Kopf. | I'm going stir-crazy. | دارم توی چاردیواری دق می‌کنم.
-Trautes Heim, Glück allein. | There's no place like home. | هیچ‌جا خانه‌ی خود آدم نمی‌شود.
 Die Bude ist der Hammer! | This place is amazing! | عجب خانه‌ی محشری!
-Komm, ich zeig dir alles. | Come on, I'll give you the tour. | بیا همه‌جا را نشانت بدهم.
 Das Zimmer wirkt viel größer, als es ist. | The room feels much bigger than it is. | اتاق خیلی بزرگ‌تر از اندازه‌اش به نظر می‌رسد.
 Das Bad hat leider kein Fenster. | Unfortunately the bathroom has no window. | متأسفانه حمام پنجره ندارد.
-Die Küche ist vom Wohnzimmer getrennt. | The kitchen is separate from the living room. | آشپزخانه از پذیرایی جداست.
 Wir haben die Wand zwischen Küche und Esszimmer entfernt. | We've taken out the wall between the kitchen and dining room. | دیوار بین آشپزخانه و ناهارخوری را برداشته‌ایم.
-Abends hat man hier herrliche Sonne. | You get lovely sun here in the evenings. | عصرها این‌جا آفتاب دلچسبی دارد.
 Von hier aus sieht man bis zu den Bergen. | From here you can see all the way to the mountains. | از این‌جا تا کوه‌ها پیداست.
-Das Schlafzimmer liegt zum ruhigen Innenhof. | The bedroom faces the quiet inner courtyard. | اتاق خواب رو به حیاط خلوتِ آرام است.
 Die Decken sind über drei Meter hoch. | The ceilings are over three metres high. | ارتفاع سقف بیشتر از سه متر است.
 Im Winter ist der Fußboden eiskalt. | In winter the floor is freezing. | زمستان‌ها کف خانه مثل یخ است.
-Man hört jedes Wort durch die Wand. | You can hear every word through the wall. | هر حرفی از پشت دیوار شنیده می‌شود.
 Wir könnten hier ein Kinderzimmer einrichten. | We could turn this into a child's room. | می‌توانیم این‌جا را اتاق بچه کنیم.
-Gehört der Kellerraum zur Wohnung? | Does the cellar room belong to the flat? | انباری زیرزمین جزو آپارتمان است؟
 Wo ist bei euch die Toilette? | Where's your loo? | دستشویی‌تان کجاست؟
-Wie sind die Zimmer aufgeteilt? | How are the rooms laid out? | اتاق‌ها چطور تقسیم شده‌اند؟
 Ist das Gäste-WC separat? | Is the guest toilet separate? | دستشویی مهمان جداست؟
 Passt ein Esstisch in die Küche? | Will a dining table fit in the kitchen? | میز ناهارخوری توی آشپزخانه جا می‌شود؟
-Darf ich mich mal umsehen? | May I have a look around? | می‌شود یک نگاهی به دور و بر بیندازم؟
 Wie viele Stufen sind es bis nach oben? | How many steps are there to the top? | تا بالا چند پله است؟
-Zieht es hier irgendwo? | Is there a draught somewhere? | از جایی سوز می‌آید؟
 Die Wohnung ist charmant, aber verwinkelt. | The flat is charming but full of nooks and crannies. | آپارتمان بانمک است ولی پر از کنج و گوشه.
-Durch die großen Fenster heizt sich alles auf. | Everything heats up because of the big windows. | به‌خاطر پنجره‌های بزرگ همه‌جا داغ می‌شود.
 Unser Flur ist so lang wie ein Schlauch. | Our hallway is as long and narrow as a tube. | راهروی ما مثل دالان دراز و باریک است.
 Am liebsten sitze ich auf der Fensterbank. | I like sitting on the windowsill best. | بیشتر از همه دوست دارم لب پنجره بنشینم.
-Das Arbeitszimmer dient auch als Gästezimmer. | The study doubles as a guest room. | اتاق کار، اتاق مهمان هم هست.
 Die Abstellkammer platzt aus allen Nähten. | The storage room is bursting at the seams. | انباری دیگر جای سوزن انداختن ندارد.
-die Barrierefreiheit | the step-free accessibility | دسترسی‌پذیری بدون مانع
-die Maisonettewohnung | the maisonette | آپارتمان دوبلکس
-das Wohngefühl | the feel of a home | حس زندگی در خانه
-der Rollladen | the roller shutter | کرکره‌ی پنجره
-die Gegensprechanlage | the intercom | آیفون
-der Lichtschalter | the light switch | کلید برق
-die Steckdose | the socket | پریز
-Gibt es im Schlafzimmer genug Steckdosen? | Are there enough sockets in the bedroom? | اتاق خواب پریز کافی دارد؟
-die Rollläden herunterlassen | to lower the shutters | کرکره‌ها را پایین دادن
-gründlich durchlüften | to air the place thoroughly | خانه را حسابی هوا دادن
 Kipp doch kurz das Fenster. | Tilt the window open for a bit. | پنجره را یک کم از بالا باز کن.
-Hast du unten abgeschlossen? | Have you locked up downstairs? | درِ پایین را قفل کردی؟
 Es hat geklingelt, machst du auf? | That was the doorbell, can you get it? | زنگ زدند، در را باز می‌کنی؟
 Zieh bitte die Schuhe im Flur aus. | Please take your shoes off in the hall. | لطفاً کفش‌هایت را در راهرو دربیاور.
-Bei uns steht die Tür immer offen. | Our door is always open. | درِ خانه‌ی ما همیشه باز است.
-die Nasszelle | the tiny bathroom unit | سرویس بهداشتی کوچک
-das Raumklima | the indoor climate | کیفیت هوای داخل خانه
-der Wintergarten | the conservatory | گلخانه‌ی شیشه‌ای چسبیده به خانه
-die Galerie über dem Wohnzimmer | the mezzanine above the living room | نیم‌طبقه‌ی بالای پذیرایی
-die Mansarde | the attic room | اتاق زیر شیروانی
-der Erker | the bay window | پنجره‌ی پیش‌آمده
-das Oberlicht | the skylight | نورگیر سقفی
-der Einbauschrank | the built-in cupboard | کمد دیواری
-die Heizkörpernische | the radiator recess | تورفتگی جای شوفاژ
-ein Zimmer untervermieten | to sublet a room | یک اتاق را دست‌دوم اجاره دادن
 Hier fehlt noch die persönliche Note. | The place still needs a personal touch. | این‌جا هنوز رنگ‌وبوی خودمان را ندارد.
-Welches Zimmer bekomme ich? | Which room do I get? | کدام اتاق مال من می‌شود؟
 Vom Wohnzimmer kommt man direkt auf die Terrasse. | You can step straight from the living room onto the patio. | از پذیرایی مستقیم می‌شود رفت روی تراس.
-Die Tür quietscht fürchterlich. | The door squeaks terribly. | در بدجوری جیرجیر می‌کند.

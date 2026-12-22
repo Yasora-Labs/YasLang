@@ -12,13 +12,9 @@ die Rückmeldung | the feedback | بازخورد
 der Konjunktiv | the subjunctive | وجه التزامی
 die Zurückhaltung | reserve | خویشتن‌داری
 die Zumutung | the imposition | توقع بیجا
-das Feingefühl | sensitivity | حساسیت و درک ظریف
-die Notlüge | the white lie | دروغ مصلحتی
-der Klartext | plain speaking | حرف بی‌تعارف
 Klartext reden | to speak plainly | بی‌تعارف حرف زدن
 jemandem das Du anbieten | to offer to use first names | پیشنهاد «تو» گفتن دادن
 eine Bitte höflich ablehnen | to decline a request politely | درخواستی را مؤدبانه رد کردن
-die Form wahren | to observe the proprieties | ظاهر ادب را حفظ کردن
 mit seiner Meinung nicht hinterm Berg halten | not to hold back your opinion | نظر خود را پنهان نکردن
 jemanden vor den Kopf stoßen | to offend someone by being abrupt | کسی را رنجاندن
 etwas durch die Blume sagen | to say something in a roundabout way | با کنایه و سربسته گفتن
@@ -30,72 +26,27 @@ Rücksicht nehmen auf jemanden | to be considerate of someone | مراعات ک�
 um Verzeihung bitten | to ask for forgiveness | طلب بخشش کردن
 jemandem ins Gesicht sagen, was man denkt | to tell someone to their face | رودررو نظر خود را گفتن
 eine Grenze setzen | to set a boundary | حد و مرز گذاشتن
-Nein sagen lernen | to learn to say no | نه گفتن را یاد گرفتن
-freundlich, aber bestimmt auftreten | to be friendly but firm | مهربان ولی قاطع بودن
-ein Anliegen vorbringen | to put forward a request | خواسته‌ای را مطرح کردن
-jemanden höflich unterbrechen | to interrupt someone politely | مؤدبانه وسط حرف کسی آمدن
-die Höflichkeitsfloskeln weglassen | to drop the pleasantries | تعارف را کنار گذاشتن
-aus Höflichkeit lächeln | to smile out of politeness | از روی ادب لبخند زدن
-jemandem auf die Zehen treten | to tread on someone's toes | به کسی برخوردن دادن
-taktvoll schweigen | to keep a tactful silence | از سر ملاحظه سکوت کردن
 Dürfte ich Sie kurz stören? | Might I trouble you for a moment? | می‌شود یک لحظه مزاحمتان شوم؟
-Könnten Sie mir vielleicht helfen? | Could you possibly help me? | ممکن است کمکم کنید؟
 Mach das Fenster zu! | Shut the window! | پنجره را ببند!
-Hätten Sie etwas dagegen, wenn ich mich setze? | Would you mind if I sat down? | اشکالی دارد اگر بنشینم؟
 Ich wollte fragen, ob das möglich wäre. | I wanted to ask whether that would be possible. | می‌خواستم بپرسم امکانش هست یا نه.
-Nur, wenn es Ihnen nichts ausmacht. | Only if you don't mind. | فقط اگر زحمتی نیست.
 Das wäre wirklich sehr nett von Ihnen. | That would be really very kind of you. | واقعاً لطف می‌کنید.
-Sag's mir bitte direkt. | Please just tell me straight. | لطفاً رک بگو.
 Ich bin ganz ehrlich zu dir: Das reicht nicht. | I'll be quite honest with you: it's not good enough. | رک و راست بهت بگویم: کافی نیست.
-Nimm's mir nicht übel, aber das Kleid steht dir nicht. | Don't take it the wrong way, but the dress doesn't suit you. | دلخور نشو، ولی این لباس بهت نمی‌آید.
 Ich möchte nicht unhöflich sein, aber ich muss gehen. | I don't want to be rude, but I have to go. | قصد بی‌ادبی ندارم، ولی باید بروم.
-Vielen Dank, aber für mich nicht. | Thank you very much, but not for me. | خیلی ممنون، ولی من نه.
-Vielleicht ein andermal. | Maybe another time. | شاید یک وقت دیگر.
 Ich überlege es mir noch. | I'll think about it. | باید بیشتر فکر کنم.
-Nein, das mache ich nicht. | No, I'm not doing that. | نه، این کار را نمی‌کنم.
 Darf ich offen sein? | May I be frank? | اجازه هست بی‌پرده بگویم؟
-Komm auf den Punkt. | Get to the point. | برو سر اصل مطلب.
 Was willst du eigentlich von mir? | What do you actually want from me? | اصلاً از من چه می‌خواهی؟
-Das geht Sie nichts an. | That's none of your business. | به شما مربوط نیست.
 Darüber möchte ich lieber nicht sprechen. | I'd rather not talk about that. | ترجیح می‌دهم درباره‌اش حرف نزنم.
-Wollen wir uns nicht duzen? | Shall we drop the formalities? | دیگر به هم «تو» بگوییم؟
 Bitte bleiben wir beim Sie. | Let's stick to "Sie", please. | لطفاً همان «شما» بماند.
-Entschuldigen Sie, ich habe Sie nicht verstanden. | Sorry, I didn't catch that. | ببخشید، متوجه نشدم.
 Hä? | Huh? | ها؟
-Wie bitte? | I beg your pardon? | بله؟ چی فرمودید؟
-Ich hätte da eine kleine Bitte. | I have a small favour to ask. | یک خواهش کوچک داشتم.
 Gib mal das Salz rüber. | Pass the salt, will you. | نمک را بده این‌ور.
-Ich fände es schön, wenn du vorher Bescheid sagst. | I'd appreciate it if you let me know beforehand. | خوشحال می‌شوم قبلش خبر بدهی.
 Sie könnten ruhig etwas leiser sein. | You could perfectly well be a bit quieter. | می‌توانستید کمی آرام‌تر باشید.
-Würde es Ihnen etwas ausmachen, kurz zu warten? | Would you mind waiting a moment? | زحمتی نیست کمی منتظر بمانید؟
 Ich will ehrlich sein, mir hat es nicht geschmeckt. | To be honest, I didn't like the food. | راستش از غذا خوشم نیامد.
-Das haben Sie vermutlich übersehen. | You've presumably overlooked this. | احتمالاً این از چشمتان افتاده.
 Da ist Ihnen ein Fehler unterlaufen. | A mistake has crept in on your side. | اشتباه کوچکی از طرف شما پیش آمده.
-So kannst du nicht mit mir reden. | You can't talk to me like that. | حق نداری این‌طور با من حرف بزنی.
 Das hättest du auch netter sagen können. | You could have put that more nicely. | می‌توانستی مهربان‌تر بگویی.
-Ich meine es doch nur gut. | I only mean well. | من فقط خیرت را می‌خواهم.
 Deutsche wirken auf viele sehr direkt. | Germans strike many people as very direct. | آلمانی‌ها به نظر خیلی‌ها بسیار رک‌اند.
-In manchen Kulturen lehnt man erst höflich ab. | In some cultures you politely refuse at first. | در بعضی فرهنگ‌ها اول تعارف می‌کنند و رد می‌کنند.
-Ist das ernst gemeint oder nur höflich? | Is that meant seriously or just being polite? | جدی است یا فقط تعارف؟
 Nein danke heißt hier wirklich nein. | "No thanks" really means no here. | اینجا «نه ممنون» واقعاً یعنی نه.
-Bitte keine Umstände! | Please don't go to any trouble! | تو را خدا زحمت نکشید!
 Du darfst mich ruhig kritisieren. | You're welcome to criticise me. | راحت از من انتقاد کن.
-Lass mich bitte ausnahmsweise diplomatisch sein. | Let me be diplomatic for once. | بگذار این یک بار دیپلماتیک باشم.
 Ich wäre Ihnen dankbar für eine kurze Rückmeldung. | I'd be grateful for a brief reply. | ممنون می‌شوم کوتاه خبر بدهید.
-Ehrlichkeit muss nicht verletzend sein. | Honesty needn't hurt. | صداقت لازم نیست آزاردهنده باشد.
 Er sagt immer geradeheraus, was er denkt. | He always says bluntly what he thinks. | همیشه بی‌رودربایستی حرفش را می‌زند.
-die Schmeichelei | flattery | چاپلوسی
-die Anstandsregel | the rule of etiquette | آداب معاشرت
-die Verlegenheit | embarrassment | رودربایستی و معذب بودن
-die Grobheit | rudeness | خشونت در رفتار
-die Umschweife (Plural) | the beating around the bush | حاشیه رفتن
-jemandem schmeicheln | to flatter someone | از کسی تعریف چاپلوسانه کردن
-jemanden um einen Gefallen bitten | to ask someone a favour | از کسی خواهشی کردن
-ohne Umschweife zur Sache kommen | to get straight down to business | بی‌مقدمه سر اصل کار رفتن
-das Gesicht wahren | to save face | آبرو را حفظ کردن
-Sei so lieb und hol mir ein Glas Wasser. | Be a dear and get me a glass of water. | قربان دستت، یک لیوان آب برایم بیاور.
 Ich will dich nicht drängen, aber es eilt. | I don't want to rush you, but it's urgent. | نمی‌خواهم هولت کنم، ولی عجله دارم.
-Bedienen Sie sich ruhig. | Please do help yourself. | بفرمایید، تعارف نکنید.
 Das war jetzt aber unhöflich. | Now that was rude. | این دیگر بی‌ادبی بود.
-Ich sage es lieber gleich, wie es ist. | I'd better say it as it is right away. | بهتر است همین اول واقعیت را بگویم.
-Entschuldige die direkte Frage: Was verdienst du? | Sorry to ask outright: what do you earn? | ببخشید رک می‌پرسم: چقدر درآمد داری؟

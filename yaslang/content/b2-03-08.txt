@@ -12,15 +12,6 @@ das Wunschdenken | wishful thinking | خوش‌خیالی
 die Illusion | illusion | توهم
 die Vision | vision for the future | چشم‌انداز
 die Hoffnung | hope | امید
-das Fernweh | longing for faraway places | هوای سفر به دوردست‌ها
-die Traumdeutung | dream interpretation | تعبیر خواب
-die Sternschnuppe | shooting star | شهاب
-die Wunderlampe | magic lamp | چراغ جادو
-der Träumer | dreamer | آدم خیال‌باف
-das Traumhaus | dream house | خانه‌ی رؤیایی
-die Weltreise | trip around the world | سفر دور دنیا
-die Glücksfee | lucky fairy | پری آرزوها
-das Schlaraffenland | land of plenty | سرزمین ناز و نعمت
 von etwas träumen | to dream of something | رؤیای چیزی را داشتن
 sich einen Wunsch erfüllen | to fulfil a wish | به آرزوی خود رسیدن
 in Erfüllung gehen | to come true | برآورده شدن
@@ -35,73 +26,27 @@ einen Traum begraben | to give up on a dream | قید آرزویی را زدن
 sich nach Ruhe sehnen | to yearn for peace and quiet | دلتنگ آرامش بودن
 große Pläne schmieden | to make big plans | نقشه‌های بزرگ کشیدن
 ins Blaue hinein fantasieren | to fantasise wildly | بی‌حساب‌وکتاب خیال بافتن
-im Schlaf reden | to talk in your sleep | در خواب حرف زدن
-schweißgebadet aufwachen | to wake up bathed in sweat | خیس عرق از خواب پریدن
-nach den Sternen greifen | to reach for the stars | دست به ستاره‌ها دراز کردن
-mit offenen Augen träumen | to daydream with open eyes | با چشم باز خواب دیدن
-auswandern wollen | to want to emigrate | قصد مهاجرت داشتن
-sich selbstständig machen | to set up on your own | برای خود کسب‌وکار راه انداختن
-aus der Wirklichkeit fliehen | to escape from reality | از واقعیت گریختن
-jemandem alles Gute wünschen | to wish someone all the best | برای کسی آرزوی خوشی کردن
-auf ein Wunder hoffen | to hope for a miracle | چشم به معجزه دوختن
 Davon träume ich schon ewig. | I've been dreaming of that for ages. | از قدیم‌ندیم آرزویش را دارم.
 Das wäre ein Traum! | That would be a dream! | وای چه می‌شد!
-Träum weiter! | Dream on! | به همین خیال باش!
 Schön wär's! | If only! | ای کاش!
-Dein Wort in Gottes Ohr! | From your lips to God's ears! | از دهنت به گوش خدا!
 Träume sind Schäume. | Dreams are just froth. | خواب خیال است.
-Wunschlos glücklich bin ich nie. | I'm never completely content. | هیچ‌وقت نمی‌شود دیگر آرزویی نداشته باشم.
 Da ist wohl der Wunsch der Vater des Gedankens. | That sounds like wishful thinking. | انگار دلت می‌خواهد این‌طور باشد و خیال می‌کنی هست.
-Ich sehe mich schon am Strand liegen. | I can already see myself lying on the beach. | از الان خودم را می‌بینم که لب ساحل دراز کشیده‌ام.
 Er schwebt in höheren Sphären. | He's got his head in the clouds. | در عالم دیگری سیر می‌کند.
-Komm mal wieder auf den Boden der Tatsachen. | Come back down to earth. | از ابرها بیا پایین.
 Das ist mir nicht im Traum eingefallen. | I wouldn't have dreamt of it. | خوابش را هم نمی‌دیدم.
 Du hast drei Wünsche frei. | You've got three wishes. | سه تا آرزو می‌توانی بکنی.
-Was würdest du tun, wenn Geld keine Rolle spielte? | What would you do if money were no object? | اگر پول مطرح نبود، چه می‌کردی؟
 Hast du einen Traum, den du noch niemandem erzählt hast? | Do you have a dream you haven't told anyone about? | رؤیایی داری که هنوز به کسی نگفته باشی؟
-Ich würde am liebsten in einem Häuschen am See leben. | I'd love nothing more than to live in a cottage by a lake. | از خدایم است در کلبه‌ای کنار دریاچه زندگی کنم.
 Wenn ich nur mehr Zeit zum Malen hätte! | If only I had more time to paint! | کاش وقت بیشتری برای نقاشی داشتم!
-Hätte ich doch damals Musik studiert! | If only I'd studied music back then! | ای کاش آن موقع موسیقی خوانده بودم!
 Ich wünschte, du wärst hier. | I wish you were here. | کاش اینجا بودی.
-Irgendwann möchte ich die Polarlichter sehen. | Some day I'd like to see the northern lights. | دلم می‌خواهد روزی شفق قطبی را ببینم.
 Als Kind wollte ich unbedingt Astronautin werden. | As a child I was set on becoming an astronaut. | بچه که بودم، عاشق این بودم که فضانورد شوم.
-Letzte Nacht habe ich geträumt, ich könnte fliegen. | Last night I dreamt I could fly. | دیشب خواب دیدم می‌توانم پرواز کنم.
 Ich erinnere mich nur selten an meine Träume. | I rarely remember my dreams. | کم پیش می‌آید خواب‌هایم یادم بماند.
 Mein Traum ist zum Greifen nah. | My dream is within reach. | رؤیایم دم دست است.
-Vom eigenen Café kann ich vorerst nur träumen. | For now I can only dream of having my own café. | فعلاً داشتن کافه‌ی خودم فقط یک رؤیاست.
 Wünsch dir was, aber verrate es nicht. | Make a wish, but don't tell. | یک آرزو کن، ولی به کسی نگو.
-Möge das neue Jahr dir Glück bringen. | May the new year bring you happiness. | امیدوارم سال نو برایت خوش‌بختی بیاورد.
 Am meisten wünsche ich mir Gesundheit für meine Familie. | Above all I wish for my family's health. | بیشتر از هر چیز برای خانواده‌ام سلامتی می‌خواهم.
-Die Wirklichkeit sah leider ganz anders aus. | Unfortunately the reality was quite different. | متأسفانه واقعیت چیز دیگری بود.
 Für diese Reise haben wir jahrelang gespart. | We saved for years for this trip. | برای این سفر سال‌ها پس‌انداز کردیم.
-Man ist nie zu alt, um neu anzufangen. | You're never too old to start afresh. | برای شروع دوباره هیچ‌وقت دیر نیست.
 Stell dir vor, wir gewinnen im Lotto! | Imagine we won the lottery! | فکرش را بکن، بلیت بخت‌آزمایی‌مان برنده شود!
-Sie malt sich ein Leben auf dem Land aus. | She pictures a life in the country for herself. | زندگی در روستا را برای خودش مجسم می‌کند.
 Das bleibt wohl ein frommer Wunsch. | That will probably remain a pious hope. | احتمالاً در حد آرزو می‌ماند.
 Ich hätte gern ein Jahr Auszeit, um zu reisen. | I'd like a year off to travel. | دلم می‌خواهد یک سال مرخصی بگیرم و سفر کنم.
-Manche Wünsche ändern sich mit dem Alter. | Some wishes change as you get older. | بعضی آرزوها با بالا رفتن سن عوض می‌شوند.
 Gestern Nacht hat mich ein böser Traum geweckt. | A bad dream woke me last night. | دیشب خواب بدی دیدم و از خواب پریدم.
-Glaubst du, dass Träume etwas bedeuten? | Do you think dreams mean anything? | فکر می‌کنی خواب‌ها معنایی دارند؟
 Ich will endlich einmal ohne Wecker leben. | I want to live without an alarm clock for once. | می‌خواهم یک بار هم که شده بدون ساعت زنگ‌دار زندگی کنم.
-Sein größter Wunsch ist ein eigener Garten. | His greatest wish is a garden of his own. | بزرگ‌ترین آرزویش داشتن باغچه‌ای برای خودش است.
-traumhaft | heavenly | رؤیایی
-verträumt | dreamy | خیالاتی
-sehnsüchtig | full of longing | آرزومندانه
-wunschlos | wanting for nothing | بی‌نیاز از هر آرزو
-unerreichbar | unattainable | دست‌نیافتنی
-utopisch | utopian | آرمان‌شهری و دور از واقع
-fantasievoll | imaginative | پرتخیل
-erträumt | long dreamed of | آرزوشده
-die Traumwelt | dream world | دنیای خیال
-der Klartraum | lucid dream | رؤیای آگاهانه
-das Wunschkonzert | getting whatever you ask for | همه‌چیز به دلخواه
-der Zukunftsplan | plan for the future | برنامه‌ی آینده
-die Traumreise | dream holiday | سفر رؤیایی
-das Traumpaar | dream couple | زوج رؤیایی
-der Traumberuf | dream job | شغل رؤیایی
-die Sehnsucht nach dem Meer | longing for the sea | دلتنگی برای دریا
-das Glück herausfordern | to tempt fate | بخت خود را به آزمایش گذاشتن
 Das steht ganz oben auf meiner Liste. | That's right at the top of my list. | این در صدر فهرست آرزوهایم است.
-Einmal im Leben möchte ich nach Japan reisen. | I want to travel to Japan once in my life. | دلم می‌خواهد یک بار در عمرم به ژاپن سفر کنم.
 Kneif mich, ich glaube, ich träume. | Pinch me, I think I'm dreaming. | نیشگونم بگیر، فکر کنم خواب می‌بینم.
-Ich habe von dir geträumt. | I dreamt about you. | خوابت را دیدم.

@@ -24,85 +24,29 @@ matschig | mushy | له و وارفته
 knackig | crunchy | ترد و آبدار
 knusprig | crispy | برشته و ترد
 cremig | creamy | خامه‌ای
-saftig | juicy | آبدار
-trocken wie Staub | as dry as dust | خشک مثل کاه
-fettig | greasy | چرب
-schwer im Magen liegen | to lie heavy on the stomach | روی دل ماندن
-auf der Zunge zergehen | to melt in the mouth | در دهان آب شدن
-nach etwas schmecken | to taste of something | مزهٔ چیزی دادن
-nach etwas riechen | to smell of something | بوی چیزی دادن
-im Abgang bitter sein | to have a bitter finish | ته‌مزهٔ تلخ داشتن
-eine rauchige Note haben | to have a smoky note | ته‌مزهٔ دودی داشتن
-den Gaumen kitzeln | to tickle the palate | ذائقه را قلقلک دادن
-den Magen verderben | to upset one's stomach | معده را به‌هم زدن
-den Appetit verderben | to spoil one's appetite | اشتها را کور کردن
-Appetit auf etwas haben | to fancy something | هوس چیزی کردن
-vor Ekel das Gesicht verziehen | to pull a face in disgust | از چندش رو در هم کشیدن
-sich die Finger ablecken | to lick one's fingers | انگشت‌ها را لیسیدن
-etwas mit Genuss essen | to eat something with relish | با لذت خوردن
-keinen Bissen herunterbekommen | to be unable to eat a bite | یک لقمه هم پایین نرفتن
-gewöhnungsbedürftig sein | to be an acquired taste | طول کشیدن تا آدم عادت کند
-unwiderstehlich duften | to smell irresistible | بوی وسوسه‌انگیز دادن
 Das ist ein Gedicht! | It's pure poetry! | محشر است!
 Das schmeckt zum Niederknien. | It's to die for. | از خوشمزگی آدم غش می‌کند.
-Da könnte ich mich reinlegen. | I could dive right into it. | آدم دلش می‌خواهد تویش شیرجه بزند.
 Das haut mich nicht vom Hocker. | It doesn't blow me away. | چنگی به دل نمی‌زند.
-Das schmeckt wie eingeschlafene Füße. | It tastes of absolutely nothing. | مثل آب دهان مرده بی‌مزه است.
 Pfui Teufel! | Yuck! | اَه، چندش!
 Mir dreht sich der Magen um. | My stomach's turning. | دلم دارد به‌هم می‌خورد.
-Das brennt wie Feuer. | It burns like fire. | مثل آتش می‌سوزاند.
 Über Geschmack lässt sich nicht streiten. | There's no accounting for taste. | سلیقه‌ها فرق می‌کند.
-Die Geschmäcker sind verschieden. | Tastes differ. | ذائقه‌ها یکی نیست.
 Hunger ist der beste Koch. | Hunger is the best sauce. | آدم گرسنه سنگ را هم می‌خورد.
 Das lässt sich essen. | That's quite edible. | بدک نیست.
-Mmh, das riecht aber lecker! | Mmm, that smells delicious! | به‌به، چه بوی خوبی!
 Wie findest du die Soße? | What do you think of the sauce? | سس چطور است؟
-Mir fehlt da noch etwas Würze. | It could do with more seasoning. | به نظرم هنوز ادویه‌اش کم است.
 Das ist mir eine Spur zu süß. | It's a touch too sweet for me. | برایم یک ذره زیادی شیرین است.
-Die Säure ist angenehm ausgewogen. | The acidity is nicely balanced. | ترشی‌اش خیلی به‌اندازه است.
 Am Anfang süß, hinten raus ziemlich scharf. | Sweet at first, then pretty hot at the end. | اولش شیرین است و آخرش حسابی تند.
 Die Konsistenz erinnert mich an Pudding. | The texture reminds me of pudding. | قوامش مرا یاد پودینگ می‌اندازد.
-Die Kruste ist herrlich knusprig. | The crust is wonderfully crisp. | رویه‌اش عالی برشته شده.
 Die Pommes sind total labberig. | The chips are completely limp. | سیب‌زمینی‌ها کاملاً شل و وارفته‌اند.
-Das Brot ist von gestern und schon pappig. | The bread is yesterday's and already soggy. | نان مال دیروز است و خمیری شده.
 Irgendwie schmeckt das nach Seife. | Somehow it tastes of soap. | یک‌جورهایی مزهٔ صابون می‌دهد.
 Die Butter riecht ranzig. | The butter smells rancid. | کره بوی کهنگی می‌دهد.
-Ich glaube, das ist nicht mehr gut. | I don't think this is any good any more. | فکر کنم این دیگر خراب شده.
 Sei ehrlich, schmeckt es dir nicht? | Be honest, don't you like it? | راستش را بگو، خوشت نیامده؟
-Doch, es ist nur ungewohnt für mich. | I do, I'm just not used to it. | چرا، فقط برایم ناآشناست.
 Das ist nicht so mein Fall. | It's not really my thing. | خیلی باب دلم نیست.
-Ich könnte das jeden Tag essen. | I could eat this every day. | می‌توانم هر روز این را بخورم.
 Als Kind mochte ich keine Oliven. | As a child I didn't like olives. | بچه که بودم زیتون دوست نداشتم.
 Inzwischen habe ich Gefallen daran gefunden. | I've come to like it since. | حالا دیگر خوشم آمده.
-Vor lauter Schärfe kommen mir die Tränen. | It's so hot my eyes are watering. | از تندی‌اش اشکم درآمده.
 Bei Schnupfen schmecke ich rein gar nichts. | I can't taste a thing with a cold. | وقتی سرما خورده‌ام هیچ مزه‌ای حس نمی‌کنم.
-Von dem Geruch wird mir ganz flau. | The smell makes me feel queasy. | از این بو دلم ضعف می‌رود و حالم بد می‌شود.
 Es sieht besser aus, als es schmeckt. | It looks better than it tastes. | ظاهرش از مزه‌اش بهتر است.
 Er mäkelt an allem herum. | He picks at everything. | از همه چیز ایراد می‌گیرد.
-Sie ist beim Essen sehr wählerisch. | She's very fussy about food. | در غذا خیلی بدغذاست.
 die Geschmacksknospe | the taste bud | جوانهٔ چشایی
 der Leckerbissen | the titbit | لقمهٔ خوشمزه
-das Lieblingsessen | the favourite food | غذای مورد علاقه
-der Feinschmecker | the gourmet | خوش‌خوراک
-das Leckermaul | the sweet tooth | آدم شیرینی‌خور
-der Geschmackssinn | the sense of taste | حس چشایی
-das Geschmackserlebnis | the taste experience | تجربهٔ چشایی
-mild | mild | ملایم
-herb | tart | گس
-salzarm | low in salt | کم‌نمک
-lauwarm schmecken | to taste tepid | ولرم و بی‌حال بودن
-süchtig machen | to be addictive | آدم را معتاد کردن
-ein wenig angebrannt riechen | to smell slightly burnt | کمی بوی سوختگی دادن
-nicht mein Geschmack sein | not to be to my liking | به مذاقم خوش نیامدن
-den Geschmack überdecken | to mask the flavour | مزه را پوشاندن
-zäh | chewy | سفت و کش‌دار
-luftig | light and fluffy | پوک و سبک
-klebrig | sticky | چسبناک
-rauchig | smoky | دودی
-nussig | nutty | با طعم مغز آجیل
-die Geschmacksrichtung | the flavour | طعم
-einen Bissen kosten | to taste a mouthful | یک لقمه چشیدن
 Lass mich mal probieren! | Let me try some! | بگذار من هم بچشم!
-Das schmeckt nach mehr. | That makes me want more. | مزه‌اش آدم را به بیشتر خوردن می‌اندازد.
 Kalt schmeckt das überhaupt nicht. | It's no good at all cold. | سردش اصلاً مزه ندارد.
-Ich komme nicht drauf, was da drin ist. | I can't work out what's in it. | سر درنمی‌آورم چی توش است.

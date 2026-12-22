@@ -2,52 +2,22 @@
 ## Begrüßung & Verabschiedung | Greetings & Goodbyes
 Schön, dass du da bist! | Great that you're here! | چه خوب که آمدی!
 Na, wie läuft's? | So, how's it going? | خب، اوضاع چطور است؟
-Alles im grünen Bereich? | Everything going smoothly? | همه‌چیز روبه‌راه است؟
 Man kann nicht klagen. | Can't complain. | گله‌ای نیست.
-Es muss ja. | Well, it has to. | می‌گذرد دیگر.
-Ich kann mich nicht beschweren. | I've got nothing to complain about. | جای شکایتی ندارم.
 Uns geht's prächtig. | We're doing splendidly. | حالمان عالی است.
-Ehrlich gesagt ging's mir schon besser. | Honestly, I've been better. | راستش روزهای بهتری هم داشته‌ام.
-Was verschafft mir die Ehre? | To what do I owe the pleasure? | چه شد که یاد ما کردی؟
 Dich habe ich ja ewig nicht gesehen! | I haven't seen you in ages! | یک عمر است ندیدمت!
-Du hast dich kaum verändert. | You've hardly changed. | تقریباً هیچ فرقی نکرده‌ای.
-Ist das lange her! | Has it really been that long! | چقدر زمان گذشته!
-Die Welt ist klein! | It's a small world! | چه دنیای کوچکی!
 Was machst du denn hier? | What on earth are you doing here? | تو اینجا چه کار می‌کنی؟
-Grüß dich! | Hi there! | سلام، چطوری!
-Moin moin! | Morning! | سلام! (شمال آلمان)
 Servus! | Hiya! | سلام / خداحافظ (جنوب آلمان)
 Mahlzeit! | Enjoy your lunch break! | ناهار بخیر!
-Schön, Sie wiederzusehen. | It's nice to see you again. | خوشحالم دوباره می‌بینمتان.
 Ich freue mich, Sie persönlich kennenzulernen. | I'm delighted to meet you in person. | خوشحالم که حضوری با شما آشنا می‌شوم.
-Fühlen Sie sich wie zu Hause. | Please make yourself at home. | خانه‌ی خودتان است، راحت باشید.
-Legen Sie doch ab. | Do take your coat off. | پالتویتان را درآورید.
-Ich muss dann langsam los. | I'd better be heading off. | من دیگر کم‌کم باید بروم.
 Ich will euch nicht länger aufhalten. | I won't keep you any longer. | بیشتر از این وقتتان را نمی‌گیرم.
-Es wird höchste Zeit für mich. | It's high time I left. | دیگر خیلی دیرم شده.
-Ich mach mich mal auf den Weg. | I'll get going, then. | من دیگر راه می‌افتم.
 Bleib doch noch ein bisschen! | Do stay a bit longer! | یک کم دیگر بمان!
-Beim nächsten Mal bleibe ich länger. | Next time I'll stay longer. | دفعه‌ی بعد بیشتر می‌مانم.
-War schön, mit dir zu quatschen. | It was lovely chatting with you. | گپ زدن با تو خیلی چسبید.
 Lass uns bald mal wieder telefonieren. | Let's have another phone call soon. | زود دوباره تلفنی حرف بزنیم.
-Wir hören voneinander. | We'll be in touch. | از هم خبر می‌گیریم.
-Lass von dir hören! | Keep me posted! | بی‌خبر نگذارم!
 Mach's gut! | Take it easy! | خوش باشی!
 Halt die Ohren steif! | Keep your chin up! | قوی باش!
-Bleib gesund! | Stay healthy! | سلامت باشی!
-Komm gut an! | Have a safe journey there! | به سلامت برسی!
 Gib Bescheid, wenn du zu Hause bist. | Let me know when you get home. | رسیدی خانه خبر بده.
-Liebe Grüße an deine Familie. | Give my love to your family. | به خانواده سلام گرم برسان.
-Richte ihm schöne Grüße aus. | Send him my best regards. | سلام مرا به او برسان.
 Einen guten Rutsch ins neue Jahr! | Have a great start to the new year! | سال نو را خوش آغاز کنی!
-Schönen Sonntag noch! | Enjoy the rest of your Sunday! | بقیه‌ی یکشنبه خوش بگذرد!
-Erhol dich gut! | Have a good rest! | خوب استراحت کن!
 Bis die Tage! | See you around! | همین روزها می‌بینمت!
-Man sieht sich. | I'll see you when I see you. | می‌بینیمت.
-Tschüssi! | Toodle-oo! | بای‌بای!
-Auf ein baldiges Wiedersehen. | Here's to seeing you again soon. | به امید دیدار زودهنگام.
 Ich verabschiede mich für heute. | I'll say goodbye for today. | برای امروز خداحافظی می‌کنم.
-Vielen Dank für die Gastfreundschaft. | Thank you so much for your hospitality. | از مهمان‌نوازی‌تان خیلی ممنونم.
 Es war mir ein Vergnügen. | It's been a pleasure. | باعث افتخار بود.
 Ganz meinerseits. | The pleasure is all mine. | برای من هم همین‌طور.
 jemanden herzlich begrüßen | to welcome someone warmly | از کسی به گرمی استقبال کردن
@@ -67,55 +37,25 @@ der Händedruck | the handshake | دست دادن
 das Wiedersehen | the reunion | دیدار دوباره
 die Gastfreundschaft | the hospitality | مهمان‌نوازی
 die Floskel | the set phrase | تعارف کلیشه‌ای
-Er ist sang- und klanglos verschwunden. | He left without a word. | بی‌سروصدا گذاشت و رفت.
-Sie hat einen französischen Abgang gemacht. | She slipped away without saying goodbye. | بدون خداحافظی جیم شد.
 Ich sag nur schnell Hallo. | I'll just pop in to say hello. | فقط یک سلام سرپایی می‌کنم.
-Ich wollte nur mal nach dir sehen. | I just wanted to check on you. | فقط خواستم حالت را بپرسم.
-Schön, von dir zu hören! | It's good to hear from you! | خوشحالم صدایت را می‌شنوم!
 Entschuldige, dass ich mich so lange nicht gemeldet habe. | Sorry I haven't been in touch for so long. | ببخش که مدت‌هاست خبری از من نبوده.
-Kaum zu glauben, dass du schon wieder fährst. | Hard to believe you're leaving already. | باورم نمی‌شود داری به این زودی می‌روی.
-Du wirst uns fehlen. | We're going to miss you. | دلمان برایت تنگ می‌شود.
-Komm bald wieder! | Come back soon! | زود برگرد!
 Die Tür steht dir immer offen. | Our door is always open to you. | درِ خانه‌ی ما همیشه به رویت باز است.
-Fahr vorsichtig! | Drive carefully! | با احتیاط رانندگی کن!
-Schreib, sobald du gelandet bist. | Text me as soon as you've landed. | همین که فرود آمدی پیام بده.
 Grüß mir die Heimat! | Say hello to home for me! | سلام مرا به وطن برسان!
-Na dann, bis demnächst. | Right then, see you soon. | خب پس، تا بعد.
 ## Sich vorstellen | Introducing Yourself
 Darf ich mich kurz vorstellen? | May I briefly introduce myself? | اجازه هست کوتاه خودم را معرفی کنم؟
 Ich glaube, wir kennen uns noch nicht. | I don't think we've met. | فکر نمی‌کنم قبلاً آشنا شده باشیم.
-Mein Name ist Reza, Reza Ahmadi. | My name is Reza, Reza Ahmadi. | اسمم رضاست، رضا احمدی.
 Sag einfach du zu mir. | Just call me by my first name. | با من راحت باش، «تو» بگو.
-Wollen wir uns duzen? | Shall we use first names? | خودمانی صحبت کنیم؟
-Ich bin der Neue in der Abteilung. | I'm the new one in the department. | من تازه‌وارد این بخشم.
 Ich bin vor Kurzem hergezogen. | I moved here recently. | تازگی به اینجا آمده‌ام.
-Ursprünglich stamme ich aus Isfahan. | I'm originally from Isfahan. | من اصالتاً اهل اصفهانم.
-Aufgewachsen bin ich in einer Kleinstadt. | I grew up in a small town. | در یک شهر کوچک بزرگ شده‌ام.
 Ich lebe seit drei Jahren in Deutschland. | I've been living in Germany for three years. | سه سال است در آلمان زندگی می‌کنم.
 Von Beruf bin ich Ingenieurin. | I'm an engineer by profession. | شغلم مهندسی است.
-Ich bin in der IT-Branche tätig. | I work in the IT industry. | در حوزه‌ی آی‌تی کار می‌کنم.
-Nebenbei studiere ich Informatik. | I'm studying computer science on the side. | در کنارش علوم کامپیوتر می‌خوانم.
 In meiner Freizeit mache ich gern Musik. | In my spare time I like making music. | در وقت آزادم دوست دارم موسیقی کار کنم.
-Ich bin ein ziemlich offener Mensch. | I'm a fairly open person. | آدم نسبتاً خون‌گرمی هستم.
-Am Anfang bin ich eher zurückhaltend. | I'm rather reserved at first. | اولش کمی خجالتی‌ام.
-Ich bin ein Morgenmensch. | I'm a morning person. | من آدم سحرخیزی هستم.
 Und was führt dich hierher? | And what brings you here? | و تو برای چه اینجایی؟
-Woher kennst du die Gastgeberin? | How do you know the host? | میزبان را از کجا می‌شناسی؟
 Wir haben zusammen studiert. | We were at university together. | هم‌دانشگاهی بودیم.
 Ich bin ein Freund von Julia. | I'm a friend of Julia's. | من دوست یولیا هستم.
-Ich habe schon viel von Ihnen gehört. | I've heard a lot about you. | تعریف شما را زیاد شنیده‌ام.
-Hoffentlich nur Gutes! | Only good things, I hope! | امیدوارم فقط خوبی‌هایم را گفته باشند!
-Wie war noch mal dein Name? | What was your name again? | گفتی اسمت چه بود؟
 Entschuldige, ich habe ein schlechtes Namensgedächtnis. | Sorry, I'm terrible with names. | ببخش، اسم‌ها در ذهنم نمی‌ماند.
-Spricht man das so richtig aus? | Am I pronouncing that right? | درست تلفظش می‌کنم؟
-Du kannst mich auch Rez nennen. | You can also call me Rez. | می‌توانی مرا رِز هم صدا کنی.
 Darf ich Ihnen meine Kollegin vorstellen? | May I introduce my colleague to you? | اجازه بدهید همکارم را معرفی کنم.
 Ihr zwei solltet euch unbedingt kennenlernen. | You two really should meet. | شما دو تا حتماً باید با هم آشنا شوید.
-Wir sind uns schon mal begegnet, oder? | We've met before, haven't we? | قبلاً همدیگر را دیده‌ایم، نه؟
-Du kommst mir bekannt vor. | You look familiar. | چهره‌ات برایم آشناست.
 Ich verwechsle Sie bestimmt. | I must be mistaking you for someone else. | حتماً اشتباه گرفته‌ام.
-Hier ist meine Karte. | Here's my card. | بفرمایید، کارت من.
-Wollen wir Nummern austauschen? | Shall we swap numbers? | شماره رد و بدل کنیم؟
 Ich füge dich gleich hinzu. | I'll add you right now. | همین الان اضافه‌ات می‌کنم.
 der erste Eindruck | the first impression | برخورد اول
 der Spitzname | the nickname | لقب
@@ -131,78 +71,37 @@ das Eis brechen | to break the ice | یخ مجلس را شکستن
 neue Leute kennenlernen | to meet new people | با آدم‌های جدید آشنا شدن
 Anschluss finden | to make friends in a new place | در جای تازه دوست پیدا کردن
 sich gut einleben | to settle in well | خوب جا افتادن
-Ich fühle mich hier inzwischen heimisch. | I feel at home here by now. | دیگر اینجا احساس غریبی نمی‌کنم.
-Mein Deutsch ist noch nicht perfekt. | My German isn't perfect yet. | آلمانی‌ام هنوز کامل نیست.
 Verbessern Sie mich ruhig. | Feel free to correct me. | راحت اشتباهم را بگیرید.
 Ich habe zwei Kinder im Schulalter. | I have two school-age children. | دو بچه‌ی مدرسه‌ای دارم.
-Ich bin frisch verheiratet. | I'm newly married. | تازه ازدواج کرده‌ام.
-Eigentlich bin ich nur zu Besuch. | Actually, I'm just visiting. | راستش فقط مهمانم.
 Ich bin beruflich hier. | I'm here on business. | برای کار اینجا آمده‌ام.
-Ich schaue mich noch nach einer Stelle um. | I'm still looking around for a position. | هنوز دنبال کار می‌گردم.
-Ich habe gerade mein Studium abgeschlossen. | I've just finished my degree. | تازه درسم تمام شده.
 Ich bin selbstständig. | I'm self-employed. | برای خودم کار می‌کنم.
-Zurzeit bin ich in Elternzeit. | I'm on parental leave at the moment. | فعلاً مرخصی فرزندداری هستم.
 Ich bin seit Kurzem im Ruhestand. | I've recently retired. | تازه بازنشسته شده‌ام.
-Was mich ausmacht, ist meine Neugier. | What defines me is my curiosity. | چیزی که مرا تعریف می‌کند کنجکاوی است.
 Ich probiere gern Neues aus. | I like trying new things. | دوست دارم چیزهای تازه را امتحان کنم.
-Kochen ist meine große Leidenschaft. | Cooking is my great passion. | آشپزی عشق بزرگ من است.
-Ich spreche drei Sprachen. | I speak three languages. | سه زبان بلدم.
 Persisch ist meine Muttersprache. | Persian is my mother tongue. | فارسی زبان مادری من است.
-Es freut mich, hier mitmachen zu dürfen. | I'm happy to be able to join in. | خوشحالم که می‌توانم همراهتان باشم.
-Auf gute Zusammenarbeit! | Here's to working well together! | به امید همکاری خوب!
-Falls du Fragen hast, komm einfach zu mir. | If you have any questions, just come to me. | اگر سؤالی داشتی راحت بیا پیش من.
 Schön, endlich ein Gesicht zum Namen zu haben. | Nice to finally put a face to the name. | خوب شد بالاخره چهره‌ات را هم دیدم.
 Wir haben bisher nur gemailt. | We've only emailed until now. | تا حالا فقط ایمیلی در تماس بوده‌ایم.
-Stell dich doch kurz der Runde vor. | Why don't you introduce yourself to the group? | خودت را کوتاه به جمع معرفی کن.
 Ich fasse mich kurz. | I'll keep it short. | خلاصه می‌گویم.
-Mehr gibt's eigentlich nicht zu erzählen. | There's not much more to tell. | چیز بیشتری برای گفتن نیست.
-Jetzt bist du dran, erzähl mal! | Your turn now, tell us! | حالا نوبت توست، بگو ببینیم!
-Wie bist du zu diesem Beruf gekommen? | How did you get into this line of work? | چطور سراغ این شغل رفتی؟
 Das war eher Zufall. | It was more by chance. | بیشتر اتفاقی بود.
-Das war schon immer mein Traum. | It had always been my dream. | همیشه آرزویم بود.
 Gefällt es dir in der Stadt? | Do you like it in the city? | از این شهر خوشت می‌آید؟
 Ich habe mich sofort wohlgefühlt. | I felt comfortable straight away. | از همان اول احساس راحتی کردم.
-An das Wetter muss ich mich noch gewöhnen. | I still have to get used to the weather. | هنوز باید به آب‌وهوا عادت کنم.
 ## Smalltalk | Small Talk
 Ganz schön was los hier, oder? | It's pretty busy here, isn't it? | اینجا چه خبر است، نه؟
 Was für ein herrliches Wetter heute! | What glorious weather today! | امروز چه هوای محشری!
-Das Wetter spielt mal wieder verrückt. | The weather's going crazy again. | هوا باز قاطی کرده.
 Angeblich soll es am Wochenende schön werden. | Apparently the weekend is going to be nice. | می‌گویند آخر هفته هوا خوب می‌شود.
-Heute kommt man ja kaum durch den Verkehr. | You can hardly get through the traffic today. | امروز ترافیک اصلاً تکان نمی‌خورد.
-Hast du schon gehört? | Have you heard? | شنیده‌ای؟
 Erzähl, was gibt's Neues bei dir? | Come on, what's new with you? | تعریف کن، چه خبر از خودت؟
 Wie war dein Wochenende? | How was your weekend? | آخر هفته‌ات چطور بود؟
-Viel zu kurz, wie immer. | Far too short, as usual. | مثل همیشه خیلی کوتاه.
-Ich habe einfach mal die Seele baumeln lassen. | I just took it easy for once. | فقط حسابی استراحت کردم.
 Habt ihr schon Urlaubspläne? | Do you have any holiday plans yet? | برای تعطیلات برنامه‌ای دارید؟
-Wir wissen noch nicht so recht. | We're not really sure yet. | هنوز درست نمی‌دانیم.
-Wohnst du hier in der Gegend? | Do you live around here? | همین اطراف زندگی می‌کنی؟
 Gleich um die Ecke. | Just round the corner. | همین نبش.
 Kennst du hier ein gutes Café? | Do you know a good café round here? | این دور و بر کافه‌ی خوبی سراغ داری؟
-Das Buffet sieht fantastisch aus. | The buffet looks fantastic. | بوفه عالی به نظر می‌رسد.
-Hast du die Torte schon probiert? | Have you tried the cake yet? | کیک را امتحان کرده‌ای؟
-Die Zeit vergeht wie im Flug. | Time just flies. | زمان مثل برق می‌گذرد.
 Schon wieder Freitag, Gott sei Dank. | Friday again, thank goodness. | خدا را شکر باز جمعه شد.
-Der Montag hat es in sich. | Monday is a tough one. | دوشنبه خیلی سنگین است.
 Und, viel zu tun zurzeit? | So, busy at the moment? | خب، این روزها سرت شلوغ است؟
 Frag lieber nicht. | Better not ask. | نپرس که دلم خون است.
-Es hält sich in Grenzen. | It's manageable. | زیاد هم نیست.
-Hast du gestern das Spiel gesehen? | Did you see the match yesterday? | بازی دیشب را دیدی؟
-Ich habe nur das Ende mitbekommen. | I only caught the end. | فقط آخرش را دیدم.
 Kannst du eine gute Serie empfehlen? | Can you recommend a good series? | سریال خوب سراغ داری؟
-Die musst du unbedingt sehen. | You've absolutely got to watch it. | حتماً باید ببینی‌اش.
 Verrat bloß nicht das Ende! | Don't you dare give away the ending! | مبادا آخرش را لو بدهی!
-Bist du zum ersten Mal hier? | Is this your first time here? | بار اولت است اینجا می‌آیی؟
 Die Musik ist echt angenehm. | The music's really pleasant. | موسیقی‌اش خیلی دلنشین است.
-Wie die Preise gerade steigen! | The way prices are going up! | عجب گرانی‌ای شده!
-Wem sagst du das! | You're telling me! | به کی می‌گویی!
 Das kenne ich nur zu gut. | I know that all too well. | خیلی خوب درکت می‌کنم.
-Ach, wirklich? | Oh, is that so? | اِ، جدی می‌گویی؟
 Das ist ja spannend! | That's fascinating! | چه جالب!
-Wie meinst du das? | How do you mean? | منظورت چیست؟
 Und wie ging's dann weiter? | And what happened next? | خب بعدش چه شد؟
-Apropos Urlaub, warst du schon in Wien? | Speaking of holidays, have you been to Vienna? | حرف تعطیلات شد، وین رفته‌ای؟
-Ganz anderes Thema: | On a completely different note: | از این بحث بگذریم:
 Wo waren wir stehen geblieben? | Where were we? | کجای حرف بودیم؟
 der Smalltalk | the small talk | گپ کوتاه
 der Gesprächsstoff | the topic of conversation | سوژه‌ی صحبت
@@ -217,33 +116,17 @@ aus dem Nähkästchen plaudern | to tell tales from behind the scenes | رازه
 ins Fettnäpfchen treten | to put your foot in it | سوتی دادن
 ein Gespräch am Laufen halten | to keep a conversation going | صحبت را گرم نگه داشتن
 sich die Zeit vertreiben | to pass the time | وقت گذراندن
-Peinliche Stille. | An awkward silence. | سکوت معذب‌کننده.
 Ich rede schon wieder zu viel. | I'm talking too much again. | باز دارم پرحرفی می‌کنم.
-Aber genug von mir. | But enough about me. | بگذریم از من.
 Ich hole mir noch etwas zu trinken. | I'm going to get another drink. | بروم یک نوشیدنی دیگر بردارم.
-Kann ich dir was mitbringen? | Can I get you anything? | برای تو هم چیزی بیاورم؟
-Wir sehen uns später bestimmt noch. | I'm sure we'll see each other later. | حتماً بعداً باز می‌بینمت.
 Mir ist zu Ohren gekommen, dass du umziehst. | I hear you're moving. | به گوشم رسیده داری اسباب می‌کشی.
 Das hat sich aber schnell herumgesprochen. | Word certainly got around fast. | چه زود پیچیده!
-Behalt das bitte für dich. | Please keep that to yourself. | لطفاً پیش خودت بماند.
-Von mir erfährt niemand was. | My lips are sealed. | از من به کسی درز نمی‌کند.
 Ich will ja nicht neugierig sein, aber was ist passiert? | I don't want to pry, but what happened? | نمی‌خواهم فضولی کنم، ولی چه شده؟
-Lange Geschichte. | It's a long story. | داستانش مفصل است.
-Ein andermal vielleicht. | Some other time, maybe. | شاید یک وقت دیگر.
 Das ist doch nicht der Rede wert. | It's really not worth mentioning. | اصلاً قابلی ندارد.
 Man muss das Beste daraus machen. | You have to make the best of it. | باید با آن ساخت.
-So ist das Leben. | That's life. | زندگی همین است.
-Kommt Zeit, kommt Rat. | Time will tell. | گذشت زمان راه را نشان می‌دهد.
-Wird schon schiefgehen! | Fingers crossed, it'll be fine! | ان‌شاءالله که خیر است!
 Die Parkplatzsuche war eine Katastrophe. | Finding a parking space was a nightmare. | پیدا کردن جای پارک مصیبت بود.
-Zum Glück bin ich mit der Bahn gekommen. | Luckily I came by train. | خوشبختانه با قطار آمدم.
 Schöne Wohnung, die ihr da habt! | What a lovely flat you've got! | چه خانه‌ی قشنگی دارید!
 Das ist aber ein schicker Mantel. | That's a smart coat. | چه پالتوی شیکی!
-Den habe ich im Schlussverkauf ergattert. | I snapped it up in the sales. | توی حراج شکارش کردم.
-Steht dir wirklich ausgezeichnet. | It really suits you brilliantly. | واقعاً خیلی بهت می‌آید.
-Wie läuft's mit dem neuen Job? | How's the new job going? | کار جدید چطور پیش می‌رود؟
 Ich bin noch in der Eingewöhnungsphase. | I'm still settling in. | هنوز دارم عادت می‌کنم.
-Freut mich, das zu hören. | Glad to hear it. | خوشحالم که این را می‌شنوم.
 Das tut mir aber leid. | I'm really sorry to hear that. | واقعاً متأسف شدم.
 Kopf hoch, das wird wieder. | Chin up, it'll work out. | غصه نخور، درست می‌شود.
 ## Familie | Family
@@ -260,75 +143,36 @@ die Urgroßeltern | the great-grandparents | پدربزرگ و مادربزرگ 
 der Patenonkel | the godfather | پدرخوانده (تعمیدی)
 der Zwilling | the twin | دوقلو
 der Nachwuchs | the offspring | فرزندان
-das Nesthäkchen | the baby of the family | ته‌تغاری
-die Erziehung | the upbringing | تربیت
-das Sorgerecht | the custody | حضانت
-der Unterhalt | the maintenance payments | نفقه
-das Erbe | the inheritance | ارث
-der Familienzusammenhalt | the family solidarity | همبستگی خانوادگی
-der Generationenkonflikt | the generation gap | اختلاف نسل‌ها
 Ich komme aus einer kinderreichen Familie. | I come from a large family. | از خانواده‌ای پرفرزند هستم.
 Wir stehen uns sehr nahe. | We're very close. | خیلی به هم نزدیکیم.
 Bei uns hält jeder zu jedem. | In our family everyone sticks together. | در خانواده‌ی ما همه پشت هم‌اند.
-Blut ist dicker als Wasser. | Blood is thicker than water. | خون از آب غلیظ‌تر است.
 Der Apfel fällt nicht weit vom Stamm. | The apple doesn't fall far from the tree. | تره به تخمش می‌رود.
-Er ist ganz der Vater. | He's a chip off the old block. | لنگه‌ی پدرش است.
 Sie kommt nach ihrer Großmutter. | She takes after her grandmother. | به مادربزرگش رفته.
-Das liegt bei uns in der Familie. | It runs in the family. | در خانواده‌ی ما ارثی است.
-Mein Bruder und ich sind wie Tag und Nacht. | My brother and I are like chalk and cheese. | من و برادرم زمین تا آسمان فرق داریم.
 Als Kinder haben wir uns ständig gezankt. | We were always squabbling as kids. | بچگی مدام با هم دعوا می‌کردیم.
-Inzwischen sind wir ein Herz und eine Seele. | Now we're as thick as thieves. | حالا دیگر جان‌درجان هستیم.
 Meine Eltern haben sich getrennt, als ich zehn war. | My parents separated when I was ten. | ده‌ساله بودم که والدینم جدا شدند.
-Ich bin bei meiner Mutter aufgewachsen. | I was brought up by my mother. | پیش مادرم بزرگ شدم.
 Sie hat uns allein großgezogen. | She raised us on her own. | او تنهایی ما را بزرگ کرد.
-Ihr verdanke ich alles. | I owe her everything. | همه‌چیزم را مدیون او هستم.
 Wir sehen uns nur an Feiertagen. | We only see each other on holidays. | فقط در تعطیلات همدیگر را می‌بینیم.
 Die halbe Verwandtschaft kommt zu Besuch. | Half the clan is coming to visit. | نصف فامیل دارند مهمانی می‌آیند.
-Meine Tante mischt sich überall ein. | My aunt pokes her nose into everything. | خاله‌ام در همه‌چیز دخالت می‌کند.
 Er ist das schwarze Schaf der Familie. | He's the black sheep of the family. | او وصله‌ی ناجور خانواده است.
-Sie verwöhnt ihre Enkel nach Strich und Faden. | She spoils her grandchildren rotten. | نوه‌هایش را حسابی لوس می‌کند.
 Mein Vater hat ein Machtwort gesprochen. | My father put his foot down. | پدرم حرف آخر را زد.
-Wir haben die Hausarbeit aufgeteilt. | We've split the housework. | کارهای خانه را تقسیم کرده‌ایم.
 Meine Eltern brauchen inzwischen Pflege. | My parents need care these days. | والدینم دیگر به مراقبت نیاز دارند.
-Ich kümmere mich um meinen Großvater. | I look after my grandfather. | از پدربزرگم مراقبت می‌کنم.
-Familie und Beruf unter einen Hut zu bringen, ist schwer. | Juggling family and work is hard. | جمع کردن کار و خانواده سخت است.
 Wir erwarten unser zweites Kind. | We're expecting our second child. | منتظر فرزند دوممان هستیم.
-Die Kleine hält uns ganz schön auf Trab. | The little one really keeps us on our toes. | کوچولو حسابی ما را می‌دواند.
 Er steckt gerade mitten in der Pubertät. | He's right in the middle of puberty. | الان وسط دوران بلوغ است.
-Die Kinder sind schon aus dem Haus. | The children have already left home. | بچه‌ها دیگر سر خانه و زندگی خودشان‌اند.
 Sie wohnt noch bei ihren Eltern. | She still lives with her parents. | هنوز با پدر و مادرش زندگی می‌کند.
 Mit meinem Cousin verstehe ich mich blendend. | I get on famously with my cousin. | با پسرعمویم خیلی خوب کنار می‌آیم.
-Wir haben uns zerstritten. | We've fallen out. | با هم قهر کرده‌ایم.
 Zum Glück haben wir uns wieder versöhnt. | Thankfully we've made it up. | خوشبختانه آشتی کرده‌ایم.
 ein Kind adoptieren | to adopt a child | فرزندخوانده گرفتن
 in jemandes Fußstapfen treten | to follow in someone's footsteps | پا جای پای کسی گذاشتن
 jemandem ein Vorbild sein | to set someone an example | برای کسی الگو بودن
-die Wurzeln nicht vergessen | to remember your roots | ریشه‌ی خود را فراموش نکردن
-Zu Hause ist, wo die Familie ist. | Home is where the family is. | خانه جایی است که خانواده آنجاست.
 Ohne meine Familie wäre ich aufgeschmissen. | I'd be lost without my family. | بدون خانواده‌ام درمانده می‌شدم.
-Meine Schwester ist meine engste Vertraute. | My sister is my closest confidante. | خواهرم محرم رازم است.
 Wir telefonieren jeden Sonntag. | We ring each other every Sunday. | هر یکشنبه تلفنی حرف می‌زنیم.
-Das Heimweh packt mich vor allem an Feiertagen. | I get homesick mostly on holidays. | دلتنگی وطن بیشتر در عیدها سراغم می‌آید.
 Meine Eltern haben viel für uns geopfert. | My parents sacrificed a lot for us. | والدینم برای ما خیلی فداکاری کردند.
-Er hat ein Händchen für Kinder. | He has a way with children. | قلق بچه‌ها دستش است.
-Sie führen eine glückliche Ehe. | They have a happy marriage. | زندگی زناشویی خوشی دارند.
 Die goldene Hochzeit wird groß gefeiert. | The golden wedding will be celebrated in style. | جشن پنجاهمین سالگرد ازدواج مفصل برگزار می‌شود.
 Wir planen ein Familientreffen. | We're planning a family reunion. | داریم دورهمی خانوادگی ترتیب می‌دهیم.
-das Familienoberhaupt | the head of the family | بزرگ خانواده
-die Sippschaft | the whole tribe | ایل و تبار
-der Stammbaum | the family tree | شجره‌نامه
-die Geborgenheit | the sense of security | احساس امنیت و آرامش
-die Fürsorge | the care | دلسوزی و مراقبت
-die Verwandtschaft ersten Grades | the first-degree relatives | خویشاوندان درجه یک
-der Ehevertrag | the prenuptial agreement | قرارداد ازدواج
 die Scheidung einreichen | to file for divorce | درخواست طلاق دادن
 unter einem Dach leben | to live under one roof | زیر یک سقف زندگی کردن
 flügge werden | to fly the nest | مستقل شدن
-die Pflegeeltern | the foster parents | والدین رضاعی، سرپرست موقت
-der Stammhalter | the son and heir | پسر وارث خانواده
-die Kinderbetreuung | the childcare | نگهداری از بچه
 Meine Mutter macht sich ständig Sorgen. | My mum is forever worrying. | مادرم همیشه نگران است.
-Er lässt sich nichts sagen. | He won't be told. | حرف هیچ‌کس را گوش نمی‌کند.
 Da hängt der Haussegen schief. | There's trouble at home. | اوضاع خانه به هم ریخته است.
 ## Freunde | Friends
 der engste Freundeskreis | the closest circle of friends | حلقه‌ی دوستان صمیمی
@@ -344,33 +188,16 @@ der Neid | the envy | حسادت
 Wir kennen uns seit dem Sandkasten. | We've known each other since we were toddlers. | از بچگی همدیگر را می‌شناسیم.
 Wir sind durch dick und dünn gegangen. | We've been through thick and thin. | در خوشی و ناخوشی کنار هم بوده‌ایم.
 Auf ihn kann ich mich blind verlassen. | I can rely on him completely. | چشم‌بسته می‌توانم رویش حساب کنم.
-Mit ihr kann man Pferde stehlen. | She's game for anything. | پایه‌ی هر کاری است.
-Er hat immer ein offenes Ohr für mich. | He's always ready to listen to me. | همیشه سنگ صبورم است.
 Wir liegen auf derselben Wellenlänge. | We're on the same wavelength. | حرف همدیگر را خوب می‌فهمیم.
-Zwischen uns hat es sofort gefunkt. | We hit it off at once. | از همان اول با هم جور شدیم.
 Gleich und Gleich gesellt sich gern. | Birds of a feather flock together. | کبوتر با کبوتر، باز با باز.
-In der Not erkennt man wahre Freunde. | A friend in need is a friend indeed. | دوست آن باشد که گیرد دست دوست در پریشان‌حالی.
-Gute Freunde kann man an einer Hand abzählen. | You can count good friends on one hand. | دوست خوب انگشت‌شمار است.
 Wir haben uns auseinandergelebt. | We've grown apart. | از هم فاصله گرفته‌ایم.
-Funkstille seit Monaten. | Not a word for months. | ماه‌هاست هیچ خبری نیست.
 Er hat mich im Stich gelassen. | He let me down. | پشتم را خالی کرد.
-Sie ist mir in den Rücken gefallen. | She stabbed me in the back. | از پشت خنجر زد.
-Ich bin ihm nicht mehr böse. | I'm not angry with him any more. | دیگر از او دلخور نیستم.
 Schwamm drüber! | Let's forget about it! | گذشته‌ها گذشته!
-Das nehme ich dir nicht übel. | I don't hold it against you. | ازت به دل نمی‌گیرم.
 Sei mir nicht böse, aber heute passt es nicht. | Don't be cross, but today doesn't work. | دلخور نشو، ولی امروز جور نیست.
-Du kannst jederzeit anrufen. | You can call any time. | هر وقت خواستی زنگ بزن.
-Wofür sind Freunde da? | What are friends for? | دوست به چه درد می‌خورد پس؟
 Ich stehe tief in deiner Schuld. | I owe you big time. | خیلی مدیونت هستم.
-Du hast was gut bei mir. | I owe you one. | یکی طلبت.
 Kannst du mir einen Gefallen tun? | Could you do me a favour? | می‌توانی لطفی در حقم بکنی؟
-Ich helfe dir beim Umzug, keine Frage. | I'll help you move, no question. | در اسباب‌کشی کمکت می‌کنم، حرفش را نزن.
-Lass uns mal wieder um die Häuser ziehen. | Let's hit the town again. | دوباره یک شب برویم بگردیم.
 Wir haben die halbe Nacht gequatscht. | We chatted half the night. | تا نصف شب گپ زدیم.
-Bei dir kann ich so sein, wie ich bin. | I can be myself with you. | پیش تو می‌توانم خودم باشم.
 Er sagt mir immer ehrlich seine Meinung. | He always tells me honestly what he thinks. | همیشه رک نظرش را می‌گوید.
-Echte Freundschaft hält auch Abstand aus. | True friendship survives distance. | دوستی واقعی دوری را تاب می‌آورد.
-Aus den Augen, aus dem Sinn. | Out of sight, out of mind. | از دل برود هر آن‌که از دیده برفت.
 Wir wollten uns ewig mal wieder treffen. | We've been meaning to meet up for ages. | مدت‌هاست قرار است دوباره دور هم جمع شویم.
 jemanden ins Herz schließen | to take someone to your heart | مهر کسی به دل افتادن
 jemandem die Treue halten | to stand by someone | به کسی وفادار ماندن
@@ -380,29 +207,10 @@ sich auf jemanden stützen | to lean on someone | به کسی تکیه کردن
 jemanden aufmuntern | to cheer someone up | کسی را سرحال آوردن
 sich mit jemandem anfreunden | to become friends with someone | با کسی دوست شدن
 die Freundschaft kündigen | to end a friendship | قید دوستی را زدن
-Er ist ein falscher Fünfziger. | He's two-faced. | آدم دورویی است.
-Sie redet hinter meinem Rücken. | She talks about me behind my back. | پشت سرم حرف می‌زند.
 Lass dich nicht ausnutzen. | Don't let yourself be used. | نگذار از تو سوءاستفاده کنند.
-Beim Geld hört die Freundschaft auf. | Money and friendship don't mix. | حساب حساب است، کاکا برادر.
 Wir teilen uns die Rechnung. | We'll split the bill. | دنگی حساب می‌کنیم.
-Heute geht alles auf mich. | Today it's all on me. | امروز همه مهمان من.
-Ich habe dich beim Namen genannt, nimm's mir nicht krumm. | I mentioned you by name, don't take it the wrong way. | اسمت را آوردم، به دل نگیر.
 Du bist die Beste! | You're the best! | تو بهترینی!
-Ohne dich hätte ich das nicht geschafft. | I couldn't have done it without you. | بدون تو از پسش برنمی‌آمدم.
 Ich freue mich riesig für euch. | I'm thrilled for you both. | برای شما دو نفر خیلی خوشحالم.
-Mir kannst du nichts vormachen. | You can't fool me. | مرا که نمی‌توانی گول بزنی.
-Raus mit der Sprache! | Out with it! | زود بگو ببینم!
 Schieß los, ich höre. | Fire away, I'm listening. | بگو، گوشم با توست.
-Nimm's nicht so schwer. | Don't take it so hard. | این‌قدر سخت نگیر.
 Ich drücke dir die Daumen. | I've got my fingers crossed for you. | برایت آرزوی موفقیت می‌کنم.
-Meld dich, wenn du jemanden zum Reden brauchst. | Get in touch if you need someone to talk to. | اگر هم‌صحبت خواستی خبرم کن.
 die Brieffreundschaft | the pen friendship | دوستی مکاتبه‌ای
-der Sandkastenfreund | the childhood friend | دوست دوران کودکی
-der Mitbewohner | the flatmate | هم‌خانه
-die Stammkneipe | the regular pub | پاتوق
-die Verabredung | the arrangement to meet | قرار دیدار
-das Vertrauen | the trust | اعتماد
-der Zusammenhalt | the solidarity | همدلی
-die Versöhnung | the reconciliation | آشتی
-der Streit | the quarrel | دعوا
-die Eifersucht | the jealousy | رشک و غیرت

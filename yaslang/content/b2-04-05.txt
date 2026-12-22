@@ -12,32 +12,11 @@ das Waschmittel | the laundry detergent | پودر یا مایع لباس‌شو
 der Weichspüler | the fabric softener | نرم‌کننده‌ی لباس
 das Bleichmittel | the bleach | سفیدکننده
 die Buntwäsche | the coloureds | لباس‌های رنگی
-die Kochwäsche | the boil wash | لباس‌های شست‌وشو با آب جوش
-die Feinwäsche | the delicates | لباس‌های ظریف
-der Wäscheständer | the clothes horse | بند رخت ایستاده
-die Wäscheklammer | the clothes peg | گیره‌ی رخت
-das Bügelbrett | the ironing board | میز اتو
-der Kalkfleck | the limescale stain | لکه‌ی رسوب آب
-der Schimmel | the mould | کپک
-die Staubschicht | the layer of dust | لایه‌ی گردوغبار
-der Frühjahrsputz | the spring clean | خانه‌تکانی
-die Mülltrennung | the waste separation | تفکیک زباله
-der Putzplan | the cleaning rota | برنامه‌ی نوبتی نظافت
 Staub wischen | to dust | گردگیری کردن
 den Boden feucht wischen | to mop the floor | کف زمین را تی کشیدن
 Staub saugen | to vacuum | جاروبرقی کشیدن
-die Fenster putzen | to clean the windows | شیشه‌ها را پاک کردن
-die Toilette schrubben | to scrub the toilet | توالت را سابیدن
-die Betten frisch beziehen | to change the bed linen | ملافه‌ها را عوض کردن
-die Wäsche sortieren | to sort the washing | لباس‌ها را دسته‌بندی کردن
 eine Maschine Wäsche anstellen | to put a load of washing on | یک دور ماشین لباس‌شویی روشن کردن
-die Wäsche aufhängen | to hang up the washing | رخت‌ها را پهن کردن
-die Wäsche abnehmen | to take the washing in | رخت‌ها را جمع کردن
-die Hemden bügeln | to iron the shirts | پیراهن‌ها را اتو کردن
-die Socken zusammenlegen | to pair up the socks | جوراب‌ها را جفت کردن
 den Müll runterbringen | to take the rubbish down | آشغال‌ها را بیرون بردن
-das Geschirr abtrocknen | to dry the dishes | ظرف‌ها را خشک کردن
-die Arbeitsfläche abwischen | to wipe down the work surface | سطح کابینت را دستمال کشیدن
 den Abfluss reinigen | to clean the drain | چاه فاضلاب را تمیز کردن
 einen Fleck vorbehandeln | to pretreat a stain | لکه را قبل از شستن تمیز کردن
 etwas in Essigwasser einweichen | to soak something in vinegar water | چیزی را در آب و سرکه خیساندن
@@ -45,66 +24,29 @@ beim Waschen einlaufen | to shrink in the wash | در شست‌وشو آب رف�
 auf andere Wäsche abfärben | to run onto other clothes | به لباس‌های دیگر رنگ دادن
 im Haushalt mit anpacken | to do your share of the housework | در کار خانه کمک کردن
 klar Schiff machen | to get everything shipshape | همه‌جا را جمع‌وجور کردن
-die Ärmel hochkrempeln | to roll up your sleeves | آستین‌ها را بالا زدن
 alles auf Vordermann bringen | to get everything into shape | همه‌چیز را مرتب و روبه‌راه کردن
 unter den Teppich kehren | to sweep under the carpet | زیرسبیلی رد کردن
-der Putzfimmel | the cleaning mania | وسواس تمیزی
-ein Saustall | a pigsty | خوکدانی
-blitzblank | spick and span | تمیزِ برق‌انداخته
 Hier sieht's aus wie bei Hempels unterm Sofa. | This place is a complete tip. | این‌جا انگار بازار شام است.
 Bei ihr kann man vom Boden essen. | You could eat off her floor. | خانه‌اش از تمیزی برق می‌زند.
-Neue Besen kehren gut. | A new broom sweeps clean. | تازه‌وارد اولش خوب کار می‌کند.
 Ich komme zu nichts. | I can't get anything done. | به هیچ کاری نمی‌رسم.
 Die Wäsche türmt sich. | The washing is piling up. | لباس‌های نشسته تلنبار شده.
-Heute ist Großputz angesagt. | It's deep-clean day today. | امروز نوبت نظافت اساسی است.
 Du bist heute mit Abwaschen dran. | It's your turn to wash up today. | امروز نوبت ظرف شستن توست.
 Immer bleibt alles an mir hängen. | I always end up doing everything. | همیشه همه‌ی کارها می‌افتد گردن من.
-Kannst du mal eben durchsaugen? | Can you give the place a quick vacuum? | یک جاروی سریع می‌کشی؟
 Räum bitte deine Klamotten weg. | Please put your clothes away. | لطفاً لباس‌هایت را جمع کن.
 Vorsicht, der Boden ist noch nass. | Careful, the floor's still wet. | مواظب باش، زمین هنوز خیس است.
-Der Fleck geht einfach nicht raus. | The stain just won't come out. | این لکه اصلاً پاک نمی‌شود.
 Mein weißes T-Shirt ist jetzt rosa. | My white T-shirt is pink now. | تی‌شرت سفیدم حالا صورتی شده.
 Der Pullover ist total verfilzt. | The jumper has gone all matted. | پلیور حسابی نمدی شده.
-Darf das in den Trockner? | Can this go in the dryer? | این را می‌شود توی خشک‌کن انداخت؟
 Bei wie viel Grad soll ich das waschen? | What temperature should I wash this at? | این را با چند درجه بشویم؟
 Ist die Wäsche schon trocken? | Is the washing dry yet? | لباس‌ها خشک شده‌اند؟
-Wer hat die Waschküche heute reserviert? | Who's booked the laundry room today? | امروز رختشوی‌خانه به نام کیست؟
 Ist noch Waschpulver da? | Is there any washing powder left? | پودر لباس‌شویی مانده؟
 Lüfte nach dem Duschen ordentlich. | Air the room properly after showering. | بعد از دوش حسابی هوا بده.
-Im Bad bildet sich schon wieder Schimmel. | Mould is forming in the bathroom again. | حمام دوباره دارد کپک می‌زند.
 Essig wirkt super gegen Kalk. | Vinegar works brilliantly on limescale. | سرکه برای رسوب عالی است.
 Misch niemals Chlorreiniger mit Säure. | Never mix chlorine cleaner with acid. | هیچ‌وقت پاک‌کننده‌ی کلردار را با اسید قاطی نکن.
-Die Fenster haben Schlieren. | The windows are streaky. | شیشه‌ها رد انداخته‌اند.
 Unter dem Bett liegen Wollmäuse. | There are dust bunnies under the bed. | زیر تخت گلوله‌های پرز جمع شده.
 Der Staubsauger saugt kaum noch. | The vacuum cleaner has hardly any suction. | جاروبرقی دیگر تقریباً مکش ندارد.
-Der Beutel ist bestimmt voll. | I bet the bag's full. | حتماً کیسه‌اش پر شده.
 Ich bringe den Anzug in die Reinigung. | I'm taking the suit to the dry cleaner's. | کت‌وشلوار را می‌برم خشک‌شویی.
 Wir haben eine Putzhilfe für zwei Stunden. | We have a cleaner for two hours. | یک نظافتچی برای دو ساعت داریم.
-Jeden Tag ein bisschen reicht völlig. | A little every day is quite enough. | هر روز یک کم کاملاً کافی است.
 Am Wochenende will ich einfach nicht putzen. | I just don't want to clean at the weekend. | آخر هفته اصلاً حوصله‌ی نظافت ندارم.
 Nach dem Fest sah die Küche schlimm aus. | The kitchen was a mess after the party. | بعد از مهمانی آشپزخانه وضع بدی داشت.
-die Reinigungskraft | the cleaner | نیروی نظافت
-das Pflegeetikett | the care label | برچسب شست‌وشو
-der Schleudergang | the spin cycle | دور خشک‌کن ماشین لباس‌شویی
-das Schonprogramm | the gentle cycle | برنامه‌ی شست‌وشوی ملایم
-das Flusensieb | the lint filter | فیلتر پرز
-der Geruch von frischer Wäsche | the smell of fresh laundry | بوی رخت تازه‌شسته
-der Putzeimer | the bucket | سطل نظافت
-die Gummihandschuhe | the rubber gloves | دستکش ظرف‌شویی
-den Kühlschrank auswischen | to wipe out the fridge | داخل یخچال را دستمال کشیدن
-den Backofen entfetten | to degrease the oven | چربی فر را پاک کردن
-das Altglas wegbringen | to take the empties to the bottle bank | شیشه‌خالی‌ها را به مخزن بازیافت بردن
-die Schuhe an der Matte abtreten | to wipe your shoes on the mat | کفش‌ها را روی پادری پاک کردن
-den Haushalt schmeißen | to run the household | کارهای خانه را چرخاندن
-der Staubwedel | the feather duster | گردگیر پردار
-die Klobürste | the toilet brush | برس توالت
-die Bettwäsche | the bed linen | ملافه و روبالشی
-das Geschirrtuch | the tea towel | دستمال ظرف
-die Spülbürste | the dish brush | برس ظرف‌شویی
-die Wäsche schleudern | to spin-dry the washing | آب لباس‌ها را با دور تند گرفتن
-die Krümel wegfegen | to sweep up the crumbs | خرده‌ریزها را جارو کردن
-die Pfanne einweichen lassen | to leave the pan to soak | گذاشتن تابه تا خیس بخورد
-Ich putze lieber gleich, dann sammelt sich nichts an. | I prefer to clean straight away so nothing builds up. | ترجیح می‌دهم همان موقع تمیز کنم تا چیزی جمع نشود.
 Wer Ordnung hält, ist nur zu faul zum Suchen. | Tidy people are just too lazy to look for things. | آدم مرتب فقط حال گشتن ندارد.
 Ich habe den ganzen Vormittag geschrubbt. | I spent the whole morning scrubbing. | تمام صبح را مشغول سابیدن بودم.
-Hast du die Taschen vor dem Waschen geleert? | Did you empty the pockets before washing? | قبل از شستن جیب‌ها را خالی کردی؟

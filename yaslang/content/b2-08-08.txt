@@ -12,13 +12,6 @@ die Psychiaterin | the psychiatrist | روان‌پزشک
 der Psychologe | the psychologist | روان‌شناس
 die Krisenberatung | crisis counselling | مشاوره‌ی بحران
 das Antidepressivum | the antidepressant | داروی ضدافسردگی
-die Einsamkeit | loneliness | تنهایی
-das Selbstwertgefühl | self-esteem | عزت نفس
-die Belastbarkeit | resilience under pressure | تاب‌آوری
-der Rückzug | withdrawal | گوشه‌گیری
-die Stimmungsschwankung | the mood swing | نوسان خلق
-der Auslöser | the trigger | عامل برانگیزنده
-die Grübelei | brooding | نشخوار فکری
 unter Stress stehen | to be under stress | تحت فشار و استرس بودن
 an Burnout leiden | to suffer from burnout | دچار فرسودگی شغلی بودن
 sich Hilfe suchen | to seek help | دنبال کمک رفتن
@@ -31,54 +24,29 @@ sich selbst annehmen | to accept yourself | خود را پذیرفتن
 in ein Loch fallen | to fall into a slump | در چاه افسردگی افتادن
 sich isoliert fühlen | to feel isolated | احساس انزوا کردن
 ständig grübeln | to brood constantly | مدام فکر و خیال کردن
-die Freude an etwas verlieren | to lose pleasure in something | دیگر از چیزی لذت نبردن
 professionelle Unterstützung in Anspruch nehmen | to get professional support | از کمک متخصص استفاده کردن
 ein Tabu brechen | to break a taboo | تابو را شکستن
-psychisch belastbar sein | to be mentally resilient | از نظر روحی مقاوم بودن
-auf seine Bedürfnisse achten | to pay attention to your needs | به نیازهای خود توجه کردن
-sich Zeit für sich nehmen | to take time for yourself | برای خود وقت گذاشتن
-am Ende seiner Kräfte sein | to be at the end of your tether | دیگر رمقی نداشتن
-die Nerven verlieren | to lose your nerve | کنترل اعصاب را از دست دادن
-mit den Nerven am Ende sein | to be a nervous wreck | اعصاب کاملاً داغان بودن
-neben sich stehen | to be beside yourself and not with it | در حال خود نبودن
 Ich bin total ausgebrannt. | I'm completely burnt out. | کاملاً ته کشیده‌ام.
 Ich brauche dringend eine Auszeit. | I badly need some time out. | واقعاً به مدتی دوری و استراحت نیاز دارم.
 Bei mir ist die Luft raus. | I've run out of steam. | دیگر نا و انگیزه‌ای ندارم.
 Ich mache mir selbst zu viel Druck. | I put too much pressure on myself. | زیادی به خودم فشار می‌آورم.
 Mein Gedankenkarussell steht nicht still. | My thoughts just keep going round and round. | فکرهایم یک لحظه هم آرام نمی‌گیرد.
-Ich habe nah am Abgrund gestanden. | I was very close to the edge. | تا لب پرتگاه رفته بودم.
 Das liegt mir schwer auf der Seele. | It weighs heavily on my mind. | این روی دلم سنگینی می‌کند.
 Ich sehe nur noch schwarz. | All I can see is doom and gloom. | همه‌چیز را تیره‌وتار می‌بینم.
 Ich habe das Gefühl, ich funktioniere nur noch. | I feel like I'm just going through the motions. | حس می‌کنم فقط مثل ماشین کار می‌کنم.
 Kopf hoch, das wird schon wieder. | Cheer up, things will get better. | غصه نخور، درست می‌شود.
 Du musst da nicht allein durch. | You don't have to go through this alone. | لازم نیست تنهایی از پسش بربیایی.
-Ich bin da, wenn du reden willst. | I'm here if you want to talk. | اگر خواستی حرف بزنی، من هستم.
 Magst du mir erzählen, was los ist? | Do you want to tell me what's wrong? | دوست داری بگویی چه شده؟
 Du wirkst in letzter Zeit sehr bedrückt. | You've seemed really down lately. | این اواخر خیلی گرفته به نظر می‌رسی.
 Hast du schon mal an eine Therapie gedacht? | Have you ever considered therapy? | تا حالا به تراپی فکر کرده‌ای؟
 Es ist keine Schwäche, sich helfen zu lassen. | Accepting help isn't a sign of weakness. | کمک گرفتن نشانه‌ی ضعف نیست.
 Deine Gefühle sind vollkommen berechtigt. | Your feelings are completely valid. | حق داری چنین احساسی داشته باشی.
-Morgens komme ich kaum aus dem Bett. | I can hardly get out of bed in the morning. | صبح‌ها به‌زور از تخت بیرون می‌آیم.
 Ich habe auf nichts mehr Lust. | I don't feel like doing anything any more. | دل و دماغ هیچ کاری را ندارم.
 In Menschenmengen bekomme ich Beklemmungen. | I feel panicky in crowds. | در شلوغی نفسم می‌گیرد.
 Seit der Trennung geht es mir schlecht. | I've been in a bad way since the break-up. | از وقتی جدا شدیم حالم خوب نیست.
 Die Wartezeit auf einen Therapieplatz ist lang. | There's a long wait for a therapy place. | انتظار برای گرفتن وقت تراپی طولانی است.
 Ich stehe seit drei Monaten auf der Warteliste. | I've been on the waiting list for three months. | سه ماه است در فهرست انتظارم.
-Die Sitzungen tun mir sehr gut. | The sessions are doing me a lot of good. | جلسه‌ها خیلی حالم را بهتر می‌کنند.
 Bewegung an der frischen Luft hilft mir abzuschalten. | Exercise in the fresh air helps me switch off. | ورزش در هوای آزاد کمک می‌کند ذهنم آرام شود.
 Ich versuche, weniger am Handy zu hängen. | I'm trying to spend less time glued to my phone. | سعی می‌کنم کمتر سرم توی گوشی باشد.
 Psychische Erkrankungen kann jeden treffen. | Mental illness can affect anyone. | بیماری روانی ممکن است سراغ هر کسی بیاید.
 Bei Selbstmordgedanken sollte man sofort Hilfe holen. | Anyone having suicidal thoughts should get help immediately. | کسی که فکر خودکشی دارد باید فوراً کمک بگیرد.
-Die Telefonseelsorge ist rund um die Uhr erreichbar. | The telephone helpline is available round the clock. | خط مشاوره‌ی تلفنی شبانه‌روزی پاسخ‌گوست.
-die Winterdepression | seasonal depression | افسردگی فصلی
-die Flugangst | fear of flying | ترس از پرواز
-die Platzangst | claustrophobia | ترس از فضای بسته
-die Konzentrationsschwäche | poor concentration | ضعف تمرکز
-die Antriebslosigkeit | lack of drive | بی‌انگیزگی و رخوت
-das Entspannungsverfahren | the relaxation technique | روش آرام‌سازی
-die Verlustangst | fear of loss | ترس از دست دادن
-die Selbstzweifel | self-doubt | تردید به خود
-die Trauerbewältigung | coping with grief | کنار آمدن با سوگ
-die Work-Life-Balance | the work-life balance | تعادل کار و زندگی
-jemanden ernst nehmen | to take someone seriously | کسی را جدی گرفتن
-die Schweigepflicht in der Therapie | confidentiality in therapy | رازداری در تراپی

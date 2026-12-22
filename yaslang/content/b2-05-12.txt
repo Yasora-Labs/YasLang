@@ -12,98 +12,41 @@ der Eistee | the iced tea | چای سرد
 der Kräutertee | the herbal tea | دمنوش گیاهی
 der Pfefferminztee | the peppermint tea | دمنوش نعناع
 der Schwarztee | the black tea | چای سیاه
-der Grüntee | the green tea | چای سبز
-der Teebeutel | the tea bag | چای کیسه‌ای
-der Kakao | the cocoa | کاکائو
-die Buttermilch | the buttermilk | دوغ کره
-der Trinkjoghurt | the drinking yoghurt | ماست نوشیدنی
-der Ayran | the salted yoghurt drink | دوغ
-der Smoothie | the smoothie | اسموتی
-das Erfrischungsgetränk | the soft drink | نوشابه
-der Energydrink | the energy drink | نوشیدنی انرژی‌زا
-das Weizenbier | the wheat beer | آبجوی گندم
-der Rotwein | the red wine | شراب قرمز
-der Weißwein | the white wine | شراب سفید
-der Sekt | the sparkling wine | شراب گازدار
-der Schnaps | the schnapps | عرق
-der Eiswürfel | the ice cube | قالب یخ
-die Flaschengröße | the bottle size | اندازهٔ بطری
-der Deckel des Bechers | the lid of the cup | در لیوان
 den Tee ziehen lassen | to let the tea brew | گذاشتن تا چای دم بکشد
 Wasser aufsetzen | to put the kettle on | کتری را گذاشتن
 eine Orange auspressen | to squeeze an orange | آب پرتقال گرفتن
 Saft mit Wasser verdünnen | to dilute juice with water | آب‌میوه را با آب رقیق کردن
 ein Getränk kalt stellen | to chill a drink | نوشیدنی را خنک کردن
-die Flasche schütteln | to shake the bottle | بطری را تکان دادن
 Gläser nachfüllen | to top up the glasses | لیوان‌ها را دوباره پر کردن
 in kleinen Schlucken trinken | to sip | جرعه‌جرعه نوشیدن
 in einem Zug austrinken | to down it in one | یک‌نفس سر کشیدن
 den Durst löschen | to quench one's thirst | تشنگی را رفع کردن
 sich verschlucken | to choke on a drink | آب در گلو پریدن
 etwas verschütten | to spill something | چیزی را ریختن
-die Kohlensäure entweicht | the fizz goes out | گازش می‌پرد
 Tee mit Kandiszucker süßen | to sweeten tea with rock sugar | چای را با نبات شیرین کردن
 den Wein dekantieren | to decant the wine | شراب را در تنگ ریختن
 Ich sterbe vor Durst. | I'm dying of thirst. | دارم از تشنگی هلاک می‌شوم.
 Die Cola ist schon abgestanden. | The cola's gone flat. | کولا گازش پریده.
-Der Saft ist gekippt. | The juice has gone off. | آب‌میوه ترش شده.
 Darauf trinken wir! | We'll drink to that! | به افتخارش می‌نوشیم!
 Er trinkt wie ein Loch. | He drinks like a fish. | مثل اسفنج می‌خورد.
-Das ist nicht mein Tee. | It's not my cup of tea. | باب میل من نیست.
 Abwarten und Tee trinken. | Let's wait and see. | صبر کنیم ببینیم چه می‌شود.
 Das ist nur ein Tropfen auf den heißen Stein. | It's only a drop in the ocean. | قطره‌ای در برابر دریاست.
-Ich brauch erst mal was zum Runterspülen. | I need something to wash it down. | اول یک چیزی می‌خواهم که بفرستمش پایین.
 Ich hole uns schnell was zu trinken. | I'll quickly get us something to drink. | سریع یک نوشیدنی برایمان می‌آورم.
 Was darf ich dir anbieten? | What can I offer you? | چی برایت بیاورم بنوشی؟
-Ein Glas Wasser reicht mir völlig. | A glass of water is plenty for me. | یک لیوان آب برایم کاملاً کافی است.
 Mit oder ohne Kohlensäure? | Sparkling or still? | گازدار باشد یا بدون گاز؟
 Möchtest du Eis dazu? | Would you like ice with that? | یخ هم می‌خواهی؟
-Vorsicht, der Tee ist kochend heiß. | Careful, the tea is scalding hot. | مواظب باش، چای داغِ داغ است.
 Soll ich dir noch nachschenken? | Shall I top you up? | برایت باز هم بریزم؟
 Danke, ich habe noch. | No thanks, I've still got some. | ممنون، هنوز دارم.
-Bei uns wird der ganze Tag über Tee getrunken. | At home we drink tea all day long. | پیش ما تمام روز چای می‌خورند.
 Der Tee ist viel zu dunkel. | The tea is far too strong. | چای خیلی پررنگ است.
-Gieß mir bitte etwas heißes Wasser dazu. | Add some hot water to mine, please. | لطفاً کمی آب جوش رویش بریز.
 Wasser aus dem Hahn ist hier trinkbar. | The tap water here is safe to drink. | آب لولهٔ اینجا قابل شرب است.
 Auf diese Flasche gibt es 25 Cent Pfand. | There's a 25-cent deposit on this bottle. | این بطری ۲۵ سنت ودیعه دارد.
-Ich trinke morgens erst mal ein großes Glas Wasser. | First thing in the morning I drink a big glass of water. | صبح‌ها اول از همه یک لیوان بزرگ آب می‌خورم.
 Nach dem Sport muss ich viel trinken. | I need to drink a lot after exercise. | بعد از ورزش باید زیاد آب بخورم.
 Koffein nach vier Uhr raubt mir den Schlaf. | Caffeine after four keeps me awake. | کافئین بعد از ساعت چهار خوابم را می‌پراند.
-Alkohol vertrage ich überhaupt nicht. | I can't handle alcohol at all. | الکل اصلاً به من نمی‌سازد.
 Kein Alkohol am Steuer! | Don't drink and drive! | پشت فرمان الکل ممنوع!
 Alkoholische Getränke gibt es erst ab 16 oder 18. | Alcohol is only sold to people over 16 or 18. | نوشیدنی الکلی فقط به افراد بالای ۱۶ یا ۱۸ سال فروخته می‌شود.
-Der Wein hat eine leicht fruchtige Note. | The wine has a slightly fruity note. | این شراب ته‌مزهٔ میوه‌ای ملایمی دارد.
 Selbstgemachte Limonade schmeckt viel besser. | Home-made lemonade tastes much better. | لیموناد خانگی خیلی خوشمزه‌تر است.
 Ein heißer Kakao tut bei Kälte gut. | A hot cocoa is nice when it's cold. | در سرما یک کاکائوی داغ می‌چسبد.
-Gegen Halsweh hilft Ingwertee mit Honig. | Ginger tea with honey helps a sore throat. | برای گلودرد دمنوش زنجبیل با عسل خوب است.
 Bring bitte zwei Kisten Wasser vom Getränkemarkt mit. | Please bring two crates of water from the drinks store. | لطفاً دو جعبه آب از فروشگاه نوشیدنی بیاور.
 Die Kanne ist leer, ich koche neuen. | The pot's empty, I'll make some more. | قوری خالی است، دوباره دم می‌کنم.
-der Getränkemarkt | the drinks store | فروشگاه نوشیدنی
-der Kasten Bier | the crate of beer | جعبهٔ آبجو
-die Thermoskanne | the thermos flask | فلاسک
-die Trinkflasche | the water bottle | قمقمه
-das Glas bis zum Rand | a glass filled to the brim | لیوان لبالب
-der Weinkeller | the wine cellar | سرداب شراب
-der Muntermacher | the pick-me-up | نوشیدنی سرحال‌کننده
-die Apfelschorle | apple juice with sparkling water | آب سیب با آب گازدار
-der Sirup | the syrup | شربت غلیظ
-der Sauerkirschsirup | the sour cherry syrup | شربت آلبالو
-der Minzsirup mit Essig | the mint and vinegar syrup | سکنجبین
-die Kräuterdestillate | the herbal distillates | عرقیات گیاهی
-der Schluck | the sip | جرعه
-der Nachgeschmack eines Getränks | the aftertaste of a drink | ته‌مزهٔ نوشیدنی
-das Trinkglas | the drinking glass | لیوان
-die Karaffe | the carafe | تنگ
-die Sektflöte | the champagne flute | جام باریک پایه‌دار
 eisgekühlt servieren | to serve ice-cold | تگری سرو کردن
-lauwarm werden | to go lukewarm | ولرم شدن
-auf Koffein verzichten | to go without caffeine | کافئین را کنار گذاشتن
-der Glühwein | the mulled wine | شراب داغ ادویه‌دار
-die Sojamilch | the soya milk | شیر سویا
-der Aufguss | the infusion | دم‌کرده
-die Getränkedose | the drinks can | قوطی نوشیدنی
-den Tee abseihen | to strain the tea | چای را از صافی رد کردن
-Eiswürfel nachlegen | to add more ice cubes | یخ اضافه کردن
-Hast du was Kaltes da? | Have you got anything cold? | چیز خنک داری؟
 Trink aus, wir müssen los. | Drink up, we've got to go. | سر بکش، باید برویم.
-Der Kaffee ist inzwischen kalt geworden. | The coffee has gone cold by now. | قهوه دیگر سرد شده.

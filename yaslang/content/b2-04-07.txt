@@ -12,96 +12,41 @@ der Rasenmäher | the lawnmower | ماشین چمن‌زنی
 die Schubkarre | the wheelbarrow | فرغون
 das Hochbeet | the raised bed | باغچه‌ی مرتفع
 das Unkraut | the weeds | علف هرز
-der Dünger | the fertiliser | کود
-der Setzling | the seedling | نشا
-die Blumenzwiebel | the flower bulb | پیاز گل
-die Kletterpflanze | the climbing plant | گیاه رونده
-die Zimmerpflanze | the house plant | گیاه آپارتمانی
-der Schädling | the pest | آفت
-die Blattlaus | the aphid | شته
-die Schnecke | the snail | حلزون
-der Schrebergarten | the allotment | باغچه‌ی اجاره‌ای حومه‌ی شهر
-der Sonnenschirm | the parasol | سایه‌بان چتری
-die Markise | the awning | سایه‌بان تاشو
 den Rasen mähen | to mow the lawn | چمن را کوتاه کردن
 Unkraut jäten | to weed | علف هرز کندن
-die Beete umgraben | to dig over the beds | خاک باغچه را زیرورو کردن
 Kräuter anpflanzen | to plant herbs | سبزی و گیاه معطر کاشتن
 Samen aussäen | to sow seeds | بذر پاشیدن
-die Rosen zurückschneiden | to prune the roses | رزها را هرس کردن
 eine Pflanze umtopfen | to repot a plant | گلدان گیاه را عوض کردن
 den Kompost anlegen | to start a compost heap | کپه‌ی کمپوست درست کردن
-die Tomaten hochbinden | to tie up the tomatoes | بوته‌ی گوجه را به قیم بستن
-die Äpfel pflücken | to pick the apples | سیب چیدن
-das Laub zusammenrechen | to rake up the leaves | برگ‌ها را با شن‌کش جمع کردن
-die Pflanzen winterfest machen | to winterise the plants | گیاهان را برای زمستان آماده کردن
 in voller Blüte stehen | to be in full bloom | غرق شکوفه بودن
 Wurzeln schlagen | to take root | ریشه دواندن
 gut anwachsen | to take well | خوب جا گرفتن گیاه
-die Blätter hängen lassen | to droop | پژمرده و آویزان شدن
 pralle Sonne vertragen | to tolerate full sun | آفتاب تند را تاب آوردن
 im Halbschatten gedeihen | to thrive in partial shade | در نیم‌سایه خوب رشد کردن
 Staunässe vermeiden | to avoid waterlogging | از ماندن آب پای گیاه جلوگیری کردن
 den Grill anschmeißen | to fire up the barbecue | منقل را راه انداختن
 es sich draußen gemütlich machen | to get comfortable outside | بیرون دنج و راحت لم دادن
-im Grünen sitzen | to sit among the greenery | وسط سبزه نشستن
-ein grüner Daumen | green fingers | مهارت در پرورش گل و گیاه
-die eigene Ernte genießen | to enjoy your own harvest | از محصول دست‌رنج خود لذت بردن
-das Paradies im Kleinen | a little paradise | یک تکه بهشت
-die grüne Oase | the green oasis | واحه‌ی سبز
 Er hat den Bock zum Gärtner gemacht. | He's put the fox in charge of the henhouse. | گوشت را سپرده دست گربه.
 Darüber ist längst Gras gewachsen. | That's all long forgotten. | آب‌ها از آسیاب افتاده است.
 Ich glaube, ich stehe im Wald. | I can't believe what I'm seeing. | دارم شاخ درمی‌آورم.
-sich die Radieschen von unten ansehen | to be pushing up daisies | زیر خاک خوابیدن
 Du siehst den Wald vor lauter Bäumen nicht. | You can't see the wood for the trees. | آن‌قدر درگیر جزئیاتی که اصل را نمی‌بینی.
-die Früchte seiner Arbeit ernten | to reap the rewards of your work | ثمره‌ی زحمت خود را چیدن
-Kannst du im Urlaub meine Blumen gießen? | Can you water my flowers while I'm on holiday? | وقتی مسافرتم گل‌هایم را آب می‌دهی؟
 Wie oft soll ich die Pflanze gießen? | How often should I water the plant? | این گیاه را هر چند وقت آب بدهم؟
 Braucht die viel Licht? | Does it need a lot of light? | نور زیاد می‌خواهد؟
 Ist diese Staude winterhart? | Is this perennial hardy? | این گیاه چندساله سرما را تحمل می‌کند؟
-Wann pflanzt man am besten Tulpen? | When's the best time to plant tulips? | بهترین وقت کاشت لاله کی است؟
 Was blüht denn da so schön? | What's that blooming so beautifully? | آن چیست که این‌قدر قشنگ گل داده؟
 Die Blätter werden gelb. | The leaves are turning yellow. | برگ‌ها دارند زرد می‌شوند.
 Du hast sie wohl ertränkt. | I think you've drowned it. | فکر کنم زیادی آبش داده‌ای.
 Das Basilikum ist mir wieder eingegangen. | My basil has died again. | ریحانم باز خشک شد.
-Die Schnecken haben den ganzen Salat gefressen. | The snails have eaten all the lettuce. | حلزون‌ها همه‌ی کاهو را خورده‌اند.
 Nach dem Frost ist alles erfroren. | Everything froze after the frost. | بعد از یخبندان همه‌چیز سرما زد.
 Endlich schießen die ersten Triebe. | The first shoots are finally coming up. | بالاخره اولین جوانه‌ها دارند سر می‌زنند.
 Die Tomaten sind noch nicht reif. | The tomatoes aren't ripe yet. | گوجه‌ها هنوز نرسیده‌اند.
-Der Rasen sieht aus wie ein Acker. | The lawn looks like a ploughed field. | چمن شده عین زمین شخم‌خورده.
 Die Äste hängen über den Zaun. | The branches are hanging over the fence. | شاخه‌ها از روی نرده آویزان شده‌اند.
 Wir müssen uns mit dem Nachbarn einigen. | We need to come to an agreement with the neighbour. | باید با همسایه به توافق برسیم.
 Auf dem Balkon darf man nur elektrisch grillen. | Only electric barbecues are allowed on the balcony. | روی بالکن فقط کباب‌پز برقی مجاز است.
 Befestige die Kästen nach innen. | Fix the boxes on the inside. | جعبه‌ها را سمت داخل ببند.
-Der Wind hat den Topf umgeworfen. | The wind has knocked the pot over. | باد گلدان را انداخت.
 Am Wochenende werkle ich im Garten. | At the weekend I potter about in the garden. | آخر هفته توی باغچه ور می‌روم.
 Bei dem Wetter frühstücken wir draußen. | In this weather we're having breakfast outside. | در این هوا صبحانه را بیرون می‌خوریم.
 Bei mir wächst einfach nichts. | Nothing will grow for me. | دست من به هر گیاهی بخورد خشک می‌شود.
-Gartenarbeit erdet mich. | Gardening keeps me grounded. | باغبانی آرامم می‌کند.
 Die Bienen freuen sich über die Wildblumen. | The bees love the wild flowers. | زنبورها عاشق گل‌های وحشی‌اند.
-die Selbstversorgung | the self-sufficiency | خودکفایی غذایی
-die Pflanzzeit | the planting season | فصل کاشت
-die Bestäubung | the pollination | گرده‌افشانی
-der Mehltau | the mildew | سفیدک
-die Regentonne | the water butt | بشکه‌ی آب باران
-die Terrasse | the patio | تراس
-die Lichterkette | the string of fairy lights | ریسه‌ی چراغ
-die Hängematte | the hammock | ننو
-der Gartenzwerg | the garden gnome | مجسمه‌ی کوتوله‌ی باغچه
-die Obstwiese | the orchard meadow | باغ میوه
-das Balkonkraftwerk | the plug-in balcony solar system | نیروگاه خورشیدی کوچک بالکنی
-die Pflanzen mulchen | to mulch the plants | پای گیاهان مالچ ریختن
-morgens statt mittags gießen | to water in the morning rather than at midday | صبح آب دادن به‌جای ظهر
-Ableger ziehen | to grow plants from cuttings | از قلمه گیاه تازه گرفتن
-den Balkon frühlingsfit machen | to get the balcony ready for spring | بالکن را برای بهار آماده کردن
-die Gartenmöbel reinholen | to bring the garden furniture in | مبلمان حیاط را داخل آوردن
-der Gartenteich | the garden pond | حوض باغچه
-das Gewächshaus | the greenhouse | گلخانه
-die Pergola | the pergola | آلاچیق داربستی
-der Komposthaufen | the compost heap | توده‌ی کمپوست
-die Sträucher stutzen | to trim the bushes | بوته‌ها را هرس کردن
-Stecklinge in Wasser stellen | to stand cuttings in water | قلمه‌ها را در آب گذاشتن
-den Boden auflockern | to loosen the soil | خاک را سست و نرم کردن
 Nimm dir ruhig ein paar Zucchini mit. | Do take a few courgettes with you. | تعارف نکن، چند تا کدو با خودت ببر.
 Die Wespen lassen uns nicht in Ruhe essen. | The wasps won't let us eat in peace. | زنبورهای زرد نمی‌گذارند راحت غذا بخوریم.
-Der Boden ist völlig ausgetrocknet. | The soil is bone dry. | خاک کاملاً خشک شده.

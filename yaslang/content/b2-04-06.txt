@@ -12,98 +12,41 @@ der Kostenvoranschlag | the estimate | برآورد هزینه
 die Anfahrtspauschale | the call-out charge | هزینه‌ی ثابت ایاب‌وذهاب
 der Rohrbruch | the burst pipe | ترکیدگی لوله
 der Wasserschaden | the water damage | خسارت آب‌زدگی
-der Kurzschluss | the short circuit | اتصالی برق
-der Riss in der Wand | the crack in the wall | ترک دیوار
-die Dichtung | the seal | واشر
-der Wasserhahn | the tap | شیر آب
-der Siphon | the trap under the sink | سیفون
-die Bohrmaschine | the drill | دریل
-der Akkuschrauber | the cordless screwdriver | پیچ‌گوشتی شارژی
-die Wasserwaage | the spirit level | تراز
-die Rohrzange | the pipe wrench | آچار لوله‌گیر
-der Dübel | the wall plug | رول‌پلاک
-der Werkzeugkasten | the toolbox | جعبه‌ابزار
 einen Handwerker beauftragen | to hire a tradesperson | کار را به استادکار سپردن
 einen Termin zur Reparatur ausmachen | to book a repair appointment | برای تعمیر وقت گرفتن
 den Schaden melden | to report the damage | خرابی را گزارش دادن
-das Leck abdichten | to seal the leak | نشتی را گرفتن
-die Dichtung austauschen | to replace the seal | واشر را عوض کردن
 den Haupthahn zudrehen | to turn off the mains tap | شیر اصلی آب را بستن
-die Sicherung wieder reindrücken | to flip the fuse back on | فیوز را دوباره زدن
-die Heizung entlüften | to bleed the radiator | هوای شوفاژ را گرفتن
 den verstopften Abfluss freibekommen | to unblock the drain | گرفتگی لوله را باز کردن
 ein Loch in die Wand bohren | to drill a hole in the wall | دیوار را سوراخ کردن
 eine Glühbirne wechseln | to change a light bulb | لامپ عوض کردن
-die Fugen erneuern | to redo the grouting | بندکشی را نو کردن
 ein Zimmer tapezieren | to wallpaper a room | اتاق را کاغذ دیواری کردن
-die Kanten abkleben | to mask off the edges | لبه‌ها را چسب کاغذی زدن
 etwas provisorisch flicken | to patch something up for now | چیزی را موقتاً سرهم‌بندی کردن
 fachgerecht montieren | to install properly | اصولی نصب کردن
-die Rechnung beanstanden | to query the invoice | به صورت‌حساب اعتراض کردن
 auf Gewährleistung bestehen | to insist on your statutory warranty rights | بر حق ضمانت قانونی پافشاری کردن
 eine Frist zur Nachbesserung setzen | to set a deadline for putting it right | برای رفع نقص مهلت تعیین کردن
-die Miete mindern | to reduce the rent | از اجاره کم کردن
 schwarz arbeiten lassen | to have work done off the books | کار را بدون فاکتور دادن
 selbst Hand anlegen | to do it yourself | خودِ آدم دست به کار شدن
-der Pfusch am Bau | the botched building work | سمبل‌کاری ساختمانی
-ein Bastler | a tinkerer | آدم اهل وررفتن با وسایل
 Das ist doch alles Murks. | It's all a botch job. | همه‌اش سرهم‌بندی است.
 Er hat den Dreh raus. | He's got the knack. | قلق کار دستش آمده.
-Das kriegen wir schon hin. | We'll sort it out. | ردیفش می‌کنیم.
 Da ist Hopfen und Malz verloren. | It's a lost cause. | دیگر هیچ امیدی به آن نیست.
-Handwerk hat goldenen Boden. | A skilled trade always pays. | کسی که حرفه‌ای بلد باشد درنمی‌ماند.
 Das Wasser läuft mir in die Wohnung! | Water's pouring into my flat! | آب دارد می‌ریزد توی خانه‌ام!
 Der Hahn tropft ununterbrochen. | The tap won't stop dripping. | شیر آب یک‌بند چکه می‌کند.
-Die Heizung bleibt kalt. | The radiator stays cold. | شوفاژ گرم نمی‌شود.
 Aus der Leitung kommt nur kaltes Wasser. | Only cold water is coming out. | فقط آب سرد می‌آید.
-Die Toilettenspülung läuft ständig nach. | The toilet keeps running. | سیفون توالت مدام آب می‌دهد.
 Im ganzen Haus ist der Strom ausgefallen. | The power's out in the whole building. | برق کل ساختمان رفته.
 Es riecht nach Gas. | I can smell gas. | بوی گاز می‌آید.
-Machen Sie kein Licht an und öffnen Sie die Fenster. | Don't switch on any lights and open the windows. | هیچ چراغی روشن نکنید و پنجره‌ها را باز کنید.
 An der Decke ist ein feuchter Fleck. | There's a damp patch on the ceiling. | روی سقف لکه‌ی نم هست.
-Der Putz bröckelt ab. | The plaster is crumbling. | گچ دیوار دارد می‌ریزد.
 Das Türschloss hakt. | The door lock is sticking. | قفل در گیر می‌کند.
 Der Schlüssel ist im Schloss abgebrochen. | The key has snapped off in the lock. | کلید توی قفل شکسته.
-Die Scheibe hat einen Sprung. | The pane is cracked. | شیشه ترک برداشته.
 Wann können Sie frühestens kommen? | When's the earliest you can come? | زودترین وقتی که می‌توانید بیایید کی است؟
-Haben Sie einen Notdienst am Wochenende? | Do you have a weekend emergency service? | آخر هفته‌ها سرویس اضطراری دارید؟
 Was wird das ungefähr kosten? | Roughly what will it cost? | تقریباً چقدر خرج برمی‌دارد؟
 Ist das Material im Preis inbegriffen? | Is the material included in the price? | مصالح هم در قیمت حساب شده؟
-Lohnt sich das noch zu reparieren? | Is it still worth repairing? | هنوز ارزش تعمیر دارد؟
 Wie lange wird die Reparatur dauern? | How long will the repair take? | تعمیر چقدر طول می‌کشد؟
-Wer übernimmt die Kosten? | Who pays for it? | هزینه‌اش با کیست؟
 Ich habe den Vermieter schon zweimal angeschrieben. | I've already written to the landlord twice. | تا حالا دو بار به صاحب‌خانه نامه نوشته‌ام.
 Der Handwerker hat uns schon wieder versetzt. | The workman has stood us up again. | تعمیرکار باز هم قال‌مان گذاشت.
-Er kommt irgendwann zwischen acht und zwölf. | He'll be there sometime between eight and twelve. | یک وقتی بین هشت تا دوازده می‌آید.
 Uns fehlt noch ein Ersatzteil. | We're still missing a spare part. | هنوز یک قطعه‌ی یدکی کم داریم.
-Das muss ich erst bestellen. | I'll have to order that first. | اول باید سفارشش بدهم.
 Bitte unterschreiben Sie den Arbeitsnachweis. | Please sign the work sheet. | لطفاً برگه‌ی انجام کار را امضا کنید.
 Die Rechnung war höher als vereinbart. | The bill was higher than agreed. | صورت‌حساب از مبلغ توافقی بیشتر بود.
-Miss zweimal und säge einmal. | Measure twice, cut once. | دو بار متر کن، یک بار ببر.
 Reich mir mal den Schraubenzieher. | Pass me the screwdriver. | پیچ‌گوشتی را بده به من.
-Wie rum dreht man das zu? | Which way do you turn it to close it? | از کدام طرف بپیچانم تا بسته شود؟
 Seit der Sanierung funktioniert alles tadellos. | Since the refurbishment everything has worked perfectly. | از وقتی بازسازی شده همه‌چیز بی‌نقص کار می‌کند.
-die Instandhaltung | the maintenance | نگهداری و تعمیرات
-die Kleinreparaturklausel | the minor repairs clause | بند تعمیرات جزئی
-der Mängelbericht | the defect report | گزارش نواقص
-die Notfallnummer | the emergency number | شماره‌ی اضطراری
-die Silikonfuge | the silicone joint | درز سیلیکونی
-die Spachtelmasse | the filler | بتونه
-das Schleifpapier | the sandpaper | کاغذ سنباده
-die Trittleiter | the stepladder | نردبان کوچک خانگی
-die Verstopfung | the blockage | گرفتگی
-das Verlegen von Laminat | the laying of laminate flooring | نصب کف‌پوش لمینت
-den Boiler warten lassen | to have the boiler serviced | آب‌گرم‌کن را سرویس کردن
-eine Quittung für das Finanzamt aufbewahren | to keep a receipt for the tax office | رسید را برای اداره‌ی مالیات نگه داشتن
-der Maurer | the bricklayer | بنّا
-der Glaser | the glazier | شیشه‌بُر
-die Zange | the pliers | انبردست
-der Hammer | the hammer | چکش
-einen Nagel einschlagen | to hammer in a nail | میخ کوبیدن
-ein Schloss austauschen | to change a lock | قفل را عوض کردن
-die Fassade dämmen | to insulate the façade | نمای ساختمان را عایق‌بندی کردن
-die Tür ölen | to oil the door | لولای در را روغن زدن
 Am Sicherungskasten sollte nur ein Fachmann arbeiten. | Only a professional should work on the fuse box. | فقط متخصص باید به جعبه‌فیوز دست بزند.
-Können Sie mir eine Rechnung ausstellen? | Can you make out an invoice for me? | می‌توانید برایم فاکتور صادر کنید؟
 Stellen Sie bitte einen Eimer darunter. | Please put a bucket underneath. | لطفاً یک سطل زیرش بگذارید.
-Jetzt ist es schlimmer als vorher. | Now it's worse than before. | حالا از قبل هم بدتر شد.

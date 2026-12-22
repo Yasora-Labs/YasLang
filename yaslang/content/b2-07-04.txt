@@ -12,17 +12,9 @@ das Ersatzrad | the spare wheel | زاپاس
 der Blechschaden | the bodywork damage | خسارت بدنه
 der Auffahrunfall | the rear-end collision | تصادف از پشت
 die Massenkarambolage | the multiple pile-up | تصادف زنجیره‌ای
-der Unfallhergang | the sequence of the accident | چگونگی وقوع تصادف
-die Unfallflucht | the hit-and-run | فرار از صحنه‌ی تصادف
-der Augenzeuge | the eyewitness | شاهد عینی
-die Rettungsgasse | the emergency corridor | مسیر عبور امداد
-das Schleudertrauma | whiplash | آسیب گردن بر اثر ضربه‌ی تصادف
-der Totalschaden | the write-off | خسارت کلی خودرو
 eine Panne haben | to break down | خراب شدن ماشین
 den Notruf wählen | to dial the emergency number | شماره‌ی اورژانس را گرفتن
-die Unfallstelle absichern | to secure the accident scene | محل تصادف را ایمن کردن
 Erste Hilfe leisten | to give first aid | کمک‌های اولیه انجام دادن
-die stabile Seitenlage anwenden | to put someone in the recovery position | مصدوم را به پهلوی ایمن خواباندن
 auf dem Seitenstreifen halten | to stop on the hard shoulder | در شانه‌ی راه توقف کردن
 den Warnblinker einschalten | to switch on the hazard lights | فلاشر را روشن کردن
 einen Reifen wechseln | to change a tyre | لاستیک عوض کردن
@@ -32,73 +24,29 @@ ins Schleudern geraten | to go into a skid | لیز خوردن و کنترل ر�
 von der Fahrbahn abkommen | to leave the road | از جاده منحرف شدن
 gegen die Leitplanke prallen | to crash into the guard rail | به گاردریل خوردن
 sich überschlagen | to roll over | چپ کردن
-die Kontrolle verlieren | to lose control | کنترل را از دست دادن
-die Personalien austauschen | to exchange details | مشخصات را رد و بدل کردن
 einen Unfallbericht ausfüllen | to fill in an accident report | فرم گزارش تصادف را پر کردن
 einen Kostenvoranschlag einholen | to get a repair estimate | برآورد هزینه گرفتن
-mit dem Schrecken davonkommen | to get off with a fright | فقط ترسیدن و چیزی نشدن
-es hat gekracht | there's been a crash | تصادف شده
-um Haaresbreite | by a hair's breadth | به فاصله‌ی یک مو
-Schwein gehabt | to have had a lucky escape | شانس آوردن
 Da haben wir den Salat. | Now we're in a fine mess. | این هم از این، بدبخت شدیم.
-Der Motor hat den Geist aufgegeben. | The engine has given up the ghost. | موتور نفس آخرش را کشید.
 Die Batterie ist mausetot. | The battery is stone dead. | باتری کاملاً خوابیده.
-Das wird ein teurer Spaß. | This is going to cost a fortune. | این یکی حسابی آب می‌خورد.
 Das ist gerade noch mal gut gegangen. | That was a close call. | به خیر گذشت.
-Mir zittern immer noch die Knie. | My knees are still shaking. | هنوز زانوهایم می‌لرزند.
 Er hat mir die Vorfahrt geschnitten. | He cut right across me. | پیچید جلویم و حق تقدمم را گرفت.
-Ist jemand verletzt? | Is anyone hurt? | کسی آسیب دیده؟
 Können Sie sich bewegen? | Can you move? | می‌توانید تکان بخورید؟
-Soll ich einen Krankenwagen rufen? | Shall I call an ambulance? | آمبولانس خبر کنم؟
 Haben Sie den Unfall gesehen? | Did you see the accident? | تصادف را دیدید؟
-Können Sie mich bis zur Werkstatt abschleppen? | Can you tow me to the garage? | می‌توانید ماشینم را تا تعمیرگاه بکسل کنید؟
 Wie lange dauert die Reparatur ungefähr? | Roughly how long will the repair take? | تعمیر تقریباً چقدر طول می‌کشد؟
-Übernimmt das die Versicherung? | Will the insurance cover that? | بیمه این را پوشش می‌دهد؟
 Bekomme ich solange einen Leihwagen? | Can I have a courtesy car in the meantime? | تا آن موقع ماشین امانی به من می‌دهند؟
-Haben Sie vielleicht ein Starthilfekabel dabei? | Do you happen to have jump leads? | احیاناً کابل باتری همراهتان هست؟
-Ich möchte einen Unfall melden. | I'd like to report an accident. | می‌خواهم یک تصادف را گزارش بدهم.
 Wir stehen auf der A7 kurz vor der Ausfahrt. | We're on the A7 just before the exit. | در آزادراه آ۷ کمی مانده به خروجی ایستاده‌ایم.
-Mein Wagen springt nicht mehr an. | My car won't start any more. | ماشینم دیگر استارت نمی‌خورد.
 Unter der Haube qualmt es. | There's smoke coming from under the bonnet. | از زیر کاپوت دود بلند می‌شود.
-Ich habe falsch getankt. | I put the wrong fuel in. | سوخت اشتباهی زده‌ام.
 Uns ist das Benzin ausgegangen. | We've run out of petrol. | بنزینمان تمام شده.
-Ein Reh ist mir vors Auto gelaufen. | A deer ran out in front of my car. | یک گوزن پرید جلوی ماشینم.
 Ich konnte nicht mehr rechtzeitig bremsen. | I couldn't brake in time. | دیگر به‌موقع نتوانستم ترمز کنم.
-Der andere ist einfach weitergefahren. | The other driver just drove off. | طرف همین‌طور گازش را گرفت و رفت.
 Zum Glück hatten wir beide den Gurt an. | Luckily we were both wearing seatbelts. | خوشبختانه هر دو کمربند بسته بودیم.
-Der Airbag hat ausgelöst. | The airbag went off. | کیسه‌ی هوا باز شد.
 Bitte bleiben Sie ruhig, Hilfe ist unterwegs. | Please stay calm, help is on the way. | لطفاً آرام باشید، کمک در راه است.
-Nicht bewegen, Sie könnten etwas gebrochen haben. | Don't move, you may have broken something. | تکان نخورید، شاید جایی‌تان شکسته باشد.
 Stellen Sie sich hinter die Leitplanke. | Stand behind the crash barrier. | پشت گاردریل بایستید.
-Machen Sie Fotos, bevor wir die Autos wegfahren. | Take photos before we move the cars. | قبل از جابه‌جا کردن ماشین‌ها عکس بگیرید.
 Geben Sie mir bitte Ihre Versicherungsnummer. | Please give me your insurance number. | لطفاً شماره‌ی بیمه‌تان را بدهید.
-Ich bestehe darauf, die Polizei zu holen. | I insist on calling the police. | اصرار دارم پلیس را خبر کنیم.
-Unterschreiben Sie nichts, was Sie nicht verstehen. | Don't sign anything you don't understand. | چیزی را که نمی‌فهمید امضا نکنید.
 Der Gutachter kommt morgen Vormittag. | The assessor is coming tomorrow morning. | کارشناس خسارت فردا پیش از ظهر می‌آید.
-Die Stoßstange hängt nur noch halb dran. | The bumper is barely hanging on. | سپر آویزان شده.
 Am Kotflügel ist eine dicke Beule. | There's a big dent in the wing. | گلگیر حسابی قُر شده.
-Der Lack hat nur ein paar Kratzer. | There are just a few scratches on the paint. | رنگ فقط چند خط برداشته.
 Die Reparatur lohnt sich bei dem Alter nicht mehr. | At that age it's not worth repairing. | با این سن‌وسال دیگر تعمیرش نمی‌ارزد.
-Die Ersatzteile müssen erst bestellt werden. | The spare parts have to be ordered first. | قطعات یدکی را اول باید سفارش بدهند.
 Der Keilriemen ist gerissen. | The fan belt has snapped. | تسمه پاره شده.
-Das Kühlwasser läuft aus. | The coolant is leaking. | آب رادیاتور نشت می‌کند.
 Ich habe mich aus dem Auto ausgesperrt. | I've locked myself out of the car. | سوییچ توی ماشین ماند و در قفل شد.
-Sind Sie Mitglied im Automobilclub? | Are you a member of a motoring club? | عضو کانون اتومبیل‌رانی هستید؟
 Laut Zeugen ist er bei Rot gefahren. | According to witnesses, he went through a red light. | طبق گفته‌ی شاهدان از چراغ قرمز رد شده.
-Nach dem Unfall war die Strecke stundenlang gesperrt. | The road was closed for hours after the accident. | بعد از تصادف جاده ساعت‌ها بسته بود.
 Gaffer behindern die Rettungskräfte. | Rubberneckers get in the way of the rescuers. | تماشاچی‌ها مزاحم امدادگران می‌شوند.
-der Rettungswagen | the ambulance | خودروی امداد پزشکی
-die Glasscherben | the broken glass | خرده‌شیشه‌ها
-die Bremsspur | the skid mark | رد ترمز
-die Selbstbeteiligung | the excess on the insurance | فرانشیز بیمه
-die Vollkaskoversicherung | fully comprehensive insurance | بیمه‌ی بدنه‌ی کامل
-einen Schaden regulieren | to settle a claim | خسارت را تسویه کردن
-unter Schock stehen | to be in shock | در حالت شوک بودن
-eingeklemmt sein | to be trapped | لای آهن‌پاره گیر کردن
-auf den Pannendienst warten | to wait for roadside assistance | منتظر امداد خودرو ماندن
-einen Zeugen benennen | to name a witness | شاهد معرفی کردن
-ein Unfallgutachten erstellen | to draw up an accident report as an expert | گزارش کارشناسی تصادف تهیه کردن
-Mir ist nichts passiert. | I'm not hurt. | برای من اتفاقی نیفتاده.
 Wir bleiben hier, bis die Polizei kommt. | We'll stay here until the police arrive. | تا آمدن پلیس همین‌جا می‌مانیم.
-Atmen Sie ruhig weiter, ich bin bei Ihnen. | Keep breathing calmly, I'm with you. | آرام نفس بکشید، من کنارتان هستم.
-Seit dem Unfall fahre ich mit mulmigem Gefühl. | Since the accident I've felt uneasy driving. | از بعد تصادف با دلهره رانندگی می‌کنم.

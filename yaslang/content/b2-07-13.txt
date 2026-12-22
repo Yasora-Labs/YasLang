@@ -12,98 +12,41 @@ die Reling | the ship's railing | نرده‌ی عرشه
 der Anker | the anchor | لنگر
 der Kapitän | the captain | ناخدا
 der Matrose | the sailor | ملوان
-die Besatzung | the crew | خدمه‌ی کشتی
-das Rettungsboot | the lifeboat | قایق نجات
-der Rettungsring | the lifebuoy | حلقه‌ی نجات
-der Leuchtturm | the lighthouse | فانوس دریایی
-die Gangway | the gangway | پل رفت‌وآمد کشتی
-der Seegang | the swell of the sea | تلاطم دریا
-die Seekrankheit | seasickness | دریازدگی
-der Landausflug | the shore excursion | گشت ساحلی
 in See stechen | to put to sea | راهی دریا شدن
 den Anker lichten | to weigh anchor | لنگر برداشتن
 vor Anker liegen | to lie at anchor | در لنگرگاه ایستادن
 im Hafen anlegen | to dock in the harbour | در بندر پهلو گرفتن
 vom Kai ablegen | to cast off from the quay | از اسکله جدا شدن
-die Fähre nehmen | to take the ferry | با کشتی مسافربری رفتن
 eine Kreuzfahrt buchen | to book a cruise | سفر دریایی رزرو کردن
 an Deck gehen | to go up on deck | به عرشه رفتن
 den Kurs ändern | to change course | مسیر کشتی را تغییر دادن
-das Schiff steuern | to steer the ship | کشتی را هدایت کردن
 auf Grund laufen | to run aground | به گل نشستن
 in Seenot geraten | to get into distress at sea | در دریا در خطر افتادن
 über Bord gehen | to go overboard | از کشتی به دریا افتادن
 ein Notsignal absetzen | to send a distress signal | پیام اضطراری فرستادن
 eine Rettungsübung durchführen | to hold a lifeboat drill | مانور نجات برگزار کردن
-das Schiff räumen | to abandon ship | کشتی را تخلیه کردن
 gegen die Wellen ankämpfen | to battle the waves | با موج‌ها دست‌وپنجه نرم کردن
-das Segel setzen | to set sail | بادبان برافراشتن
-ein Boot vertäuen | to moor a boat | قایق را بستن
-an Land gehen | to go ashore | به خشکی رفتن
 Volle Kraft voraus! | Full steam ahead! | با تمام قوا به پیش!
-Land in Sicht! | Land ahoy! | خشکی پیداست!
 Alle Mann an Bord! | All aboard! | همه سوار شوند!
-Leinen los! | Cast off! | طناب‌ها را باز کنید!
 Er hat alles über Bord geworfen. | He threw it all overboard. | همه‌چیز را کنار گذاشت.
-Das Projekt hat Schiffbruch erlitten. | The project came to grief. | پروژه به گل نشست.
-Ich habe wieder festen Boden unter den Füßen. | I've got solid ground under my feet again. | دوباره پایم روی زمین سفت است.
 Jetzt sind wir im sicheren Hafen. | Now we're home and dry. | حالا خیالمان راحت است.
-Er ist eine richtige Landratte. | He's a real landlubber. | از آن آدم‌های خشکی‌زی است که دریا ندیده.
 Mir ist kotzübel. | I feel like throwing up. | حالم دارد به هم می‌خورد.
-Ich werde leicht seekrank. | I get seasick easily. | زود دریازده می‌شوم.
 Wann legt die nächste Fähre ab? | When does the next ferry leave? | کشتی بعدی کی حرکت می‌کند؟
-Kann ich das Auto mit auf die Fähre nehmen? | Can I take the car on the ferry? | می‌توانم ماشین را هم سوار کشتی کنم؟
-Wie lange dauert die Überfahrt? | How long is the crossing? | گذر از آب چقدر طول می‌کشد؟
 Wo ist meine Kabine? | Where's my cabin? | کابینم کجاست؟
-Auf welchem Deck ist das Restaurant? | Which deck is the restaurant on? | رستوران روی کدام عرشه است؟
 Hat die Innenkabine ein Fenster? | Does the inside cabin have a window? | کابین داخلی پنجره دارد؟
-Wann müssen wir wieder an Bord sein? | What time do we have to be back on board? | تا چه ساعتی باید به کشتی برگردیم؟
 Haben Sie etwas gegen Übelkeit? | Do you have anything for nausea? | دارویی برای تهوع دارید؟
-Sind die Getränke im Preis enthalten? | Are drinks included in the price? | نوشیدنی‌ها در قیمت حساب شده‌اند؟
-Müssen wir die Schwimmwesten anziehen? | Do we have to put on life jackets? | باید جلیقه‌ی نجات بپوشیم؟
 Die See ist heute spiegelglatt. | The sea is like glass today. | دریا امروز مثل آینه صاف است.
-Draußen tobt ein heftiger Sturm. | A violent storm is raging outside. | بیرون توفان شدیدی برپاست.
 Das Schiff schaukelt gewaltig. | The ship is rolling badly. | کشتی حسابی تکان می‌خورد.
-Die Wellen schlagen bis an die Reling. | The waves are crashing up to the rail. | موج‌ها تا نرده‌ی عرشه می‌رسند.
 Wegen des Wellengangs fällt die Überfahrt aus. | The crossing is cancelled because of the swell. | به‌خاطر موج‌ها سفر دریایی لغو شده.
-Der Kapitän lädt heute zum Dinner ein. | The captain is hosting dinner tonight. | امشب ناخدا مهمان‌ها را به شام دعوت کرده.
-Zum Abendessen ist festliche Kleidung erwünscht. | Formal dress is requested for dinner. | برای شام پوشش رسمی خواسته‌اند.
 Vom Sonnendeck hat man den besten Blick. | The sun deck has the best view. | بهترین منظره از عرشه‌ی آفتاب‌گیر است.
-Wir haben Delfine neben dem Schiff gesehen. | We saw dolphins alongside the ship. | کنار کشتی دلفین دیدیم.
 Beim Auslaufen ertönte das Schiffshorn. | The ship's horn sounded as we departed. | موقع حرکت، بوق کشتی به صدا درآمد.
-Am Kai haben uns Leute zugewinkt. | People waved to us from the quay. | مردم از اسکله برایمان دست تکان دادند.
 Jeden Morgen wachen wir in einer anderen Stadt auf. | We wake up in a different city every morning. | هر صبح در شهر دیگری از خواب بیدار می‌شویم.
-Für das Buffet muss man nie lange anstehen. | You never have to queue long for the buffet. | برای بوفه هیچ‌وقت زیاد در صف نمی‌مانی.
-Die Unterhaltung an Bord ist Geschmackssache. | The on-board entertainment is a matter of taste. | برنامه‌های سرگرمی کشتی سلیقه‌ای است.
 Die Kabine ist klein, aber zweckmäßig. | The cabin is small but practical. | کابین کوچک است ولی کارراه‌انداز.
-Kreuzfahrten stehen wegen der Abgase in der Kritik. | Cruises are criticised for their emissions. | سفرهای دریایی تفریحی به‌خاطر آلایندگی زیر انتقادند.
 Der Frachter durchquert gerade den Kanal. | The freighter is passing through the canal. | کشتی باری دارد از کانال رد می‌شود.
-Die Schleuse hebt das Boot um mehrere Meter. | The lock raises the boat by several metres. | آب‌بند قایق را چند متر بالا می‌برد.
 Auf dem Rhein machen wir eine Dampferfahrt. | We're taking a steamer trip on the Rhine. | روی رود راین یک گشت با کشتی می‌رویم.
-Zieh dir eine Jacke an, an Deck ist es zugig. | Put a jacket on, it's draughty on deck. | ژاکت بپوش، روی عرشه باد می‌آید.
-Halt dich gut fest, die Treppe ist rutschig. | Hold on tight, the stairs are slippery. | محکم بگیر، پله‌ها لیزند.
 Kinder dürfen nicht allein an die Reling. | Children mustn't go to the railing alone. | بچه‌ها نباید تنها کنار نرده بروند.
-Der Sammelplatz ist auf Deck sieben. | The assembly point is on deck seven. | محل تجمع اضطراری روی عرشه‌ی هفت است.
 Mein Magen dreht sich bei jeder Welle um. | My stomach turns with every wave. | با هر موج دلم زیرورو می‌شود.
-Am besten schaut man auf den Horizont. | It's best to look at the horizon. | بهترین کار نگاه کردن به افق است.
 Am ersten Tag habe ich mich auf dem Schiff ständig verlaufen. | I kept getting lost on the ship the first day. | روز اول مدام توی کشتی گم می‌شدم.
-Die Matrosen haben die Taue eingeholt. | The sailors hauled in the ropes. | ملوان‌ها طناب‌ها را جمع کردند.
-Das Schiff ist mit zwei Stunden Verzug eingelaufen. | The ship came in two hours behind schedule. | کشتی با دو ساعت تأخیر وارد بندر شد.
 Vor der Einfahrt kommt ein Lotse an Bord. | A pilot comes aboard before entering port. | پیش از ورود به بندر راهنمای دریایی سوار می‌شود.
-Die Gezeiten bestimmen hier den Fahrplan. | The tides set the timetable here. | اینجا جزر و مد برنامه‌ی حرکت را تعیین می‌کند.
 Bei Ebbe liegt der halbe Hafen trocken. | At low tide half the harbour runs dry. | موقع جزر نصف بندر خشک می‌شود.
-Nach der Reise schwankt mir noch der Boden. | The ground still seems to sway after the trip. | بعد از سفر هنوز انگار زمین زیر پایم تکان می‌خورد.
 Er träumt davon, einmal die Welt zu umsegeln. | He dreams of sailing round the world one day. | آرزویش این است که روزی با قایق بادبانی دنیا را دور بزند.
-das Ruderboot | the rowing boat | قایق پارویی
-das Segelschiff | the sailing ship | کشتی بادبانی
-der Bug | the bow | دماغه‌ی کشتی
-das Heck | the stern | عقب کشتی
-das Steuerrad | the ship's wheel | سکان
-die Koje | the berth | تخت‌خواب کشتی
-der Seemannsknoten | the sailor's knot | گره ملوانی
-die Jungfernfahrt | the maiden voyage | نخستین سفر کشتی
-rudern, was das Zeug hält | to row for all you're worth | با تمام زور پارو زدن
-die Taue festmachen | to make the ropes fast | طناب‌ها را محکم بستن
-eine Hafenrundfahrt machen | to take a harbour tour | گشت دور بندر رفتن
-Ahoi! | Ahoy! | آهای، ملوان!
-Die Fähre fährt nur bei ruhiger See. | The ferry only sails in calm seas. | کشتی فقط وقتی دریا آرام است حرکت می‌کند.

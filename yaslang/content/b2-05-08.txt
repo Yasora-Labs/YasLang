@@ -12,19 +12,8 @@ der Brennwert | the energy value | ارزش انرژی‌زایی
 der Stoffwechsel | the metabolism | سوخت‌وساز
 der Blutzuckerspiegel | the blood sugar level | قند خون
 das Cholesterin | the cholesterol | کلسترول
-die Unverträglichkeit | the intolerance | عدم تحمل غذایی
-die Allergie | the allergy | حساسیت
-der Heißhunger | the craving | هوس شدید غذا
-das Sättigungsgefühl | the feeling of fullness | احساس سیری
-das Übergewicht | the excess weight | اضافه‌وزن
-der Jo-Jo-Effekt | the yo-yo effect | اثر یویو (برگشت وزن)
-die Nahrungsergänzung | the dietary supplement | مکمل غذایی
-der Vitaminmangel | the vitamin deficiency | کمبود ویتامین
-die Essgewohnheit | the eating habit | عادت غذایی
-die Ernährungsberatung | the nutrition counselling | مشاورهٔ تغذیه
 auf Diät sein | to be on a diet | رژیم داشتن
 abnehmen wollen | to want to lose weight | خواستن وزن کم کردن
-das Gewicht halten | to maintain one's weight | وزن را ثابت نگه داشتن
 auf Zucker verzichten | to give up sugar | قند را کنار گذاشتن
 sich ausgewogen ernähren | to eat a balanced diet | تغذیهٔ متعادل داشتن
 den Fleischkonsum einschränken | to cut down on meat | مصرف گوشت را کم کردن
@@ -34,77 +23,30 @@ in Maßen genießen | to enjoy in moderation | به اندازه لذت بردن
 viel Flüssigkeit zu sich nehmen | to take in plenty of fluids | مایعات فراوان نوشیدن
 den Stoffwechsel ankurbeln | to boost the metabolism | سوخت‌وساز را تند کردن
 Fett verbrennen | to burn fat | چربی سوزاندن
-die Ernährung umstellen | to change one's diet | شیوهٔ تغذیه را عوض کردن
 einen Ernährungsplan einhalten | to stick to a meal plan | به برنامهٔ غذایی پایبند ماندن
 intermittierend fasten | to fast intermittently | روزهٔ متناوب گرفتن
 etwas schlecht vertragen | to have trouble tolerating something | با چیزی سازگار نبودن
-den Heißhunger stillen | to satisfy a craving | هوس را خواباندن
-nach Feierabend nichts mehr essen | not to eat after work | بعد از کار دیگر چیزی نخوردن
-ärztlich abklären lassen | to get it checked by a doctor | دادن تا پزشک بررسی کند
-zu salzig essen | to eat too much salt | غذای پرنمک خوردن
-Vitamine ergänzen | to supplement vitamins | ویتامین مکمل خوردن
-sich vegan ernähren | to follow a vegan diet | رژیم وگان داشتن
-auf die Linie achten | to watch one's figure | مواظب هیکل بودن
 Ich habe wieder gesündigt. | I've been naughty again. | باز رژیم را شکستم.
 Der innere Schweinehund hat gewonnen. | My lazy side won. | تنبلی‌ام زورش چربید.
-Das geht direkt auf die Hüften. | That goes straight to the hips. | یک‌راست می‌رود به پهلوها.
 Ich habe mir ein paar Kilos angefuttert. | I've eaten myself a few extra kilos. | چند کیلو با پرخوری بالا رفتم.
 Die Pfunde purzeln. | The pounds are dropping off. | کیلوها دارند می‌ریزند.
-Sie frisst wie ein Scheunendrescher. | She eats like a horse. | مثل جاروبرقی می‌خورد.
 Ich muss den Gürtel ein Loch weiter schnallen. | I've had to let my belt out a notch. | باید کمربندم را یک سوراخ بازتر ببندم.
-Ein Glas mehr schadet ja nicht. | One more glass won't hurt. | یک لیوان بیشتر که ضرری ندارد.
 Gesund ist relativ. | Healthy is relative. | سالم بودن نسبی است.
 Das ist doch alles Werbegewäsch. | That's all just advertising waffle. | این‌ها همه‌اش چرت تبلیغاتی است.
-Nach dem Essen sollst du ruhn oder tausend Schritte tun. | After a meal, rest or take a thousand steps. | بعد از غذا یا استراحت کن یا قدم بزن.
 Ich will in diesem Jahr gesünder leben. | I want to live more healthily this year. | امسال می‌خواهم سالم‌تر زندگی کنم.
-Wie viel Wasser sollte man täglich trinken? | How much water should one drink a day? | روزی چقدر آب باید نوشید؟
 Seit der Umstellung fühle ich mich fitter. | I've felt fitter since changing my diet. | از وقتی تغذیه‌ام عوض شده سرحال‌ترم.
 Ich vertrage keine Laktose. | I can't tolerate lactose. | لاکتوز به من نمی‌سازد.
-Mir wird von Gluten schlecht. | Gluten makes me feel sick. | گلوتن حالم را بد می‌کند.
 Softdrinks enthalten viel versteckten Zucker. | Soft drinks contain a lot of hidden sugar. | نوشابه‌ها قند پنهان زیادی دارند.
 Zu viel Salz erhöht den Blutdruck. | Too much salt raises blood pressure. | نمک زیاد فشار خون را بالا می‌برد.
-Pflanzliche Fette gelten oft als gesünder. | Plant fats are often considered healthier. | چربی‌های گیاهی اغلب سالم‌تر به حساب می‌آیند.
 Haferflocken machen lange satt. | Oats keep you full for a long time. | جو دوسر آدم را تا مدت‌ها سیر نگه می‌دارد.
-Nüsse sind gesund, aber sehr kalorienreich. | Nuts are healthy but very high in calories. | آجیل سالم ولی پرکالری است.
 Radikale Diäten bringen auf Dauer nichts. | Crash diets don't work in the long run. | رژیم‌های سخت در درازمدت فایده‌ای ندارند.
 Bewegung gehört genauso dazu. | Exercise is just as much part of it. | تحرک هم به همان اندازه لازم است.
-Ich versuche, weniger Fertiggerichte zu essen. | I'm trying to eat fewer ready meals. | سعی می‌کنم غذای آماده کمتر بخورم.
 Abends esse ich nur noch leicht. | I only eat light in the evening now. | شب‌ها دیگر سبک غذا می‌خورم.
-Isst du eigentlich gar kein Fleisch mehr? | Don't you eat meat at all any more? | دیگر اصلاً گوشت نمی‌خوری؟
 Aus ethischen Gründen lebe ich vegetarisch. | I'm vegetarian for ethical reasons. | به دلایل اخلاقی گیاه‌خوارم.
 Die Ärztin hat mir zu mehr Gemüse geraten. | The doctor advised me to eat more vegetables. | پزشک توصیه کرد سبزی بیشتری بخورم.
-Meine Blutwerte haben sich deutlich verbessert. | My blood results have clearly improved. | آزمایش خونم به‌وضوح بهتر شده.
 Ohne Frühstück habe ich keine Konzentration. | I can't concentrate without breakfast. | بدون صبحانه تمرکز ندارم.
 Kannst du mir eine App zum Tracken empfehlen? | Can you recommend a tracking app? | اپی برای ثبت غذا پیشنهاد می‌کنی؟
-Meine Kollegin schwört auf Low Carb. | My colleague swears by low carb. | همکارم شدیداً به رژیم کم‌کربوهیدرات اعتقاد دارد.
 Der Nutri-Score hilft beim Vergleichen. | The Nutri-Score helps when comparing. | برچسب نوتری‌اسکور به مقایسه کمک می‌کند.
-Kinder brauchen abwechslungsreiche Kost. | Children need a varied diet. | بچه‌ها به غذای متنوع نیاز دارند.
 Ich habe mir das Naschen abgewöhnt. | I've broken the snacking habit. | عادت ناخنک زدن به شیرینی را ترک کرده‌ام.
 Diät halten fällt mir im Winter schwer. | I find dieting hard in winter. | رژیم گرفتن در زمستان برایم سخت است.
-die Waage meiden | to avoid the scales | از ترازو فراری بودن
-der Grundumsatz | the basal metabolic rate | متابولیسم پایه
-die Zuckerfalle | the sugar trap | تلهٔ قند
-das Fertiggericht | the ready meal | غذای آماده
-der Süßstoff | the sweetener | شیرین‌کنندهٔ مصنوعی
-die Fastenkur | the fasting cure | دورهٔ روزه‌داری درمانی
-das Ernährungstagebuch | the food diary | دفتر ثبت غذا
-die Portionsgröße | the portion size | اندازهٔ هر وعده
-die Zwischenmahlzeit | the snack | میان‌وعده
-die Naschschublade | the snack drawer | کشوی تنقلات
-die Schonkost | the bland diet | غذای سبک و ملایم
-der Veganer | the vegan | وگان
-der Allesesser | the omnivore | همه‌چیزخوار
-die Entschlackung | the detox | پاک‌سازی بدن
-die Mangelernährung | the malnutrition | سوءتغذیه
-die Essstörung | the eating disorder | اختلال خوردن
-auf leeren Magen | on an empty stomach | با معدهٔ خالی
-fettarm kochen | to cook low-fat | کم‌چرب پختن
-beim Einkaufen die Nährwerte vergleichen | to compare nutritional values when shopping | موقع خرید ارزش غذایی را مقایسه کردن
-ungesunde Snacks durch Obst ersetzen | to swap unhealthy snacks for fruit | تنقلات ناسالم را با میوه عوض کردن
-die Trennkost | the food-combining diet | رژیم تفکیک غذایی
-das Idealgewicht | the ideal weight | وزن ایده‌آل
-sich gesund ernähren | to eat healthily | سالم غذا خوردن
-ein Kaloriendefizit erreichen | to achieve a calorie deficit | به کسری کالری رسیدن
-Hast du abgenommen? | Have you lost weight? | لاغر شده‌ای؟
 Heute gönne ich mir mal was. | I'm treating myself today. | امروز می‌خواهم به خودم حال بدهم.
-Spätes Essen liegt mir die ganze Nacht im Magen. | Eating late sits on my stomach all night. | غذای دیروقت تمام شب روی دلم می‌ماند.

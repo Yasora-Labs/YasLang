@@ -12,98 +12,41 @@ der Stammgast | the regular | مشتری همیشگی
 die Bedienung | the service staff | پیشخدمت
 der Kellner | the waiter | گارسون
 das Trinkgeld | the tip | انعام
-die Rechnung | the bill | صورت‌حساب
-das Bedienungsgeld | the service charge | حق سرویس
-die Küchenzeiten | the kitchen hours | ساعت کار آشپزخانه
-der Aufpreis | the surcharge | مبلغ اضافه
-die Allergenkennzeichnung | the allergen labelling | درج مواد حساسیت‌زا
-die Sättigungsbeilage | the filler side | مخلفات سیرکننده
-der Gruß aus der Küche | the chef's little welcome bite | اشانتیون خوشامدگویی آشپزخانه
 einen Tisch reservieren | to book a table | میز رزرو کردن
-die Bestellung aufnehmen | to take the order | سفارش گرفتن
 eine Bestellung stornieren | to cancel an order | سفارش را لغو کردن
-die Rechnung begleichen | to settle the bill | حساب را تسویه کردن
 getrennt bezahlen | to pay separately | دنگی حساب کردن
 jemanden zum Essen einladen | to treat someone to a meal | کسی را مهمان کردن
-das Essen zurückgehen lassen | to send the food back | غذا را برگرداندن
 sich beim Koch beschweren | to complain to the chef | به آشپز شکایت کردن
 ein Trinkgeld aufrunden | to round up as a tip | با گرد کردن مبلغ انعام دادن
 den Nachtisch teilen | to share the dessert | دسر را نصف کردن
 auswärts essen gehen | to eat out | بیرون غذا خوردن
 Essen zum Mitnehmen bestellen | to order takeaway | غذای بیرون‌بر سفارش دادن
-die Reste einpacken lassen | to have the leftovers boxed up | دادن تا باقی غذا را بسته‌بندی کنند
 ein Gericht empfehlen | to recommend a dish | غذایی را پیشنهاد کردن
 auf der Terrasse sitzen | to sit on the terrace | روی تراس نشستن
 ausgebucht sein | to be fully booked | جای خالی نداشتن
 lange auf das Essen warten | to wait ages for the food | مدت زیادی منتظر غذا ماندن
 mit Karte zahlen | to pay by card | با کارت پرداختن
-eine Kleinigkeit essen | to have a bite to eat | یک چیز مختصر خوردن
-sich satt essen | to eat one's fill | شکمی از عزا درآوردن
 Guten Appetit! | Enjoy your meal! | نوش جان!
 Ich bin pappsatt. | I'm absolutely stuffed. | دارم می‌ترکم از سیری.
-Ich habe einen Bärenhunger. | I'm starving. | از گرسنگی دارم ضعف می‌کنم.
 Die Rechnung geht auf mich. | This one's on me. | حساب با من.
-Das war unter aller Sau. | That was utterly dreadful. | افتضاح بود.
 Die haben uns ganz schön abgezockt. | They really ripped us off. | حسابی سرمان را کلاه گذاشتند.
-Hier bedient man sich selbst. | It's self-service here. | اینجا سلف‌سرویس است.
 Das Lokal ist ein Geheimtipp. | The place is a hidden gem. | این‌جا را کمتر کسی می‌شناسد ولی عالی است.
-Der Laden brummt. | The place is buzzing. | مغازه حسابی شلوغ و پررونق است.
 Da sagen sich Fuchs und Hase gute Nacht. | It's out in the sticks. | پرت‌ترین جای دنیاست.
-Ich hätte da noch ein Hühnchen mit dem Wirt zu rupfen. | I've got a bone to pick with the landlord. | با صاحب رستوران تسویه‌حساب دارم.
 Jemand hat die Zeche geprellt. | Someone left without paying. | یکی پول نداده در رفته.
-Haben Sie einen Tisch für zwei Personen? | Do you have a table for two? | میز دونفره دارید؟
 Wir haben auf den Namen Karimi reserviert. | We've booked under the name Karimi. | به نام کریمی رزرو کرده‌ایم.
-Könnten wir bitte die Karte bekommen? | Could we have the menu, please? | می‌شود لطفاً منو را بیاورید؟
 Was können Sie mir empfehlen? | What can you recommend? | چه چیزی پیشنهاد می‌کنید؟
 Ich nehme das Gleiche wie er. | I'll have the same as him. | من هم همان که او سفارش داد.
-Könnte ich die Soße extra bekommen? | Could I have the sauce on the side? | می‌شود سس را جدا بیاورید؟
 Gibt es das auch ohne Zwiebeln? | Is it available without onions? | بدون پیاز هم دارید؟
-Ich bin allergisch gegen Erdnüsse. | I'm allergic to peanuts. | به بادام‌زمینی حساسیت دارم.
 Ist in der Suppe Fleischbrühe? | Is there meat stock in the soup? | در سوپ آب گوشت هست؟
-Haben Sie vegetarische Gerichte? | Do you have vegetarian dishes? | غذای گیاهی دارید؟
 Das habe ich nicht bestellt. | I didn't order this. | من این را سفارش نداده‌ام.
-Mein Essen ist leider kalt. | I'm afraid my food is cold. | متأسفانه غذایم سرد است.
 Wir warten schon seit einer halben Stunde. | We've been waiting for half an hour. | نیم ساعت است که منتظریم.
-Die Bedienung war sehr aufmerksam. | The service was very attentive. | پیشخدمت‌ها خیلی حواسشان بود.
 Zusammen oder getrennt? | Together or separate? | یک‌جا حساب کنم یا جدا؟
-Stimmt so. | Keep the change. | بقیه‌اش مال خودتان.
 Könnte ich bitte eine Quittung haben? | Could I have a receipt, please? | می‌شود لطفاً رسید بدهید؟
-Entschuldigung, wo sind die Toiletten? | Excuse me, where are the toilets? | ببخشید، دستشویی کجاست؟
 Darf ich den Stuhl dazunehmen? | May I take this chair? | اجازه هست این صندلی را ببرم؟
 Wir sind noch nicht so weit. | We're not quite ready yet. | هنوز انتخاب نکرده‌ایم.
-Die Küche schließt in zehn Minuten. | The kitchen closes in ten minutes. | آشپزخانه ده دقیقهٔ دیگر تعطیل می‌شود.
 Darf es noch ein Nachtisch sein? | Would you like a dessert too? | دسر هم میل دارید؟
-Hat es Ihnen geschmeckt? | Did you enjoy it? | از غذا راضی بودید؟
 Ganz ausgezeichnet, ein Lob an die Küche! | Excellent, compliments to the chef! | عالی بود، دست آشپزتان درد نکند!
-Das Preis-Leistungs-Verhältnis stimmt hier. | You get good value for money here. | اینجا کیفیتش به قیمتش می‌ارزد.
 Die Portionen sind ziemlich üppig. | The portions are pretty generous. | پرس‌ها حسابی پر و پیمان‌اند.
-Von dem kleinen Teller werde ich nicht satt. | That little plate won't fill me up. | با این بشقاب کوچک سیر نمی‌شوم.
 Ohne Reservierung kommt man da kaum rein. | You can hardly get in there without booking. | بدون رزرو به‌سختی می‌شود آنجا رفت.
-Die Lieferung hat eine Stunde gedauert. | The delivery took an hour. | پیک یک ساعت طول کشید.
-das Lokal | the eatery | رستوران کوچک
-die Gaststätte | the restaurant | غذاخوری
-der Imbiss | the snack bar | اغذیه‌فروشی
-die Kantine | the canteen | سلف محل کار
-das Büfett | the buffet | بوفهٔ غذا
-der Kindersitz am Tisch | the high chair at the table | صندلی غذای کودک
-der Fensterplatz | the window seat | جای کنار پنجره
-das Tischtuch | the tablecloth | رومیزی
-der Zahnstocher | the toothpick | خلال دندان
-das Salz und der Pfeffer | the salt and pepper | نمک و فلفل
-nachbestellen | to order more | دوباره سفارش دادن
-den Tisch abräumen | to clear the table | میز را جمع کردن
-noch ein Körbchen Brot bringen | to bring another basket of bread | یک سبد نان دیگر آوردن
-auf die Rechnung setzen | to add to the bill | به حساب اضافه کردن
-die Karte studieren | to study the menu | منو را بالا و پایین کردن
-sich nicht entscheiden können | to be unable to decide | نتوانستن تصمیم گرفتن
-der Mittagstisch | the lunch menu | ناهار روز رستوران
-die Vorbestellung | the advance order | پیش‌سفارش
-das Sternerestaurant | the Michelin-starred restaurant | رستوران ستاره‌دار
-der Lieferdienst | the delivery service | سرویس پیک غذا
-beim Personal nachfragen | to check with the staff | از کارکنان پرسیدن
-einen anderen Tisch verlangen | to ask for a different table | میز دیگری خواستن
-die Reservierung bestätigen | to confirm the booking | رزرو را تأیید کردن
 Wir kommen eine Viertelstunde später. | We'll be a quarter of an hour late. | یک ربع دیرتر می‌رسیم.
-Bringen Sie uns bitte noch Besteck? | Could you bring us some cutlery, please? | لطفاً قاشق و چنگال هم می‌آورید؟
 Da stimmt etwas mit der Rechnung nicht. | Something's wrong with the bill. | صورت‌حساب یک اشکالی دارد.
-Den Laden kann ich nur weiterempfehlen. | I can thoroughly recommend the place. | آنجا را واقعاً توصیه می‌کنم.

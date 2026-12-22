@@ -12,43 +12,20 @@ die Versichertennummer | the insurance number | شماره‌ی بیمه
 die Gesundheitskarte | the electronic health card | کارت سلامت
 der Versicherte | the insured person | بیمه‌شده
 die Leistung | the benefit | خدمت تحت پوشش
-der Leistungskatalog | the list of covered services | فهرست خدمات تحت پوشش
-die Kostenübernahme | the coverage of costs | پذیرش هزینه از طرف بیمه
-die Erstattung | the reimbursement | بازپرداخت
-der Selbstbehalt | the deductible | فرانشیز
-die Zuzahlungsbefreiung | exemption from co-payments | معافیت از پرداخت سهم بیمار
-das Krankengeld | sickness benefit | حقوق ایام بیماری از بیمه
-die Lohnfortzahlung | continued pay during sickness | ادامه‌ی پرداخت حقوق در بیماری
-die Pflegeversicherung | long-term care insurance | بیمه‌ی مراقبت بلندمدت
-der Pflegegrad | the care level | درجه‌ی نیاز به مراقبت
-das Antragsformular | the application form | فرم درخواست
-der Bescheid | the official notice | ابلاغیه‌ی رسمی
-die Geschäftsstelle | the branch office | شعبه
-die Wartezeit bei neuen Tarifen | the waiting period on new plans | دوره‌ی انتظار در طرح‌های جدید
-das Bonusprogramm | the bonus programme | طرح امتیاز تشویقی
-der Arbeitgeberanteil | the employer's share | سهم کارفرما
-die Krankenkasse wechseln | to switch health insurers | بیمه‌ی درمانی را عوض کردن
 einen Antrag stellen | to submit an application | درخواست دادن
 eine Rechnung einreichen | to submit an invoice | صورت‌حساب را تحویل بیمه دادن
-die Kosten erstatten | to reimburse the costs | هزینه را برگرداندن
 Beiträge zahlen | to pay contributions | حق بیمه پرداختن
 sich freiwillig versichern | to insure yourself voluntarily | داوطلبانه خود را بیمه کردن
 eine Leistung ablehnen | to refuse a benefit | با پوشش یک خدمت مخالفت کردن
-die Frist einhalten | to meet the deadline | مهلت را رعایت کردن
 beitragsfrei mitversichert sein | to be co-insured at no extra cost | بدون حق بیمه‌ی اضافه تحت پوشش بودن
-die Kosten selbst tragen | to bear the cost yourself | هزینه را خود پرداختن
 in Vorleistung gehen | to pay up front | اول از جیب خود پرداختن
 eine Genehmigung einholen | to obtain approval | مجوز گرفتن
 einen Versicherungsschutz nachweisen | to prove you're insured | داشتن بیمه را اثبات کردن
-die Leistungen vergleichen | to compare benefits | خدمات را با هم مقایسه کردن
 eine Kur beantragen | to apply for a health spa programme | برای دوره‌ی درمانی آسایشگاهی درخواست دادن
-die Beiträge erhöhen | to raise contributions | حق بیمه را بالا بردن
-die Krankmeldung übermitteln | to send in the sick note | اعلام بیماری را ارسال کردن
 ein Formular ausfüllen | to fill in a form | فرم پر کردن
 rückwirkend gelten | to apply retroactively | عطف به ماسبق شدن
 auf den Kosten sitzen bleiben | to be left footing the bill | هزینه گردن خود آدم ماندن
 von Pontius zu Pilatus laufen | to be sent from pillar to post | از این اداره به آن اداره پاس داده شدن
-der Papierkram | the paperwork | کاغذبازی
 Das kostet mich ein Vermögen. | That's costing me a fortune. | خرجش کلی برایم آب می‌خورد.
 Ich blicke da nicht mehr durch. | I can't make head or tail of it any more. | دیگر سر در نمی‌آورم.
 Ich möchte mich bei Ihnen versichern. | I'd like to take out insurance with you. | می‌خواهم پیش شما بیمه شوم.
@@ -57,7 +34,6 @@ Ist mein Kind automatisch mitversichert? | Is my child automatically covered? | 
 Wird diese Behandlung übernommen? | Is this treatment covered? | هزینه‌ی این درمان پوشش داده می‌شود؟
 Dafür brauchen Sie eine vorherige Genehmigung. | You need prior approval for that. | برای این کار مجوز قبلی لازم دارید.
 Das gehört leider nicht zum Leistungsumfang. | I'm afraid that isn't covered. | متأسفانه این جزو خدمات تحت پوشش نیست.
-Die Brille zahlen wir nur anteilig. | We only pay part of the cost of the glasses. | هزینه‌ی عینک را فقط تا حدی می‌دهیم.
 Ich habe noch keine neue Karte bekommen. | I still haven't received a new card. | هنوز کارت جدیدم نرسیده.
 Ich habe meine Versichertenkarte verloren. | I've lost my insurance card. | کارت بیمه‌ام را گم کرده‌ام.
 Können Sie mir eine Ersatzbescheinigung schicken? | Could you send me a temporary certificate of cover? | می‌شود گواهی موقت بیمه برایم بفرستید؟
@@ -66,7 +42,6 @@ Während des Studiums gilt ein günstiger Tarif. | A cheaper rate applies while 
 Gilt der Schutz auch im Ausland? | Am I covered abroad as well? | پوشش بیمه در خارج از کشور هم اعتبار دارد؟
 Für Reisen empfiehlt sich eine Auslandskrankenversicherung. | Travel health insurance is advisable for trips. | برای سفر بهتر است بیمه‌ی درمانی مسافرتی بگیرید.
 Ab der siebten Woche zahlt die Kasse Krankengeld. | From the seventh week the insurer pays sickness benefit. | از هفته‌ی هفتم بیمه حقوق بیماری را می‌پردازد.
-Die Hälfte des Beitrags übernimmt der Arbeitgeber. | The employer pays half the contribution. | نصف حق بیمه را کارفرما می‌دهد.
 Bitte legen Sie die Originalbelege bei. | Please enclose the original receipts. | لطفاً اصل رسیدها را ضمیمه کنید.
 Mein Antrag ist noch in Bearbeitung. | My application is still being processed. | درخواستم هنوز در دست بررسی است.
 Wann kann ich mit dem Geld rechnen? | When can I expect the money? | کی پول به دستم می‌رسد؟
@@ -75,16 +50,3 @@ Ich hätte gern eine schriftliche Begründung. | I'd like the reasons in writing
 Haben Sie mein Schreiben erhalten? | Did you receive my letter? | نامه‌ام به دستتان رسیده؟
 Könnten Sie mich bitte zurückrufen? | Could you call me back, please? | می‌شود لطفاً با من تماس بگیرید؟
 Seit diesem Jahr ist der Zusatzbeitrag gestiegen. | The additional contribution has gone up this year. | حق بیمه‌ی اضافی از امسال بیشتر شده.
-Lohnt sich die private Versicherung für mich? | Is private insurance worth it for me? | بیمه‌ی خصوصی برای من به‌صرفه است؟
-der Tarif | the insurance plan | طرح بیمه
-die Beitragsbemessungsgrenze | the income ceiling for contributions | سقف درآمد مشمول حق بیمه
-die Gesundheitsprüfung | the health assessment for insurance | ارزیابی سلامت پیش از بیمه
-die Mitgliedsbescheinigung | the proof of membership | گواهی عضویت
-die elektronische Patientenakte | the electronic patient record | پرونده‌ی الکترونیک سلامت
-das Sonderkündigungsrecht | the special right to cancel | حق فسخ فوق‌العاده
-die Haushaltshilfe auf Rezept | prescribed household help | کمک‌کار منزل با تأیید پزشک
-die Fahrtkosten zur Behandlung | travel costs for treatment | هزینه‌ی رفت‌وآمد برای درمان
-der Heil- und Kostenplan | the treatment and cost plan | طرح درمان و هزینه
-der Beitragsrückstand | contribution arrears | بدهی معوق حق بیمه
-die Versicherungslücke | the gap in cover | وقفه در پوشش بیمه
-der Kundenberater | the customer adviser | مشاور مشتریان

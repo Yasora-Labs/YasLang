@@ -12,98 +12,41 @@ die Paketstation | the parcel locker | صندوق خودکار دریافت بس
 der Paketbote | the parcel courier | مأمور تحویل بسته
 das Kundenkonto | the customer account | حساب کاربری مشتری
 das Passwort | the password | رمز عبور
-der Anbieter | the provider | فروشنده یا ارائه‌دهنده
-die Kundenbewertung | the customer review | نظر مشتریان
-die Bestellbestätigung | the order confirmation | تأییدیه‌ی سفارش
-der Rücksendeschein | the returns slip | برگه‌ی مرجوعی
-die Verfügbarkeit | the availability | موجود بودن
-der Fake-Shop | the fake online shop | فروشگاه اینترنتی قلابی
-der Datenschutz | the data protection | حفاظت از داده‌های شخصی
-die Vorkasse | the payment in advance | پیش‌پرداخت
-der Käuferschutz | the buyer protection | حمایت از خریدار
 eine Bestellung aufgeben | to place an order | سفارش ثبت کردن
 in den Warenkorb legen | to add to the basket | به سبد خرید اضافه کردن
 zur Kasse gehen | to go to checkout | به مرحله‌ی پرداخت رفتن
 als Gast bestellen | to order as a guest | به‌عنوان مهمان سفارش دادن
-die Bestellung stornieren | to cancel the order | سفارش را لغو کردن
 ein Konto anlegen | to set up an account | حساب کاربری ساختن
 sein Passwort zurücksetzen | to reset your password | رمز عبور را بازنشانی کردن
-das Kleingedruckte lesen | to read the small print | متن‌های ریز قرارداد را خواندن
-die Cookies ablehnen | to reject cookies | کوکی‌ها را رد کردن
 den Newsletter abbestellen | to unsubscribe from the newsletter | اشتراک خبرنامه را لغو کردن
-die Ergebnisse filtern | to filter the results | نتایج را فیلتر کردن
 nach Preis sortieren | to sort by price | بر اساس قیمت مرتب کردن
 eine Bewertung abgeben | to leave a review | نظر ثبت کردن
 auf die Lieferung warten | to wait for the delivery | منتظر رسیدن بسته ماندن
 ein Paket entgegennehmen | to accept a parcel | بسته را تحویل گرفتن
-die Ware zurückschicken | to send the goods back | جنس را پس فرستادن
-das Paket frankieren | to put postage on the parcel | روی بسته تمبر زدن
 auf den Kauf klicken | to click to buy | دکمه‌ی خرید را زدن
-die Ware vergleichen | to compare the products | کالاها را با هم مقایسه کردن
 sich die Lieferung sparen | to save on delivery | از هزینه‌ی ارسال خلاص شدن
 auf einen Betrug hereinfallen | to fall for a scam | گول کلاهبرداری را خوردن
-die Daten abgreifen | to harvest data | اطلاعات را دزدیدن
-auf der Wunschliste speichern | to save to your wish list | در فهرست علاقه‌مندی‌ها ذخیره کردن
 Ich hab mir das einfach bestellt. | I just went and ordered it. | همین‌طوری سفارشش دادم.
 Die Seite ist schon wieder abgestürzt. | The site has crashed again. | سایت باز از کار افتاد.
-Ich bin beim Stöbern hängen geblieben. | I got stuck browsing. | غرق گشت‌وگذار شدم و ماندم.
 Da habe ich die Katze im Sack gekauft. | I bought a pig in a poke. | ندیده و نشناخته خریدم.
-Die Bilder versprechen mehr, als das Ding hält. | It looks much better in the pictures. | عکس‌هایش خیلی بهتر از خودش است.
 Das sieht mir nach Abzocke aus. | That looks like a rip-off to me. | به نظرم کلاهبرداری است.
-Das ist zu schön, um wahr zu sein. | It's too good to be true. | آن‌قدر خوب است که باورکردنی نیست.
 Die Finger würde ich davon lassen. | I'd steer well clear of it. | من که دورش را خط می‌کشم.
-Ich habe mir die Finger verbrannt. | I got my fingers burned. | چوبش را خوردم.
 Das war ein Griff ins Klo. | That was a complete dud. | تیرمان بدجور به سنگ خورد.
-Das war ein echter Volltreffer. | That was spot on. | دقیقاً زده بود به هدف.
 Die Bewertungen sind doch gekauft. | Those reviews are obviously paid for. | این نظرها که معلوم است پولی است.
-Ich hab den falschen Knopf erwischt. | I clicked the wrong button. | دستم خورد روی دکمه‌ی اشتباه.
 Jetzt heißt es abwarten und Tee trinken. | Now we just have to wait and see. | حالا باید صبر کرد و دید.
-Das Paket ist wie vom Erdboden verschluckt. | The parcel has vanished into thin air. | بسته آب شده و رفته زیر زمین.
 Die lassen sich ewig Zeit. | They're taking forever. | عین خیالشان نیست، کلی طول می‌دهند.
-Ich bin im Kaufrausch. | I'm on a spending spree. | افتاده‌ام روی دور خرید.
 Das hat sich von selbst erledigt. | It sorted itself out. | خودبه‌خود حل شد.
-Mal ehrlich, brauchst du das wirklich? | Be honest, do you really need it? | راستش را بگو، واقعاً لازمش داری؟
 Wann kommt mein Paket an? | When will my parcel arrive? | بسته‌ام کی می‌رسد؟
-Die Sendung ist seit Tagen unterwegs. | The shipment has been on its way for days. | مرسوله چند روز است در راه است.
 Laut App wurde es schon zugestellt. | According to the app it's already been delivered. | طبق اپلیکیشن، تحویل داده شده.
-Könnten Sie das Paket für mich annehmen? | Could you take in the parcel for me? | می‌شود بسته‌ام را تحویل بگیرید؟
 Ihr Paket liegt beim Nachbarn. | Your parcel is with your neighbour. | بسته‌تان پیش همسایه است.
-Sie wurden leider nicht angetroffen. | Unfortunately you weren't at home. | متأسفانه تشریف نداشتید.
 Sie können das Paket ab morgen abholen. | You can collect the parcel from tomorrow. | از فردا می‌توانید بسته را تحویل بگیرید.
-Der Karton war völlig zerdrückt. | The box was completely crushed. | کارتن کاملاً له شده بود.
 In der Lieferung fehlt ein Teil. | One item is missing from the delivery. | یک قلم در بسته نیست.
-Man hat mir die falsche Größe geschickt. | They sent me the wrong size. | سایز اشتباه برایم فرستاده‌اند.
 Der Artikel ist derzeit nicht lieferbar. | The item is currently unavailable. | این کالا فعلاً قابل ارسال نیست.
-Nur noch drei Stück verfügbar. | Only three left. | فقط سه عدد باقی مانده.
 Kunden, die das kauften, kauften auch Folgendes. | Customers who bought this also bought these. | خریداران این کالا این‌ها را هم خریده‌اند.
-Ab fünfzig Euro liefern wir kostenfrei. | We deliver free on orders over fifty euros. | برای خرید بالای پنجاه یورو ارسال رایگان است.
 Bitte bestätigen Sie Ihre E-Mail-Adresse. | Please confirm your email address. | لطفاً نشانی ایمیل خود را تأیید کنید.
-Ihre Sitzung ist abgelaufen. | Your session has expired. | مهلت نشست شما تمام شده است.
 Bitte wählen Sie eine Zahlungsart. | Please choose a payment method. | لطفاً روش پرداخت را انتخاب کنید.
-Die Zahlung ist fehlgeschlagen. | The payment has failed. | پرداخت ناموفق بود.
 Der Code funktioniert bei mir nicht. | The code doesn't work for me. | این کد تخفیف برای من کار نمی‌کند.
-Ich habe versehentlich zweimal bestellt. | I ordered it twice by mistake. | اشتباهی دو بار سفارش دادم.
 Kann ich die Adresse noch ändern? | Can I still change the address? | هنوز می‌توانم نشانی را عوض کنم؟
-Klick nicht auf den Link, das ist Phishing. | Don't click the link, it's phishing. | روی پیوند نزن، فیشینگ است.
 Mein Postfach quillt vor Werbung über. | My inbox is overflowing with adverts. | صندوق ایمیلم پر از تبلیغ شده.
-Im Laden schaue ich, online kaufe ich. | I look in the shop and buy online. | در مغازه نگاه می‌کنم و اینترنتی می‌خرم.
-die Zustellung am selben Tag | same-day delivery | تحویل همان روز
-die Abholung in der Filiale | in-store collection | تحویل حضوری از شعبه
-die Suchleiste | the search bar | نوار جست‌وجو
-der Sicherheitscode | the security code | کد امنیتی
-die Zwei-Faktor-Authentifizierung | two-factor authentication | احراز هویت دومرحله‌ای
-das Abonnement | the subscription | اشتراک
-die Abofalle | the subscription trap | دام اشتراک ناخواسته
-die Kleinanzeige | the classified ad | آگهی نیازمندی
-die Versteigerung | the auction | مزایده
-der Privatverkauf | the private sale | فروش شخصی
-auf Kleinanzeigenseiten verkaufen | to sell on classified ad sites | در سایت آگهی فروختن
-ein Angebot annehmen | to accept an offer | پیشنهاد را پذیرفتن
-das Wunschzeitfenster | the preferred delivery slot | بازه‌ی زمانی دلخواه برای تحویل
-der Rabattcode | the discount code | کد تخفیف
-einen Screenshot machen | to take a screenshot | از صفحه عکس گرفتن
-die Zahlungsdaten hinterlegen | to save your payment details | اطلاعات پرداخت را ذخیره کردن
 Hast du den Verkäufer überprüft? | Have you checked out the seller? | فروشنده را بررسی کرده‌ای؟
-Der Zusteller hat nicht einmal geklingelt. | The delivery driver didn't even ring. | مأمور پست حتی زنگ هم نزد.
 Ich habe das Paket beim Kiosk abgeholt. | I picked the parcel up from the kiosk. | بسته را از دکه تحویل گرفتم.
-Bitte vor der Haustür abstellen. | Please leave it outside the front door. | لطفاً جلوی در خانه بگذارید.

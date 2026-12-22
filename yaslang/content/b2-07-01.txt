@@ -12,98 +12,41 @@ der Anhaltspunkt | the reference point | نشانه‌ی راهنما
 der Umweg | the detour | راه دورتر
 die Querstraße | the cross street | خیابان فرعی متقاطع
 die Gabelung | the fork in the road | دوراهی
-der Häuserblock | the block of buildings | بلوک ساختمانی
-der Durchgang | the passageway | گذرگاه
-die Fußgängerbrücke | the footbridge | پل عابر پیاده
-die Wegstrecke | the stretch of road | مسافت راه
-die Orientierung verlieren | to lose your bearings | جهت را گم کردن
 nach dem Weg fragen | to ask the way | راه را پرسیدن
 jemandem den Weg erklären | to explain the way to someone | راه را برای کسی توضیح دادن
 links abbiegen | to turn left | به چپ پیچیدن
 rechts einbiegen | to turn right into a road | به راست وارد خیابان شدن
 geradeaus weitergehen | to carry straight on | مستقیم ادامه دادن
-die Straße überqueren | to cross the street | از خیابان رد شدن
 an der Kirche vorbeigehen | to walk past the church | از کنار کلیسا رد شدن
 dem Schild folgen | to follow the sign | طبق تابلو رفتن
 einen Umweg machen | to take a roundabout route | راه را دور کردن
-die Abzweigung verpassen | to miss the turn | خروجی را رد کردن
 sich verlaufen | to get lost on foot | راه را گم کردن
 sich verfahren | to take a wrong turn while driving | با ماشین راه را اشتباه رفتن
 wieder zurückgehen | to walk back | برگشتن
 den Hügel hinaufgehen | to walk up the hill | از تپه بالا رفتن
 am Fluss entlanglaufen | to walk along the river | در امتداد رودخانه قدم زدن
 den Standort teilen | to share your location | موقعیت مکانی را فرستادن
-die Route berechnen | to calculate the route | مسیر را محاسبه کردن
-das Navi führt uns in die Irre | the satnav is leading us astray | مسیریاب دارد ما را گمراه می‌کند
-gut zu Fuß erreichbar sein | to be within easy walking distance | پیاده به‌راحتی قابل دسترسی بودن
-in entgegengesetzter Richtung liegen | to be in the opposite direction | در جهت مخالف بودن
-sich rechts halten | to keep right | سمت راست ماندن
-den Wegweisern folgen | to follow the signs | دنبال تابلوها رفتن
-schräg gegenüber liegen | to be diagonally opposite | اُریب روبه‌رو بودن
-um die Ecke biegen | to go round the corner | سر نبش پیچیدن
-nur ein Katzensprung | just a stone's throw | دو قدم راه
-am Ende der Welt wohnen | to live in the middle of nowhere | آن سر دنیا زندگی کردن
 Einfach immer der Nase nach. | Just follow your nose. | همین‌طور مستقیم برو.
-Du kannst es gar nicht verfehlen. | You can't miss it. | محال است پیدایش نکنی.
 Ich bin völlig aufgeschmissen. | I'm completely stuck. | کاملاً درمانده شده‌ام.
-Hier kenne ich mich nicht aus. | I don't know my way around here. | من اینجا را بلد نیستم.
 Ich bin hier auch fremd. | I'm a stranger here myself. | من خودم هم اینجا غریبم.
-Wir sind im Kreis gelaufen. | We've been going round in circles. | دور خودمان چرخیده‌ایم.
-Das zieht sich. | It's longer than it looks. | راهش کش می‌آید.
 Da sind Sie hier ganz falsch. | You're completely in the wrong place. | کاملاً اشتباه آمده‌اید.
-Es liegt ziemlich ab vom Schuss. | It's pretty out of the way. | خیلی پرت است.
 Er hat mich völlig in die Irre geschickt. | He sent me completely the wrong way. | من را دنبال نخود سیاه فرستاد.
-Das ist gleich um die Ecke. | It's just around the corner. | همین سر کوچه است.
-Ich begleite Sie ein Stück. | I'll walk part of the way with you. | تا یک جایی همراهتان می‌آیم.
 Entschuldigung, wie komme ich zum Rathaus? | Excuse me, how do I get to the town hall? | ببخشید، چطور به شهرداری بروم؟
-Können Sie mir sagen, wo die nächste Apotheke ist? | Can you tell me where the nearest chemist's is? | می‌شود بگویید نزدیک‌ترین داروخانه کجاست؟
 Bin ich hier richtig zum Stadtpark? | Am I on the right way to the city park? | برای پارک شهر راه را درست می‌روم؟
-Wie weit ist es ungefähr zu Fuß? | Roughly how far is it on foot? | پیاده تقریباً چقدر راه است؟
-Lohnt es sich, den Bus zu nehmen? | Is it worth taking the bus? | می‌ارزد با اتوبوس بروم؟
 Gibt es hier in der Nähe einen Geldautomaten? | Is there a cash machine near here? | این نزدیکی‌ها خودپرداز هست؟
-Könnten Sie mir das auf der Karte zeigen? | Could you show me that on the map? | می‌شود روی نقشه نشانم بدهید؟
 In welche Richtung muss ich gehen? | Which way do I need to go? | به کدام طرف باید بروم؟
-Ist das der kürzeste Weg? | Is that the shortest way? | این کوتاه‌ترین راه است؟
-Wo genau soll ich abbiegen? | Where exactly should I turn? | دقیقاً کجا باید بپیچم؟
 Gehen Sie bis zur zweiten Ampel und dann links. | Go to the second set of lights and then turn left. | تا چراغ دوم بروید و بعد به چپ بپیچید.
-Nehmen Sie im Kreisverkehr die dritte Ausfahrt. | Take the third exit at the roundabout. | در میدان از خروجی سوم بروید.
 Die Bibliothek ist direkt neben der Post. | The library is right next to the post office. | کتابخانه درست کنار اداره‌ی پست است.
-Kurz vor der Brücke sehen Sie ein rotes Haus. | Just before the bridge you'll see a red house. | کمی مانده به پل یک خانه‌ی قرمز می‌بینید.
-Sie sind schon daran vorbeigelaufen. | You've already walked past it. | شما ازش رد شده‌اید.
 Am besten kehren Sie um. | You'd best turn back. | بهتر است برگردید.
-Folgen Sie der Straße bis zum Ende. | Follow the road to the end. | خیابان را تا آخر بروید.
 Der Eingang befindet sich auf der Rückseite. | The entrance is at the back. | ورودی پشت ساختمان است.
-Die Straße ist wegen Bauarbeiten gesperrt. | The street is closed for roadworks. | خیابان به‌خاطر تعمیرات بسته است.
 Sie müssen einmal ganz um das Gebäude herum. | You have to go right round the building. | باید ساختمان را کامل دور بزنید.
-Von hier aus sind es noch etwa zehn Minuten. | It's about another ten minutes from here. | از اینجا حدود ده دقیقه‌ی دیگر راه است.
-Orientieren Sie sich am Fernsehturm. | Use the TV tower as your landmark. | برج تلویزیون را نشانه بگیرید.
 Ich schicke dir gleich den Standort. | I'll send you the location in a moment. | الان لوکیشن را برایت می‌فرستم.
-Ruf an, wenn du nicht hinfindest. | Call if you can't find it. | اگر پیدا نکردی زنگ بزن.
 Ich hole dich an der Haltestelle ab. | I'll meet you at the stop. | دم ایستگاه می‌آیم دنبالت.
-Wir wohnen im Hinterhaus, zweiter Stock. | We live in the rear building, second floor. | ما در ساختمان پشتی، طبقه‌ی دوم هستیم.
-Bei dem Nebel sieht man die Schilder kaum. | You can barely see the signs in this fog. | در این مه تابلوها تقریباً دیده نمی‌شوند.
 Hast du die Hausnummer im Kopf? | Can you remember the house number? | شماره‌ی پلاک یادت هست؟
-Laut Karte müsste es hier sein. | According to the map it should be here. | طبق نقشه باید همین‌جا باشد.
 Wir hätten vorhin abbiegen sollen. | We should have turned earlier. | باید قبلاً می‌پیچیدیم.
-Lass uns einfach jemanden fragen. | Let's just ask someone. | بیا همین‌طور از یکی بپرسیم.
-Der Akku ist leer, jetzt geht es ohne Navi. | The battery's dead, so now it's no satnav. | باتری تمام شده، حالا باید بدون مسیریاب برویم.
 Ich habe ein miserables Orientierungsvermögen. | I have a terrible sense of direction. | جهت‌یابی‌ام افتضاح است.
-Das Gebäude ist nicht zu übersehen. | The building is impossible to miss. | ساختمان آن‌قدر مشخص است که از چشم نمی‌افتد.
 Biegen Sie hinter der Tankstelle scharf rechts ab. | Turn sharp right after the petrol station. | بعد از پمپ‌بنزین کاملاً به راست بپیچید.
-Da müssen Sie ein ganzes Stück zurück. | You'll have to go quite a way back. | باید یک مسافت حسابی برگردید.
-Die Straße macht eine lange Linkskurve. | The road makes a long bend to the left. | خیابان یک پیچ طولانی به چپ دارد.
 Sie sehen es dann schon von Weitem. | You'll see it from a long way off. | از دور معلوم است.
-Durch den Park geht es schneller. | It's quicker through the park. | از داخل پارک زودتر می‌رسید.
 Tut mir leid, da bin ich überfragt. | Sorry, I really couldn't tell you. | ببخشید، واقعاً نمی‌دانم.
-Immer am Ufer lang, dann kommen Sie hin. | Just stick to the riverbank and you'll get there. | همین کنار آب را بگیرید و بروید تا برسید.
-die Hauptstraße | the main road | خیابان اصلی
-die Einmündung | the road junction where one joins another | محل اتصال خیابان فرعی به اصلی
-die Lagebeschreibung | the description of the location | شرح موقعیت مکانی
-den Überblick über den Weg verlieren | to lose track of the route | سررشته‌ی مسیر از دست رفتن
-sich an den Straßennamen orientieren | to navigate by the street names | از روی اسم خیابان‌ها راه را پیدا کردن
-Wo geht's denn hier raus? | How do you get out of here? | از کجا باید از اینجا بیرون رفت؟
 Sind Sie zu Fuß oder mit dem Auto unterwegs? | Are you on foot or by car? | پیاده‌اید یا با ماشین؟
-Am besten fragen Sie vorne noch einmal. | You'd best ask again further along. | بهتر است جلوتر دوباره بپرسید.
 Wir sehen uns vor dem Haupteingang. | See you in front of the main entrance. | جلوی درِ اصلی همدیگر را می‌بینیم.
-Ab der Brücke ist es ausgeschildert. | It's signposted from the bridge. | از پل به بعد تابلو دارد.
-Keine Sorge, ich kenne einen Schleichweg. | Don't worry, I know a back way. | نگران نباش، من یک راه دررو بلدم.

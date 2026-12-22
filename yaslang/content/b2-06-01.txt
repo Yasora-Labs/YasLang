@@ -17,74 +17,36 @@ sich an der Kasse anstellen | to queue at the checkout | در صف صندوق ا
 sich an der Schlange vorbeidrängeln | to jump the queue | خارج از نوبت خود را جلو انداختن
 einen Großeinkauf erledigen | to do a big shop | خرید عمده‌ی خانه را انجام دادن
 auf Vorrat kaufen | to stock up | برای ذخیره خریدن
-die Preise vergleichen | to compare prices | قیمت‌ها را مقایسه کردن
 auf die Herkunft achten | to check where it comes from | به مبدأ کالا توجه کردن
-die Ware aufs Band legen | to put your items on the belt | اجناس را روی تسمه‌ی صندوق گذاشتن
-das Obst abwiegen | to weigh the fruit | میوه را وزن کردن
-die Einkaufstasche vergessen | to forget your shopping bag | ساک خرید را جا گذاشتن
 nach Feierabend einkaufen gehen | to go shopping after work | بعد از کار خرید رفتن
-die Zutaten besorgen | to get the ingredients | مواد لازم را تهیه کردن
 zur Neige gehen | to run low | رو به تمام شدن بودن
 schlecht werden | to go off | خراب شدن
 den Kassenzettel überprüfen | to check the receipt | قبض خرید را بررسی کردن
 auf Plastik verzichten | to avoid plastic | از پلاستیک استفاده نکردن
-das Kleingeld zusammenkratzen | to scrape together some change | پول خردها را جمع‌وجور کردن
 unverpackt einkaufen | to shop packaging-free | بدون بسته‌بندی خرید کردن
 ein Schnäppchen machen | to get a bargain | جنسی را مفت خریدن
 Das ist gerade im Sonderangebot. | That's on special offer right now. | این الان حراج خورده.
-Der Laden ist brechend voll. | The shop is jam-packed. | مغازه جای سوزن انداختن نیست.
 Das Zeug ist weggegangen wie warme Semmeln. | The stuff sold like hot cakes. | جنس‌ها مثل نقل و نبات فروش رفت.
-Ich habe mal wieder viel zu viel eingekauft. | I've bought way too much again. | باز هم زیادی خرید کردم.
 Mein Magen hängt in den Kniekehlen. | I'm absolutely starving. | دلم دارد از گرسنگی ضعف می‌رود.
-Hungrig einkaufen? Ganz schlechte Idee. | Shopping hungry? Very bad idea. | با شکم گرسنه خرید؟ خیلی فکر بدی است.
 Das kostet ja ein Vermögen. | That costs a fortune. | این که یک دنیا پول می‌شود.
-Ich schau nur, was mich anlacht. | I'll just see what takes my fancy. | فقط ببینم چه چیزی چشمم را می‌گیرد.
 Das kommt mir nicht in die Tüte. | No way am I having that. | محال است زیر بارش بروم.
-Ich bin nur schnell Milch holen. | I'm just nipping out for milk. | می‌روم سریع شیر بگیرم و بیایم.
 Das reißt ein Loch in die Kasse. | That makes a dent in the budget. | این جیب آدم را خالی می‌کند.
-Die Bananen haben ihre besten Tage hinter sich. | Those bananas have seen better days. | این موزها دیگر از ریخت افتاده‌اند.
 Das ist sein Geld nicht wert. | It isn't worth the money. | به پولش نمی‌ارزد.
-Die Kasse macht gleich zu. | The checkout is about to close. | صندوق الان بسته می‌شود.
 Entschuldigung, wo finde ich die Hefe? | Excuse me, where can I find the yeast? | ببخشید، مخمر کجاست؟
-Haben Sie auch laktosefreie Milch? | Do you have lactose-free milk as well? | شیر بدون لاکتوز هم دارید؟
 In welchem Gang stehen die Gewürze? | Which aisle are the spices in? | ادویه‌ها در کدام راهرو هستند؟
-Ist der Joghurt ausverkauft? | Has the yoghurt sold out? | ماست تمام شده؟
 Wann bekommen Sie die nächste Lieferung? | When is your next delivery? | محموله‌ی بعدی کی می‌رسد؟
-Könnten Sie eine zweite Kasse aufmachen? | Could you open another checkout? | می‌شود یک صندوق دیگر هم باز کنید؟
 Darf ich kurz vor? Ich habe nur ein Teil. | May I go ahead? I've only got one item. | می‌شود جلو بروم؟ فقط یک قلم دارم.
-Der Preis am Regal war ein anderer. | The price on the shelf was different. | قیمت روی قفسه چیز دیگری بود.
 Ich glaube, das wurde doppelt gescannt. | I think that was scanned twice. | فکر کنم این دو بار اسکن شده.
-Den Kassenbon brauche ich nicht, danke. | I don't need the receipt, thanks. | قبض را لازم ندارم، ممنون.
 Sammeln Sie Treuepunkte? | Do you collect loyalty points? | امتیاز وفاداری جمع می‌کنید؟
-Brauchen Sie eine Tüte? | Do you need a bag? | کیسه لازم دارید؟
 Wo steht der Pfandautomat? | Where is the bottle return machine? | دستگاه پس‌گیری بطری کجاست؟
-Der Automat nimmt meine Flasche nicht an. | The machine won't take my bottle. | دستگاه بطری‌ام را قبول نمی‌کند.
 Die Packung ist leider aufgerissen. | I'm afraid the packet is torn open. | متأسفانه بسته پاره شده.
-Die Erdbeeren sind schon ganz matschig. | The strawberries have gone all mushy. | توت‌فرنگی‌ها حسابی له شده‌اند.
 Schneiden Sie mir das bitte in dünne Scheiben. | Please slice that thinly for me. | لطفاً این را نازک ببرید.
-Davon bitte dreihundert Gramm. | Three hundred grams of that, please. | از آن سیصد گرم لطفاً.
 Enthält das Nüsse? | Does this contain nuts? | این آجیل دارد؟
-Ich habe meinen Einkaufszettel zu Hause liegen lassen. | I left my shopping list at home. | فهرست خریدم را خانه جا گذاشتم.
 Schreib bitte Spülmittel mit auf. | Please put washing-up liquid on the list too. | مایع ظرف‌شویی را هم بنویس.
-Die Kartenzahlung ist heute leider gestört. | Card payments aren't working today, I'm afraid. | متأسفانه امروز دستگاه کارت‌خوان خراب است.
 Bitte beachten Sie unsere geänderten Öffnungszeiten. | Please note our new opening hours. | لطفاً به تغییر ساعت کاری ما توجه کنید.
-Liebe Kunden, wir schließen in zehn Minuten. | Dear customers, we close in ten minutes. | مشتریان گرامی، ده دقیقه‌ی دیگر تعطیل می‌کنیم.
 Die Aktion gilt nur, solange der Vorrat reicht. | The offer is valid only while stocks last. | این پیشنهاد فقط تا تمام شدن موجودی است.
-Pro Haushalt nur zwei Packungen. | Only two packets per household. | به هر خانوار فقط دو بسته.
 Nimm den mit dem längsten Datum. | Take the one with the latest date. | آن را بردار که تاریخش دیرتر است.
-Meistens stehen die günstigen Sachen ganz unten. | The cheap items are usually on the bottom shelf. | معمولاً جنس‌های ارزان در پایین‌ترین قفسه‌اند.
 Kannst du beim Tragen mit anpacken? | Can you give me a hand carrying this? | در بردنشان کمکم می‌کنی؟
-Räum bitte zuerst die Kühlsachen weg. | Put the chilled things away first, please. | لطفاً اول یخچالی‌ها را جا بده.
-die Abteilung für Drogerieartikel | the toiletries section | بخش لوازم بهداشتی
-der Kassierer | the cashier | صندوق‌دار
-die Mogelpackung | the deceptively large packaging | بسته‌بندی گول‌زننده
-die Quengelware | the sweets placed by the till to tempt kids | خوراکی‌های دم صندوق برای وسوسه‌ی بچه‌ها
-die Zutatenliste prüfen | to check the list of ingredients | فهرست مواد تشکیل‌دهنده را بررسی کردن
 beim Discounter einkaufen | to shop at a discount store | از فروشگاه ارزان‌فروشی خرید کردن
-die Schlange an der Kasse | the checkout queue | صف صندوق
-die Kühlabteilung | the chilled section | بخش یخچالی
-die Selbstbedienungskasse | the self-checkout | صندوق خودکار
 Der Selbstscanner spinnt schon wieder. | The self-scanner is playing up again. | دستگاه اسکن خودکار باز قاتی کرده.
-Könnte ich das bitte probieren? | Could I try some of that, please? | می‌شود کمی از این بچشم؟
 Haben Sie noch Kartons zum Mitnehmen? | Do you have any boxes I could take? | کارتن اضافی دارید ببرم؟
-Greif zu, solange es noch welche gibt. | Grab some while there are still any left. | تا تمام نشده بردار.

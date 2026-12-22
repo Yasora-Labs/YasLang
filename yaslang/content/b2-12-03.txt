@@ -3,50 +3,24 @@
 Erzählen Sie etwas über sich. | Tell me about yourself. | کمی از خودتان بگویید.
 Warum haben Sie sich bei uns beworben? | Why did you apply to us? | چرا برای شرکت ما درخواست دادید؟
 Was wissen Sie über unser Unternehmen? | What do you know about our company? | درباره‌ی شرکت ما چه می‌دانید؟
-Warum möchten Sie Ihre jetzige Stelle verlassen? | Why do you want to leave your current job? | چرا می‌خواهید شغل فعلی‌تان را ترک کنید؟
-Was sind Ihre größten Stärken? | What are your greatest strengths? | بزرگ‌ترین نقاط قوت شما چیست؟
 Und woran müssen Sie noch arbeiten? | And what do you still need to work on? | و روی چه چیزی هنوز باید کار کنید؟
-Warum sollten wir gerade Sie einstellen? | Why should we hire you? | چرا باید دقیقاً شما را استخدام کنیم؟
-Was reizt Sie an dieser Position? | What appeals to you about this position? | چه چیزی در این موقعیت شما را جذب می‌کند؟
 Ab wann könnten Sie anfangen? | When could you start? | از چه زمانی می‌توانید شروع کنید؟
-Wie lange ist Ihre Kündigungsfrist? | How long is your notice period? | مهلت اعلام استعفای شما چقدر است؟
-Welche Gehaltsvorstellungen haben Sie? | What are your salary expectations? | حقوق مورد انتظارتان چقدر است؟
 Haben Sie noch Fragen an uns? | Do you have any questions for us? | سؤالی از ما دارید؟
-Vielen Dank für die Einladung. | Thank you very much for inviting me. | بابت دعوتتان خیلی ممنونم.
 Ich freue mich, heute hier zu sein. | I'm glad to be here today. | خوشحالم که امروز اینجا هستم.
-Haben Sie gut hergefunden? | Did you find us all right? | راحت اینجا را پیدا کردید؟
 Ja, die Wegbeschreibung war sehr hilfreich. | Yes, the directions were very helpful. | بله، نشانی خیلی کمک کرد.
 Darf ich Ihnen etwas zu trinken anbieten? | Can I offer you something to drink? | چیزی برای نوشیدن میل دارید؟
-Ich fange am besten mit meinem Werdegang an. | I'd best start with my background. | بهتر است با سابقه‌ام شروع کنم.
-Ursprünglich komme ich aus der Softwareentwicklung. | I originally come from software development. | من در اصل از حوزه‌ی توسعه‌ی نرم‌افزار می‌آیم.
 Nach dem Studium bin ich direkt ins Berufsleben eingestiegen. | After university I went straight into work. | بعد از دانشگاه مستقیم وارد بازار کار شدم.
-Zurzeit arbeite ich als Projektleiter. | I'm currently working as a project manager. | در حال حاضر مدیر پروژه هستم.
-In meiner jetzigen Rolle bin ich für das Team verantwortlich. | In my current role I'm responsible for the team. | در نقش فعلی‌ام مسئول تیم هستم.
 Ich habe mehrere Jahre Erfahrung in diesem Bereich. | I have several years' experience in this field. | چند سال در این زمینه سابقه دارم.
-Ich suche eine neue Herausforderung. | I'm looking for a new challenge. | دنبال چالش تازه‌ای هستم.
-Dort habe ich wenig Entwicklungsmöglichkeiten. | I have little room to grow there. | آنجا امکان پیشرفت کمی دارم.
 Ihre Stellenausschreibung hat mich sofort angesprochen. | Your job ad appealed to me straight away. | آگهی شغلی شما فوراً توجهم را جلب کرد.
-Die Aufgaben passen gut zu meinem Profil. | The tasks are a good match for my profile. | وظایف این شغل با توانایی‌هایم جور است.
 Ich identifiziere mich mit Ihren Werten. | I identify with your values. | با ارزش‌های شما هم‌سو هستم.
-Ich bin ein Teamplayer. | I'm a team player. | آدم کار تیمی هستم.
-Ich arbeite auch gern selbstständig. | I also like working independently. | مستقل کار کردن را هم دوست دارم.
 Ich behalte auch unter Druck den Überblick. | I keep on top of things even under pressure. | زیر فشار هم تسلطم را حفظ می‌کنم.
 Ich arbeite mich schnell in neue Themen ein. | I get up to speed with new topics quickly. | زود با موضوعات جدید راه می‌افتم.
-Manchmal bin ich zu perfektionistisch. | Sometimes I'm too much of a perfectionist. | گاهی زیادی کمال‌گرا هستم.
 Früher fiel es mir schwer, Aufgaben abzugeben. | I used to find it hard to delegate. | قبلاً سپردن کارها به دیگران برایم سخت بود.
-Daran arbeite ich gezielt. | I'm working on that deliberately. | هدفمند روی آن کار می‌کنم.
-Ich kann von sofort an beginnen. | I can start immediately. | می‌توانم همین حالا شروع کنم.
 Ich habe eine Kündigungsfrist von drei Monaten. | I have a three-month notice period. | مهلت استعفای من سه ماه است.
-Ich stelle mir ein Jahresgehalt von 60.000 Euro vor. | I'm looking for a salary of 60,000 euros a year. | حقوق سالانه‌ی ۶۰ هزار یورو مد نظرم است.
-Das ist für mich verhandelbar. | That's negotiable for me. | این برایم قابل مذاکره است.
 Wie sieht ein typischer Arbeitstag aus? | What does a typical working day look like? | یک روز کاری معمولی چطور است؟
-Wie ist das Team aufgebaut? | How is the team structured? | ساختار تیم چگونه است؟
 Wie läuft die Einarbeitung ab? | What does the onboarding look like? | دوره‌ی آشنایی با کار چطور برگزار می‌شود؟
-Gibt es die Möglichkeit, im Homeoffice zu arbeiten? | Is it possible to work from home? | امکان دورکاری وجود دارد؟
-Welche Weiterbildungen bieten Sie an? | What training do you offer? | چه دوره‌های آموزشی‌ای ارائه می‌دهید؟
 Wie geht es jetzt weiter? | What are the next steps? | مرحله‌ی بعد چیست؟
 Wann kann ich mit einer Rückmeldung rechnen? | When can I expect to hear from you? | کی می‌توانم منتظر جواب باشم؟
-Wir melden uns bis Ende nächster Woche. | We'll be in touch by the end of next week. | تا آخر هفته‌ی بعد خبرتان می‌کنیم.
 Vielen Dank für das angenehme Gespräch. | Thank you for the pleasant conversation. | ممنون بابت گفت‌وگوی دلپذیر.
 das Vorstellungsgespräch | the job interview | مصاحبه‌ی شغلی
 die Stellenausschreibung | the job advertisement | آگهی استخدام
@@ -60,9 +34,6 @@ der Arbeitgeber | the employer | کارفرما
 der Bewerber | the applicant | متقاضی کار
 die Personalabteilung | the HR department | بخش منابع انسانی
 die Führungskraft | the manager | مدیر
-die Anforderung | the requirement | الزام، شرط لازم
-die Verantwortung | the responsibility | مسئولیت
-die Aufstiegschance | the chance of promotion | فرصت ارتقا
 einen guten Eindruck machen | to make a good impression | تأثیر خوبی گذاشتن
 sich um eine Stelle bewerben | to apply for a position | برای شغلی درخواست دادن
 zu einem Gespräch eingeladen werden | to be invited for an interview | به مصاحبه دعوت شدن
@@ -71,25 +42,11 @@ ein Team leiten | to lead a team | تیمی را رهبری کردن
 Ziele erreichen | to achieve goals | به هدف‌ها رسیدن
 Fristen einhalten | to meet deadlines | مهلت‌ها را رعایت کردن
 sich weiterbilden | to continue your training | دانش خود را ارتقا دادن
-die Stelle antreten | to take up the post | کار را شروع کردن
 ein Angebot ablehnen | to turn down an offer | پیشنهادی را رد کردن
-die Probezeit bestehen | to pass the probation period | دوره‌ی آزمایشی را با موفقیت گذراندن
-Ich bin ganz offen. | I'll be completely honest. | رک بگویم.
-Das ist eine gute Frage. | That's a good question. | سؤال خوبی است.
 Darf ich kurz überlegen? | May I think about that for a moment? | اجازه می‌دهید کمی فکر کنم؟
-Könnten Sie die Frage bitte präzisieren? | Could you clarify the question, please? | می‌شود سؤال را دقیق‌تر کنید؟
 Lassen Sie mich ein Beispiel nennen. | Let me give you an example. | بگذارید مثالی بزنم.
 Unterm Strich war das Projekt ein Erfolg. | All in all, the project was a success. | در مجموع پروژه موفق بود.
-Ich brenne für dieses Thema. | I'm really passionate about this subject. | به این موضوع عشق می‌ورزم.
 Da bin ich in meinem Element. | That's where I'm in my element. | آنجا کاملاً در حوزه‌ی خودم هستم.
-Ich packe gern mit an. | I'm happy to pitch in. | با کمال میل آستین بالا می‌زنم.
-Ins kalte Wasser geworfen zu werden, macht mir nichts aus. | I don't mind being thrown in at the deep end. | از اینکه یک‌باره وسط کار پرتم کنند، ترسی ندارم.
 Die Chemie hat einfach gestimmt. | We just clicked. | خیلی خوب با هم جور شدیم.
-Ich drücke mir selbst die Daumen. | I'm keeping my fingers crossed for myself. | برای خودم آرزوی موفقیت می‌کنم.
-Ich hoffe, ich konnte Sie überzeugen. | I hope I've convinced you. | امیدوارم توانسته باشم قانعتان کنم.
 Ich würde mich über eine Zusage sehr freuen. | I'd be delighted to get an offer. | از گرفتن جواب مثبت خیلی خوشحال می‌شوم.
-Wir haben uns für einen anderen Kandidaten entschieden. | We've decided on another candidate. | ما کاندیدای دیگری را انتخاب کرده‌ایم.
-Wir würden Sie gern zu einem zweiten Gespräch einladen. | We'd like to invite you to a second interview. | می‌خواهیم شما را به مصاحبه‌ی دوم دعوت کنیم.
 Könnten Sie mir das Angebot schriftlich schicken? | Could you send me the offer in writing? | می‌شود پیشنهاد را کتبی برایم بفرستید؟
-Ich möchte eine Nacht darüber schlafen. | I'd like to sleep on it. | می‌خواهم یک شب درباره‌اش فکر کنم.
-Abgemacht, ich bin dabei! | Deal, I'm in! | قبول، من هستم!

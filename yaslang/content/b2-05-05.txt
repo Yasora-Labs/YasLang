@@ -13,91 +13,40 @@ die Schöpfkelle | the skimming ladle | کفگیر سوراخ‌دار
 der Dosenöffner | the tin opener | دربازکن کنسرو
 der Flaschenöffner | the bottle opener | دربازکن بطری
 der Korkenzieher | the corkscrew | چوب‌پنبه‌کش
-das Schneidebrett | the chopping board | تخته‌گوشت
-der Messerschärfer | the knife sharpener | چاقوتیزکن
-der Messbecher | the measuring jug | پیمانه
-die Küchenwaage | the kitchen scales | ترازوی آشپزخانه
-der Stabmixer | the hand blender | گوشت‌کوب برقی
-der Standmixer | the blender | مخلوط‌کن
-die Küchenmaschine | the food processor | غذاساز
 der Schnellkochtopf | the pressure cooker | زودپز
-der Reiskocher | the rice cooker | پلوپز
-der Wasserkocher | the kettle | کتری برقی
-die Mikrowelle | the microwave | مایکروویو
-das Cerankochfeld | the ceramic hob | اجاق‌گاز شیشه‌سرامیکی
-die beschichtete Pfanne | the non-stick pan | تابهٔ نچسب
-der gusseiserne Topf | the cast-iron pot | قابلمهٔ چدنی
 den Herd anstellen | to turn the cooker on | گاز را روشن کردن
-die Platte ausschalten | to switch off the hotplate | شعله را خاموش کردن
 ein Messer schleifen | to sharpen a knife | چاقو تیز کردن
 Käse reiben | to grate cheese | پنیر رنده کردن
 die Suppe mit dem Stabmixer pürieren | to purée the soup with a hand blender | سوپ را با گوشت‌کوب برقی پوره کردن
-die Pfanne einbrennen | to season the pan | تابه را روغن‌سوزی کردن
 Töpfe auskratzen | to scrape out the pots | ته قابلمه را تراشیدن
-das Gerät entkalken | to descale the appliance | دستگاه را جرم‌گیری کردن
 nicht spülmaschinenfest sein | not to be dishwasher-safe | قابل شستن در ماشین نبودن
-die Gebrauchsanweisung lesen | to read the instructions | دفترچهٔ راهنما را خواندن
-die Kratzer im Boden | the scratches on the bottom | خط‌وخش کف ظرف
-das Besteck wegräumen | to put the cutlery away | قاشق و چنگال‌ها را سر جایشان گذاشتن
 Das Messer ist total stumpf. | The knife is completely blunt. | چاقو کاملاً کند شده.
 Die Pfanne ist hinüber. | The pan has had it. | تابه دیگر به درد نمی‌خورد.
-Der Mixer hat den Geist aufgegeben. | The mixer has given up the ghost. | همزن نفس آخرش را کشید.
 Da kocht jemand auf Sparflamme. | Someone's just ticking over. | یکی فقط دارد وقت می‌گذراند.
 Sie hat alle Töpfe auf dem Herd. | She's got every pot on the go. | همهٔ قابلمه‌ها را روی گاز گذاشته.
-Jeder Topf findet seinen Deckel. | There's someone for everyone. | هر دیگی درِ خودش را پیدا می‌کند.
 nicht alle Tassen im Schrank haben | to have a screw loose | یک تخته‌اش کم بودن
 Er hat sie nicht mehr alle. | He's lost the plot. | پاک عقلش را از دست داده.
 die Weisheit mit Löffeln gefressen haben | to think one knows it all | خود را علامهٔ دهر دانستن
 Das ist ja ein Fass ohne Boden. | It's a bottomless pit. | چاه ویل است.
-Wo hast du den Dosenöffner hingetan? | Where have you put the tin opener? | دربازکن کنسرو را کجا گذاشتی؟
 Kannst du mir mal die Reibe reichen? | Could you pass me the grater? | رنده را می‌دهی؟
-Die Spülmaschine läuft schon. | The dishwasher's already running. | ماشین ظرف‌شویی روشن است.
 Der Abfluss ist verstopft. | The drain is blocked. | راه آب گرفته.
 Der Wasserkocher ist schon wieder verkalkt. | The kettle's furred up again. | کتری باز رسوب گرفته.
-Die Mikrowelle macht komische Geräusche. | The microwave is making strange noises. | مایکروویو صدای عجیبی می‌دهد.
 Vorsicht, der Griff ist noch heiß! | Careful, the handle is still hot! | مواظب باش، دسته‌اش هنوز داغ است!
 Nimm lieber den Topflappen. | Better use the oven cloth. | دستگیره را بردار.
-Die Herdplatte ist noch an! | The hob is still on! | گاز هنوز روشن است!
 Das Schneidebrett rutscht. | The chopping board is slipping. | تخته لیز می‌خورد.
-Leg ein feuchtes Tuch darunter. | Put a damp cloth under it. | یک دستمال نم‌دار زیرش بگذار.
 Metall darf nicht in die Mikrowelle. | Metal must not go in the microwave. | ظرف فلزی نباید در مایکروویو برود.
 Holzbretter gehören nicht in die Spülmaschine. | Wooden boards don't belong in the dishwasher. | تختهٔ چوبی را نباید در ماشین ظرف‌شویی گذاشت.
-In der beschichteten Pfanne kein Metall benutzen. | Don't use metal in the non-stick pan. | در تابهٔ نچسب وسیلهٔ فلزی به کار نبر.
 Ein scharfes Messer ist sicherer als ein stumpfes. | A sharp knife is safer than a blunt one. | چاقوی تیز از چاقوی کند امن‌تر است.
 Mit dem Schnellkochtopf geht's doppelt so schnell. | It's twice as fast with a pressure cooker. | با زودپز دو برابر سریع‌تر می‌شود.
-Der Deckel passt nicht auf diesen Topf. | The lid doesn't fit this pot. | این در به این قابلمه نمی‌خورد.
 Meine Küche ist winzig, da passt wenig rein. | My kitchen is tiny, there's not much room. | آشپزخانه‌ام فسقلی است، چیز زیادی جا نمی‌شود.
 Ich brauche unbedingt eine neue Küchenwaage. | I really need new kitchen scales. | حتماً باید ترازوی آشپزخانهٔ نو بخرم.
-Auf dieses Gerät kann ich nicht verzichten. | I couldn't do without this gadget. | از این دستگاه نمی‌توانم بگذرم.
 Die Küchenschubladen sind völlig vollgestopft. | The kitchen drawers are crammed full. | کشوهای آشپزخانه تا خرخره پرند.
 Wie bedient man diesen Ofen? | How do you work this oven? | با این فر چطور کار می‌کنند؟
 Gibt es dafür noch Garantie? | Is this still under warranty? | این هنوز گارانتی دارد؟
 Das Ersatzteil bekommt man nicht mehr. | You can't get the spare part any more. | قطعهٔ یدکی‌اش دیگر پیدا نمی‌شود.
-Die Klinge ist sehr scharf, pass auf. | The blade is very sharp, watch out. | تیغه‌اش خیلی تیز است، مواظب باش.
 Der Toaster ist auf die höchste Stufe gestellt. | The toaster is set to the highest level. | توستر روی بالاترین درجه است.
 Häng den Lappen zum Trocknen auf. | Hang the cloth up to dry. | دستمال را پهن کن خشک شود.
-Die Arbeitsplatte muss abgewischt werden. | The worktop needs wiping. | پیشخوان آشپزخانه باید دستمال کشیده شود.
-das Spültuch | the dishcloth | دستمال ظرف
-der Spülschwamm | the washing-up sponge | اسکاچ
-der Abtropfständer | the drying rack | آبچکان
-die Auflaufform | the baking dish | ظرف پیرکس فر
-die Frischhaltedose | the food container | ظرف دردار نگهداری غذا
 die Alufolie | the tin foil | فویل آلومینیومی
-die Frischhaltefolie | the cling film | سلفون
-der Gefrierbeutel | the freezer bag | کیسه‌فریزر
-der Mörser | the mortar | هاون
-der Trichter | the funnel | قیف
-die Grillzange | the barbecue tongs | انبر کباب
-der Eierbecher | the egg cup | جاتخم‌مرغی
-die Teekanne | the teapot | قوری
 der Samowar | the samovar | سماور
-die Zitronenpresse | the lemon squeezer | آبلیموگیر
-die Salatschleuder | the salad spinner | سبزی‌خشک‌کن
-die Küchenschere | the kitchen scissors | قیچی آشپزخانه
-die Zeitschaltuhr | the timer | تایمر
-das Fach unter der Spüle | the cupboard under the sink | کابینت زیر سینک
-die Reste in eine Dose umfüllen | to transfer the leftovers into a container | غذای مانده را به ظرف دیگر ریختن
 den Mülleimer ausleeren | to empty the bin | سطل آشغال را خالی کردن
-der Gasherd | the gas cooker | اجاق گاز
 Der Kühlschrank taut ab. | The fridge is defrosting. | یخچال دارد برفک آب می‌کند.
-Die Sicherung ist rausgeflogen. | The fuse has blown. | فیوز پریده.

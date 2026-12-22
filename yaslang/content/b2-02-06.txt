@@ -12,13 +12,6 @@ die Überzeugung | the conviction | باور راسخ
 der Zweifel | the doubt | تردید
 die Ablehnung | the rejection | رد کردن
 die Gegenfrage | the counter-question | سؤال متقابل
-der Vorbehalt | the proviso | قید و شرط
-die Streitfrage | the point at issue | مسئله‌ی مورد اختلاف
-die Rechthaberei | always having to be right | خودرأیی
-der Besserwisser | the know-all | عقل کل
-die Kehrtwende | the U-turn | تغییر موضع کامل
-die Schnittmenge | the common ground | وجه اشتراک
-das Machtwort | the final word of authority | حرف آخر از سر قدرت
 jemandem recht geben | to agree that someone is right | حق را به کسی دادن
 jemandem widersprechen | to contradict someone | با حرف کسی مخالفت کردن
 eine Ansicht teilen | to share a view | هم‌عقیده بودن
@@ -33,78 +26,27 @@ sich geschlagen geben | to admit defeat | تسلیم شدن
 klein beigeben | to back down | کوتاه آمدن
 jemandem den Rücken stärken | to back someone up | پشت کسی ایستادن
 sich quer stellen | to dig your heels in | سنگ انداختن و مخالفت کردن
-jemandem nach dem Mund reden | to tell someone what they want to hear | به دل کسی حرف زدن
-anderer Meinung sein | to be of a different opinion | نظر دیگری داشتن
-sich einig sein | to be agreed | هم‌نظر بودن
-jemanden umstimmen | to change someone's mind | نظر کسی را برگرداندن
-etwas in Frage stellen | to call something into question | چیزی را زیر سؤال بردن
-jemandem über den Mund fahren | to snap at someone mid-sentence | توی ذوق کسی زدن و حرفش را بریدن
-die Meinung ändern | to change your mind | نظر خود را عوض کردن
-Kontra geben | to hit back | جواب دندان‌شکن دادن
-dagegenhalten | to argue against it | در مقابل استدلال آوردن
 Genau! | Exactly! | دقیقاً!
-Eben! | That's just it! | همین را می‌گویم!
 Und ob! | You bet! | پس چی!
-Von wegen! | Nothing of the sort! | اصلاً هم این‌طور نیست!
 Ach, Quatsch! | Oh, nonsense! | ای بابا، چرت است!
-Da bin ich ganz bei dir. | I'm completely with you there. | کاملاً باهات موافقم.
-Das sehe ich genauso. | I see it exactly the same way. | من هم دقیقاً همین‌طور فکر می‌کنم.
 Da hast du nicht ganz unrecht. | You've got a point there. | بیراه هم نمی‌گویی.
-Das kann man wohl sagen. | You can say that again. | گل گفتی.
 Du sprichst mir aus der Seele. | You're saying just what I feel. | حرف دلم را زدی.
-Meinetwegen, machen wir es so. | Fine, let's do it that way. | باشد، همین کار را می‌کنیم.
-Einverstanden. | Agreed. | قبول.
 Darauf kannst du Gift nehmen. | You can bet your life on it. | شک نکن.
-Das wüsste ich aber! | That's news to me! | اگر این‌طور بود من می‌دانستم!
 Nie und nimmer! | Never in a million years! | عمراً!
-Das unterschreibe ich sofort. | I'd sign up to that any day. | این را دربست قبول دارم.
-Dem ist nichts hinzuzufügen. | There's nothing to add to that. | دیگر حرفی باقی نمی‌ماند.
 Das ist doch an den Haaren herbeigezogen. | That's really far-fetched. | این دیگر خیلی زورکی است.
-Da muss ich leider widersprechen. | I'm afraid I have to disagree. | متأسفانه باید مخالفت کنم.
 Ich sehe das etwas anders. | I see it a bit differently. | من کمی جور دیگری می‌بینم.
-Ja, aber es kommt darauf an. | Yes, but it depends. | بله، ولی بستگی دارد.
-Das ist mir zu pauschal. | That's too sweeping for me. | این حرف زیادی کلی است.
 So einfach ist das nicht. | It's not that simple. | به این سادگی هم نیست.
-Ich will dir nicht zu nahe treten, aber du irrst dich. | No offence, but you're mistaken. | جسارت نباشد، ولی اشتباه می‌کنی.
 Darüber lässt sich streiten. | That's debatable. | جای بحث دارد.
-Kann sein, muss aber nicht. | Maybe, maybe not. | شاید باشد، شاید هم نه.
-Ich bin mir da nicht so sicher. | I'm not so sure about that. | خیلی هم مطمئن نیستم.
 Teils, teils. | Yes and no. | هم آره هم نه.
-Worauf willst du hinaus? | What are you getting at? | می‌خواهی به کجا برسی؟
 Da liegst du falsch. | You're wrong there. | اینجا را اشتباه می‌کنی.
-Lass uns das Kriegsbeil begraben. | Let's bury the hatchet. | بیا آشتی کنیم و تمامش کنیم.
 Einigen wir uns darauf, dass wir uns nicht einig sind. | Let's agree to disagree. | قبول کنیم که با هم موافق نیستیم.
-Das ist ein gutes Argument, das muss ich zugeben. | That's a good argument, I must admit. | باید اعتراف کنم استدلال خوبی است.
-Habe ich dich richtig verstanden? | Have I understood you correctly? | منظورت را درست فهمیدم؟
 So habe ich das noch nie betrachtet. | I've never looked at it that way. | تا حالا از این زاویه نگاه نکرده بودم.
-Du hast mich überzeugt. | You've convinced me. | قانعم کردی.
 Ich lasse mich gern eines Besseren belehren. | I'm happy to be proved wrong. | اگر خلافش را نشان بدهی، با کمال میل قبول می‌کنم.
-Jetzt übertreibst du aber. | Now you're exaggerating. | دیگر داری اغراق می‌کنی.
-Das tut hier nichts zur Sache. | That's neither here nor there. | این ربطی به موضوع ندارد.
 Du drehst mir das Wort im Mund um. | You're twisting my words. | داری حرفم را وارونه می‌کنی.
-Ich habe nie das Gegenteil behauptet. | I never claimed otherwise. | من که هیچ‌وقت خلافش را نگفتم.
 Da reden wir aneinander vorbei. | We're talking at cross purposes. | حرف همدیگر را نمی‌فهمیم.
-Im Prinzip ja, nur nicht heute. | In principle yes, just not today. | در اصل آره، فقط امروز نه.
-Wenn du meinst. | If you say so. | هر طور تو بگویی.
 Na gut, du hast gewonnen. | All right, you win. | خیلی خب، تو بردی.
-Darin sind wir uns ausnahmsweise einig. | For once we agree on that. | برای اولین بار سر این توافق داریم.
 Ich kann beide Seiten verstehen. | I can see both sides. | هر دو طرف را درک می‌کنم.
-Dagegen ist nichts einzuwenden. | There's nothing wrong with that. | ایرادی ندارد.
-Das kommt für mich nicht infrage. | That's out of the question for me. | برای من به‌هیچ‌وجه قابل‌قبول نیست.
 Ich halte das für keine gute Idee. | I don't think that's a good idea. | به نظرم فکر خوبی نیست.
-Sag bloß, du siehst das auch so? | Don't tell me you think so too? | نگو که تو هم همین‌طور فکر می‌کنی؟
 Warum bist du so sicher? | What makes you so sure? | چرا این‌قدر مطمئنی؟
-Wer sagt das? | Says who? | کی گفته؟
-Bei allem Respekt, die Zahlen sagen etwas anderes. | With all due respect, the figures say otherwise. | با کمال احترام، آمار چیز دیگری می‌گوید.
-die Gegenstimme | the vote against | رأی مخالف
-die Zustimmungsquote | the approval rate | درصد موافقان
-die Debatte | the debate | مناظره
-jemandem beipflichten | to concur with someone | حرف کسی را تأیید کردن
-etwas abnicken | to nod something through | چیزی را بی‌بحث تأیید کردن
-eine Lanze für jemanden brechen | to stick up for someone | از کسی جانانه دفاع کردن
-sich auf keine Diskussion einlassen | to refuse to be drawn into an argument | وارد بحث نشدن
 Ganz genau so ist es. | That's precisely how it is. | دقیقاً همین‌طور است.
-Das halte ich für ein Gerücht. | I very much doubt that. | بعید می‌دانم درست باشد.
 Da bin ich skeptisch. | I have my doubts about that. | من به این خوش‌بین نیستم.
-Nichts für ungut, aber nein. | No hard feelings, but no. | به دل نگیر، ولی نه.
-Lassen wir das Thema. | Let's drop the subject. | از این موضوع بگذریم.

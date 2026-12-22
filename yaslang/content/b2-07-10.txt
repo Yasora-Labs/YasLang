@@ -12,15 +12,6 @@ der Grenzübergang | the border crossing | گذرگاه مرزی
 die Zollanmeldung | the customs declaration | اظهارنامه‌ی گمرکی
 die Freimenge | the duty-free allowance | سقف معافیت گمرکی
 die Einfuhrsteuer | the import tax | مالیات واردات
-das Einfuhrverbot | the import ban | ممنوعیت واردات
-die Schmuggelware | smuggled goods | کالای قاچاق
-die Aufenthaltsgenehmigung | the residence permit | اجازه‌ی اقامت
-das Einreiseverbot | the entry ban | ممنوعیت ورود
-die Stichprobe | the spot check | بازرسی تصادفی
-der Drogenspürhund | the drug sniffer dog | سگ موادیاب
-die Beschlagnahmung | the confiscation | ضبط و توقیف
-das Artenschutzabkommen | the agreement protecting endangered species | پیمان حفاظت از گونه‌ها
-die Grenze passieren | to cross the border | از مرز رد شدن
 den Ausweis vorzeigen | to show your ID | مدرک شناسایی نشان دادن
 Waren verzollen | to pay duty on goods | برای کالا عوارض گمرکی دادن
 etwas anmelden | to declare something | چیزی را اظهار کردن
@@ -29,82 +20,33 @@ ein Visum verweigern | to refuse a visa | ویزا ندادن
 den Pass abstempeln | to stamp the passport | مهر زدن به گذرنامه
 den Koffer durchsuchen | to search the suitcase | چمدان را گشتن
 Zigaretten schmuggeln | to smuggle cigarettes | سیگار قاچاق کردن
-die Freimenge überschreiten | to exceed the allowance | از سقف مجاز بیشتر داشتن
 Bußgeld verhängen | to impose a fine | جریمه کردن
 jemanden abschieben | to deport someone | کسی را اخراج کردن از کشور
 Asyl beantragen | to apply for asylum | درخواست پناهندگی دادن
-die Grenze schließen | to close the border | مرز را بستن
 illegal einreisen | to enter illegally | غیرقانونی وارد شدن
-die Aufenthaltsdauer überschreiten | to overstay | بیش از مدت مجاز ماندن
 eine Vollmacht mitführen | to carry written authorisation | وکالت‌نامه همراه داشتن
 jemanden zurückweisen | to turn someone back | کسی را از مرز برگرداندن
-Geld nachweisen | to provide proof of funds | تمکن مالی نشان دادن
-eine Gebühr entrichten | to pay a fee | هزینه‌ای پرداخت کردن
-durchgewinkt werden | to be waved through | بدون بازرسی رد شدن
-ins Visier geraten | to attract suspicion | مورد توجه و ظن قرار گرفتن
 Ich habe nichts zu verbergen. | I've nothing to hide. | چیزی برای پنهان کردن ندارم.
-Die haben mich gründlich gefilzt. | They frisked me thoroughly. | سرتاپایم را گشتند.
 Da verstehen die keinen Spaß. | They don't mess about with that. | سر این چیزها اصلاً شوخی ندارند.
-Unwissenheit schützt vor Strafe nicht. | Ignorance is no defence. | ندانستن قانون رافع مسئولیت نیست.
 Mir ist das Herz in die Hose gerutscht. | My heart sank. | دلم هُری ریخت.
-Ihren Pass, bitte. | Your passport, please. | گذرنامه‌تان، لطفاً.
-Was ist der Zweck Ihrer Reise? | What is the purpose of your visit? | هدف سفرتان چیست؟
 Wie lange beabsichtigen Sie zu bleiben? | How long do you intend to stay? | چه مدت قصد دارید بمانید؟
-Wo werden Sie wohnen? | Where will you be staying? | کجا اقامت خواهید داشت؟
 Haben Sie etwas zu verzollen? | Do you have anything to declare? | کالایی برای اظهار دارید؟
-Führen Sie mehr als zehntausend Euro Bargeld mit? | Are you carrying more than ten thousand euros in cash? | بیش از ده هزار یورو پول نقد همراه دارید؟
 Öffnen Sie bitte diese Tasche. | Please open this bag. | لطفاً این کیف را باز کنید.
-Ist das Ihr Gepäck? | Is this your luggage? | این بار مال شماست؟
-Haben Sie ein Rückflugticket? | Do you have a return ticket? | بلیت برگشت دارید؟
 Kennen Sie jemanden in diesem Land? | Do you know anyone in this country? | در این کشور کسی را می‌شناسید؟
-Treten Sie bitte zur Seite. | Please step aside. | لطفاً بیایید کنار.
 Schauen Sie bitte in die Kamera. | Please look at the camera. | لطفاً به دوربین نگاه کنید.
-Legen Sie die Finger auf den Scanner. | Place your fingers on the scanner. | انگشت‌هایتان را روی اسکنر بگذارید.
 Ich reise rein privat. | I'm travelling purely privately. | سفرم کاملاً شخصی است.
-Ich besuche meine Schwester. | I'm visiting my sister. | برای دیدن خواهرم آمده‌ام.
-Das sind Geschenke für die Familie. | These are presents for the family. | اینها سوغاتی خانواده است.
 Die Medikamente sind für den Eigenbedarf. | The medication is for my own use. | داروها برای مصرف شخصی است.
-Hier ist das ärztliche Attest. | Here is the doctor's note. | این هم گواهی پزشک.
 Muss ich das anmelden? | Do I need to declare this? | باید این را اظهار کنم؟
-Wie viel Wein darf ich einführen? | How much wine can I bring in? | چقدر شراب می‌توانم وارد کنم؟
 Welche Unterlagen brauche ich für die Einreise? | What documents do I need to enter? | برای ورود چه مدارکی لازم است؟
-Reicht der Personalausweis? | Is an identity card enough? | کارت شناسایی کافی است؟
-Mein Pass ist nur noch drei Monate gültig. | My passport is only valid for another three months. | گذرنامه‌ام فقط سه ماه دیگر اعتبار دارد.
 Man hat mir die Wurst abgenommen. | They took my sausage off me. | سوسیسم را از من گرفتند.
-Tierprodukte dürfen nicht eingeführt werden. | Animal products may not be brought in. | وارد کردن محصولات دامی مجاز نیست.
 Pflanzen und Samen unterliegen strengen Regeln. | Plants and seeds are subject to strict rules. | گیاه و بذر مقررات سخت‌گیرانه‌ای دارند.
-Die Schlange an der Grenze war kilometerlang. | The queue at the border was miles long. | صف مرز چند کیلومتر بود.
 Innerhalb des Schengen-Raums gibt es meist keine Kontrollen. | There are usually no checks within the Schengen area. | داخل منطقه‌ی شنگن معمولاً بازرسی مرزی نیست.
-Die Grenzbeamten waren erstaunlich freundlich. | The border officials were surprisingly friendly. | مأموران مرزی به‌طرز عجیبی خوش‌برخورد بودند.
-Ich wurde in ein Nebenzimmer gebeten. | I was asked into a side room. | مرا به یک اتاق کناری خواستند.
 Die Befragung dauerte über eine Stunde. | The questioning lasted over an hour. | بازجویی بیش از یک ساعت طول کشید.
-Der Stempel im Pass ist kaum lesbar. | The stamp in the passport is barely legible. | مهر توی گذرنامه تقریباً خوانده نمی‌شود.
 Für Kinder braucht man ein eigenes Reisedokument. | Children need their own travel document. | بچه‌ها باید مدرک سفر جداگانه داشته باشند.
-Das Paket liegt beim Zollamt fest. | The parcel is held at the customs office. | بسته در اداره‌ی گمرک گیر کرده.
 Ich muss die Rechnung als Nachweis einreichen. | I have to submit the invoice as proof. | باید فاکتور را به‌عنوان مدرک ارائه بدهم.
-Falsche Angaben können strafbar sein. | False statements can be a criminal offence. | اظهار خلاف واقع می‌تواند جرم باشد.
-Gefälschte Markenartikel werden eingezogen. | Counterfeit branded goods are seized. | کالای برندِ تقلبی ضبط می‌شود.
 Die Botschaft stellt einen Ersatzpass aus. | The embassy issues an emergency passport. | سفارت گذرنامه‌ی موقت صادر می‌کند.
-Nehmen Sie lieber eine Kopie vom Pass mit. | You'd better take a copy of your passport. | بهتر است یک کپی از گذرنامه همراه ببرید.
 Ohne Einladungsschreiben wird der Antrag abgelehnt. | Without a letter of invitation the application is rejected. | بدون دعوت‌نامه درخواست رد می‌شود.
-Der Termin beim Konsulat ist erst in sechs Wochen. | The consulate appointment isn't for six weeks. | وقت کنسولگری تازه شش هفته‌ی دیگر است.
 Die Einreisebestimmungen ändern sich ständig. | Entry requirements keep changing. | مقررات ورود مدام عوض می‌شود.
-Sie dürfen jetzt weiterfahren. | You may drive on now. | حالا می‌توانید حرکت کنید.
-Das Fahrzeug wird komplett geröntgt. | The vehicle is being fully X-rayed. | خودرو را کامل با اشعه بازرسی می‌کنند.
 An der Grenze stellte sich heraus, dass er per Haftbefehl gesucht wurde. | At the border it turned out there was a warrant for his arrest. | در مرز معلوم شد حکم بازداشت دارد.
-Ich habe die Einreisekarte schon im Flugzeug ausgefüllt. | I filled in the landing card on the plane. | کارت ورود را در هواپیما پر کردم.
-die Wartezone | the waiting area | محوطه‌ی انتظار
-die Zollgebühr | the customs duty | عوارض گمرکی
-das Ausweisdokument | the identity document | سند هویتی
-die Grenzkontrolle | the border check | بازرسی مرزی
-das Konsulat | the consulate | کنسولگری
-die Verpflichtungserklärung | the formal declaration of sponsorship | تعهدنامه‌ی میزبان
-den Antrag vollständig ausfüllen | to fill in the application completely | فرم درخواست را کامل پر کردن
-biometrische Daten erfassen | to record biometric data | اطلاعات زیستی ثبت کردن
-unter Verdacht stehen | to be under suspicion | مظنون بودن
-ein Dokument fälschen | to forge a document | مدرک جعل کردن
 Das Visum ist abgelaufen. | The visa has expired. | مهلت ویزا تمام شده.
-Sind das alle Ihre Koffer? | Are these all your suitcases? | همه‌ی چمدان‌هایتان همین‌هاست؟
 Bitte warten Sie hinter der gelben Linie. | Please wait behind the yellow line. | لطفاً پشت خط زرد منتظر بمانید.
-Woher stammt dieses Geld? | Where does this money come from? | این پول از کجا آمده؟
-Ich habe die Quittung leider nicht mehr. | I'm afraid I no longer have the receipt. | متأسفانه رسید را دیگر ندارم.

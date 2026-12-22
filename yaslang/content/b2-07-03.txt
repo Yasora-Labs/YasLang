@@ -12,95 +12,41 @@ der Außenspiegel | the wing mirror | آینه‌ی بغل
 der Scheibenwischer | the windscreen wiper | برف‌پاک‌کن
 der Blinker | the indicator | چراغ راهنما
 der Tankdeckel | the fuel cap | درِ باک
-die Ladesäule | the charging station | ایستگاه شارژ خودرو
-der Gebrauchtwagen | the used car | ماشین دست‌دوم
-der Kilometerstand | the mileage | کارکرد ماشین
-die Probefahrt | the test drive | رانندگی آزمایشی
-das Parkhaus | the multi-storey car park | پارکینگ طبقاتی
-die Autobahnauffahrt | the motorway slip road | ورودی آزادراه
 auf den toten Winkel achten | to watch the blind spot | حواس به نقطه‌ی کور بودن
 den Motor anlassen | to start the engine | ماشین را روشن کردن
 den Motor abwürgen | to stall the engine | ماشین را خاموش کردنِ ناخواسته
 einen Gang höher schalten | to shift up a gear | دنده را بالا بردن
 in den Rückwärtsgang schalten | to put it into reverse | دنده‌عقب گرفتن
 rückwärts einparken | to reverse into a parking space | دنده‌عقب پارک کردن
-die Handbremse anziehen | to put the handbrake on | ترمز دستی را کشیدن
 den Sicherheitsgurt anlegen | to put your seatbelt on | کمربند ایمنی بستن
 Gas geben | to step on the gas | گاز دادن
 scharf bremsen | to brake hard | محکم ترمز گرفتن
-die Spur wechseln | to change lanes | لاین عوض کردن
 einen Lastwagen überholen | to overtake a lorry | از کامیون سبقت گرفتن
 Abstand halten | to keep your distance | فاصله را رعایت کردن
 im Stau stehen | to be stuck in a jam | در ترافیک گیر کردن
-das Auto zulassen | to register the car | ماشین را شماره‌گذاری کردن
 eine Versicherung abschließen | to take out insurance | بیمه کردن
-die Winterreifen aufziehen | to put on winter tyres | لاستیک زمستانی انداختن
 jemanden im Auto mitnehmen | to give someone a lift | کسی را با ماشین رساندن
-per Anhalter fahren | to hitchhike | مجانی‌سواری کردن
-das Fernlicht abblenden | to dip your headlights | نوربالا را پایین دادن
-auf die Tube drücken | to step on it | تخته‌گاز رفتن
-am Steuer einnicken | to nod off at the wheel | پشت فرمان چرت زدن
-jemandem die Vorfahrt nehmen | to fail to give way to someone | حق تقدم کسی را رعایت نکردن
-einen Bleifuß haben | to have a lead foot | پای سنگینی روی گاز داشتن
-eine alte Rostlaube | an old rust bucket | یک ابوقراضه
-der Sonntagsfahrer | the dawdling amateur driver | راننده‌ی ناشی و کُند
 Der Wagen hat schon einiges auf dem Buckel. | That car's been around a fair bit. | این ماشین کلی کار کرده است.
-Er fährt wie eine gesengte Sau. | He drives like a complete maniac. | مثل دیوانه‌ها رانندگی می‌کند.
 Mein Auto schluckt wie ein Loch. | My car guzzles fuel. | ماشینم بنزین را می‌بلعد.
-Sie klebt mir schon die ganze Zeit an der Stoßstange. | She's been tailgating me the whole time. | همه‌ی راه چسبیده به سپرم.
 Da ist mir einer reingefahren. | Someone ran into me. | یکی زد به من.
-Wir sind gut durchgekommen. | We had a clear run. | راه خلوت بود و زود رسیدیم.
 Kannst du mich nach Hause fahren? | Can you drive me home? | می‌توانی من را برسانی خانه؟
-Darf ich hier parken? | Can I park here? | اینجا می‌شود پارک کرد؟
 Wo ist die nächste Tankstelle? | Where's the nearest petrol station? | نزدیک‌ترین پمپ‌بنزین کجاست؟
-Benzin oder Diesel? | Petrol or diesel? | بنزین یا گازوئیل؟
 Wie viel verbraucht der Wagen auf hundert Kilometer? | How much does the car use per hundred kilometres? | ماشین در هر صد کیلومتر چقدر مصرف دارد؟
-Ist das Auto scheckheftgepflegt? | Does the car have a full service history? | ماشین دفترچه‌ی سرویس کامل دارد؟
 Hatte der Wagen schon mal einen Unfall? | Has the car ever been in an accident? | ماشین تا حالا تصادف داشته؟
-Lässt sich am Preis noch etwas machen? | Is there any room on the price? | قیمت جای چانه دارد؟
 Wollen wir uns beim Fahren abwechseln? | Shall we take turns driving? | نوبتی رانندگی کنیم؟
-Schnall dich bitte an. | Buckle up, please. | لطفاً کمربندت را ببند.
 Pass auf, der bremst! | Watch out, he's braking! | مواظب باش، ترمز کرد!
-Du hast vergessen zu blinken. | You forgot to indicate. | یادت رفت راهنما بزنی.
 Die Ampel ist schon längst grün. | The light went green ages ago. | چراغ خیلی وقت است سبز شده.
-Fahr bitte etwas langsamer, mir wird schlecht. | Please slow down a bit, I'm feeling sick. | لطفاً آرام‌تر برو، حالم دارد بد می‌شود.
 An der nächsten Raststätte machen wir Pause. | We'll take a break at the next service station. | در مجتمع رفاهی بعدی استراحت می‌کنیم.
-Bei Glatteis fahre ich äußerst vorsichtig. | I drive extremely carefully on black ice. | روی یخ خیلی با احتیاط رانندگی می‌کنم.
 Auf der Autobahn gibt es eine Umleitung. | There's a diversion on the motorway. | در آزادراه مسیر جایگزین گذاشته‌اند.
-Ich finde nirgends einen Parkplatz. | I can't find a parking space anywhere. | هیچ‌جا جای پارک پیدا نمی‌کنم.
-Jemand hat meine Einfahrt zugeparkt. | Someone's parked across my driveway. | یکی جلوی پارکینگم پارک کرده.
 Die Parkgebühren in der Innenstadt sind happig. | Parking charges in the centre are steep. | هزینه‌ی پارک در مرکز شهر خیلی بالاست.
-Ich habe ein Knöllchen bekommen. | I got a parking ticket. | جریمه‌ی پارک شدم.
 Die Kontrollleuchte für den Ölstand blinkt. | The oil warning light is flashing. | چراغ هشدار روغن چشمک می‌زند.
-Irgendwas klappert hinten. | Something's rattling at the back. | یک چیزی عقب تلق‌تلق می‌کند.
 Die Bremsen quietschen fürchterlich. | The brakes squeal terribly. | ترمزها بدجور صدا می‌دهند.
-Nächsten Monat muss der Wagen zum TÜV. | The car is due for its roadworthiness test next month. | ماه بعد ماشین باید معاینه‌ی فنی برود.
 Ich fahre lieber Schaltwagen. | I prefer driving a manual. | من ماشین دنده‌ای را ترجیح می‌دهم.
-Mit dem E-Auto muss man Ladepausen einplanen. | With an electric car you have to plan charging stops. | با ماشین برقی باید توقف برای شارژ را در نظر گرفت.
 Die Reichweite reicht locker bis München. | The range will easily get us to Munich. | شارژ باتری راحت تا مونیخ می‌رسد.
-Er hat beim Ausparken einen Poller gerammt. | He hit a bollard pulling out. | موقع بیرون آمدن از پارک زد به مانع فلزی.
 Die Wertminderung nach einem Jahr ist enorm. | The car loses a huge amount of value after a year. | افت قیمت بعد از یک سال خیلی زیاد است.
-Wir haben das Auto geleast, nicht gekauft. | We've leased the car, not bought it. | ماشین را لیزینگ گرفته‌ایم، نخریده‌ایم.
 Heute bin ich der Fahrer, ich trinke nichts. | I'm driving tonight, so no alcohol for me. | امشب من راننده‌ام، چیزی نمی‌نوشم.
-Die Sitzheizung ist im Winter Gold wert. | Heated seats are worth their weight in gold in winter. | گرمکن صندلی در زمستان واقعاً غنیمت است.
 Stell mal den Sitz ein Stück nach vorne. | Move the seat forward a bit. | صندلی را یک کم بیاور جلو.
-Die Fahrt ging mir ganz schön auf die Nerven. | The drive really got on my nerves. | آن مسیر حسابی اعصابم را خرد کرد.
 Mit dem neuen Auto bin ich noch nicht warm geworden. | I haven't got used to the new car yet. | هنوز با ماشین جدید اخت نشده‌ام.
-Die Scheiben sind von innen beschlagen. | The windows are steamed up. | شیشه‌ها از داخل بخار کرده‌اند.
 Vor der Abfahrt kratze ich noch das Eis weg. | I'll scrape the ice off before we set off. | قبل از راه افتادن یخ شیشه را می‌تراشم.
-In der Spielstraße gilt Schrittgeschwindigkeit. | You have to drive at walking pace in a home zone. | در خیابان‌های محل بازی باید با سرعت قدم زدن رفت.
-die Kofferraumklappe | the tailgate | درِ صندوق‌عقب
-die Rückbank | the back seat | صندلی عقب
-der Zweitwagen | the second car | ماشین دوم خانواده
-der Spritverbrauch | fuel consumption | مصرف سوخت
-die Waschanlage | the car wash | کارواش
-den Wagen in die Werkstatt bringen | to take the car to the garage | ماشین را به تعمیرگاه بردن
-einen Ölwechsel machen lassen | to have the oil changed | روغن ماشین را عوض کردن
-sich in den Verkehr einfädeln | to merge into traffic | وارد جریان ترافیک شدن
-im Leerlauf rollen | to coast in neutral | دنده‌خلاص رفتن
-spritsparend fahren | to drive economically | کم‌مصرف رانندگی کردن
 Der Wagen liegt gut auf der Straße. | The car holds the road well. | ماشین خوب به جاده می‌چسبد.
-Ich kann dich ein Stück mitnehmen. | I can give you a lift part of the way. | تا یک جایی می‌توانم برسانمت.
 Fahr vorsichtig und melde dich! | Drive safely and let me know you've arrived! | یواش برو و خبر بده!
-Hast du die Fenster zugemacht? | Did you close the windows? | شیشه‌ها را بالا دادی؟
-Ohne Auto ist man hier aufgeschmissen. | You're stuck without a car here. | اینجا بدون ماشین آدم فلج است.

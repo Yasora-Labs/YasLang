@@ -12,90 +12,41 @@ die Herstellergarantie | the manufacturer's warranty | ضمانت سازنده
 das Zubehör | the accessories | لوازم جانبی
 das Auslaufmodell | the discontinued model | مدلی که تولیدش متوقف شده
 das Vorführgerät | the display model | دستگاه نمایشی
-der Prozessor | the processor | پردازنده
-die Geräuschunterdrückung | the noise cancelling | حذف نویز
-die Schnittstelle | the interface | رابط
-der Haartrockner | the hairdryer | سشوار
-das Induktionskochfeld | the induction hob | اجاق القایی
-die Saugleistung | the suction power | قدرت مکش
 sich ausführlich beraten lassen | to get detailed advice | مشاوره‌ی مفصل گرفتن
 Testberichte lesen | to read reviews and test reports | گزارش‌های آزمایش و نقد را خواندن
-das neueste Modell anschaffen | to get the latest model | جدیدترین مدل را خریدن
 den Akku aufladen | to charge the battery | باتری را شارژ کردن
 ein Gerät in Betrieb nehmen | to start using a device | دستگاه را راه‌اندازی کردن
 eine Versicherung dazubuchen | to add insurance cover | بیمه‌ی اضافی هم خریدن
-die Garantie verlängern | to extend the warranty | ضمانت را تمدید کردن
-die Daten übertragen | to transfer the data | اطلاعات را منتقل کردن
 auf Werkseinstellungen zurücksetzen | to reset to factory settings | به تنظیمات کارخانه برگرداندن
-das Altgerät entsorgen | to dispose of the old appliance | دستگاه کهنه را دور انداختن
 sich über die Funktionen informieren | to find out about the features | درباره‌ی قابلیت‌ها اطلاعات گرفتن
 in Raten zahlen | to pay in instalments | قسطی پرداختن
 mit dem WLAN verbinden | to connect to the Wi-Fi | به وای‌فای وصل کردن
 ein Update installieren | to install an update | به‌روزرسانی نصب کردن
-die Schutzfolie aufkleben | to apply the screen protector | محافظ صفحه چسباندن
 einen Vertrag abschließen | to take out a contract | قرارداد بستن
 den Vertrag kündigen | to cancel the contract | قرارداد را فسخ کردن
 ein generalüberholtes Gerät kaufen | to buy a refurbished device | دستگاه بازسازی‌شده خریدن
 den Speicher erweitern | to expand the storage | حافظه را بیشتر کردن
-etwas originalverpackt zurückgeben | to return something in its original packaging | چیزی را با بسته‌بندی اصلی پس دادن
-die Lieferung nach Hause bestellen | to have it delivered home | سفارش تحویل در منزل دادن
-das Gerät anschließen | to hook up the device | دستگاه را وصل کردن
 Das Ding ist ein echter Stromfresser. | That thing really guzzles electricity. | این لعنتی خیلی برق می‌خورد.
 Mein alter Laptop pfeift aus dem letzten Loch. | My old laptop is on its last legs. | لپ‌تاپ قدیمی‌ام نفس‌های آخرش را می‌کشد.
-Das Handy hat den Löffel abgegeben. | The phone has kicked the bucket. | گوشی ریق رحمت را سر کشید.
 Damit kann man nicht viel falsch machen. | You can't go far wrong with that one. | با این یکی خیلی احتمال اشتباه نیست.
-Das ist technischer Schnickschnack. | That's just technical frills. | این‌ها فقط قرتی‌بازیِ فنی است.
 Für meine Zwecke reicht das dicke. | That's more than enough for my needs. | برای کار من از سرم هم زیاد است.
-Der Akku macht schnell schlapp. | The battery runs out fast. | باتری زود از نفس می‌افتد.
 Das ist der letzte Schrei. | It's the latest craze. | این آخرین مُد روز است.
-Man zahlt vor allem für den Namen. | You're mainly paying for the name. | بیشتر پول اسمش را می‌دهی.
 Das Preis-Leistungs-Verhältnis stimmt. | It's good value for money. | نسبت قیمت به کیفیتش خوب است.
-Der Rechner hängt sich ständig auf. | The computer keeps freezing. | کامپیوتر مدام هنگ می‌کند.
 Ich bin technisch eine Niete. | I'm hopeless with technology. | من در کار فنی صفرم.
-Lass dir nichts aufschwatzen. | Don't let them talk you into anything. | نگذار چیزی را به زور بهت قالب کنند.
 Das läuft wie geschmiert. | It runs like clockwork. | مثل ساعت کار می‌کند.
-Das sprengt mein Budget. | That blows my budget. | این از بودجه‌ام خیلی بیرون است.
 Die Kiste hat schon einiges auf dem Buckel. | That old thing has been through a lot. | این دستگاه دیگر کلی کار کرده.
-Ich bin total aufgeschmissen ohne Internet. | I'm completely lost without the internet. | بدون اینترنت کاملاً لنگ می‌مانم.
 Der hat nur Kauderwelsch geredet. | He just talked gibberish. | یک مشت حرف نامفهوم بلغور کرد.
-Ich brauche einen Fernseher fürs Schlafzimmer. | I need a television for the bedroom. | برای اتاق خواب تلویزیون لازم دارم.
 Worin unterscheiden sich die beiden Modelle? | How do the two models differ? | فرق این دو مدل چیست؟
-Wie lange hält der Akku bei normaler Nutzung? | How long does the battery last with normal use? | با استفاده‌ی معمولی باتری چقدر دوام دارد؟
 Ist das Ladegerät im Lieferumfang enthalten? | Is the charger included? | شارژر هم همراهش هست؟
-Gibt es das Gerät auch ohne Vertrag? | Can I get the device without a contract? | این دستگاه بدون قرارداد هم هست؟
 Wie viel Garantie ist dabei? | How much warranty comes with it? | چقدر ضمانت دارد؟
 Haben Sie den noch auf Lager? | Do you still have this one in stock? | هنوز این را در انبار دارید؟
-Kann ich das vor Ort ausprobieren? | Can I try it out here? | می‌توانم همین‌جا امتحانش کنم؟
 Ist der Drucker mit meinem Mac kompatibel? | Is the printer compatible with my Mac? | این چاپگر با مک من سازگار است؟
-Was kosten die Ersatzpatronen? | How much are replacement cartridges? | کارتریج یدکی چند است؟
 Welches Kabel brauche ich dafür? | Which cable do I need for that? | برای این چه کابلی لازم دارم؟
-Können Sie mir die Einrichtung erklären? | Can you explain the setup to me? | می‌شود راه‌اندازی‌اش را برایم توضیح دهید؟
 Ich würde lieber noch eine Nacht darüber schlafen. | I'd rather sleep on it. | ترجیح می‌دهم یک شب رویش فکر کنم.
-Liefern Sie auch in den vierten Stock? | Do you deliver up to the fourth floor? | تا طبقه‌ی چهارم هم تحویل می‌دهید؟
 Nehmen Sie die alte Waschmaschine mit? | Will you take the old washing machine away? | ماشین لباس‌شویی قدیمی را هم می‌برید؟
-Der Bildschirm hat einen Kratzer. | The screen has a scratch. | صفحه‌نمایش خط افتاده.
 Das Gerät lässt sich nicht einschalten. | The device won't switch on. | دستگاه روشن نمی‌شود.
-Der Kopfhörer hat einen Wackelkontakt. | The headphones have a loose connection. | هدفون اتصالی دارد.
 Ohne Kassenbon keine Garantieleistung. | No receipt, no warranty service. | بدون قبض خرید خدمات ضمانت ندارد.
-Bewahren Sie die Rechnung gut auf. | Keep the invoice in a safe place. | فاکتور را خوب نگه دارید.
 Ein neues wäre kaum teurer. | A new one would hardly cost more. | نوَش هم تقریباً همین‌قدر درمی‌آید.
-Unsere Kollegin berät Sie gern. | Our colleague will be happy to advise you. | همکارمان با کمال میل راهنمایی‌تان می‌کند.
 Das Angebot gilt nur noch bis Samstag. | The offer only lasts until Saturday. | این پیشنهاد فقط تا شنبه اعتبار دارد.
-Die Fernbedienung braucht neue Batterien. | The remote needs new batteries. | کنترل باتری نو می‌خواهد.
 Der Ventilator ist mir zu laut. | The fan is too loud for me. | صدای پنکه برایم زیادی بلند است.
-Sind gebrauchte Handys zu empfehlen? | Are second-hand phones a good idea? | گوشی دست‌دوم خریدنش خوب است؟
-die Spiegelreflexkamera | the SLR camera | دوربین تک‌لنزی بازتابی
-die Mehrfachsteckdose | the power strip | چندراهی برق
-der Flachbildfernseher | the flat-screen television | تلویزیون صفحه‌تخت
-die Tastatur | the keyboard | صفحه‌کلید
-der Lautsprecher | the loudspeaker | بلندگو
-die Speicherkarte | the memory card | کارت حافظه
-die Powerbank | the power bank | پاوربانک
-das Elektrogerät | the electrical appliance | دستگاه برقی
-sich etwas zulegen | to get yourself something | چیزی برای خود خریدن
-hin und her überlegen | to weigh it up back and forth | مدام سبک‌سنگین کردن
-auf dem neuesten Stand sein | to be up to date | به‌روز بودن
-die Bedienungsfreundlichkeit | the ease of use | سهولت استفاده
-die Sicherung herausnehmen | to take out the fuse | فیوز را درآوردن
 Der Toaster qualmt, zieh den Stecker! | The toaster's smoking, pull the plug! | توستر دود می‌کند، دوشاخه را بکش!
-Haben Sie auch etwas Günstigeres? | Do you have anything cheaper? | چیز ارزان‌تری هم دارید؟

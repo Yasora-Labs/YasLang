@@ -12,15 +12,8 @@ der Zuruf | the shout from across the room | صدا زدن از دور
 die Höflichkeitsformel | the polite formula | عبارت مؤدبانه
 der Sprachgebrauch | usage | کاربرد زبان
 die Umschreibung | the roundabout way of saying it | بیان غیرمستقیم
-der Versprecher | the slip of the tongue | تپق
-das Stichwort | the cue word | کلمه‌ی کلیدی
-die Nebenbemerkung | the side remark | حرف حاشیه‌ای
-der Einwurf | the interjection | حرفی که وسط بحث پرانده می‌شود
-die Wortwahl | the choice of words | انتخاب کلمات
-der Redefluss | the flow of speech | روانی کلام
 nach Worten suchen | to search for words | دنبال کلمه گشتن
 ins Stocken geraten | to start faltering | به تته‌پته افتادن
-das Thema wechseln | to change the subject | موضوع را عوض کردن
 jemandem ins Wort fallen | to cut someone off | وسط حرف کسی پریدن
 etwas auf den Punkt bringen | to sum something up precisely | جان کلام را گفتن
 sich kurz fassen | to keep it brief | خلاصه گفتن
@@ -33,71 +26,27 @@ auf etwas zurückkommen | to come back to something | به موضوعی برگش
 jemandem das Wort erteilen | to give someone the floor | به کسی نوبت صحبت دادن
 ein Gespräch abwürgen | to shut a conversation down | گفتگو را نیمه‌کاره قطع کردن
 sich räuspern | to clear your throat | سینه صاف کردن
-vor sich hin murmeln | to mutter to yourself | زیر لب غرغر کردن
-etwas nur so dahinsagen | to say something without meaning it | چیزی را همین‌طوری گفتن
-Zeit zum Überlegen schinden | to stall for time to think | برای فکر کردن وقت خریدن
-jemanden ausreden lassen | to let someone finish | گذاشتن که کسی حرفش را تمام کند
-sich verhaspeln | to stumble over your words | زبان کسی گرفتن
-mit der Tür ins Haus fallen | to blurt it straight out | بی‌مقدمه رفتن سر اصل مطلب
-etwas in den Raum stellen | to float an idea | چیزی را مطرح کردن و گذشتن
-aus dem Stegreif reden | to speak off the cuff | فی‌البداهه حرف زدن
 Na ja. | Oh well. | خب دیگر.
-Tja, was soll man machen? | Well, what can you do? | خب، چه می‌شود کرد؟
-Sag mal, … | Tell me, … | ببینم، …
 Weißt du was? | You know what? | می‌دانی چیه؟
-Ach so! | Oh, I see! | آها، پس این‌طور!
 Na, dann. | Right then. | خب پس.
-Keine Ahnung. | No idea. | هیچ نمی‌دانم.
 Ist halt so. | That's just how it is. | همین است که هست.
-Schau mer mal. | We'll see how it goes. | حالا ببینیم چه می‌شود.
-Passt schon. | It's fine, don't worry. | اشکالی ندارد.
 Ach was! | Oh, come off it! | برو بابا!
-Sozusagen. | So to speak. | به اصطلاح.
 Na, siehst du! | There you go! | دیدی گفتم!
-Wie dem auch sei. | Be that as it may. | به هر حال.
 Sei's drum. | Never mind. | بی‌خیالش.
-Was weiß ich. | Search me. | من چه می‌دانم.
-Ehrlich gesagt | to be honest | راستش را بخواهی
-unter uns gesagt | between you and me | بین خودمان بماند
-im Grunde genommen | basically | در اصل
-Wie heißt das noch gleich? | What's it called again? | اسمش چی بود؟
 Es liegt mir auf der Zunge. | It's on the tip of my tongue. | نوک زبانم است.
-Lass mich kurz überlegen. | Let me think for a second. | بگذار یک لحظه فکر کنم.
 Wie soll ich das sagen? | How shall I put it? | چطور بگویم؟
-Du, ich muss dir was erzählen. | Hey, I've got to tell you something. | ببین، باید یک چیزی برایت تعریف کنم.
 Stell dir das mal vor! | Just imagine that! | فکرش را بکن!
-Übrigens, bevor ich's vergesse: | By the way, before I forget: | راستی، تا یادم نرفته:
 Apropos Urlaub, habt ihr schon gebucht? | Speaking of holidays, have you booked yet? | حرف تعطیلات شد، جا رزرو کرده‌اید؟
-Das ist so eine Sache. | That's a tricky one. | این خودش حکایتی است.
-Wie man's nimmt. | Depends how you look at it. | بستگی دارد چطور نگاهش کنی.
 Kann man so oder so sehen. | You can see it either way. | هر دو جورش را می‌شود دید.
-Ich sag's mal so: | Let me put it this way: | بگذار این‌طور بگویم:
-Ich will ja nichts sagen, aber … | I don't want to say anything, but … | نمی‌خواهم چیزی بگویم، ولی …
 Wenn du mich fragst, lohnt sich das nicht. | If you ask me, it's not worth it. | اگر از من بپرسی، نمی‌ارزد.
-Das nur am Rande. | That's just by the way. | این را همین‌طور حاشیه‌ای گفتم.
 Lange Rede, kurzer Sinn: Wir bleiben hier. | Long story short: we're staying here. | خلاصه‌ی کلام: ما همین‌جا می‌مانیم.
-Wie gesagt, ich habe Zeit. | As I said, I've got time. | همان‌طور که گفتم، من وقت دارم.
-Na ja, halb so wild. | Well, it's not that bad. | حالا آن‌قدرها هم بد نیست.
 Ach, du weißt schon. | Oh, you know. | خودت که می‌دانی.
-Muss ja. | Can't complain, has to be. | می‌گذرد دیگر.
 Man lebt. | Still alive and kicking. | ای، نفسی می‌آید.
-Schön und gut, aber wer bezahlt das? | That's all very well, but who's paying? | همه‌ی این‌ها قبول، ولی پولش را کی می‌دهد؟
 Nicht, dass ich wüsste. | Not that I know of. | تا جایی که من خبر دارم، نه.
-Soweit ich weiß, ist er schon weg. | As far as I know, he's already left. | تا آنجا که می‌دانم، رفته است.
 Gesagt, getan. | No sooner said than done. | گفتن همان و انجام دادن همان.
-So, das wär's von meiner Seite. | Right, that's it from me. | خب، حرف من همین بود.
-Na dann, mach's mal gut. | Well then, you take care. | خب دیگر، مراقب خودت باش.
 Genau genommen war das gestern. | Strictly speaking, that was yesterday. | دقیقش را بخواهی دیروز بود.
-Irgendwie komisch, oder? | Kind of weird, isn't it? | یک‌جوری عجیب است، نه؟
 Jetzt mal im Ernst. | Seriously now. | حالا جدی.
-Wie auch immer, ich muss los. | Anyway, I've got to go. | خلاصه، من باید بروم.
 Ähm, wie war noch mal die Frage? | Um, what was the question again? | اِم، سؤال چی بود؟
-Also gut, fangen wir an. | All right then, let's get started. | خیلی خب، شروع کنیم.
-Ich meine, er hätte ja anrufen können. | I mean, he could have called. | منظورم این است که می‌توانست زنگ بزند.
 Das sagt man halt so. | It's just something people say. | همین‌طوری می‌گویند دیگر.
-Er benutzt ständig dasselbe Füllwort. | He keeps using the same filler word. | او مدام همان تکیه‌کلام را تکرار می‌کند.
 Nun ja, das ist Ansichtssache. | Well, that's a matter of opinion. | خب، این سلیقه‌ای است.
-Guck mal einer an! | Well, look at that! | به‌به، ببین کی را می‌بینیم!
 Moment mal. | Hang on a minute. | یک لحظه صبر کن.
-So oder so, wir müssen los. | Either way, we have to leave. | در هر صورت باید راه بیفتیم.
-Was ich noch sagen wollte: Danke. | What I also wanted to say: thank you. | یک چیز دیگر هم می‌خواستم بگویم: ممنون.

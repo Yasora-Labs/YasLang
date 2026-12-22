@@ -12,97 +12,41 @@ die Marinade | the marinade | مواد مزه‌دار کردن
 die Füllung | the filling | مواد داخل غذا
 die Beilage | the side dish | مخلفات کنار غذا
 die Vorspeise | the starter | پیش‌غذا
-der Eintopf | the stew | خورش یک‌قابلمه‌ای
-der Auflauf | the bake | غذای فرپز لایه‌ای
-die Resteverwertung | the use of leftovers | استفاده از غذای مانده
-die Hausmannskost | the home cooking | غذای خانگی ساده
-der Kochtipp | the cooking tip | ترفند آشپزی
-das Küchengeheimnis | the kitchen secret | رمز آشپزی
-die Kochkunst | the culinary art | هنر آشپزی
-das Gericht | the dish | غذا
 Wasser zum Kochen bringen | to bring water to the boil | آب را به جوش آوردن
-die Hitze reduzieren | to turn down the heat | شعله را کم کردن
 auf kleiner Flamme köcheln lassen | to let it simmer on a low heat | با شعلهٔ کم ملایم پختن
-die Zwiebeln glasig dünsten | to sweat the onions until translucent | پیاز را تفت دادن تا شفاف شود
-das Fleisch scharf anbraten | to sear the meat | گوشت را روی حرارت زیاد سرخ کردن
 mit Brühe ablöschen | to deglaze with stock | با آب گوشت دیگ را نم زدن
-die Soße eindicken | to thicken the sauce | سس را غلیظ کردن
 gut umrühren | to stir well | خوب هم زدن
 etwas abschmecken | to season to taste | چشیدن و مزه را تنظیم کردن
-das Gemüse blanchieren | to blanch the vegetables | سبزی را کوتاه در آب جوش زدن
-die Nudeln abgießen | to drain the pasta | ماکارونی را آبکش کردن
-die Eier aufschlagen | to crack the eggs | تخم‌مرغ شکستن
-das Eiweiß steif schlagen | to beat the egg whites stiff | سفیدهٔ تخم‌مرغ را فرم دادن
-die Zutaten vermengen | to mix the ingredients | مواد را با هم قاطی کردن
-das Essen warm halten | to keep the food warm | غذا را گرم نگه داشتن
 etwas über Nacht ziehen lassen | to leave something to marinate overnight | چیزی را شب تا صبح خواباندن
-die Soße passieren | to strain the sauce | سس را از صافی رد کردن
 nach Gefühl kochen | to cook by instinct | چشمی آشپزی کردن
 ein Rezept abwandeln | to adapt a recipe | دستور پخت را تغییر دادن
 den Teller anrichten | to plate up | غذا را در بشقاب چیدن
-das Essen aufwärmen | to reheat the food | غذا را دوباره گرم کردن
-die Portionen verdoppeln | to double the quantities | مقدار مواد را دو برابر کردن
 Das brennt gleich an! | That's about to burn! | الان ته می‌گیرد!
 Mir ist das Essen total missraten. | The meal turned out a total disaster. | غذایم حسابی خراب شد.
-Da läuft mir das Wasser im Mund zusammen. | That makes my mouth water. | آب از دهانم راه افتاد.
 Ich habe das aus dem Ärmel geschüttelt. | I just whipped that up. | سرپایی سرهمش کردم.
-Er bringt nicht mal ein Spiegelei zustande. | He can't even manage a fried egg. | یک نیمرو هم بلد نیست.
 Das schmeckt wie bei Muttern. | It tastes just like mum's cooking. | مزهٔ دستپخت مامان را می‌دهد.
-Heute bleibt die Küche kalt. | No cooking today. | امروز از پخت‌وپز خبری نیست.
 Das ist ein gefundenes Fressen. | That's a real gift. | این لقمهٔ آماده است.
-Ich habe den Braten gerochen. | I smelled a rat. | بو بردم قضیه چیست.
 Jetzt haben wir die Suppe auszulöffeln. | Now we have to face the consequences. | حالا باید تاوانش را بدهیم.
 seinen Senf dazugeben | to put in one's two pence worth | اظهار فضل کردن
-Was gibt's heute zu futtern? | What's for grub today? | امروز چی داریم بخوریم؟
 Wie lange muss das noch köcheln? | How much longer does this need to simmer? | این چقدر دیگر باید بجوشد؟
 Hast du schon Salz drangemacht? | Have you added salt yet? | نمک زدی؟
-Die Soße ist mir zu dünn geraten. | The sauce came out too thin for my liking. | سسم زیادی آبکی شد.
 Misch das Mehl erst mit etwas kaltem Wasser an. | Mix the flour with a little cold water first. | اول آرد را با کمی آب سرد حل کن.
-Gib die Gewürze erst zum Schluss dazu. | Add the spices only at the end. | ادویه‌ها را آخر سر اضافه کن.
 Rühr ständig um, damit nichts ansetzt. | Keep stirring so nothing sticks. | مدام هم بزن تا ته نگیرد.
-Deck den Topf ab und lass es ziehen. | Cover the pot and let it stand. | در قابلمه را بگذار تا جا بیفتد.
 Stich mal rein, ob die Kartoffeln gar sind. | Poke them to see if the potatoes are done. | چنگال بزن ببین سیب‌زمینی پخته.
-Das Rezept reicht für vier Personen. | The recipe serves four. | این دستور برای چهار نفر است.
 Hast du die Menge nach Augenmaß genommen? | Did you just eyeball the amount? | مقدارش را چشمی ریختی؟
-Ich koche am liebsten ohne Rezept. | I prefer cooking without a recipe. | ترجیح می‌دهم بدون دستور پخت آشپزی کنم.
 Kochst du heute oder ich? | Are you cooking today, or am I? | امروز تو می‌پزی یا من؟
 Kannst du mir beim Schnippeln helfen? | Can you help me with the chopping? | کمکم می‌کنی خرد کنم؟
-Zuerst die Zwiebeln, dann der Knoblauch. | Onions first, then garlic. | اول پیاز، بعد سیر.
 Sonst wird der Knoblauch bitter. | Otherwise the garlic turns bitter. | وگرنه سیر تلخ می‌شود.
-Lass den Braten vor dem Anschneiden kurz ruhen. | Let the roast rest briefly before carving. | قبل از بریدن، کباب را کمی به حال خودش بگذار.
 Ich habe zu viel Chili erwischt. | I've put in too much chilli. | فلفلش زیادی شد.
-Mit etwas Zitrone wird es frischer. | A little lemon makes it fresher. | با کمی لیمو تازه‌تر می‌شود.
 Man kann die Butter durch Öl ersetzen. | You can use oil instead of butter. | می‌شود به جای کره روغن ریخت.
-Das Gericht lässt sich gut vorbereiten. | The dish can easily be made ahead. | این غذا را می‌شود خوب از قبل آماده کرد.
 Am nächsten Tag schmeckt es sogar noch besser. | It tastes even better the next day. | روز بعد حتی خوشمزه‌تر هم می‌شود.
-Reste friere ich portionsweise ein. | I freeze leftovers in portions. | غذای اضافه را وعده‌ای فریز می‌کنم.
 Ich koche immer gleich für zwei Tage. | I always cook for two days at once. | همیشه یک‌جا برای دو روز می‌پزم.
 Die Anleitung war leider total ungenau. | Sadly the instructions were really vague. | متأسفانه دستورالعمل اصلاً دقیق نبود.
-Kannst du mir das Rezept weitergeben? | Can you pass me the recipe? | دستور پختش را به من می‌دهی؟
 Wo hast du so gut kochen gelernt? | Where did you learn to cook so well? | از کجا این‌قدر خوب آشپزی یاد گرفتی؟
-Meine Oma hat nie abgewogen. | My grandma never weighed anything. | مادربزرگم هیچ‌وقت چیزی را وزن نمی‌کرد.
 Ohne Frühstück bin ich zu nichts zu gebrauchen. | I'm useless without breakfast. | بدون صبحانه از من هیچ کاری برنمی‌آید.
-Das Video erklärt jeden Schritt ganz genau. | The video explains every step in detail. | ویدیو هر مرحله را دقیق توضیح می‌دهد.
 Sag Bescheid, wenn das Wasser kocht. | Let me know when the water boils. | آب که جوش آمد خبرم کن.
-die Kochzutat | the cooking ingredient | مادهٔ لازم برای آشپزی
-die Gemüsebrühe | the vegetable stock | آب سبزیجات
-das Püree | the mash | پوره
-die Panade | the breadcrumb coating | روکش سوخاری
 Reis ausquellen lassen | to let the rice absorb the water | گذاشتن تا برنج دم بکشد
 den Fisch in Mehl wenden | to coat the fish in flour | ماهی را در آرد غلتاندن
 Teig dünn ausrollen für die Teigtaschen | to roll out thin dough for dumplings | خمیر نازک برای پیراشکی پهن کردن
-die Kräuter untermischen | to fold in the herbs | سبزی معطر را قاطی کردن
 etwas in Würfel schneiden | to dice something | چیزی را نگینی خرد کردن
-das Fett abschöpfen | to skim off the fat | چربی رویش را گرفتن
-die Pfanne schwenken | to toss the pan | ماهیتابه را تاب دادن
-mit dem Deckel abdecken | to cover with the lid | در ظرف را گذاشتن
-kurz aufkochen lassen | to bring briefly to the boil | گذاشتن تا یک جوش بزند
-die Kochplatte vorwärmen | to warm up the hotplate | صفحهٔ اجاق را گرم کردن
-das Kochbuch | the cookbook | کتاب آشپزی
-der Hobbykoch | the amateur cook | آشپز تفننی
-die Zwiebeln goldbraun rösten | to fry the onions golden brown | پیازداغ درست کردن
-den Reis dämpfen | to steam the rice | برنج را دم کردن
-das Mittagessen vorkochen | to pre-cook lunch | ناهار را از قبل پختن
-Das Wasser ist schon halb verkocht. | Half the water has already boiled away. | نصف آب تبخیر شده.
 Beim Zwiebelschneiden muss ich immer heulen. | I always cry when chopping onions. | موقع خرد کردن پیاز همیشه اشکم درمی‌آید.
-Improvisieren muss man beim Kochen können. | You have to be able to improvise when cooking. | در آشپزی باید بلد بود بداهه کار کرد.

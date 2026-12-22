@@ -12,13 +12,6 @@ die Stadtbücherei | the public library | کتابخانه‌ی شهر
 das Fundbüro | the lost property office | دفتر اشیای پیداشده
 die Polizeiwache | the police station | کلانتری
 die Einkaufspassage | the shopping arcade | پاساژ
-das Gewerbegebiet | the business park | شهرک صنعتی و تجاری
-die Grünanlage | the public green space | فضای سبز
-der Zebrastreifen | the zebra crossing | خط عابر پیاده
-der Bürgersteig | the pavement | پیاده‌رو
-die Straßenlaterne | the street lamp | چراغ خیابان
-der Brunnen | the fountain | حوض آب‌نما
-das Denkmal | the monument | بنای یادبود
 in der Stadt wohnen | to live in town | در شهر زندگی کردن
 aufs Land ziehen | to move to the countryside | به روستا نقل مکان کردن
 durch die Gassen schlendern | to stroll through the alleys | در کوچه‌ها قدم زدن
@@ -26,83 +19,34 @@ einen Schaufensterbummel machen | to go window-shopping | ویترین تماش�
 Besorgungen erledigen | to run errands | خریدها و کارها را انجام دادن
 sich behördlich anmelden | to register with the authorities | نشانی خود را رسمی ثبت کردن
 zentral gelegen sein | to be centrally located | در مرکز بودن
-das Stadtbild prägen | to shape the look of the city | چهره‌ی شهر را ساختن
 ein Viertel aufwerten | to upgrade a neighbourhood | محله‌ای را بازسازی و گران‌پسند کردن
-die Stadt erkunden | to explore the city | شهر را کشف کردن
 sich ins Getümmel stürzen | to plunge into the crowd | دل به شلوغی زدن
 den Stadtplan lesen | to read the street map | نقشه‌ی شهر را خواندن
 an der Ecke stehen | to stand on the corner | سر نبش ایستادن
 eine Verabredung in der Stadt haben | to be meeting someone in town | در شهر قرار داشتن
 einen Parkschein ziehen | to get a parking ticket from the machine | از دستگاه قبض پارک گرفتن
 auf der anderen Straßenseite liegen | to be across the road | آن طرف خیابان بودن
-Müll in den Behälter werfen | to put litter in the bin | زباله را در سطل انداختن
-die Behördengänge erledigen | to deal with the official errands | کارهای اداری را انجام دادن
-den Überblick behalten | to keep track of where you are | تصویر کلی را از دست ندادن
-in Laufnähe sein | to be within walking distance | تا آنجا پیاده رفتنی بودن
-sich heimisch fühlen | to feel at home | احساس آشنایی و تعلق کردن
-auf den Beinen sein | to be out and about | سرپا و در رفت‌وآمد بودن
-der Kiez | the local neighbourhood | محله‌ی خودمانی
-die Kneipenmeile | the bar strip | راسته‌ی کافه و میخانه
 Hier steppt der Bär. | This place is buzzing. | اینجا حسابی غلغله است.
-Abends werden hier die Bürgersteige hochgeklappt. | This place is dead after dark. | شب که می‌شود اینجا سوت‌وکور است.
 Die Gegend hat ihren eigenen Charme. | The area has a charm of its own. | این منطقه حال‌وهوای خاص خودش را دارد.
-Ich kenne das Viertel wie meine Westentasche. | I know the neighbourhood like the back of my hand. | این محله را مثل کف دستم می‌شناسم.
 Die Stadt schläft nie. | The city never sleeps. | این شهر هیچ‌وقت نمی‌خوابد.
-Mitten im Zentrum, besser geht's nicht. | Right in the centre, you couldn't ask for more. | درست وسط شهر، بهتر از این نمی‌شود.
 Wo befindet sich das Bürgeramt? | Where is the citizens' office? | اداره‌ی خدمات شهروندی کجاست؟
-Gibt es in der Nähe eine öffentliche Toilette? | Is there a public toilet nearby? | این نزدیکی سرویس بهداشتی عمومی هست؟
 Welches Viertel würden Sie zum Wohnen empfehlen? | Which district would you recommend for living in? | کدام محله را برای زندگی پیشنهاد می‌کنید؟
-Hat der Supermarkt sonntags offen? | Is the supermarket open on Sundays? | سوپرمارکت یکشنبه‌ها باز است؟
 Wo ist hier der nächste Briefkasten? | Where's the nearest postbox? | نزدیک‌ترین صندوق پست کجاست؟
-Ist die Gegend nachts sicher? | Is the area safe at night? | این منطقه شب‌ها امن است؟
 Seit wann wohnst du in dieser Ecke? | How long have you lived round here? | از کی این طرف‌ها زندگی می‌کنی؟
-An welchem Tag ist hier Wochenmarkt? | What day is the weekly market here? | بازار هفتگی اینجا چه روزی است؟
 Die Mieten in der Innenstadt sind kaum bezahlbar. | Rents in the centre are hardly affordable. | اجاره در مرکز شهر تقریباً از توان خارج است.
-Unser Viertel hat sich stark verändert. | Our neighbourhood has changed a lot. | محله‌ی ما خیلی عوض شده.
 Früher stand hier eine Fabrik. | There used to be a factory here. | قبلاً اینجا کارخانه بود.
-Der Bäcker an der Ecke hat dichtgemacht. | The bakery on the corner has shut down. | نانوایی سر کوچه تعطیل شده.
 Im Gegensatz zum Zentrum ist es hier ruhig. | Unlike the centre, it's quiet here. | برخلاف مرکز شهر اینجا آرام است.
-Die Stadt lässt den Platz neu gestalten. | The city is having the square redesigned. | شهرداری دارد میدان را از نو طراحی می‌کند.
 Hier fehlt es an Grünflächen. | There's a lack of green space here. | اینجا فضای سبز کم است.
-Der Verkehrslärm geht mir auf den Geist. | The traffic noise drives me mad. | سروصدای ترافیک کلافه‌ام می‌کند.
 Die Bänke im Park sind frisch gestrichen. | The park benches have just been painted. | نیمکت‌های پارک تازه رنگ شده‌اند.
-Am Wochenende ist die Zone für Autos gesperrt. | The zone is closed to cars at weekends. | آخر هفته‌ها ورود ماشین به آن محدوده ممنوع است.
 Nach dem Umzug musste ich mich erst zurechtfinden. | After moving I had to find my feet first. | بعد از اسباب‌کشی تازه باید جا می‌افتادم.
-Von hier erreicht man alles bequem. | Everything's easy to reach from here. | از اینجا به همه‌جا راحت دسترسی هست.
 Die Geschäfte schließen um acht. | The shops close at eight. | مغازه‌ها ساعت هشت می‌بندند.
-Das Kaufhaus hat eine Dachterrasse. | The department store has a roof terrace. | فروشگاه بزرگ تراس روی بام دارد.
 In der Gasse hinter dem Dom gibt es ein nettes Café. | There's a nice café in the lane behind the cathedral. | در کوچه‌ی پشت کلیسای جامع یک کافه‌ی دنج هست.
-Die Stadt ist in den letzten Jahren rasant gewachsen. | The city has grown rapidly in recent years. | شهر در سال‌های اخیر با سرعت سرسام‌آوری بزرگ شده.
 Viele Pendler wohnen im Umland. | Many commuters live in the surrounding area. | خیلی از کسانی که سر کار رفت‌وآمد دارند در اطراف شهر زندگی می‌کنند.
-Die Innenstadt stirbt langsam aus. | The city centre is slowly dying. | مرکز شهر دارد کم‌کم از رونق می‌افتد.
 Ohne Nahversorgung ist man aufs Auto angewiesen. | Without local shops you depend on a car. | وقتی مغازه‌ی محلی نباشد آدم محتاج ماشین است.
-Ich habe mein Portemonnaie im Fundbüro abgeholt. | I collected my wallet from the lost property office. | کیف پولم را از دفتر اشیای پیداشده گرفتم.
 Die Straße wurde nach einer Dichterin benannt. | The street was named after a woman poet. | خیابان را به نام یک بانوی شاعر نام‌گذاری کرده‌اند.
-Zwischen den Hochhäusern komme ich mir winzig vor. | I feel tiny among the tower blocks. | بین برج‌ها خودم را خیلی کوچک حس می‌کنم.
 Kleinstädte haben auch ihre Vorzüge. | Small towns have their advantages too. | شهرهای کوچک هم خوبی‌های خودشان را دارند.
-Hier kennt jeder jeden. | Everyone knows everyone here. | اینجا همه همدیگر را می‌شناسند.
 Die Baustelle am Bahnhof wird nie fertig. | The building site at the station never gets finished. | کارگاه ساختمانی کنار ایستگاه هیچ‌وقت تمام نمی‌شود.
-Nach Feierabend ist die Innenstadt rappelvoll. | After work the city centre is jam-packed. | بعد از ساعت کاری مرکز شهر کیپ تا کیپ است.
 Bei schönem Wetter sitzt halb München an der Isar. | In fine weather half of Munich sits by the Isar. | وقتی هوا خوب است نصف مونیخ کنار رودخانه‌ی ایزار می‌نشیند.
-Ich treffe dich unter der großen Bahnhofsuhr. | I'll meet you under the big station clock. | زیر ساعت بزرگ ایستگاه می‌بینمت.
 Die Ampel an der Schule wurde endlich aufgestellt. | The lights by the school have finally been installed. | بالاخره کنار مدرسه چراغ راهنما نصب کردند.
-Nachts beleuchtet man das Schloss. | The palace is lit up at night. | شب‌ها کاخ را نورپردازی می‌کنند.
-die Stadtmauer | the city wall | حصار شهر
-der Kirchturm | the church tower | برج کلیسا
-die Litfaßsäule | the advertising column | ستون آگهی
-die Parkbank | the park bench | نیمکت پارک
-der Spielplatz | the playground | زمین بازی
-die Bushaltebucht | the bus lay-by | تورفتگی ایستگاه اتوبوس
-das Hochhaus | the high-rise building | ساختمان بلندمرتبه
-die Stadtverwaltung | the city administration | مدیریت شهری
-der Wochenmarkt | the weekly market | بازار هفتگی
-die Zwischennutzung | temporary use of an empty building | استفاده‌ی موقت از ساختمان خالی
-einen Antrag beim Amt stellen | to submit an application at the office | در اداره درخواست ثبت کردن
-eine Wartenummer ziehen | to take a queue ticket | شماره‌ی نوبت گرفتن
-in die Stadt fahren | to go into town | به مرکز شهر رفتن
-um den Block gehen | to walk round the block | دور محله یک دور زدن
-an jeder Ecke | on every corner | سر هر کوچه
 Bei uns im Viertel ist immer was los. | There's always something going on in our area. | در محله‌ی ما همیشه یک خبری هست.
-Ich muss noch kurz zur Post. | I just need to pop to the post office. | باید یک سر تا پست بروم.
 Kennst du hier einen guten Friseur? | Do you know a good hairdresser round here? | این طرف‌ها آرایشگر خوب می‌شناسی؟
-Das Rathaus ist freitagnachmittags geschlossen. | The town hall is closed on Friday afternoons. | شهرداری بعدازظهر جمعه تعطیل است.

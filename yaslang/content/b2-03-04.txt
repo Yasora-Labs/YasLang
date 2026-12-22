@@ -12,21 +12,11 @@ die Nervosität | nervousness | دستپاچگی
 die Erholung | recovery and rest | تجدید قوا
 die Auszeit | time out | وقفه برای استراحت
 die Achtsamkeit | mindfulness | ذهن‌آگاهی
-die Atemübung | breathing exercise | تمرین تنفس
-die Muße | leisure | فراغت خاطر
-das Nickerchen | nap | چرت
-das Wellnesswochenende | spa weekend | آخرهفته‌ی تن‌آسایی و اسپا
-der Feierabend | end of the working day | پایان کار روزانه
-der Stressfaktor | source of stress | عامل استرس
-das Hamsterrad | treadmill of daily routine | دور باطلِ روزمرگی
-die Pausentaste | pause button | دکمه‌ی توقف
 unter Strom stehen | to be wired | سراپا تنش بودن
 an seine Grenzen stoßen | to reach your limits | به آخر توان خود رسیدن
 Stress abbauen | to reduce stress | استرس را کم کردن
 neue Kraft tanken | to recharge your batteries | دوباره انرژی گرفتن
 zur Ruhe kommen | to settle down and rest | آرام گرفتن
-die Seele baumeln lassen | to unwind completely | دل و جان را رها کردن
-die Beine hochlegen | to put your feet up | پاها را دراز کردن و استراحت کردن
 einen Gang zurückschalten | to slow down a gear | کمی از سرعت کار کاستن
 abends schlecht abschalten können | to struggle to switch off in the evening | شب‌ها نتوانستن ذهن را خاموش کردن
 sich eine Verschnaufpause gönnen | to treat yourself to a breather | به خود مجال نفس کشیدن دادن
@@ -36,74 +26,27 @@ den Kopf frei bekommen | to clear your head | ذهن را خالی کردن
 tief durchatmen | to take a deep breath | نفس عمیق کشیدن
 Grenzen setzen | to set boundaries | حد و مرز تعیین کردن
 Aufgaben abgeben | to delegate tasks | کارها را به دیگران سپردن
-in Zeitnot geraten | to run short of time | وقت کم آوردن
-sich verrückt machen lassen | to let yourself be driven crazy | از حرف و عجله‌ی دیگران دستپاچه شدن
-auf dem Zahnfleisch gehen | to be on your last legs | از پا افتادن
-am Rad drehen | to be going round the bend | قاطی کردن
-das Handy stumm schalten | to mute your phone | گوشی را بی‌صدا کردن
-in der Hängematte dösen | to doze in the hammock | توی ننو چرت زدن
-ein heißes Bad nehmen | to take a hot bath | حمام آب داغ گرفتن
-früh zu Bett gehen | to have an early night | زود خوابیدن
 Ich bin total ausgepowert. | I'm completely drained. | باطری‌ام پاک خالی شده.
 Mir wächst alles über den Kopf. | It's all getting too much for me. | همه‌چیز از سرم گذشته.
-Bei mir ist gerade Land unter. | I'm completely swamped right now. | الان زیر کار غرق شده‌ام.
 Ich weiß nicht, wo mir der Kopf steht. | I don't know whether I'm coming or going. | سرم آن‌قدر شلوغ است که نمی‌دانم دست کجا بند کنم.
-Mein Akku ist leer. | My batteries are flat. | دیگر جانی برایم نمانده.
 Jetzt mach mal halblang! | Now take it easy! | حالا این‌قدر هم شلوغش نکن!
-Komm erst mal runter. | Calm down first. | اول کمی آرام بگیر.
 Mach dich nicht so verrückt. | Don't get so worked up. | این‌قدر خودت را اذیت نکن.
-Immer mit der Ruhe! | Easy does it! | یواش، عجله نکن!
 Ich brauche dringend Tapetenwechsel. | I badly need a change of scenery. | حسابی به تغییر آب‌وهوا احتیاج دارم.
-Heute mache ich blau. | I'm skiving off today. | امروز جیم می‌شوم.
 Ich liege heute nur auf der faulen Haut. | I'm just lazing about today. | امروز فقط می‌خواهم لم بدهم.
-Meine Nerven liegen blank. | My nerves are raw. | اعصابم به مویی بند است.
 Ich bin reif für die Insel. | I really need a holiday. | دلم لک زده برای یک تعطیلات درست‌وحسابی.
-Alles halb so wild. | It's not as bad as all that. | آن‌قدرها هم فاجعه نیست.
 Wie schaltest du nach der Arbeit ab? | How do you switch off after work? | بعد از کار چطور ذهنت را آزاد می‌کنی؟
 Gönn dir doch mal eine Pause. | Give yourself a break. | یک کم به خودت استراحت بده.
-Seit Wochen schlafe ich kaum durch. | I've hardly slept through the night for weeks. | هفته‌هاست شب‌ها خوابم تکه‌تکه است.
 Der Termindruck macht mir zu schaffen. | The deadline pressure is getting to me. | فشار مهلت‌ها اذیتم می‌کند.
-Ich kann einfach nicht mehr. | I simply can't go on. | دیگر واقعاً نمی‌کشم.
 Am Wochenende bleibt der Laptop zu. | The laptop stays shut at the weekend. | آخر هفته لپ‌تاپ را باز نمی‌کنم.
-Beim Gärtnern vergesse ich alle Sorgen. | When I'm gardening I forget all my worries. | موقع باغبانی همه‌ی غصه‌هایم یادم می‌رود.
 Ein Spaziergang wirkt manchmal Wunder. | A walk can sometimes work wonders. | یک پیاده‌روی گاهی معجزه می‌کند.
-Der Arzt hat mir zu mehr Ruhe geraten. | The doctor advised me to get more rest. | دکتر توصیه کرده بیشتر استراحت کنم.
 Ich habe mich für einen Yogakurs angemeldet. | I've signed up for a yoga course. | در کلاس یوگا ثبت‌نام کرده‌ام.
-Mein Nacken ist völlig verspannt. | My neck is completely stiff. | گردنم پاک گرفته.
 Bevor du antwortest, zähl bis zehn. | Count to ten before you answer. | قبل از جواب دادن تا ده بشمار.
-Nach dem Urlaub war der Stress sofort wieder da. | The stress was back as soon as the holiday ended. | بعد از تعطیلات استرس فوراً برگشت.
 Ich muss lernen, Fünfe gerade sein zu lassen. | I need to learn to let things slide. | باید یاد بگیرم گاهی سخت نگیرم.
-Lass uns die Arbeit gerechter verteilen. | Let's share out the work more fairly. | بیا کار را عادلانه‌تر تقسیم کنیم.
 Ich nehme mir bewusst Zeit für mich. | I deliberately make time for myself. | آگاهانه برای خودم وقت می‌گذارم.
 Dauerstress kann krank machen. | Constant stress can make you ill. | استرس دائمی می‌تواند آدم را بیمار کند.
-Sie steht kurz vor einem Burnout. | She's on the verge of burnout. | در آستانه‌ی فرسودگی شغلی است.
 Er hat sich krankschreiben lassen. | He's got himself signed off sick. | مرخصی استعلاجی گرفته است.
-Bei leiser Musik kann ich wunderbar entspannen. | I can relax beautifully with soft music on. | با موسیقی ملایم خیلی خوب آرام می‌شوم.
 Die Sauna ist mein Ausgleich zum Bürojob. | The sauna is my counterbalance to office work. | سونا راه من برای جبران خستگی کار اداری است.
-Ich habe mir den Nachmittag freigenommen. | I've taken the afternoon off. | بعدازظهر را مرخصی گرفته‌ام.
 Kannst du mir heute etwas abnehmen? | Can you take something off my hands today? | امروز می‌توانی بخشی از کارم را به عهده بگیری؟
-Schlaf erst mal eine Nacht darüber. | Sleep on it first. | اول یک شب رویش بخواب.
 Die Kinder halten mich ganz schön auf Trab. | The kids really keep me on my toes. | بچه‌ها حسابی نمی‌گذارند یک جا بنشینم.
-Ich komme vor lauter Arbeit zu nichts. | I'm so busy I can't get anything else done. | از بس کار دارم به هیچ‌چیز دیگری نمی‌رسم.
 Endlich kann ich wieder aufatmen. | At last I can breathe again. | بالاخره می‌توانم نفس راحتی بکشم.
-stressresistent | able to cope with stress | مقاوم در برابر استرس
-ausgeruht | well rested | استراحت‌کرده و سرحال
-übernächtigt | bleary from lack of sleep | خواب‌زده و خسته از بی‌خوابی
-abgehetzt | rushed off your feet | نفس‌بریده از عجله
-tiefenentspannt | totally chilled | کاملاً ریلکس
-zermürbend | gruelling | فرساینده
-wohltuend | soothing | تسکین‌بخش
-überlastet | overloaded | زیر بار سنگین
-beruhigend | calming | آرام‌بخش
-hektisch | hectic | پرشتاب و شلوغ
-gemächlich | leisurely | سرِ فرصت و آرام
-angeschlagen | run-down | کم‌بنیه و ازحال‌رفته
-die Stressbewältigung | stress management | مدیریت استرس
-der Entspannungstee | relaxing herbal tea | دمنوش آرامش‌بخش
-die Reizüberflutung | sensory overload | بمباران محرک‌ها
-die Ruheoase | oasis of calm | گوشه‌ی دنج و آرام
-die Entschleunigung | slowing down the pace of life | آهسته کردن ضرباهنگ زندگی
-die Ruhepause | rest break | استراحت کوتاه
-Ich schalte jetzt auf Durchzug. | I'm just going to let it all wash over me now. | دیگر از این گوش می‌گیرم و از آن گوش در می‌کنم.
 Atme erst einmal tief aus. | Breathe out deeply first. | اول یک بازدم عمیق بکش.
-Wann hattest du zuletzt richtig frei? | When did you last have proper time off? | آخرین بار کی درست‌وحسابی تعطیل بودی؟

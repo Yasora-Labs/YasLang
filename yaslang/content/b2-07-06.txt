@@ -12,20 +12,11 @@ die Ankunftshalle | the arrivals hall | سالن ورود
 die Zwischenlandung | the stopover | توقف میان‌راهی
 der Direktflug | the direct flight | پرواز مستقیم
 der Flugbegleiter | the flight attendant | مهماندار
-die Start- und Landebahn | the runway | باند فرودگاه
-die Turbulenz | turbulence | تکان‌های هوایی
-die Sauerstoffmaske | the oxygen mask | ماسک اکسیژن
-die Schwimmweste | the life jacket | جلیقه‌ی نجات
-der Gangplatz | the aisle seat | صندلی کنار راهرو
-die Überbuchung | overbooking | فروش بیش از ظرفیت
-der Jetlag | jet lag | خستگی ناشی از اختلاف ساعت
 online einchecken | to check in online | آنلاین کارت پرواز گرفتن
 den Koffer aufgeben | to check in your suitcase | چمدان را تحویل دادن
 durch die Sicherheitskontrolle gehen | to go through security | از بازرسی امنیتی رد شدن
-die Flüssigkeiten auspacken | to take out your liquids | مایعات را از کیف درآوردن
 am Gate warten | to wait at the gate | دم گیت منتظر ماندن
 an Bord gehen | to board | سوار هواپیما شدن
-die Sitzlehne hochstellen | to put your seat upright | پشتی صندلی را صاف کردن
 in den Flugmodus schalten | to switch to flight mode | گوشی را روی حالت پرواز گذاشتن
 pünktlich abheben | to take off on time | سر وقت بلند شدن
 sanft aufsetzen | to touch down gently | نرم روی باند نشستن
@@ -35,72 +26,27 @@ den Flug umbuchen | to rebook the flight | پرواز را تغییر دادن
 einen Flug annullieren | to cancel a flight | پرواز را لغو کردن
 für das Übergepäck zahlen | to pay for excess baggage | هزینه‌ی اضافه‌بار دادن
 den Anschlussflug erreichen | to make the connecting flight | به پرواز بعدی رسیدن
-eine Verlustmeldung aufgeben | to file a lost-property report | گمشدن بار را ثبت کردن
-unter Flugangst leiden | to suffer from a fear of flying | ترس از پرواز داشتن
-die Uhr umstellen | to change your watch | ساعت را تنظیم کردن
-jemanden vom Flughafen abholen | to pick someone up from the airport | از فرودگاه دنبال کسی رفتن
-die Gewichtsgrenze überschreiten | to exceed the weight limit | از سقف وزن گذشتن
-für den Flug Entschädigung verlangen | to claim compensation for the flight | بابت پرواز غرامت خواستن
-auf den letzten Drücker kommen | to arrive at the last minute | دقیقه‌ی نود رسیدن
-eine halbe Ewigkeit anstehen | to queue for ages | یک عمر در صف ایستادن
-die Holzklasse | cattle class | بلیت ارزان و تنگ اقتصادی
 Guten Flug! | Have a good flight! | سفر به‌خیر!
-Ich habe das Gefühl, meine innere Uhr spinnt. | My body clock feels all over the place. | انگار ساعت بدنم قاطی کرده.
 Der Flug geht in aller Herrgottsfrühe. | The flight leaves at an ungodly hour. | پرواز کله‌ی سحر است.
-Mir sind die Ohren zugefallen. | My ears have popped. | گوشم گرفته.
 Darf ich Ihren Pass und das Ticket sehen? | May I see your passport and ticket? | می‌شود گذرنامه و بلیتتان را ببینم؟
-Haben Sie Ihren Koffer selbst gepackt? | Did you pack your suitcase yourself? | چمدانتان را خودتان بسته‌اید؟
 Bitte legen Sie den Laptop in eine separate Wanne. | Please put your laptop in a separate tray. | لطفاً لپ‌تاپ را در سینی جدا بگذارید.
-Nehmen Sie bitte auch den Gürtel ab. | Please take your belt off too. | لطفاً کمربندتان را هم باز کنید.
 Ihr Koffer ist drei Kilo zu schwer. | Your case is three kilos over. | چمدانتان سه کیلو اضافه دارد.
-Das Boarding beginnt in zwanzig Minuten. | Boarding starts in twenty minutes. | سوار شدن بیست دقیقه‌ی دیگر شروع می‌شود.
 Letzter Aufruf für den Flug nach Lissabon. | Last call for the flight to Lisbon. | آخرین اعلان برای پرواز لیسبون.
-Der Flug wurde auf unbestimmte Zeit verschoben. | The flight has been delayed indefinitely. | پرواز تا اطلاع ثانوی به تعویق افتاده.
 Wegen dichten Nebels kann nicht gelandet werden. | It's impossible to land because of thick fog. | به‌خاطر مه غلیظ امکان فرود نیست.
-Bitte stellen Sie das Rauchen ein und schnallen Sie sich an. | Please stop smoking and fasten your seatbelts. | لطفاً سیگار را خاموش کنید و کمربند ببندید.
 Möchten Sie lieber Hähnchen oder Pasta? | Would you prefer chicken or pasta? | مرغ میل دارید یا پاستا؟
-Kann ich noch eine Decke haben? | Could I have another blanket? | می‌شود یک پتوی دیگر بدهید؟
 Könnten wir die Plätze tauschen? | Could we swap seats? | می‌شود جایمان را عوض کنیم؟
-Wann landen wir ungefähr? | Roughly when do we land? | تقریباً کی می‌نشینیم؟
 Wo muss ich für den Anschlussflug hin? | Where do I go for my connecting flight? | برای پرواز بعدی کجا بروم؟
-Wird mein Gepäck durchgecheckt? | Is my luggage checked through? | بارم تا مقصد نهایی می‌رود؟
 Mein Koffer ist nicht angekommen. | My suitcase hasn't arrived. | چمدانم نرسیده.
-Mein Gepäck wurde beschädigt. | My luggage has been damaged. | چمدانم آسیب دیده.
 Wohin schicken Sie den Koffer nach? | Where will you send the suitcase on to? | چمدان را کجا برایم می‌فرستید؟
-Steht mir eine Hotelübernachtung zu? | Am I entitled to a night in a hotel? | حق دارم یک شب هتل بگیرم؟
 Ich habe meinen Anschluss verpasst, was nun? | I've missed my connection, what now? | پرواز بعدی‌ام را از دست دادم، حالا چه کنم؟
-Gibt es noch freie Plätze auf der Abendmaschine? | Are there any seats left on the evening flight? | پرواز عصر هنوز جای خالی دارد؟
 Ich hätte gern einen Platz am Notausgang. | I'd like an emergency exit seat. | یک صندلی کنار درِ اضطراری می‌خواهم.
-Die Beinfreiheit ist eine Zumutung. | The legroom is a joke. | جای پا واقعاً افتضاح است.
 Das Baby hat den ganzen Flug geschrien. | The baby screamed the whole flight. | بچه تمام مسیر گریه کرد.
-Beim Landeanflug hat es ganz schön gewackelt. | It got quite bumpy on the approach. | موقع فرود حسابی تکان خورد.
 Wir kreisen noch, die Landebahn ist belegt. | We're still circling; the runway's occupied. | هنوز داریم دور می‌زنیم، باند اشغال است.
-Die Crew hat kurzfristig gewechselt. | There was a last-minute crew change. | خدمه در آخرین لحظه عوض شدند.
 Am Flughafen kostet ein Wasser ein Vermögen. | A bottle of water costs a fortune at the airport. | در فرودگاه یک بطری آب کلی قیمت دارد.
-Im Duty-free habe ich ein Parfüm gekauft. | I bought a perfume in duty free. | در فروشگاه معاف از عوارض یک عطر خریدم.
 Ich mache mich lieber früh auf den Weg. | I'd rather set off early. | ترجیح می‌دهم زود راه بیفتم.
-Mein Visum läuft bald ab, ich muss es verlängern. | My visa expires soon, I need to extend it. | ویزایم به‌زودی تمام می‌شود، باید تمدیدش کنم.
 Die Fluggesellschaft hat die Buchung storniert. | The airline cancelled the booking. | شرکت هواپیمایی رزرو را باطل کرده.
-Im Tarif ist kein Koffer inbegriffen. | No suitcase is included in the fare. | قیمت بلیت شامل چمدان نیست.
 Ohne Sitzplatzreservierung sitzen wir womöglich getrennt. | Without seat reservations we may end up apart. | اگر صندلی رزرو نکنیم شاید جدا از هم بیفتیم.
-Ich versuche, beim Flug ein bisschen zu schlafen. | I'll try to get some sleep on the flight. | سعی می‌کنم در پرواز کمی بخوابم.
 Nach der Landung klatschen manche immer noch. | Some people still clap after landing. | بعضی‌ها هنوز بعد از فرود دست می‌زنند.
-Bleiben Sie bitte sitzen, bis die Anschnallzeichen erlöschen. | Please stay seated until the seatbelt signs go off. | لطفاً تا خاموش شدن چراغ کمربند بنشینید.
 Der Zubringerbus bringt uns zum Flieger. | The shuttle bus takes us to the plane. | اتوبوس داخل فرودگاه ما را تا هواپیما می‌برد.
-Vom Flughafen kommt man bequem mit der S-Bahn weg. | It's easy to get away from the airport by suburban train. | از فرودگاه با قطار شهری راحت می‌شود رفت.
 Die Tickets sind gerade spottbillig. | Tickets are dirt cheap right now. | الان بلیت‌ها مفت است.
-Ich habe Kompensation für die Flugemissionen bezahlt. | I paid to offset the flight's emissions. | هزینه‌ی جبران آلایندگی پرواز را پرداختم.
-der Koffergurt | the luggage strap | تسمه‌ی چمدان
-der Gepäckwagen | the luggage trolley | چرخ‌دستی بار
-die Anzeigetafel | the departures board | تابلوی اعلان پروازها
-der Billigflieger | the budget airline | شرکت هواپیمایی ارزان
-die Notrutsche | the emergency slide | سرسره‌ی اضطراری
-der Druckausgleich | pressure equalisation | متعادل شدن فشار گوش
-die Zeitverschiebung | the time difference | اختلاف ساعت
-das Tischchen hochklappen | to fold up the tray table | میز جلوی صندلی را جمع کردن
-das Gepäck im Fach verstauen | to stow your bag in the overhead bin | بار را در محفظه‌ی بالاسری گذاشتن
-die Zeit am Flughafen totschlagen | to kill time at the airport | در فرودگاه وقت کشتن
-einen Flug überbuchen | to overbook a flight | بیش از ظرفیت بلیت فروختن
-die Reiseflughöhe erreichen | to reach cruising altitude | به ارتفاع پرواز رسیدن
 Der Flieger war bis auf den letzten Platz besetzt. | The plane was full to the last seat. | هواپیما یک صندلی خالی هم نداشت.
-Wir haben eine Stunde Aufenthalt in Istanbul. | We have a one-hour layover in Istanbul. | یک ساعت در استانبول توقف داریم.
