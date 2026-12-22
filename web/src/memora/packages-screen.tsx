@@ -9,6 +9,7 @@ import { useText } from "./strings";
 
 // This screen's own words, kept with it so they load only when it opens.
 const WORDS = {
+  offline: ["No connection", "Keine Verbindung", "اتصال برقرار نیست"],
   units: ["learning units", "Lerneinheiten", "واحد آموزشی"],
   withAudio: ["Include German audio", "Deutsches Audio mitladen", "همراه با صدای آلمانی"],
   addAudio: ["Add audio", "Audio hinzufügen", "افزودن صدا"],
@@ -135,7 +136,7 @@ export function MemoraPackages() {
                 <>
                   <progress className="mm-progress" max={mine.total} value={mine.done} aria-label={p.name} />
                   <p className="mm-muted" role="status">
-                    {mine.state === "installing" ? m("installing") : mine.state === "failed" ? mine.error : `${size(mine.done)} / ${size(mine.total)}`}
+                    {mine.state === "installing" ? m("installing") : mine.state === "failed" ? (mine.error === "Failed to fetch" || mine.error === "Load failed" ? m("offline") : mine.error) : `${size(mine.done)} / ${size(mine.total)}`}
                   </p>
                   <div className="mm-actions">
                     {mine.state === "loading" && <button type="button" className="mm-quiet" onClick={pause}><Pause size={18} strokeWidth={1.5} aria-hidden="true" />{m("pause")}</button>}
