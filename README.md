@@ -1,8 +1,8 @@
-<h1><img src="web/public/logo.svg" width="30" height="30" align="absmiddle" alt=""> YasLang</h1>
+<h1><img src="web/public/logo.svg" width="30" height="30" align="absmiddle" alt=""> YasMemora</h1>
 
 Flashcards for studying German and English side by side, on Android, the web and the Mac. Offline, with no account.
 
-YasLang is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6. It is not affiliated with or endorsed by the Etude project.
+YasMemora is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6. It is not affiliated with or endorsed by the Etude project.
 
 - Separate German and English queues, with the other language on the back of each card.
 - Previous, Flip, Audio, Skip, Next, Again/Hard/Good/Easy, "I know it" and Preview.
@@ -13,7 +13,7 @@ The released installers include the German and English card collection with its 
 
 ## iPhone and iPad
 
-Open <https://yasora-labs.github.io/YasLang/> in Safari, wait for the cards to load, then choose Share, Add to Home Screen. Open it from the new icon. The same page works in any current browser.
+Open <https://yasora-labs.github.io/YasMemora/> in Safari, wait for the cards to load, then choose Share, Add to Home Screen. Open it from the new icon. The same page works in any current browser.
 
 ## Build
 

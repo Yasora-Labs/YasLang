@@ -2,7 +2,7 @@
 
 ## Purpose
 
-YasLang runs on Mac, Windows, Android and the web from one codebase.
+YasMemora runs on Mac, Windows, Android and the web from one codebase.
 
 ## Requirements
 

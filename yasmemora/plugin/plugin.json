@@ -1,9 +1,9 @@
 {
   "etude": "plugin/1",
   "id": "reza-study-home-fixed",
-  "name": "YasLang",
+  "name": "YasMemora",
   "version": "0.5.0",
-  "author": "YasLang",
+  "author": "YasMemora",
   "description": "Responsive library, progress, planner and sync shortcuts",
   "main": "main.js",
   "views": {
@@ -12,7 +12,7 @@
   "screens": [
     {
       "id": "library",
-      "title": "YasLang",
+      "title": "YasMemora",
       "view": "library",
       "replaceHome": true
     }

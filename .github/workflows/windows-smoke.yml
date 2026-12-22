@@ -20,11 +20,11 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
-        run: gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern YasLang-Windows-setup.exe
+        run: gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern YasMemora-Windows-setup.exe
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: installer
-          path: YasLang-Windows-setup.exe
+          path: YasMemora-Windows-setup.exe
           compression-level: 0
           retention-days: 1
   smoke:
@@ -38,11 +38,11 @@ jobs:
       - name: Install, start and count the cards
         shell: pwsh
         run: |
-          Start-Process .\YasLang-Windows-setup.exe -ArgumentList '/S' -Wait
-          $exe = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter YasLang.exe | Select-Object -First 1
-          if (-not $exe) { throw 'YasLang.exe was not installed' }
+          Start-Process .\YasMemora-Windows-setup.exe -ArgumentList '/S' -Wait
+          $exe = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter YasMemora.exe | Select-Object -First 1
+          if (-not $exe) { throw 'YasMemora.exe was not installed' }
           Start-Process $exe.FullName
-          $db = "$env:APPDATA\YasLang\collection\etude.db"
+          $db = "$env:APPDATA\YasMemora\collection\etude.db"
           foreach ($i in 1..60) { if (Test-Path $db) { break }; Start-Sleep 3 }
           if (-not (Test-Path $db)) { throw 'the bundled collection was not copied' }
           $page = $null
@@ -51,11 +51,11 @@ jobs:
           }
           if (-not $page -or $page.StatusCode -ne 200) { throw 'the app did not serve its page' }
           Start-Sleep 10
-          if (-not (Get-Process YasLang -ErrorAction SilentlyContinue)) { throw 'the app stopped' }
+          if (-not (Get-Process YasMemora -ErrorAction SilentlyContinue)) { throw 'the app stopped' }
           $count = python -c "import sqlite3,sys; c=sqlite3.connect(sys.argv[1]); print(c.execute('select count(*) from cards').fetchone()[0], c.execute('select count(*) from reviews').fetchone()[0])" $db
           "cards and reviews: $count"
           if ($count -ne '2400 0') { throw "expected 2400 cards and no reviews" }
       - name: Keep the app log
         if: always()
         shell: pwsh
-        run: Get-ChildItem "$env:APPDATA\YasLang" -Recurse -Filter *.log -ErrorAction SilentlyContinue | ForEach-Object { "== $($_.Name)"; Get-Content $_.FullName -Tail 40 }
+        run: Get-ChildItem "$env:APPDATA\YasMemora" -Recurse -Filter *.log -ErrorAction SilentlyContinue | ForEach-Object { "== $($_.Name)"; Get-Content $_.FullName -Tail 40 }

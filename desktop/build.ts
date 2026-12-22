@@ -56,7 +56,7 @@ writeFileSync(
   JSON.stringify(
     {
       name: "etude",
-      productName: "YasLang",
+      productName: "YasMemora",
       version: pkg.version,
       description: pkg.description,
       author: pkg.author,
@@ -105,7 +105,7 @@ if (process.platform === "linux" && !hasRpmbuild) console.warn("rpmbuild isn't i
 
 const config: Configuration = {
   appId: "local.yaslang.app",
-  productName: "YasLang",
+  productName: "YasMemora",
   copyright: "© 2026 Etude contributors",
   directories: { app: "dist/app", output: "dist/out", buildResources: "build" },
   // The engine reads its own files from disk, as in a checkout.
@@ -128,7 +128,7 @@ const config: Configuration = {
       { target: "dmg", arch: ["arm64"] },
       { target: "zip", arch: ["arm64"] },
     ],
-    artifactName: "YasLang-mac-${arch}.${ext}",
+    artifactName: "YasMemora-mac-${arch}.${ext}",
     minimumSystemVersion: "12.0",
     hardenedRuntime: true,
     // Absolute: codesign doesn't run from this folder.
@@ -144,7 +144,7 @@ const config: Configuration = {
   // Signed with the same certificate; notarized and stapled below, after electron-builder.
   dmg: { sign: signed },
   win: { target: [{ target: "nsis", arch: ["x64"] }] },
-  nsis: { oneClick: true, perMachine: false, artifactName: "YasLang-windows-setup.${ext}" },
+  nsis: { oneClick: true, perMachine: false, artifactName: "YasMemora-windows-setup.${ext}" },
   linux: {
     target: ["AppImage", "deb", ...(hasRpmbuild ? ["rpm"] : [])],
     // /usr/bin/etude is the etude command; the app's program gets another name.
@@ -178,12 +178,12 @@ try {
     let text = readFileSync(yml, "utf8");
     for (const [arch, name] of Object.entries(MAC_NAMES)) {
       for (const ext of [".dmg", ".dmg.blockmap"]) {
-        const from = join(OUT, `YasLang-mac-${arch}${ext}`);
-        if (existsSync(from)) renameSync(from, join(OUT, `YasLang-mac-${name}${ext}`));
+        const from = join(OUT, `YasMemora-mac-${arch}${ext}`);
+        if (existsSync(from)) renameSync(from, join(OUT, `YasMemora-mac-${name}${ext}`));
       }
-      text = text.replaceAll(`YasLang-mac-${arch}.dmg`, `YasLang-mac-${name}.dmg`);
+      text = text.replaceAll(`YasMemora-mac-${arch}.dmg`, `YasMemora-mac-${name}.dmg`);
     }
-    if (notarized) for (const name of Object.values(MAC_NAMES)) text = notarizeDmg(`YasLang-mac-${name}.dmg`, text);
+    if (notarized) for (const name of Object.values(MAC_NAMES)) text = notarizeDmg(`YasMemora-mac-${name}.dmg`, text);
     writeFileSync(yml, text);
   }
 } finally {

@@ -22,7 +22,7 @@ SETTINGS = {"dayStartHour", "learnAheadMinutes", "newPerDay", "reviewsPerDay", "
 META = re.compile(r"fresh_install|schema_version|item_index|default_plugin:.+")
 PLUGINS = ("interface-studio", "reza-study-home-fixed")
 CARD_STATE = ("state", "due", "stability", "difficulty", "elapsed_days", "scheduled_days", "reps", "lapses",
-              "learning_steps", "last_review", "suspended", "buried_until", "sched_state", "sync_reset", "sync_due", "sync_due_at")
+              "learning_steps", "last_review", "buried_until", "sched_state", "sync_reset", "sync_due", "sync_due_at")
 
 
 def check(ok, message):

@@ -1,4 +1,5 @@
 import { shortcutBlocked, sidebarShortcut } from "@/lib/shortcut-blocked";
+import { MemoraHome, MemoraLibrary, MemoraNav, MemoraProgress } from "@/memora/screens";
 import { autoSync, MEDIA_EVENT, setMediaPending, STATUS_EVENT, syncStatus, type SyncSeen } from "@/lib/sync";
 import { onWindowWake } from "@/lib/focus-wake";
 import { Activity, Fragment, lazy, memo, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
@@ -343,6 +344,12 @@ const RouteHost = memo(function RouteHost({
       const noNew = params.get("noNew") === "1" || warmup || undefined;
       const order = params.get("order") === "retrievability" ? ("retrievability" as const) : undefined;
       return <LazyStudyPage key={`${deck}|${q}|${card}|${ahead}|${placement}|${warmup}|${limit}|${noNew}|${order}`} scope={{ deck, q, ahead, placement, warmup, limit, noNew, order }} startCard={card} title={deck ? deck.split("::").pop()! : q ? t("shell.study.searchTitle", { query: q }) : t("shell.study.allCards")} />;
+    }
+    if (typeof __YASLANG__ !== "undefined") {
+      // YasMemora's own screens; a deck, a search or the archive still opens the shared pages.
+      if ((path === "/" && !search) || path.startsWith("/plugin/reza-study-home") || path === "/start") return <MemoraHome />;
+      if (path === "/library") return <MemoraLibrary />;
+      if (path === "/stats" && !params.get("deck")) return <MemoraProgress />;
     }
     if (path === "/deck") return <LazyDeckPage key={params.get("name")} name={params.get("name") ?? ""} />;
     if (path === "/home") return <LazyDeckHomePage key={params.get("deck")} name={params.get("deck") ?? ""} />;
@@ -802,7 +809,7 @@ export function App() {
     const deck = params.get("deck") ?? undefined;
     const q = params.get("q") ?? undefined;
     const card = params.get("card") ? Number(params.get("card")) : undefined;
-    const title = params.get("title") ?? (deck ? deck.split("::").pop()! : q ? q : "YasLang");
+    const title = params.get("title") ?? (deck ? deck.split("::").pop()! : q ? q : "YasMemora");
     return (
       <TooltipProvider delayDuration={300}>
         <Suspense fallback={null}>
@@ -852,11 +859,12 @@ export function App() {
             "--agent-left-offset": !onEtudex && panelMounted && panelSide === "left" ? `${agent.width}px` : "0px",
           } as React.CSSProperties}
         >
-          {!phone && <Sidebar path={path === "/etudex" ? "/agents" : path} mode={sbMode} onMode={setSbMode} />}
-          {!phone && sbMode === "none" && <SidebarEdge onMode={setSbMode} />}
+          {typeof __YASLANG__ !== "undefined" && path !== "/study" && <MemoraNav path={path === "/start" || path.startsWith("/plugin/reza-study-home") ? "/" : path} />}
+          {typeof __YASLANG__ === "undefined" && !phone && <Sidebar path={path === "/etudex" ? "/agents" : path} mode={sbMode} onMode={setSbMode} />}
+          {typeof __YASLANG__ === "undefined" && !phone && sbMode === "none" && <SidebarEdge onMode={setSbMode} />}
           <div
             data-shell-workspace
-            className={cn("flex min-w-0 flex-1", dockedDesktopPanel && panelSide === "left" && "flex-row-reverse")}
+            className={cn("flex min-w-0 flex-1", typeof __YASLANG__ !== "undefined" && path !== "/study" && "mm-shell", dockedDesktopPanel && panelSide === "left" && "flex-row-reverse")}
           >
             {/* Room under the last row for the corner Minimi or ε, and on a phone for the tab island and its fade. */}
             <ScreenDataKey.Provider value={dataKey}>
@@ -864,6 +872,7 @@ export function App() {
               inert={(phone && showAgentPanel) || undefined}
               className={cn(
                 "min-w-0 flex-1",
+                typeof __YASLANG__ !== "undefined" && path !== "/study" && "mm-room",
                 phone
                   ? path === "/course" || path.startsWith("/plugin/") || path === "/agenda" || path === "/calendar"
                     ? "pb-0 phone:overflow-x-clip"
@@ -873,8 +882,8 @@ export function App() {
                     : "pb-32",
               )}
             >
-              <HomeHost active={path === "/start"} onEntry={setEntry} />
-              {path !== "/start" && (phone || !onWorkbench) && (
+              {typeof __YASLANG__ === "undefined" && <HomeHost active={path === "/start"} onEntry={setEntry} />}
+              {(path !== "/start" || typeof __YASLANG__ !== "undefined") && (phone || !onWorkbench) && (
                 <RouteHost
                   path={path}
                   search={search}
@@ -909,7 +918,7 @@ export function App() {
               </Suspense>
             )}
           </div>
-          {!onEtudex && !panelMounted && !phone && !minimiOff && path !== "/course" && seated && (
+          {typeof __YASLANG__ === "undefined" && !onEtudex && !panelMounted && !phone && !minimiOff && path !== "/course" && seated && (
             <>
               <MinimiCorner key={lead.body === "minimi" ? "minimi" : lead.id} profile={lead} onOpen={handleToggleMini} shortcut={AGENT_SHORTCUT} talking={agent.mini} />
               {miniPresence.mounted && (
@@ -925,7 +934,7 @@ export function App() {
               )}
             </>
           )}
-          {canLaunch && !onEtudex && launcherPresence.mounted && (
+          {typeof __YASLANG__ === "undefined" && canLaunch && !onEtudex && launcherPresence.mounted && (
             <AgentLauncher
               profile={lead}
               closing={launcherPresence.closing}
@@ -934,7 +943,7 @@ export function App() {
               onOpen={handleAgentOpen}
             />
           )}
-          {phone && (
+          {typeof __YASLANG__ === "undefined" && phone && (
             <div className="contents [&_.phone-nav]:ml-14">
               <PhoneTabBar path={path} updateDot={updateDot} />
               <div data-shell-tabs className="fixed bottom-[calc(max(12px,env(safe-area-inset-bottom))+5px)] left-[max(14px,env(safe-area-inset-left))] z-[31]">
@@ -950,11 +959,11 @@ export function App() {
       {/* The iPhone app: AI set up before it asked for an OK gets asked once, once the collection is ready. */}
       <AiConsentAtLaunch enabled={collectionReady && path !== "/embed"} />
       <LazyWinterGreetingGate
-        enabled={collectionReady && !studying && path !== "/embed"}
+        enabled={typeof __YASLANG__ === "undefined" && collectionReady && !studying && path !== "/embed"}
         autoOpen={isWinterGreetingLandingRoute(path, search)}
         onChanged={handleDataChanged}
       />
-      {path !== "/embed" && !fullStudy && (
+      {typeof __YASLANG__ === "undefined" && path !== "/embed" && !fullStudy && (
         <OnboardingTour
           ready={collectionReady}
           isFreshInstall={isFreshInstall}
@@ -970,7 +979,7 @@ export function App() {
       {path !== "/embed" && !phone && <LazyNoteGraphGate />}
       {path !== "/embed" && <CalendarReminders />}
       {path !== "/embed" && !pluginsBlocked() && <PluginHost />}
-      <HolidaySnow hidden={studying} />
+      {typeof __YASLANG__ === "undefined" && <HolidaySnow hidden={studying} />}
       {collectionReady && path !== "/embed" && <NotificationToast />}
       <Toaster position={phone ? "bottom-center" : "top-center"} mobileOffset={phone ? { bottom: studying ? 104 : 92, left: 12, right: 12 } : undefined} />
     </TooltipProvider>

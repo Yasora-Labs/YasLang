@@ -1,6 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
+import "./memora/memora.css";
 import "./components/ui/workspace.css";
 import "./agent-type.css";
 import "./lib/plugin-ui.css";
@@ -44,6 +45,8 @@ startTelemetry();
 startActivity();
 // A new build of the app on the server: this window reloads itself on it at a safe moment.
 startLiveReload();
+
+if (typeof __YASLANG__ !== "undefined") document.documentElement.dataset.memora = "";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

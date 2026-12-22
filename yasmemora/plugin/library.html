@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>YasLang</title>
+<title>YasMemora</title>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{color-scheme:dark;--rz-bg:#111827;--rz-surface:#182435;--rz-border:#354559;--rz-ink:#f1f5fb;--rz-muted:#b2c2d5;--rz-accent:#83dfcf}
@@ -57,7 +57,7 @@ nav button{font-size:11px;padding:8px 2px;min-height:44px}
 .topic{flex-direction:column;justify-content:space-between;margin-top:0;min-height:72px}
 .rz-i{display:inline-block;width:22px;height:22px;line-height:0}.rz-i svg{width:100%;height:100%}#rz-root nav button .rz-i{display:block;margin:0 auto 4px}.tile .rz-i.icon{width:30px;height:30px;color:var(--rz-tile)}.topic .topic-icon{width:28px;height:28px;margin-bottom:6px;color:#2dd4bf}#homeTopics .panel:first-child .topic-icon{color:#a78bfa}
 </style></head><body><div id="rz-root">
-<header><div><h1>YasLang</h1></div><span class="tag" id="connection">Connecting</span></header>
+<header><div><h1>YasMemora</h1></div><span class="tag" id="connection">Connecting</span></header>
 <nav aria-label="Workspace sections" id="tabs"></nav>
 <section id="home" class="page">
 <div class="grid" id="languages"></div>
@@ -81,7 +81,7 @@ nav button{font-size:11px;padding:8px 2px;min-height:44px}
 <h2>Devices & sync</h2><div class="panel stack"><h3>Mac and phone</h3><p>Use the app's encrypted collection sync to transfer cards and review history. This workspace does not sync collections itself.</p><button class="primary" id="nativeSync">Open settings →</button><ol><li>Back up your collection on the Mac.</li><li>Configure the native sync folder or supported cloud option in Etude.</li><li>Use the same sync destination and credentials on your phone, if its Etude client supports it.</li><li>Check card and review counts on both devices before studying on both.</li></ol><p class="notice">Live sync with the Mac is not set up. Move progress with Settings → Data backup; restoring replaces everything on the receiving device.</p></div>
 <div class="panel"><h3>Workspace preferences</h3><p class="muted">Goal and manual log are stored in plugin storage when available.</p><div class="stack"><p class="muted">Copy the backup text to save your planner outside Etude, or paste a previous backup below.</p><div class="row"><button id="exportPlan">Show backup text</button><button id="importPlan">Replace plan from text</button></div><label>Planner backup (JSON)<textarea id="planText" spellcheck="false" placeholder="Show or paste a planner backup"></textarea></label><p class="muted">Import replaces only this workspace’s goal and manual study log, never flashcards or native review history.</p></div></div>
 </section>
-<p id="status" role="status" class="notice"></p><footer>YasLang · 0.5.0</footer>
+<p id="status" role="status" class="notice"></p><footer>YasMemora · 0.5.0</footer>
 </div><script>
 const $=id=>document.getElementById(id);
 const host=typeof etude!=='undefined'?etude:null;

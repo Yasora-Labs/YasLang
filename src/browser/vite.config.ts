@@ -173,17 +173,18 @@ const webEdition = {
       const sw = renderServiceWorker(readFileSync(here("./sw.js"), "utf8"), webBase, bundle as Record<string, BundleItem>);
       (this as any).emitFile({ type: "asset", fileName: "sw.js", source: sw });
       const manifest = {
-        name: "Etude",
-        short_name: "Etude",
+        name: "YasMemora",
+        short_name: "YasMemora",
         description: "Practice anything: flashcards that check your answers.",
         id: `${webBase}/`,
         start_url: `${webBase}/`,
         scope: `${webBase}/`,
         display: "standalone",
-        background_color: "#000000",
-        theme_color: "#000000",
+        background_color: "#101828",
+        theme_color: "#101828",
         icons: [
-          { src: `${webBase}/apple-touch-icon.png`, sizes: "180x180", type: "image/png" },
+          { src: `${webBase}/icon-192.png`, sizes: "192x192", type: "image/png" },
+          { src: `${webBase}/icon-maskable-512.png`, sizes: "512x512", type: "image/png", purpose: "maskable" },
           { src: `${webBase}/icon-512.png`, sizes: "512x512", type: "image/png", purpose: "any" },
         ],
       };

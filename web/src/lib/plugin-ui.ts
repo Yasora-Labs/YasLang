@@ -250,7 +250,7 @@ export function getPluginUiSnapshot(): PluginUiSnapshot {
 }
 
 setPluginHome(() => !cachedSnapshot.safeMode && cachedSnapshot.summaries.some(
-  (p) => p.pluginId === "reza-study-home-fixed" && p.screens.some((s) => s.id === "library"),
+  (p) => typeof __YASLANG__ === "undefined" && p.pluginId === "reza-study-home-fixed" && p.screens.some((s) => s.id === "library"),
 ) ? "/plugin/reza-study-home-fixed/library" : null);
 
 export function isPluginSafeMode(): boolean {

@@ -1,0 +1,129 @@
+/* YasMemora: one theme over the shared tokens, plus the pieces only its screens use. */
+html[data-memora] {
+  --background: #f8f9ff;
+  --foreground: #101828;
+  --card: #ffffff;
+  --card-foreground: #101828;
+  --popover: #ffffff;
+  --popover-foreground: #101828;
+  --primary: #4b3f99;
+  --primary-foreground: #ffffff;
+  --secondary: #eceefb;
+  --secondary-foreground: #101828;
+  --muted: #eceefb;
+  --muted-foreground: #4f5870;
+  --accent: #e6e8f8;
+  --accent-foreground: #101828;
+  --border: rgb(16 24 40 / 12%);
+  --ring: #6d5fd0;
+  --highlight: #8a6a1f;
+  --radius: 0.625rem;
+}
+html[data-memora].dark {
+  --background: #101828;
+  --foreground: #f8f9ff;
+  --card: #172135;
+  --card-foreground: #f8f9ff;
+  --popover: #172135;
+  --popover-foreground: #f8f9ff;
+  --primary: #b6a6fa;
+  --primary-foreground: #101828;
+  --secondary: #202b42;
+  --secondary-foreground: #f8f9ff;
+  --muted: #202b42;
+  --muted-foreground: #a9b1c6;
+  --accent: #222e47;
+  --accent-foreground: #f8f9ff;
+  --border: rgb(248 249 255 / 10%);
+  --ring: #b6a6fa;
+  --highlight: #e9ca82;
+}
+
+html[data-memora] { --mm-nav: 64px; --mm-rail: 208px; }
+
+.mm-nav {
+  position: fixed; z-index: 45; inset: auto 0 0 0; display: grid; grid-template-columns: repeat(5, 1fr);
+  background: var(--card); border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom);
+}
+.mm-nav button {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  min-height: var(--mm-nav); font-size: 0.75rem; color: var(--muted-foreground); border-radius: 8px;
+}
+.mm-nav button[aria-current="page"] { color: var(--foreground); }
+.mm-nav button[aria-current="page"] svg { color: var(--primary); }
+.mm-nav .mm-brand { display: none; }
+.mm-room { padding-bottom: calc(var(--mm-nav) + env(safe-area-inset-bottom) + 16px); }
+@media (min-width: 900px) {
+  .mm-nav {
+    inset: 0 auto 0 0; width: var(--mm-rail); display: flex; flex-direction: column; gap: 4px; padding: 16px 12px;
+    border-top: 0; border-inline-end: 1px solid var(--border);
+  }
+  .mm-nav button { flex-direction: row; justify-content: flex-start; gap: 12px; min-height: 40px; padding: 0 12px; font-size: 0.875rem; }
+  .mm-nav button[aria-current="page"] { background: var(--accent); }
+  .mm-nav button:hover { background: var(--accent); }
+  .mm-nav .mm-brand { display: flex; align-items: center; gap: 8px; padding: 4px 12px 20px; font-weight: 600; font-size: 1rem; }
+  .mm-shell { padding-inline-start: var(--mm-rail); }
+  .mm-room { padding-bottom: 32px; }
+}
+
+.mm-page { width: 100%; max-width: 1120px; margin: 0 auto; padding: 20px 16px 8px; font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) { .mm-page { padding: 28px 32px 8px; } }
+.mm-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.mm-head h1 { font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.mm-head p { color: var(--muted-foreground); font-size: 0.875rem; }
+.mm-section { margin-top: 28px; }
+.mm-section > h2 { font-size: 0.875rem; font-weight: 600; margin-bottom: 8px; }
+.mm-muted { color: var(--muted-foreground); font-size: 0.875rem; }
+
+/* Today: the jasmine fills one petal for each fifth of the day's cards. */
+.mm-today { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; }
+.mm-meter { width: 112px; height: 112px; }
+.mm-meter path { fill: transparent; stroke: var(--muted-foreground); stroke-width: 1.4; stroke-linejoin: round; transition: fill 0.2s; }
+.mm-meter path[data-on] { fill: var(--primary); stroke: var(--primary); }
+.mm-meter circle { fill: var(--highlight); }
+.mm-figure { font-size: 2rem; font-weight: 600; line-height: 1.1; }
+
+.mm-queues { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.mm-queue { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: grid; gap: 12px; }
+.mm-queue h3 { font-size: 1.125rem; font-weight: 600; }
+.mm-counts { display: flex; gap: 20px; }
+.mm-counts b { display: block; font-size: 1.25rem; font-weight: 600; }
+.mm-counts span { font-size: 0.75rem; color: var(--muted-foreground); }
+
+.mm-primary, .mm-quiet {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px;
+  border-radius: 10px; font-size: 0.875rem; font-weight: 600;
+}
+.mm-primary { background: var(--primary); color: var(--primary-foreground); }
+.mm-primary:disabled { opacity: 0.45; }
+.mm-quiet { border: 1px solid var(--border); }
+.mm-quiet:hover { background: var(--accent); }
+
+/* Library: rows, not a wall of cards. */
+.mm-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.mm-tools input { flex: 1 1 200px; min-height: 44px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); }
+.mm-seg { display: inline-flex; border: 1px solid var(--border); border-radius: 10px; padding: 2px; }
+.mm-seg button { min-height: 40px; padding: 0 14px; border-radius: 8px; font-size: 0.875rem; color: var(--muted-foreground); }
+.mm-seg button[aria-pressed="true"] { background: var(--accent); color: var(--foreground); }
+.mm-tiles { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+.mm-tile {
+  display: grid; grid-template-columns: 24px 1fr; gap: 0 12px; align-items: center; text-align: start; padding: 12px 14px;
+  border: 1px solid var(--border); border-radius: 12px; background: var(--card); min-height: 72px;
+}
+.mm-tile:hover { background: var(--accent); }
+.mm-tile svg { color: var(--primary); grid-row: span 2; }
+.mm-tile b { font-size: 0.9375rem; font-weight: 500; }
+.mm-tile small { color: var(--muted-foreground); font-size: 0.75rem; }
+.mm-bar { grid-column: 2; height: 4px; margin-top: 6px; border-radius: 2px; background: var(--muted); overflow: hidden; }
+.mm-bar i { display: block; height: 100%; background: var(--primary); }
+
+/* Progress */
+.mm-stats { display: flex; flex-wrap: wrap; gap: 32px; }
+.mm-chart { display: flex; align-items: flex-end; gap: 2px; height: 160px; border-bottom: 1px solid var(--border); }
+.mm-chart i { flex: 1; background: var(--primary); border-radius: 2px 2px 0 0; min-height: 0; }
+.mm-chart i[data-quiet] { background: var(--muted-foreground); opacity: 0.55; }
+.mm-axis { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted-foreground); margin-top: 4px; }
+.mm-table { width: 100%; font-size: 0.875rem; }
+.mm-table th, .mm-table td { text-align: end; padding: 8px 0; border-bottom: 1px solid var(--border); font-weight: 400; }
+.mm-table th:first-child, .mm-table td:first-child { text-align: start; }
+.mm-table thead th { color: var(--muted-foreground); }

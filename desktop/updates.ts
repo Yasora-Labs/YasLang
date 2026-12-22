@@ -78,8 +78,8 @@ function plain(e: unknown, t?: TranslateFn): string {
 }
 
 function updateMode(): UpdateMode {
-  // YasLang must never be offered upstream builds as its update.
-  if (!app.isPackaged || app.getName() === "YasLang") return "none";
+  // YasMemora must never be offered upstream builds as its update.
+  if (!app.isPackaged || app.getName() === "YasMemora") return "none";
   if (process.platform === "win32" || process.env.APPIMAGE) return "self";
   if (process.platform === "darwin") {
     try {

@@ -1167,7 +1167,7 @@ export function SettingsPage() {
   if (mode === "phone") {
     return (
       <div ref={rootRef} data-settings-mode="phone">
-        {!active && <ProfileHeader acct={acct} inner="max-w-xl px-5" onSignIn={openSignIn} />}
+        {typeof __YASLANG__ === "undefined" && !active && <ProfileHeader acct={acct} inner="max-w-xl px-5" onSignIn={openSignIn} />}
         <div className={cn("mx-auto w-full max-w-xl px-5 pb-6", active ? "ui-page" : "ui-page-after-cover")}>
         {active ? (
           <>
@@ -1208,7 +1208,7 @@ export function SettingsPage() {
     const cur = active ?? spy;
     return (
       <div ref={rootRef} data-settings-mode="split">
-        <ProfileHeader acct={acct} inner="max-w-[1040px] px-8 max-sm:px-5" onSignIn={openSignIn} />
+        {typeof __YASLANG__ === "undefined" && <ProfileHeader acct={acct} inner="max-w-[1040px] px-8 max-sm:px-5" onSignIn={openSignIn} />}
         {/* A narrow desktop window: the sections become a row of chips above the section, still the desktop layout. */}
         <div className="@container mx-auto w-full max-w-[1040px] px-8 ui-page-after-cover pb-10 max-sm:px-5">
         <PageTitle className="mb-6">{tr("settings.page.settings_74a883")}</PageTitle>
@@ -1246,7 +1246,7 @@ export function SettingsPage() {
 
   return (
     <div ref={rootRef} data-settings-mode="page">
-      <ProfileHeader acct={acct} inner="max-w-[1140px] px-12" onSignIn={openSignIn} />
+      {typeof __YASLANG__ === "undefined" && <ProfileHeader acct={acct} inner="max-w-[1140px] px-12" onSignIn={openSignIn} />}
       <div className="mx-auto w-full max-w-[1140px] px-12 ui-page-after-cover pb-10">
       <div className="grid grid-cols-[minmax(0,1fr)_180px] items-start gap-x-14">
         <div className="relative mb-11">

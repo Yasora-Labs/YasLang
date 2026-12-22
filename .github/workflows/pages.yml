@@ -24,8 +24,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download --repo "$GITHUB_REPOSITORY" --pattern YasLang-Web-hosted.zip
-          unzip -q YasLang-Web-hosted.zip -d site
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern YasMemora-Web-hosted.zip
+          unzip -q YasMemora-Web-hosted.zip -d site
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: site
