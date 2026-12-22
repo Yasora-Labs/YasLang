@@ -1,5 +1,6 @@
 # Right after a rating, Previous undoes it (native undo).
 appId: study.reza.etude
+androidWebViewHierarchy: devtools
 ---
 - tapOn: "Previous"
 - waitForAnimationToEnd

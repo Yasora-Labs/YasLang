@@ -8,12 +8,12 @@ import { showStorageCover, startCore } from "./client.ts";
 import { native, startNativeShell } from "./native-shell.ts";
 import { storageProblem } from "./storage-check.ts";
 
-/** A personal APK may carry a backup at seed/collection.zip (scripts/build-apk.sh). Loaded once, into an empty app only. */
+/** A build may carry a backup at seed/collection.zip (scripts/build-apk.sh). Loaded once, into an empty app only. */
 async function seedCollection(core: ReturnType<typeof startCore>) {
   if (localStorage.getItem("etude.seeded")) return;
   const decks = (await (await core.fetch("/api/decks")).json()) as { cards: number }[];
   if (decks.some((d) => d.cards > 0)) return;
-  const bytes = new Uint8Array(await (await fetch("/seed/collection.zip")).arrayBuffer());
+  const bytes = new Uint8Array(await (await fetch(`${import.meta.env.BASE_URL}seed/collection.zip`)).arrayBuffer());
   if (bytes[0] !== 0x50 || bytes[1] !== 0x4b) return; // no seed in this build
   const note = document.body.appendChild(document.createElement("p"));
   note.textContent = "Loading your cards… this happens once and can take a few minutes. Keep the app open.";
@@ -65,7 +65,7 @@ else {
   (globalThis as any).__etudeTransport = (input: RequestInfo | URL, init?: RequestInit) => core.fetch(input, init);
   (globalThis as any).__etudeLocal = true;
   (globalThis as any).__etudeCore = core; // for tests and debugging
-  if (platform === "android") await seedCollection(core).catch((e) => console.warn("seed:", e));
+  await seedCollection(core).catch((e) => console.warn("seed:", e));
   // Ask the browser not to clear the collection when it runs low on space.
   navigator.storage?.persist?.().catch(() => {});
 }

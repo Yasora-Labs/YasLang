@@ -1,4 +1,5 @@
 appId: study.reza.etude
+androidWebViewHierarchy: devtools
 ---
 - launchApp
 - extendedWaitUntil: {visible: "Study by topic", timeout: 90000}

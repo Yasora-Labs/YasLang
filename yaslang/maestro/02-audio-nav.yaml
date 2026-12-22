@@ -1,5 +1,6 @@
 # Start on a German card. Audio, Next, Skip, Previous and Flip: none of these records a review.
 appId: study.reza.etude
+androidWebViewHierarchy: devtools
 ---
 - tapOn: "Audio"
 - takeScreenshot: 03-audio

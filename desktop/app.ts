@@ -73,7 +73,7 @@ else {
         app.quit();
       });
   });
-  app.setAboutPanelOptions({ applicationName: "YasLang", applicationVersion: VERSION, website: "https://github.com/mreidi/YasLang" });
+  app.setAboutPanelOptions({ applicationName: "YasLang", applicationVersion: VERSION, website: "https://github.com/Yasora-Labs/YasLang" });
   app.whenReady().then(async () => {
     log(`Etude ${VERSION} starting (Electron ${process.versions.electron}, ${process.platform})`);
     // Start slow external probes (login shell env, remote server reachability) immediately so they run

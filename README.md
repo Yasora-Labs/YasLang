@@ -11,6 +11,10 @@ YasLang is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6. It is no
 
 The released installers include the German and English card collection with its audio. A build from source starts empty.
 
+## iPhone and iPad
+
+Open <https://yasora-labs.github.io/YasLang/> in Safari, wait for the cards to load, then choose Share, Add to Home Screen. Open it from the new icon. The same page works in any current browser.
+
 ## Build
 
 Node 26 or newer.

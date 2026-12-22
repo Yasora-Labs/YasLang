@@ -1,5 +1,6 @@
 # Needs reza-collection-backup.zip in the phone's Download folder. Replaces the app's collection.
 appId: study.reza.etude
+androidWebViewHierarchy: devtools
 ---
 - launchApp
 - extendedWaitUntil: {visible: "More", timeout: 60000}

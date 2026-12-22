@@ -1,5 +1,6 @@
 # "I know it" rates Good without showing the answer. Preview mode never rates.
 appId: study.reza.etude
+androidWebViewHierarchy: devtools
 ---
 - tapOn: "I know it"
 - waitForAnimationToEnd

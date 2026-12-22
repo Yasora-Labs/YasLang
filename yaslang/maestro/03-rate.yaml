@@ -1,5 +1,6 @@
 # Open German study from Home, turn the card, flip back and forth, then rate Good.
 appId: study.reza.etude
+androidWebViewHierarchy: devtools
 ---
 - extendedWaitUntil: {visible: "Study by topic", timeout: 90000}
 - tapOn: {text: ".*Reza Deutsch B2-C1.*", index: 0}

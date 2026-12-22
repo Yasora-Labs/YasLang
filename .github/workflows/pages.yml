@@ -1,65 +1,33 @@
-name: Website
+name: Web app
 
+# Publishes the web app zip attached to the latest release; the cards stay out of git.
 on:
-  push:
-    branches: [main]
-    paths: ["site/**", "docs/**", "README.md", "SECURITY.md", "examples/showcase/**", "examples/notes-tutorial/**", "src/**", "runtime/**", "types/**", "schedulers/**", "web/**", "package.json", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
-    # etude.study is published from the public repository only.
-    if: github.repository == 'Zibhelina/etude'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          persist-credentials: false
-          fetch-depth: 0
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version: 24
-          cache: npm
-      - run: npm ci
-      - run: npm run build
-      - run: npm run site
-      - run: node site/tools/seo-check.mjs
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
-        with:
-          path: site/dist
   deploy:
-    needs: build
-    permissions:
-      pages: write
-      id-token: write
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Get the web app from the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern YasLang-Web-hosted.zip
+          unzip -q YasLang-Web-hosted.zip -d site
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: site
       - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
-  indexnow:
-    needs: deploy
-    if: github.repository == 'Zibhelina/etude'
-    permissions:
-      contents: read
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          persist-credentials: false
-          fetch-depth: 1
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version: 24
-      - name: Notify IndexNow (Bing / ChatGPT Search / Yandex)
-        continue-on-error: true
-        run: node site/tools/indexnow-ping.mjs

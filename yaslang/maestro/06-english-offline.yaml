@@ -1,5 +1,6 @@
 # Run with the phone offline, after a force stop. English queue: English front only; Again, Hard, Easy.
 appId: study.reza.etude
+androidWebViewHierarchy: devtools
 ---
 - launchApp: {stopApp: false}
 - extendedWaitUntil: {visible: "Study by topic", timeout: 90000}
