@@ -1,0 +1,19 @@
+# Berufe & Branchen | Professions & Industries
+## Handwerk | Skilled Trades
+der Stuckateur | plasterer | گچ‌کار
+der Schlosser | metalworker | قفل‌ساز و فلزکار
+die Innung | trade guild | اتحادیهٔ صنفی پیشه‌وران
+die Handwerkskammer | chamber of crafts | اتاق پیشه‌وران
+die Schwarzarbeit | undeclared work | کار غیررسمی بدون مالیات
+die Fräse | milling machine | دستگاه فرز
+die Holzmaserung | wood grain | نقش رگه‌های چوب
+die Fuge | joint between tiles | بند میان کاشی‌ها
+die Dichtung | seal | واشر آب‌بندی
+die Einzelanfertigung | bespoke piece | ساخت سفارشی تکی
+die Handarbeit | handcrafted work | کار دست
+Fliesen verfugen | to grout tiles | بندکشی کاشی‌ها
+Handwerk hat goldenen Boden. | A trade is a sure living. | هنر دست همیشه نان دارد.
+Der Wasserhahn tropft unaufhörlich. | The tap drips incessantly. | شیر آب یک‌ریز چکه می‌کند.
+Auf einen Termin wartet man wochenlang. | You wait weeks for an appointment. | برای وقت گرفتن باید هفته‌ها منتظر ماند.
+Da hat jemand gehörig gepfuscht. | Someone has made a real botch of that. | یک نفر حسابی گند زده به کار.
+Dem Betrieb fehlt der Nachwuchs. | The business has no young recruits. | این کسب‌وکار نیروی تازه‌نفس ندارد.

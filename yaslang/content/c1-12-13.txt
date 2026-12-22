@@ -1,0 +1,30 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Handwerk & Technik | Interview: Skilled Trades
+die Lehrstelle | apprenticeship place | جای کارآموزی فنی
+der Ausbildungsbetrieb | training company | شرکت آموزش‌دهندهٔ کارآموز
+die handwerkliche Geschicklichkeit | manual dexterity | مهارت دستی
+das räumliche Vorstellungsvermögen | spatial awareness | تجسم فضایی
+der Arbeitsschutz | occupational safety | ایمنی کار
+der Montageeinsatz | installation assignment | مأموریت نصب در محل
+die Wartungsarbeit | maintenance work | کار سرویس و نگهداری
+die Störungssuche | fault finding | عیب‌یابی
+der Kundendiensttechniker | service technician | تکنسین خدمات پس از فروش
+der Führerschein Klasse B | car driving licence | گواهینامهٔ پایه سه
+eine Anlage warten | to service a system | سرویس کردن دستگاه
+Werkstücke bearbeiten | to machine workpieces | کار روی قطعات
+mit anpacken | to lend a hand | دست به کار شدن
+sein Handwerk verstehen | to know one's craft | کار خود را خوب بلد بودن
+Welche praktischen Erfahrungen bringen Sie mit? | What hands-on experience do you bring? | چه تجربهٔ عملی‌ای دارید؟
+Sind Sie schwindelfrei? | Do you have a head for heights? | از ارتفاع سرتان گیج نمی‌رود؟
+Wie halten Sie es mit den Sicherheitsvorschriften? | What is your attitude to safety rules? | با مقررات ایمنی چطور برخورد می‌کنید؟
+Ich habe meine Lehre als Elektriker abgeschlossen. | I completed my apprenticeship as an electrician. | دورهٔ کارآموزی برق‌کاری را تمام کرده‌ام.
+Körperliche Arbeit liegt mir. | Physical work suits me. | کار بدنی با روحیه‌ام سازگار است.
+Schon als Kind habe ich gern getüftelt. | I've enjoyed tinkering since I was a child. | از بچگی عاشق ور رفتن با وسایل بودم.
+Ohne Freigabe schalte ich nichts ein. | I don't switch anything on without clearance. | بدون اجازه چیزی را وصل نمی‌کنم.
+Saubere Ausführung ist für mich Ehrensache. | Clean workmanship is a matter of honour to me. | کار تمیز برایم مسئلهٔ آبروست.
+Den Fehler finde ich meist recht schnell. | I usually find the fault quite quickly. | معمولاً عیب را زود پیدا می‌کنم.
+Beim Kunden achte ich auf höfliches Auftreten. | At customers' premises I take care to be polite. | در محل مشتری رفتار مؤدبانه برایم مهم است.
+Auch bei Wind und Wetter bin ich draußen. | I'm outside whatever the weather. | در هر آب‌وهوایی بیرون کار می‌کنم.
+Gibt es die Möglichkeit, den Meister zu machen? | Is there a chance to qualify as a master craftsman? | امکان گرفتن مدرک استادکاری هست؟
+Stellen Sie das Werkzeug zur Verfügung? | Do you provide the tools? | ابزار را شما می‌دهید؟
+Zum Probearbeiten komme ich gern. | I'd be happy to come for a trial day. | با کمال میل برای کار آزمایشی می‌آیم.

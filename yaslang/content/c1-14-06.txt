@@ -1,0 +1,25 @@
+# Programmieren | Programming
+## C & C++ | C & C++
+die dynamische Speicherreservierung | dynamic memory allocation | تخصیص پویای حافظه
+der Heap | heap | حافظهٔ هیپ
+das undefinierte Verhalten | undefined behaviour | رفتار تعریف‌نشده
+die Header-Datei | header file | فایل سرآیند
+die Übersetzungseinheit | translation unit | واحد ترجمهٔ کامپایلر
+das Template | template | تمپلیت (قالب کد)
+der intelligente Zeiger | smart pointer | اشاره‌گر هوشمند
+die Zeigerarithmetik | pointer arithmetic | حساب اشاره‌گرها
+die Bitverschiebung | bit shift | شیفت بیتی
+der Speicherzugriffsfehler | segmentation fault | خطای دسترسی غیرمجاز به حافظه
+die Laufzeitoptimierung | runtime optimisation | بهینه‌سازی زمان اجرا
+der Compiler-Schalter | compiler flag | پرچم کامپایلر
+hardwarenah | close to the hardware | نزدیک به سخت‌افزار
+außerhalb der Grenzen zugreifen | to access out of bounds | خارج از محدوده دسترسی پیدا کردن
+das Programm neu kompilieren | to recompile the program | برنامه را دوباره کامپایل کردن
+Der Zeiger zeigt ins Nirgendwo. | The pointer points nowhere valid. | اشاره‌گر به جای نامعتبری اشاره می‌کند.
+Manuelle Speicherverwaltung verzeiht keine Fehler. | Manual memory management is unforgiving. | مدیریت دستی حافظه هیچ خطایی را نمی‌بخشد.
+Der Absturz lässt sich nicht zuverlässig reproduzieren. | The crash can't be reproduced reliably. | این کرش را نمی‌شود به‌طور قطعی بازتولید کرد.
+Bei Echtzeitsystemen zählt jede Mikrosekunde. | Every microsecond counts in real-time systems. | در سامانه‌های بی‌درنگ هر میکروثانیه مهم است.
+Das Verhalten hängt vom Compiler ab. | The behaviour depends on the compiler. | رفتار به کامپایلر بستگی دارد.
+Alte Codebasen sind voller globaler Variablen. | Old codebases are full of global variables. | پایگاه‌کدهای قدیمی پر از متغیر سراسری‌اند.
+Ein Werkzeug zur Speicheranalyse hätte das sofort gefunden. | A memory analysis tool would have found that immediately. | یک ابزار تحلیل حافظه فوراً پیدایش می‌کرد.
+das Übel an der Wurzel packen | to tackle the root of the problem | مشکل را ریشه‌ای حل کردن

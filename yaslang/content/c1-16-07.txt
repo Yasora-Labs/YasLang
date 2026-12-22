@@ -1,0 +1,33 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Post & Pakete | Post & Parcels
+die Zustellbenachrichtigung | delivery notification card | برگهٔ اطلاع تحویل
+die Ersatzzustellung | delivery to a substitute recipient | تحویل به جانشین گیرنده
+die Annahmeverweigerung | refusal to accept delivery | امتناع از تحویل گرفتن
+die Nachsendung | mail forwarding | ارسال نامه به نشانی جدید
+die Lagerfrist | holding period at the post office | مهلت نگهداری در پست‌خانه
+die Einfuhrumsatzsteuer | import VAT | مالیات بر ارزش افزودهٔ واردات
+die Zollinhaltserklärung | customs declaration form | اظهارنامهٔ محتویات گمرکی
+der Haftungsausschluss | exclusion of liability | سلب مسئولیت
+die Transportversicherung | transit insurance | بیمهٔ حمل
+das Sperrgut | oversized item | مرسولهٔ حجیم
+die Frankierung | postage franking | تمبرزنی و پرداخت هزینهٔ پست
+das Nachporto | postage due | هزینهٔ پست پرداخت‌نشده
+der Absendernachweis | proof of posting | رسید ارسال
+das Einschreiben mit Rückschein | registered mail with return receipt | نامهٔ سفارشی دوقبضه
+die Unzustellbarkeit | non-deliverability | غیرقابل‌تحویل بودن
+der Nachforschungsauftrag | trace request for a lost item | درخواست پیگیری مرسولهٔ گمشده
+die Packstation | parcel locker | باجهٔ خودکار دریافت بسته
+das Retourenlabel | return label | برچسب مرجوعی
+eine Sendung zustellen | to deliver a consignment | مرسوله‌ای را تحویل دادن
+einen Nachsendeauftrag stellen | to set up mail forwarding | درخواست ارسال نامه به نشانی جدید دادن
+etwas beim Zoll anmelden | to declare something at customs | چیزی را به گمرک اظهار کردن
+eine Vollmacht zur Abholung ausstellen | to issue a pickup authorisation | وکالت‌نامهٔ تحویل گرفتن صادر کردن
+die Frist verstreichen lassen | to let the deadline pass | اجازه دادن که مهلت بگذرد
+auf dem Postweg verloren gehen | to get lost in the mail | در مسیر پست گم شدن
+ordnungsgemäß frankiert sein | to carry the correct postage | تمبر درست و کافی داشتن
+Die Sendung gilt als zugestellt. | The item is deemed delivered. | مرسوله تحویل‌شده محسوب می‌شود.
+Das Paket wurde beschädigt angeliefert. | The parcel arrived damaged. | بسته آسیب‌دیده تحویل شد.
+Die Sendung hängt seit Tagen im Zoll fest. | The shipment has been stuck in customs for days. | مرسوله چند روز است در گمرک گیر کرده.
+Für den Verlust haftet grundsätzlich der Versender. | As a rule, the sender is liable for the loss. | اصولاً مسئولیت گم شدن با فرستنده است.
+Bitte prüfen Sie die Sendung im Beisein des Zustellers. | Please check the parcel in the courier's presence. | لطفاً بسته را در حضور پستچی بررسی کنید.
+Laut Sendungsverfolgung wurde das Paket abgegeben, angekommen ist aber nichts. | Tracking says the parcel was handed over, yet nothing has arrived. | طبق رهگیری بسته تحویل داده شده، ولی چیزی نرسیده.

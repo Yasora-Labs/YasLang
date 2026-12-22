@@ -1,0 +1,33 @@
+# IT, KI & SAP | IT, AI & SAP
+## Cloud & DevOps | Cloud & DevOps
+die Infrastruktur als Code | infrastructure as code | زیرساخت به‌صورت کد
+die Bereitstellungspipeline | deployment pipeline | خط لولهٔ استقرار
+die kontinuierliche Integration | continuous integration | یکپارچه‌سازی پیوسته
+die Orchestrierung | orchestration | هماهنگ‌سازی کانتینرها
+die Virtualisierung | virtualisation | مجازی‌سازی
+die Skalierung | scaling | مقیاس‌دهی
+die Alarmierung | alerting | هشداردهی
+das Rollback | rollback | بازگردانی نسخه
+die Staging-Umgebung | staging environment | محیط پیش‌عملیاتی
+die Verfügbarkeitszone | availability zone | ناحیهٔ دسترس‌پذیری
+die Kostenkontrolle | cost control | کنترل هزینه
+die Anbieterabhängigkeit | vendor lock-in | وابستگی به ارائه‌دهنده
+serverlos | serverless | بدون سرور
+reproduzierbar | reproducible | بازتولیدپذیر
+eine neue Version ausrollen | to roll out a new version | نسخهٔ تازه منتشر کردن
+Ressourcen automatisch hochfahren | to scale resources up automatically | منابع را خودکار افزایش دادن
+Server außer Betrieb nehmen | to decommission servers | سرورها را از رده خارج کردن
+den Betrieb aufrechterhalten | to keep operations running | کار سیستم را سرپا نگه داشتن
+Zugriffsrechte minimal halten | to keep access rights minimal | دسترسی‌ها را حداقلی نگه داشتن
+Wer es baut, betreibt es auch. | You build it, you run it. | هرکه بسازد، خودش هم نگهش می‌دارد.
+Die Pipeline bricht beim Testschritt ab. | The pipeline fails at the test step. | خط لوله در مرحلهٔ آزمون متوقف می‌شود.
+Wir hatten letzte Nacht einen Totalausfall. | We had a complete outage last night. | دیشب کل سامانه از کار افتاد.
+Die Rechnung ist diesen Monat explodiert. | The bill exploded this month. | صورت‌حساب این ماه سر به فلک کشید.
+Alles lässt sich per Skript wiederherstellen. | Everything can be restored via script. | همه‌چیز با اسکریپت قابل بازیابی است.
+Die Konfiguration ist von Hand verändert worden. | The configuration has been changed by hand. | پیکربندی دستی تغییر داده شده است.
+Das Ziel ist, ohne Unterbrechung auszuliefern. | The goal is to deploy without interruption. | هدف انتشار بدون وقفه است.
+Ein Alarm um drei Uhr nachts ist kein Spaß. | An alert at three in the morning is no fun. | هشدار ساعت سه بامداد شوخی نیست.
+Niemand soll die Schuld bekommen, wir suchen die Ursache. | No one gets blamed; we're looking for the cause. | دنبال مقصر نیستیم، دنبال علتیم.
+auf Knopfdruck | at the push of a button | با فشار یک دکمه
+rund um die Uhr | around the clock | شبانه‌روزی
+reibungslos über die Bühne gehen | to go off without a hitch | بی‌دردسر انجام شدن

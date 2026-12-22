@@ -1,0 +1,21 @@
+# Arbeit & Büro | Work & Office
+## Telefonieren | Phone Calls
+die Telefonnotiz | phone memo | یادداشت تماس
+der Empfang ist gestört | the reception is poor | آنتن ضعیف است
+das Funkloch | dead spot | نقطهٔ بدون آنتن
+die Rufumleitung | call forwarding | انتقال خودکار تماس
+etwas ausrichten | to pass on a message | پیغامی را رساندن
+Mit wem spreche ich, bitte? | May I ask who's speaking? | ببخشید، با چه کسی صحبت می‌کنم؟
+Worum geht es denn? | What is it regarding? | موضوع از چه قرار است؟
+Ich verbinde Sie mit der zuständigen Abteilung. | I'll connect you to the relevant department. | شما را به بخش مربوط وصل می‌کنم.
+Bleiben Sie bitte kurz am Apparat. | Please hold the line for a moment. | لطفاً چند لحظه گوشی خدمتتان باشد.
+Er spricht gerade auf der anderen Leitung. | He's on the other line just now. | الان روی خط دیگر صحبت می‌کند.
+Sie ist im Moment leider nicht am Platz. | I'm afraid she's away from her desk at the moment. | متأسفانه الان پشت میزشان نیستند.
+Sie sind leider nur abgehackt zu verstehen. | Your voice is breaking up, I'm afraid. | متأسفانه صدایتان قطع‌ووصل می‌شود.
+Wir wurden offenbar unterbrochen. | We seem to have been cut off. | ظاهراً تماس قطع شد.
+Ich rufe Sie im Anschluss zurück. | I'll call you back straight afterwards. | بلافاصله بعدش با شما تماس می‌گیرم.
+Wann erreiche ich ihn am besten? | When is the best time to reach him? | کِی بهتر می‌توانم پیدایش کنم؟
+Darf ich Ihre Nummer notieren? | May I take down your number? | اجازه می‌دهید شماره‌تان را یادداشت کنم؟
+Ich rufe wegen Ihrer Anfrage an. | I'm calling about your enquiry. | دربارهٔ درخواست شما تماس گرفته‌ام.
+Dann verbleiben wir so. | Let's leave it at that, then. | پس قرارمان همین باشد.
+Da haben Sie sich offenbar verwählt. | You seem to have dialled the wrong number. | فکر کنم شماره را اشتباه گرفته‌اید.

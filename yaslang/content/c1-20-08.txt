@@ -1,0 +1,31 @@
+# Natur, Zeit & Zahlen | Nature, Time & Numbers
+## Naturkatastrophen | Natural Disasters
+das Beben der Stärke sieben | magnitude seven earthquake | زلزلهٔ هفت‌ریشتری
+das Epizentrum | epicentre | مرکز سطحی زلزله
+die Flutwelle | tidal wave | موج عظیم سیل
+die Sturzflut | flash flood | سیلاب ناگهانی
+der Deichbruch | dyke breach | شکستن سیل‌بند
+die Schlammlawine | mudslide | بهمن گِل
+der Ascheregen | ash fall | بارش خاکستر
+der Flächenbrand | wildfire spreading over a wide area | آتش‌سوزی گسترده
+die Unwetterwarnung | severe weather warning | هشدار توفان
+das Katastrophengebiet | disaster area | منطقهٔ فاجعه‌زده
+der Krisenstab | crisis team | ستاد بحران
+die Evakuierung | evacuation | تخلیهٔ اضطراری
+die Verschütteten | people buried under rubble | زیرآوارماندگان
+die Trümmer | rubble | آوار
+die Bergungsarbeiten | recovery operations | عملیات امداد و آواربرداری
+die Soforthilfe | emergency aid | کمک فوری
+das Ausmaß | scale of damage | ابعاد خسارت
+der Wiederaufbau | reconstruction | بازسازی
+die Obdachlosigkeit | homelessness | بی‌خانمانی
+die Seuchengefahr | risk of epidemics | خطر شیوع بیماری
+außer Kontrolle geraten | to get out of control | مهارنشدنی شدن
+in Sicherheit bringen | to bring to safety | به جای امن رساندن
+von der Außenwelt abgeschnitten sein | to be cut off from the outside world | از دنیای بیرون قطع بودن
+Die Opferzahlen dürften noch steigen. | The death toll is likely to rise further. | احتمالاً آمار قربانیان بالاتر می‌رود.
+Die Rettungskräfte kämpfen gegen die Zeit. | Rescuers are racing against time. | امدادگران با زمان مسابقه می‌دهند.
+Ganze Dörfer wurden von den Fluten mitgerissen. | Entire villages were swept away by the floods. | سیل روستاهای کامل را با خود برد.
+Die Bevölkerung wurde viel zu spät gewarnt. | The population was warned far too late. | مردم خیلی دیر هشدار گرفتند.
+Wir sind noch einmal mit dem Schrecken davongekommen. | We got off with nothing worse than a fright. | فقط ترسیدیم و به خیر گذشت.
+Die Spendenbereitschaft war überwältigend. | The willingness to donate was overwhelming. | استقبال مردم از کمک مالی خیره‌کننده بود.

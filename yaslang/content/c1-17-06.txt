@@ -1,0 +1,27 @@
+# Lernen & Wissenschaft | Study & Science
+## Naturwissenschaften | Natural Sciences
+die Kontrollgruppe | control group | گروه کنترل
+die Gesetzmäßigkeit | regularity governed by laws | قانونمندی
+die Trägheit | inertia | لختی
+die Lichtbrechung | refraction of light | شکست نور
+die Leitfähigkeit | conductivity | رسانایی
+die Verdunstung | evaporation | تبخیر سطحی
+die Gärung | fermentation | تخمیر
+das Erbgut | genetic material | مادهٔ ژنتیکی
+die natürliche Auslese | natural selection | انتخاب طبیعی
+die Photosynthese | photosynthesis | فتوسنتز
+die Halbwertszeit | half-life | نیمه‌عمر
+das Elementarteilchen | elementary particle | ذرهٔ بنیادی
+die Teilchenbeschleunigung | particle acceleration | شتاب‌دهی ذرات
+die Erkenntnis | scientific insight | دستاورد علمی
+eine chemische Verbindung eingehen | to form a chemical compound | ترکیب شیمیایی تشکیل دادن
+etwas unter Laborbedingungen nachweisen | to demonstrate something under lab conditions | چیزی را در شرایط آزمایشگاهی ثابت کردن
+Rückschlüsse auf etwas ziehen | to draw inferences about something | دربارهٔ چیزی نتیجه‌گیری کردن
+in einem Zusammenhang stehen | to be connected | با هم ارتباط داشتن
+Energie freisetzen | to release energy | انرژی آزاد کردن
+sich reproduzieren lassen | to be reproducible | قابل تکرار بودن
+der Schwerkraft trotzen | to defy gravity | گرانش را به چالش کشیدن
+Die Messwerte liegen innerhalb der Toleranz. | The readings are within tolerance. | مقادیر اندازه‌گیری در محدودهٔ مجازند.
+Dieser Effekt ist bislang nicht restlos geklärt. | This effect has not yet been fully explained. | این پدیده هنوز کاملاً روشن نشده.
+Wasser dehnt sich beim Gefrieren aus. | Water expands as it freezes. | آب هنگام یخ زدن منبسط می‌شود.
+Das widerspricht allem, was wir über Physik wissen. | That contradicts everything we know about physics. | این با هر چه از فیزیک می‌دانیم تناقض دارد.

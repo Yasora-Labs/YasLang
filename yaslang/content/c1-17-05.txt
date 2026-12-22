@@ -1,0 +1,25 @@
+# Lernen & Wissenschaft | Study & Science
+## Mathematik | Mathematics
+der Grenzwert | limit of a function | حد تابع
+die Wahrscheinlichkeitsrechnung | probability theory | حساب احتمالات
+der Erwartungswert | expected value | امید ریاضی
+die Primzahl | prime number | عدد اول
+der Kehrwert | reciprocal | معکوس عدد
+die Wurzel ziehen | to extract a root | جذر گرفتن
+die Ungleichung | inequality in algebra | نامعادله
+die Beweisführung | line of proof | روند اثبات
+der Lehrsatz | theorem | قضیه
+die Hypotenuse | hypotenuse | وتر
+der Tangens | tangent ratio | تانژانت
+die Näherung | approximation | تقریب
+die Größenordnung | order of magnitude | مرتبهٔ بزرگی
+das exponentielle Wachstum | exponential growth | رشد نمایی
+die Rundungsdifferenz | rounding discrepancy | اختلاف ناشی از گرد کردن
+etwas durch Widerspruch beweisen | to prove something by contradiction | چیزی را با برهان خلف اثبات کردن
+direkt proportional sein zu | to be directly proportional to | با چیزی رابطهٔ مستقیم داشتن
+gegen unendlich streben | to tend towards infinity | به سمت بی‌نهایت میل کردن
+etwas hochrechnen | to extrapolate something | چیزی را برون‌یابی کردن
+im Kopf überschlagen | to make a rough mental estimate | سرانگشتی در ذهن حساب کردن
+Ich bin in Mathe eine absolute Niete. | I'm completely hopeless at maths. | در ریاضی پاک بی‌استعدادم.
+Das lässt sich nicht so einfach in Zahlen fassen. | That can't easily be expressed in figures. | این را به این راحتی نمی‌شود با عدد بیان کرد.
+Rechne das bitte noch mal nach. | Please check that calculation again. | لطفاً این حساب را دوباره چک کن.

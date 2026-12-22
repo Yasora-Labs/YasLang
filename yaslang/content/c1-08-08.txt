@@ -1,0 +1,30 @@
+# Gesundheit | Health
+## Psychische Gesundheit | Mental Health
+das Wohlbefinden | well-being | حالِ خوبِ جسم و روان
+die Essstörung | eating disorder | اختلالِ خوردن
+die Antriebslosigkeit | lack of drive | بی‌رمقی و بی‌میلی
+die Gesprächstherapie | talking therapy | گفت‌درمانی
+der Therapieplatz | therapy slot | نوبتِ ثابتِ روان‌درمانی
+die Selbsthilfegruppe | support group | گروهِ خودیاری
+die Stigmatisierung | stigmatisation | انگ‌زنی
+die Resilienz | psychological resilience | تاب‌آوریِ روانی
+der Auslöser | trigger | عاملِ برانگیزاننده
+der Rückfall | relapse | عود
+das Grübeln | rumination | نشخوارِ فکری
+die Vereinsamung | growing isolation | انزوای تدریجی
+seelisch | emotional, of the mind | روحی
+belastend | distressing | آزاردهنده و سنگین
+traumatisiert | traumatised | دچارِ آسیبِ روانی
+sich in Behandlung begeben | to seek treatment | تحتِ درمان قرار گرفتن
+etwas verdrängen | to repress something | چیزی را سرکوب کردن
+etwas aufarbeiten | to work through something | چیزی را در ذهنِ خود حل‌وفصل کردن
+sich zurückziehen | to withdraw | گوشه‌گیر شدن
+sich jemandem anvertrauen | to confide in someone | رازِ دل با کسی گفتن
+in ein tiefes Loch fallen | to fall into a black hole | به گودالِ ناامیدی افتادن
+professionelle Hilfe in Anspruch nehmen | to seek professional help | از متخصص کمک گرفتن
+Ich stehe völlig neben mir. | I'm not myself at all. | اصلاً حالِ خودم را نمی‌فهمم.
+Ich kann mich zu nichts aufraffen. | I can't bring myself to do anything. | دست و دلم به هیچ کاری نمی‌رود.
+Die Sorgen lassen mich nicht schlafen. | Worry is keeping me awake. | نگرانی‌ها نمی‌گذارند بخوابم.
+Seelische Leiden sind genauso ernst wie körperliche. | Mental illness is just as serious as physical illness. | رنجِ روان به اندازه‌ی رنجِ تن جدی است.
+Sich Hilfe zu holen ist kein Zeichen von Schwäche. | Getting help is not a sign of weakness. | کمک خواستن نشانه‌ی ضعف نیست.
+Haben Sie in letzter Zeit die Freude an Dingen verloren? | Have you lost interest in things lately? | اخیراً چیزها برایتان بی‌لذت شده؟

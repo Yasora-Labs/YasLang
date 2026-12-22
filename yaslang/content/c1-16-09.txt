@@ -1,0 +1,34 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Polizei | Police
+die Strafanzeige | criminal complaint | شکواییهٔ کیفری
+der Tatverdacht | suspicion of an offence | ظن ارتکاب جرم
+der Tathergang | sequence of events of the crime | چگونگی وقوع جرم
+die Zeugenaussage | witness statement | اظهارات شاهد
+die Vorladung | summons | احضاریه
+die Untersuchungshaft | pre-trial detention | بازداشت موقت
+die Durchsuchung | search | تفتیش
+der Haftbefehl | arrest warrant | حکم بازداشت
+die Spurensicherung | forensic evidence recovery | جمع‌آوری آثار جرم
+die Fahndung | manhunt | تعقیب و جست‌وجوی متهم
+die Ermittlung | investigation | تحقیقات پلیسی
+das Ermittlungsverfahren | preliminary proceedings | پروندهٔ تحقیقات مقدماتی
+die Personenkontrolle | identity check | بررسی مدارک هویتی افراد
+der Platzverweis | order to leave the area | دستور ترک محل
+die Ordnungswidrigkeit | administrative offence | تخلف اداری
+das Aussageverweigerungsrecht | right to remain silent | حق سکوت
+die Notwehr | self-defence | دفاع مشروع
+der Wiederholungstäter | repeat offender | مجرم سابقه‌دار
+die Dunkelziffer | number of unreported cases | آمار موارد گزارش‌نشده
+Anzeige gegen unbekannt erstatten | to file a complaint against persons unknown | علیه فرد ناشناس شکایت کردن
+zu Protokoll geben | to put on record | برای ثبت در صورت‌جلسه اظهار کردن
+jemanden vorläufig festnehmen | to detain someone provisionally | کسی را موقتاً بازداشت کردن
+die Ermittlungen einstellen | to drop the investigation | تحقیقات را متوقف کردن
+jemandem auf die Schliche kommen | to get wise to someone's tricks | دست کسی را خواندن
+unter Verdacht geraten | to come under suspicion | مورد سوءظن قرار گرفتن
+einen Verdacht erhärten | to substantiate a suspicion | سوءظن را تقویت کردن
+sich der Festnahme widersetzen | to resist arrest | در برابر دستگیری مقاومت کردن
+Sie sind nicht verpflichtet, sich selbst zu belasten. | You are not obliged to incriminate yourself. | مجبور نیستید علیه خودتان حرف بزنید.
+Die Polizei tappt noch im Dunkeln. | The police are still in the dark. | پلیس هنوز سرنخی ندارد.
+Von dem Täter fehlt jede Spur. | There is no trace of the perpetrator. | هیچ ردی از مجرم نیست.
+Die Aussagen der Zeugen widersprechen sich. | The witnesses' statements contradict each other. | اظهارات شاهدان با هم تناقض دارد.
+Der Vorfall wird derzeit untersucht. | The incident is currently under investigation. | ماجرا در حال بررسی است.

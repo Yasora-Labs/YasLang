@@ -1,0 +1,29 @@
+# Programmieren | Programming
+## Code-Review & Git | Code Review & Git
+der Hauptzweig | main branch | شاخهٔ اصلی
+der Merge-Konflikt | merge conflict | تعارض ادغام
+die Änderungshistorie | change history | تاریخچهٔ تغییرات
+die Commit-Nachricht | commit message | پیام کامیت
+der Pull-Request | pull request | درخواست ادغام
+der Stash | stash | استش (ذخیرهٔ موقت تغییرات)
+das Tag | tag | برچسب نسخه
+der Nachbesserungsbedarf | need for rework | نیاز به اصلاح
+konstruktiv | constructive | سازنده
+pingelig | nitpicky | وسواسی و خرده‌گیر
+einen neuen Branch abzweigen | to create a new branch | شاخهٔ تازه ساختن
+Änderungen einpflegen | to incorporate changes | تغییرات را وارد کردن
+die Historie umschreiben | to rewrite history | تاریخچه را بازنویسی کردن
+den Stand zurücksetzen | to reset the state | وضعیت را به عقب برگرداندن
+kleine, in sich geschlossene Commits machen | to make small, self-contained commits | کامیت‌های کوچک و خودبسنده زدن
+jemanden um ein Review bitten | to ask someone for a review | از کسی درخواست بازبینی کردن
+Kritik sachlich formulieren | to phrase criticism objectively | انتقاد را بی‌غرض بیان کردن
+Könntest du kurz erklären, warum du das so gelöst hast? | Could you briefly explain why you solved it this way? | می‌شود کوتاه توضیح دهی چرا این‌طور حلش کردی؟
+Ich hätte da noch eine kleine Anregung. | I have one small suggestion. | یک پیشنهاد کوچک دارم.
+Das ist kein Muss, eher Geschmackssache. | That's not essential, more a matter of taste. | اجباری نیست، بیشتر سلیقه‌ای است.
+Der Pull-Request ist viel zu groß, um ihn gründlich zu prüfen. | The pull request is far too big to review properly. | درخواست ادغام آن‌قدر بزرگ است که نمی‌شود دقیق بررسی‌اش کرد.
+Bitte nicht direkt auf den Hauptzweig pushen. | Please don't push straight to the main branch. | لطفاً مستقیم روی شاخهٔ اصلی پوش نکن.
+Von meiner Seite spricht nichts gegen die Zusammenführung. | From my side there's nothing against merging. | از طرف من مانعی برای ادغام نیست.
+Nimm die Anmerkungen nicht persönlich. | Don't take the comments personally. | یادداشت‌ها را به خودت نگیر.
+etwas auf den Punkt bringen | to put something in a nutshell | لبّ مطلب را گفتن
+in die Tiefe gehen | to go into depth | عمیق وارد شدن
+grünes Licht geben | to give the green light | چراغ سبز نشان دادن

@@ -1,0 +1,26 @@
+# IT, KI & SAP | IT, AI & SAP
+## IT-Support | IT Support
+die Anlaufstelle | point of contact | مرجع مراجعه
+die Eskalationsstufe | escalation level | سطح ارجاع بالاتر
+die Fernwartung | remote maintenance | پشتیبانی از راه دور
+die Wissensdatenbank | knowledge base | پایگاه دانش
+die Dienstgütevereinbarung | service level agreement | توافق‌نامهٔ سطح خدمت
+die Hardwarekomponente | hardware component | قطعهٔ سخت‌افزاری
+der Treiber | driver | درایور
+die Netzwerkfreigabe | network share | پوشهٔ اشتراکی شبکه
+die Berechtigungsstufe | permission level | سطح دسترسی
+die Arbeitsplatzausstattung | workstation equipment | تجهیزات محل کار
+das Leihgerät | loan device | دستگاه امانی
+die Passwortrücksetzung | password reset | بازنشانی گذرواژه
+behelfsmäßig | makeshift | موقتی و سرهم‌بندی‌شده
+zeitnah | promptly | در اسرع وقت
+ein Ticket eröffnen | to open a ticket | تیکت ثبت کردن
+sich auf den Rechner aufschalten | to connect to the computer remotely | از راه دور به رایانه وصل شدن
+einen Treiber nachinstallieren | to install a driver afterwards | درایور را بعداً نصب کردن
+ein Gerät neu aufsetzen | to reimage a device | دستگاه را از نو راه‌اندازی کردن
+jemanden durch die Schritte führen | to walk someone through the steps | کسی را گام‌به‌گام راهنمایی کردن
+Können Sie mir die genaue Fehlermeldung vorlesen? | Can you read me the exact error message? | می‌توانید متن دقیق پیام خطا را برایم بخوانید؟
+Ich kümmere mich darum und melde mich bis heute Nachmittag. | I'll take care of it and get back to you by this afternoon. | پیگیری می‌کنم و تا امروز بعدازظهر خبر می‌دهم.
+Das Problem liegt nicht an Ihrem Rechner, sondern am Server. | The problem isn't your computer but the server. | مشکل از رایانهٔ شما نیست، از سرور است.
+Ohne Administratorrechte geht hier gar nichts. | Without admin rights nothing works here. | بدون دسترسی مدیر اینجا هیچ کاری نمی‌شود.
+Der Anwender hatte schlicht das Kabel nicht eingesteckt. | The user had simply not plugged the cable in. | کاربر صرفاً کابل را وصل نکرده بود.

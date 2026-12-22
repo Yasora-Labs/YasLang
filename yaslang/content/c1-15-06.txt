@@ -1,0 +1,24 @@
+# IT, KI & SAP | IT, AI & SAP
+## IT-Sicherheit | IT Security
+die Schwachstelle | vulnerability | آسیب‌پذیری
+der Phishing-Angriff | phishing attack | حملهٔ فیشینگ
+die Social-Engineering-Masche | social engineering trick | ترفند مهندسی اجتماعی
+die Angriffsfläche | attack surface | سطح حمله
+der Datendiebstahl | data theft | سرقت داده
+der Penetrationstest | penetration test | آزمون نفوذ
+die Ende-zu-Ende-Verschlüsselung | end-to-end encryption | رمزنگاری سرتاسری
+der Hashwert | hash value | مقدار درهم‌سازی
+manipulationssicher | tamper-proof | دستکاری‌ناپذیر
+ein Sicherheitsupdate einspielen | to apply a security update | وصلهٔ امنیتی نصب کردن
+sich unbefugt Zugang verschaffen | to gain unauthorised access | به‌طور غیرمجاز دسترسی گرفتن
+Daten verschlüsseln und Lösegeld fordern | to encrypt data and demand a ransom | داده را رمز کردن و باج خواستن
+den Vorfall der Aufsichtsbehörde melden | to report the incident to the supervisory authority | رخداد را به نهاد ناظر گزارش دادن
+Zugänge sofort sperren | to block access immediately | دسترسی‌ها را فوراً مسدود کردن
+Der Mensch ist oft das schwächste Glied. | The human is often the weakest link. | انسان اغلب ضعیف‌ترین حلقه است.
+Die Angreifer haben monatelang unbemerkt mitgelesen. | The attackers were reading along unnoticed for months. | مهاجمان ماه‌ها بی‌سروصدا همه‌چیز را می‌خواندند.
+Die Mail wirkte täuschend echt. | The email looked deceptively genuine. | ایمیل به‌طرز فریبنده‌ای واقعی به نظر می‌رسید.
+Die Kennwörter lagen im Klartext vor. | The passwords were stored in plain text. | گذرواژه‌ها به‌صورت متن آشکار ذخیره شده بودند.
+Im Ernstfall muss jeder wissen, was zu tun ist. | In an emergency everyone must know what to do. | در وضعیت اضطراری همه باید وظیفهٔ خود را بدانند.
+Sicherheit darf kein nachträglicher Gedanke sein. | Security mustn't be an afterthought. | امنیت نباید فکری باشد که آخر کار به ذهن می‌رسد.
+Wir haben Glück im Unglück gehabt. | We were lucky in our misfortune. | در دل بدشانسی، شانس آوردیم.
+ein Katz-und-Maus-Spiel | a cat-and-mouse game | بازی موش و گربه

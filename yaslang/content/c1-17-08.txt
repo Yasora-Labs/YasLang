@@ -1,0 +1,22 @@
+# Lernen & Wissenschaft | Study & Science
+## Forschung & Fachtexte | Research & Academic Writing
+die Fragestellung | research question | پرسش پژوهش
+die Stichhaltigkeit | soundness of an argument | استحکام استدلال
+die Nachvollziehbarkeit | comprehensibility of reasoning | قابل‌پیگیری بودن
+die Fachzeitschrift | specialist journal | نشریهٔ تخصصی
+die Begutachtung durch Fachkollegen | peer review | داوری همتایان
+die Quellenangabe | source citation | ذکر منبع
+die Aussagekraft | informative value | میزان گویایی و اعتبار
+der Erkenntnisgewinn | gain in knowledge | دستاورد معرفتی
+einen Beitrag veröffentlichen | to publish a paper | مقاله منتشر کردن
+etwas empirisch belegen | to substantiate something empirically | چیزی را با شواهد تجربی اثبات کردن
+auf eine Studie Bezug nehmen | to refer to a study | به پژوهشی ارجاع دادن
+etwas kritisch hinterfragen | to question something critically | چیزی را نقادانه زیر سؤال بردن
+einer Frage nachgehen | to pursue a question | پرسشی را دنبال کردن
+zu dem Schluss gelangen | to arrive at the conclusion | به این نتیجه رسیدن
+im Folgenden | in what follows | در ادامه
+Daraus lässt sich ableiten, dass weiterer Forschungsbedarf besteht. | It follows that further research is needed. | از این می‌توان نتیجه گرفت که پژوهش بیشتری لازم است.
+Die Ergebnisse sind mit Vorsicht zu genießen. | The results should be taken with caution. | نتایج را باید با احتیاط پذیرفت.
+Darauf wird an anderer Stelle näher eingegangen. | This is discussed in more detail elsewhere. | در جای دیگری مفصل‌تر به آن پرداخته می‌شود.
+Diese Annahme greift zu kurz. | This assumption doesn't go far enough. | این فرض نارساست.
+Die Studie ist methodisch nicht sauber. | The study is methodologically unsound. | این مطالعه از نظر روش‌شناسی ایراد دارد.

@@ -1,0 +1,26 @@
+# IT, KI & SAP | IT, AI & SAP
+## Projektmanagement | Project Management
+der Projektauftrag | project charter | منشور پروژه
+die Umfangsausweitung | scope creep | گسترش تدریجی دامنه
+die Zeitplanung | scheduling | زمان‌بندی
+die Ressourcenplanung | resource planning | برنامه‌ریزی منابع
+die Risikobewertung | risk assessment | ارزیابی ریسک
+die Interessengruppe | stakeholder group | گروه ذی‌نفع
+der kritische Pfad | critical path | مسیر بحرانی
+der Puffer | buffer | حاشیهٔ زمانی
+der Statusbericht | status report | گزارش وضعیت
+die Budgetüberschreitung | budget overrun | فراتر رفتن از بودجه
+termingerecht | on schedule | سر موعد
+verbindlich | binding | الزام‌آور
+den Zeitrahmen abstecken | to define the time frame | چارچوب زمانی تعیین کردن
+ein Risiko abfedern | to cushion a risk | اثر ریسک را کم کردن
+die Erwartungen steuern | to manage expectations | انتظارات را مدیریت کردن
+einen Plan auf den Weg bringen | to get a plan under way | طرحی را به جریان انداختن
+den Stand abfragen | to check on progress | جویای پیشرفت شدن
+Der Kunde hat nachträglich Änderungswünsche. | The client has change requests after the fact. | کارفرما بعداً درخواست تغییر دارد.
+Das sprengt den Rahmen des Projekts. | That goes beyond the scope of the project. | این از چارچوب پروژه بیرون است.
+Ohne klare Ansage läuft alles auseinander. | Without clear direction everything falls apart. | بدون دستور روشن همه‌چیز از هم می‌پاشد.
+Wir haben die Fristen bewusst großzügig angesetzt. | We deliberately set generous deadlines. | مهلت‌ها را عمداً دست‌ودل‌بازانه گذاشتیم.
+die Fäden zusammenhalten | to keep things together | رشتهٔ کارها را نگه داشتن
+auf Kurs bleiben | to stay on course | از مسیر خارج نشدن
+das Heft in die Hand nehmen | to take charge | ابتکار عمل را به دست گرفتن

@@ -1,0 +1,31 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Büro & Finanzen | Interview: Office & Finance
+die Sachbearbeitung | administrative case handling | کارشناسی امور اداری
+die Büroorganisation | office management | ساماندهی امور دفتر
+die Terminkoordination | appointment scheduling | هماهنگی قرارها
+die Finanzbuchhaltung | financial accounting | حسابداری مالی
+der Zahlungsverkehr | payment transactions | امور پرداخت‌ها
+der Sachkontenabgleich | general ledger reconciliation | مغایرت‌گیری دفتر کل
+die Datenpflege | data maintenance | به‌روز نگه داشتن داده‌ها
+die Zahlengenauigkeit | numerical accuracy | دقت در ارقام
+die Fristwahrung | meeting of deadlines | رعایت مهلت‌ها
+Rechnungen kontieren | to code invoices | ثبت حساب فاکتورها
+Belege ablegen | to file receipts | بایگانی اسناد
+einen Abschluss erstellen | to prepare financial statements | تهیهٔ صورت‌های مالی
+Fristen im Blick behalten | to keep an eye on deadlines | حواس به مهلت‌ها بودن
+jemandem zuarbeiten | to provide support work to someone | برای کسی کارهای پشتیبانی انجام دادن
+mit spitzem Bleistift rechnen | to calculate very carefully | حساب‌وکتاب مو‌به‌مو کردن
+Mit welcher Buchhaltungssoftware haben Sie gearbeitet? | Which accounting software have you used? | با کدام نرم‌افزار حسابداری کار کرده‌اید؟
+Wie organisieren Sie Ihren Arbeitstag? | How do you organise your working day? | روز کاری‌تان را چطور می‌چینید؟
+Wie sicher sind Sie in Tabellenkalkulation? | How proficient are you with spreadsheets? | در کار با صفحه‌گسترده چقدر مسلطید؟
+Ich war für die Kreditorenbuchhaltung zuständig. | I was responsible for accounts payable. | مسئول حساب‌های پرداختنی بودم.
+Beim Monatsabschluss unterlaufen mir selten Fehler. | I rarely make mistakes at month-end closing. | در بستن حساب ماهانه کم پیش می‌آید اشتباه کنم.
+Vertrauliche Daten behandle ich mit größter Sorgfalt. | I handle confidential data with the utmost care. | با داده‌های محرمانه نهایت دقت را دارم.
+Ich prüfe jede Buchung lieber zweimal. | I prefer to check every entry twice. | ترجیح می‌دهم هر ثبت را دوبار وارسی کنم.
+Auch eintönige Aufgaben erledige ich gewissenhaft. | I carry out even monotonous tasks conscientiously. | کارهای یکنواخت را هم با وجدان انجام می‌دهم.
+Mehrere Anliegen gleichzeitig bringen mich nicht aus der Ruhe. | Several requests at once don't fluster me. | چند درخواست هم‌زمان آرامشم را به هم نمی‌زند.
+Ich habe die Ablage komplett digitalisiert. | I digitised the entire filing system. | کل بایگانی را دیجیتال کردم.
+Dadurch konnten wir viel Zeit einsparen. | That saved us a great deal of time. | با این کار کلی در وقت صرفه‌جویی شد.
+Die Zahlen müssen bis auf den Cent stimmen. | The figures must be right to the last cent. | ارقام باید تا آخرین سنت درست باشد.
+Ich bilde mich derzeit zum Bilanzbuchhalter weiter. | I'm currently training to be a certified accountant. | دارم دورهٔ تخصصی حسابداری ترازنامه می‌گذرانم.
+Welche Aufgaben fallen schwerpunktmäßig an? | What are the main tasks involved? | بیشترِ کار حول چه وظایفی است؟

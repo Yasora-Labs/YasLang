@@ -1,0 +1,30 @@
+# Programmieren | Programming
+## Python | Python
+die Listenkomprehension | list comprehension | فهرست‌سازی فشرده
+das Wörterbuch | dictionary | دیکشنری (ساختار کلید و مقدار)
+der Typhinweis | type hint | راهنمای نوع
+die dynamische Typisierung | dynamic typing | نوع‌دهی پویا
+der Kontextmanager | context manager | مدیر زمینه
+die Ausnahmebehandlung | exception handling | مدیریت استثنا
+der Stacktrace | stack trace | ردّ پشتهٔ خطا
+die Standardbibliothek | standard library | کتابخانهٔ استاندارد
+der Interpreter | interpreter | مفسر
+das Slicing | slicing | برش دادن دنباله
+das Schlüsselwort | keyword | کلیدواژه
+das Modul einbinden | to import the module | ماژول را وارد کردن
+eine Abhängigkeit festschreiben | to pin a dependency | نسخهٔ وابستگی را ثابت کردن
+ein Skript aus der Konsole ausführen | to run a script from the console | اسکریپت را از خط فرمان اجرا کردن
+Daten in ein Format umwandeln | to convert data into a format | داده را به قالبی تبدیل کردن
+die Ausgabe formatieren | to format the output | خروجی را قالب‌بندی کردن
+den Speicherverbrauch senken | to reduce memory consumption | مصرف حافظه را کم کردن
+Eine leere Liste als Standardargument ist eine klassische Falle. | An empty list as a default argument is a classic trap. | فهرست خالی به‌عنوان آرگومان پیش‌فرض یک دام کلاسیک است.
+Python liest sich fast wie Pseudocode. | Python reads almost like pseudocode. | خواندن پایتون تقریباً مثل شبه‌کد است.
+Das Skript läuft lokal, aber nicht auf dem Server. | The script runs locally but not on the server. | اسکریپت روی سیستم خودم اجرا می‌شود ولی روی سرور نه.
+Die Fehlermeldung zeigt auf die falsche Zeile. | The error message points to the wrong line. | پیام خطا سطر اشتباهی را نشان می‌دهد.
+Für diese Aufgabe gibt es schon ein fertiges Paket. | There's already a ready-made package for this task. | برای این کار بستهٔ آماده وجود دارد.
+Generatoren erzeugen Werte erst bei Bedarf. | Generators produce values only on demand. | مولدها مقدارها را فقط هنگام نیاز می‌سازند.
+Wir haben die Schleife durch eine Vektoroperation ersetzt. | We replaced the loop with a vector operation. | حلقه را با یک عملیات برداری جایگزین کردیم.
+Explizit ist besser als implizit. | Explicit is better than implicit. | صریح بهتر از ضمنی است.
+auf Anhieb funktionieren | to work first time | همان بار اول کار کردن
+sich in den Details verlieren | to get lost in the details | در جزئیات گم شدن
+in die Falle tappen | to fall into the trap | در دام افتادن

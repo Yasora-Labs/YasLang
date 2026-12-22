@@ -1,0 +1,28 @@
+# Arbeit & Büro | Work & Office
+## Videokonferenzen & Homeoffice | Video Calls & Remote Work
+das mobile Arbeiten | mobile working | دورکاری از هر جا
+die Präsenzpflicht | mandatory attendance | الزام حضور فیزیکی
+das Hybridmodell | hybrid model | مدل ترکیبی حضوری و دورکاری
+der Warteraum | virtual waiting room | اتاق انتظار مجازی
+die Verzögerung in der Übertragung | transmission lag | تأخیر در انتقال
+die Zugangsdaten | login credentials | اطلاعات ورود
+die Vertrauensarbeitszeit | trust-based working hours | ساعت کاری مبتنی بر اعتماد
+die Entgrenzung der Arbeit | blurring of work boundaries | محو شدن مرز کار و زندگی
+die ständige Erreichbarkeit | constant availability | همیشه در دسترس بودن
+die soziale Isolation | social isolation | انزوای اجتماعی
+die Videomüdigkeit | video call fatigue | خستگی جلسات تصویری
+sich zuschalten | to join remotely | از راه دور به جلسه پیوستن
+das Mikrofon stumm schalten | to mute the microphone | میکروفن را قطع کردن
+den Hintergrund weichzeichnen | to blur the background | پس‌زمینه را تار کردن
+sich aus dem Meeting ausklinken | to drop out of the meeting | از جلسه بیرون رفتن
+Beruf und Privatleben trennen | to separate work and private life | کار و زندگی خصوصی را از هم جدا کردن
+Du bist noch stummgeschaltet. | You're still on mute. | میکروفنت هنوز قطع است.
+Dein Bild ist eingefroren. | Your picture has frozen. | تصویرت گیر کرده.
+Ich habe gerade eine wackelige Verbindung. | My connection is shaky right now. | الان اتصالم ناپایدار است.
+Siehst du meine Folien schon? | Can you see my slides yet? | اسلایدهایم را می‌بینی؟
+Ich schalte die Kamera aus, um Bandbreite zu sparen. | I'll turn my camera off to save bandwidth. | دوربین را خاموش می‌کنم که پهنای باند کمتری برود.
+Ich schicke den Link gleich in den Chat. | I'll drop the link in the chat in a moment. | الان لینک را در چت می‌فرستم.
+Wir fangen an, sobald alle eingeloggt sind. | We'll start once everyone has logged in. | همه که وارد شدند شروع می‌کنیم.
+Zu Hause fehlt mir der kurze Austausch auf dem Flur. | At home I miss the quick chats in the corridor. | در خانه دلم برای گپ‌های کوتاه راهرو تنگ می‌شود.
+Ich spare mir das lästige Pendeln. | I save myself the tiresome commute. | از رفت‌وآمد اعصاب‌خردکن خلاص می‌شوم.
+Nach Feierabend bleibt der Laptop zu. | After work the laptop stays shut. | بعد از ساعت کاری لپ‌تاپ بسته می‌ماند.

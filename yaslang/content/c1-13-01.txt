@@ -1,0 +1,29 @@
+# Berufe & Branchen | Professions & Industries
+## Ingenieurwesen & Fertigung | Engineering & Manufacturing
+die Werkzeugmaschine | machine tool | ماشین ابزار
+die Durchlaufzeit | throughput time | زمان گذر تولید
+der Fertigungsfehler | manufacturing defect | عیب تولیدی
+der Verschleiß | wear and tear | فرسودگی
+das Verschleißteil | wear part | قطعهٔ مصرفی
+die Stillstandszeit | downtime | زمان توقف
+die Zulieferindustrie | supplier industry | صنعت قطعه‌سازی
+der Maschinenbau | mechanical engineering industry | صنعت ماشین‌سازی
+das Gussteil | cast part | قطعهٔ ریخته‌گری
+die Schweißnaht | weld seam | درز جوش
+das Drehmoment | torque | گشتاور
+der Wirkungsgrad | efficiency rating | بازده
+die Reibung | friction | اصطکاک
+die Ermüdung des Materials | material fatigue | خستگی ماده
+die Rückverfolgbarkeit | traceability | قابلیت ردیابی
+die Anlage herunterfahren | to shut down the plant | خاموش کردن خط
+eine Charge zurückrufen | to recall a batch | فراخوان یک سری محصول
+Bauteile zusammenfügen | to assemble components | سر هم کردن قطعات
+Toleranzen einhalten | to keep within tolerances | در محدودهٔ مجاز ماندن
+reibungslos laufen | to run smoothly | بی‌دردسر پیش رفتن
+Sand ins Getriebe streuen | to throw a spanner in the works | چوب لای چرخ گذاشتن
+auf Hochtouren laufen | to run at full tilt | با تمام توان کار کردن
+Die Maschine ist wegen eines Lagerschadens ausgefallen. | The machine has failed because of bearing damage. | دستگاه به خاطر خرابی یاتاقان از کار افتاده.
+Jeder Stillstand kostet bares Geld. | Every stoppage costs hard cash. | هر توقف یعنی پول نقدی که از دست می‌رود.
+Die Teile werden just in time angeliefert. | The parts are delivered just in time. | قطعات درست همان وقتی که لازم است تحویل می‌شوند.
+Die Automatisierung verändert ganze Berufsbilder. | Automation is changing entire job profiles. | اتوماسیون ماهیت برخی شغل‌ها را به‌کلی عوض می‌کند.
+Vor dem Serienstart steht eine ausgiebige Erprobung. | Extensive trials precede series production. | پیش از تولید انبوه آزمایش مفصلی لازم است.

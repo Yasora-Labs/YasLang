@@ -1,0 +1,27 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Umtausch & Reklamation | Returns & Complaints
+die Mängelrüge | formal notice of defects | اعلامِ کتبیِ عیب
+der Sachmangel | material defect | عیبِ کالا
+die Nachbesserung | remedial repair | رفعِ عیب
+die Ersatzlieferung | replacement delivery | ارسالِ کالای جایگزین
+die Gutschrift | credit note | اعتبارِ خرید
+die Preisminderung | price reduction | کسرِ قیمت
+der Rücktritt vom Kaufvertrag | withdrawal from the purchase contract | فسخِ قراردادِ خرید
+der Transportschaden | transit damage | آسیبِ حین حمل
+die Schlichtungsstelle | arbitration board | مرجعِ حلِ اختلاف
+mangelhaft | defective | معیوب
+einwandfrei | flawless, in perfect order | بی‌عیب
+fahrlässig | negligent | از روی سهل‌انگاری
+etwas reklamieren | to make a complaint about something | بابتِ کالا شکایت کردن
+einen Mangel geltend machen | to claim for a defect | بر سرِ عیبِ کالا ادعا کردن
+Anspruch auf Schadenersatz erheben | to claim damages | مطالبه‌ی خسارت کردن
+sich an die Geschäftsleitung wenden | to take it up with management | موضوع را به مدیریت کشاندن
+jemanden über den Tisch ziehen | to rip someone off | سرِ کسی کلاه گذاشتن
+Die Ware entspricht nicht der Beschreibung. | The goods don't match the description. | کالا با توضیحات مطابقت ندارد.
+Das Gerät hat nach zwei Wochen den Geist aufgegeben. | The appliance packed up after two weeks. | دستگاه بعد از دو هفته از کار افتاد.
+Ich bestehe auf der Erstattung des Kaufpreises. | I insist on a refund of the purchase price. | اصرار دارم مبلغِ خرید برگردانده شود.
+Können wir uns auf eine Kulanzlösung einigen? | Could we agree on a goodwill settlement? | می‌شود با ارفاق به توافق برسیم؟
+Reduzierte Ware ist vom Umtausch ausgeschlossen. | Sale items cannot be exchanged. | کالای حراجی تعویض نمی‌شود.
+Der Schaden ist auf unsachgemäße Handhabung zurückzuführen. | The damage is due to improper handling. | آسیب ناشی از استفاده‌ی نادرست است.
+Ich habe mich bereits dreimal vergeblich gemeldet. | I've already contacted you three times to no avail. | سه بار تماس گرفته‌ام و بی‌فایده بوده.
+Wir bedauern die entstandenen Unannehmlichkeiten und kümmern uns umgehend darum. | We regret the trouble caused and will deal with it at once. | بابتِ مشکلِ پیش‌آمده متأسفیم و فوراً رسیدگی می‌کنیم.

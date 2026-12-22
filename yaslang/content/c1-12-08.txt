@@ -1,0 +1,30 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Ingenieurwesen | Interview: Engineering
+die Konstruktionszeichnung | engineering drawing | نقشهٔ فنی طراحی
+die Belastungsprüfung | load test | آزمون بارگذاری
+die Werkstoffkunde | materials science | علم مواد
+die Fehlerursachenanalyse | root cause analysis | تحلیل ریشه‌ای خرابی
+die Normkonformität | compliance with standards | انطباق با استانداردها
+die Serienreife | readiness for series production | آمادگی برای تولید انبوه
+die Verfahrenstechnik | process engineering | مهندسی فرایند
+die Steuerungstechnik | control engineering | مهندسی کنترل
+die Kostenschätzung | cost estimate | برآورد هزینه
+die Abnahme | formal acceptance | تحویل‌گیری رسمی
+ein Bauteil auslegen | to dimension a component | ابعاد و مشخصات قطعه را محاسبه کردن
+Messwerte auswerten | to evaluate readings | تحلیل داده‌های اندازه‌گیری
+den Ausschuss verringern | to reduce scrap | کم کردن ضایعات
+Schwachstellen aufdecken | to expose weak points | آشکار کردن نقاط ضعف
+auf Herz und Nieren testen | to test rigorously | همه‌جوره آزمایش کردن
+Welche CAD-Programme beherrschen Sie? | Which CAD programs are you proficient in? | به کدام نرم‌افزارهای طراحی مسلط‌اید؟
+Schildern Sie Ihr anspruchsvollstes Projekt. | Describe your most demanding project. | دشوارترین پروژه‌تان را شرح دهید.
+Ich war für die Auslegung des Antriebs verantwortlich. | I was responsible for the drive design. | مسئول طراحی سامانهٔ محرکه بودم.
+Wir haben das Gewicht um ein Fünftel reduziert. | We reduced the weight by a fifth. | وزن را یک‌پنجم کم کردیم.
+Die Simulation wich deutlich von den Messungen ab. | The simulation deviated markedly from the measurements. | شبیه‌سازی با اندازه‌گیری‌ها اختلاف چشمگیری داشت.
+Sicherheit geht bei mir vor Termindruck. | For me safety comes before deadline pressure. | برای من ایمنی بر فشار موعد مقدم است.
+Ich arbeite eng mit der Fertigung zusammen. | I work closely with production. | با بخش تولید از نزدیک همکاری می‌کنم.
+Ich gehe Probleme systematisch an. | I tackle problems systematically. | مسائل را نظام‌مند پیش می‌برم.
+Mit den einschlägigen Normen bin ich vertraut. | I'm familiar with the relevant standards. | با استانداردهای مربوط آشنا هستم.
+Man muss Kompromisse zwischen Kosten und Haltbarkeit eingehen. | You have to trade off cost against durability. | باید میان هزینه و دوام مصالحه کرد.
+Dafür habe ich eine pragmatische Lösung entwickelt. | I developed a pragmatic solution for that. | برایش راه‌حلی عمل‌گرایانه ساختم.
+In welcher Phase befindet sich das Projekt derzeit? | What phase is the project in at the moment? | پروژه الان در چه مرحله‌ای است؟
+Auf der Baustelle lernt man das Improvisieren. | On site you learn to improvise. | در کارگاه آدم بداهه‌کاری یاد می‌گیرد.

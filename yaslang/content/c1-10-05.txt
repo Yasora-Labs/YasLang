@@ -1,0 +1,31 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Videospiele | Video Games
+die Spielmechanik | game mechanics | سازوکارِ بازی
+die Steuerung | controls | کنترلِ بازی
+die Nebenquest | side quest | مأموریتِ فرعی
+die offene Spielwelt | open world | جهانِ باز
+der Mehrspielermodus | multiplayer mode | حالتِ چندنفره
+die Bestenliste | leaderboard | جدولِ برترین‌ها
+die Errungenschaft | achievement | دستاوردِ بازی
+der Programmfehler | software bug | باگِ نرم‌افزاری
+die Erweiterung | expansion pack | بسته‌ی الحاقی
+die Ingame-Käufe | in-game purchases | خریدهای درون‌بازی
+die Beuteschachtel | loot box | جعبه‌ی شانس
+die Grafikauflösung | display resolution | وضوحِ تصویر
+die Verzögerung | lag | تأخیر
+die Suchtgefahr | risk of addiction | خطرِ اعتیاد
+kniffelig | tricky | پیچیده و پرمعما
+fordernd | demanding | چالش‌برانگیز
+intuitiv | intuitive | سرراست و خوش‌دست
+einen Spielstand laden | to load a saved game | بازیِ ذخیره‌شده را بارگذاری کردن
+ein Level freischalten | to unlock a level | مرحله‌ای را باز کردن
+gegen jemanden antreten | to compete against someone | با کسی رقابت کردن
+schummeln | to cheat | تقلب کردن
+ein Spiel durchspielen | to finish a game | بازی را تا آخر رفتن
+die ganze Nacht durchzocken | to game all night | تا صبح بازی زدن
+Ich komme an dieser Stelle einfach nicht weiter. | I'm completely stuck at this point. | این‌جای بازی گیر کرده‌ام.
+Der Server ist schon wieder abgestürzt. | The server has crashed again. | سرور باز هم از کار افتاد.
+Die Steuerung ist anfangs gewöhnungsbedürftig. | The controls take some getting used to at first. | اولش عادت به کنترل‌ها سخت است.
+Das Spiel hat einen hohen Wiederspielwert. | The game has great replay value. | بازی ارزشِ چند بار بازی کردن دارد.
+Die Aufgaben wiederholen sich ständig. | The tasks keep repeating. | مأموریت‌ها مدام تکراری می‌شوند.
+Noch eine Runde, dann gehe ich ins Bett. | One more round and then I'm off to bed. | یک دست دیگر، بعد می‌روم بخوابم.

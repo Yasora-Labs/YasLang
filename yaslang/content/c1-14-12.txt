@@ -1,0 +1,36 @@
+# Programmieren | Programming
+## Android & Mobile | Android & Mobile
+die Aktivität | activity | اکتیویتی (صفحهٔ فعال)
+der Dienst im Vordergrund | foreground service | سرویس پیش‌زمینه
+der Intent | intent (Android) | اینتنت
+die Manifestdatei | manifest file | فایل مانیفست
+das Layout-Gerüst | layout scaffold | اسکلت چیدمان
+die Bildschirmdichte | screen density | تراکم صفحه‌نمایش
+die Gerätevielfalt | device diversity | تنوع دستگاه‌ها
+die Berechtigungsabfrage | permission request | درخواست مجوز
+der Offline-Modus | offline mode | حالت آفلاین
+die Datensynchronisation | data synchronisation | هم‌گام‌سازی داده
+die Push-Nachricht | push notification | اعلان فوری
+der Tiefenlink | deep link | پیوند عمیق
+das Installationspaket | installation package | بستهٔ نصب
+die Verschleierung | obfuscation | مبهم‌سازی کد
+der Absturzbericht | crash report | گزارش خرابی
+die Gestensteuerung | gesture control | کنترل با حرکت دست
+die Bildschirmdrehung | screen rotation | چرخش صفحه
+speicherschonend | memory-saving | کم‌مصرف از نظر حافظه
+den Zustand bei Drehung beibehalten | to preserve state across rotation | وضعیت را هنگام چرخش نگه داشتن
+eine Aktualisierung schrittweise ausrollen | to roll out an update gradually | به‌روزرسانی را مرحله‌ای منتشر کردن
+das Betriebssystem beendet den Prozess | the operating system kills the process | سیستم‌عامل فرایند را می‌بندد
+die Netzabdeckung berücksichtigen | to take network coverage into account | پوشش شبکه را در نظر گرفتن
+eine Berechtigung entziehen | to revoke a permission | مجوزی را پس گرفتن
+Die App friert beim Start ein. | The app freezes on launch. | برنامه هنگام اجرا قفل می‌کند.
+Auf manchen Geräten werden Benachrichtigungen unterdrückt. | Notifications are suppressed on some devices. | روی بعضی دستگاه‌ها اعلان‌ها نمایش داده نمی‌شوند.
+Die neue Version hat die Bewertungen abstürzen lassen. | The new version made the ratings plummet. | نسخهٔ جدید امتیازها را به‌شدت پایین آورد.
+Ein Rollback ist im App-Store nur eingeschränkt möglich. | A rollback is only partly possible in the app store. | برگرداندن نسخه در فروشگاه فقط تا حدی ممکن است.
+Mobile Nutzer haben wenig Geduld. | Mobile users have little patience. | کاربران موبایل کم‌حوصله‌اند.
+Ohne Netz muss die App trotzdem benutzbar bleiben. | Without a network the app must still be usable. | بدون اینترنت هم برنامه باید قابل استفاده بماند.
+Die Schaltfläche liegt außerhalb der Daumenreichweite. | The button is out of thumb reach. | دکمه از دسترس انگشت شست دور است.
+Wir unterstützen nur noch Geräte ab einer bestimmten Version. | We now only support devices from a certain version up. | دیگر فقط از دستگاه‌های بالاتر از یک نسخهٔ مشخص پشتیبانی می‌کنیم.
+auf Schritt und Tritt | at every step | قدم‌به‌قدم و همه‌جا
+alle naselang | every other minute | هر دقیقه و مدام
+zu kurz kommen | to be neglected | کم‌توجهی دیدن

@@ -1,0 +1,22 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Software & IT | Interview: Software & IT
+die Codeüberprüfung | code review | بازبینی کد
+die Ausfallsicherheit | resilience against failure | تاب‌آوری در برابر خرابی
+die Altlast | legacy burden | میراث مشکل‌ساز قدیمی
+eine Änderung zurückrollen | to roll back a change | برگرداندن تغییر
+eine Funktion ausliefern | to ship a feature | تحویل دادن یک قابلیت
+die Ladezeiten verkürzen | to cut load times | کوتاه کردن زمان بارگذاری
+Mit welchen Programmiersprachen arbeiten Sie am liebsten? | Which programming languages do you prefer working with? | با کدام زبان‌های برنامه‌نویسی راحت‌تر کار می‌کنید؟
+Wie würden Sie diesen Dienst skalieren? | How would you scale this service? | این سرویس را چطور مقیاس‌پذیر می‌کردید؟
+Ich habe die Anwendung von Grund auf neu entworfen. | I redesigned the application from scratch. | برنامه را از پایه دوباره طراحی کردم.
+Wir haben nach agilen Methoden gearbeitet. | We worked using agile methods. | با روش‌های چابک کار می‌کردیم.
+Zuerst versuche ich, den Fehler zuverlässig nachzustellen. | First I try to reproduce the bug reliably. | اول سعی می‌کنم خطا را طوری بازتولید کنم که هر بار رخ بدهد.
+Lesbarkeit ist mir wichtiger als Cleverness. | Readability matters more to me than cleverness. | خوانایی برایم مهم‌تر از زرنگ‌بازی است.
+Das hängt stark von den Anforderungen ab. | That depends heavily on the requirements. | این خیلی به نیازمندی‌ها بستگی دارد.
+Dabei muss man Aufwand und Nutzen abwägen. | You have to weigh effort against benefit. | باید زحمت را با فایده سنجید.
+Die Antwortzeit konnten wir halbieren. | We managed to halve the response time. | توانستیم زمان پاسخ را نصف کنیم.
+Ich halte mich über neue Entwicklungen auf dem Laufenden. | I keep up to date with new developments. | خودم را از تحولات تازه باخبر نگه می‌دارم.
+Unklare Anforderungen kläre ich lieber vorab. | I prefer to clarify vague requirements up front. | ترجیح می‌دهم ابهام نیازمندی‌ها را از اول روشن کنم.
+In der Datenbankoptimierung bin ich recht sattelfest. | I'm quite well versed in database optimisation. | در بهینه‌سازی پایگاه داده نسبتاً مسلطم.
+Wie ist Ihr Entwicklungsprozess aufgebaut? | How is your development process structured? | فرایند توسعهٔ شما چه ساختاری دارد؟
+Ohne saubere Dokumentation wird es später teuer. | Without clean documentation it gets expensive later. | بدون مستندسازی تمیز، بعداً گران تمام می‌شود.

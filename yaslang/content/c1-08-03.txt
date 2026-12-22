@@ -1,0 +1,28 @@
+# Gesundheit | Health
+## Symptome & Krankheiten | Symptoms & Illnesses
+die Kurzatmigkeit | shortness of breath | تنگیِ نفس
+das Herzrasen | racing heart | تپشِ قلب
+der Schweißausbruch | sudden sweating | عرقِ ناگهانی
+das Taubheitsgefühl | numbness | بی‌حسی
+die Benommenheit | light-headedness | گیجی
+die Verstopfung | constipation | یبوست
+der Bandscheibenvorfall | slipped disc | بیرون‌زدگیِ دیسک
+der Schlaganfall | stroke | سکته‌ی مغزی
+der Herzinfarkt | heart attack | سکته‌ی قلبی
+die Zuckerkrankheit | diabetes | بیماریِ قند
+der Bluthochdruck | high blood pressure | فشارِ خونِ بالا
+die Unverträglichkeit | intolerance | عدمِ تحمل (غذایی)
+der Heuschnupfen | hay fever | حساسیتِ فصلی
+die Gürtelrose | shingles | زونا
+die Blinddarmentzündung | appendicitis | آپاندیسیت
+der Erreger | pathogen | عاملِ بیماری‌زا
+ansteckend | contagious | مسری
+chronisch | chronic | مزمن
+gutartig | benign | خوش‌خیم
+bösartig | malignant | بدخیم
+sich eine Erkältung einfangen | to catch a cold | سرماخوردگی گرفتن
+etwas auskurieren | to recover fully from something | بیماری‌ای را کامل درمان کردن
+etwas verschleppen | to neglect an illness so it drags on | بیماری را کش دادن با بی‌توجهی
+Bei mir ist etwas im Anzug. | I'm coming down with something. | دارم مریض می‌شوم.
+Die Erkältung zieht sich schon seit Wochen hin. | The cold has been dragging on for weeks. | سرماخوردگی هفته‌هاست طول کشیده.
+Mein Knie macht mir wieder zu schaffen. | My knee is playing up again. | زانویم دوباره اذیت می‌کند.

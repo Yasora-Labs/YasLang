@@ -1,0 +1,33 @@
+# Programmieren | Programming
+## HTML, CSS & Frontend | HTML, CSS & Frontend
+das semantische Markup | semantic markup | نشانه‌گذاری معنایی
+die Verschachtelung | nesting | تودرتویی
+die Spezifität | specificity | میزان اولویت انتخابگر
+die Kaskade | cascade | آبشار سبک‌ها
+das Kastenmodell | box model | مدل جعبه‌ای
+die Rasteranordnung | grid layout | چیدمان شبکه‌ای
+der Umbruchpunkt | breakpoint | نقطهٔ شکست چیدمان
+das responsive Design | responsive design | طراحی واکنش‌گرا
+die Bildkomprimierung | image compression | فشرده‌سازی تصویر
+der Kontrast | contrast | تضاد رنگی
+der Alternativtext | alternative text | متن جایگزین
+der Bildschirmleser | screen reader | صفحه‌خوان
+die Tastaturbedienbarkeit | keyboard operability | قابلیت کار با صفحه‌کلید
+das Darstellungsproblem | rendering issue | مشکل نمایش
+linksbündig | left-aligned | چپ‌چین
+linksläufig | right-to-left (script) | راست‌به‌چپ
+ein Element zentrieren | to centre an element | عنصری را وسط‌چین کردن
+die Darstellung an kleine Bildschirme anpassen | to adapt the layout to small screens | نمایش را با صفحه‌های کوچک سازگار کردن
+Inhalte erst bei Bedarf nachladen | to lazy-load content | محتوا را هنگام نیاز بارگذاری کردن
+eine Schriftart einbinden | to embed a font | قلم را در صفحه جای دادن
+den Stil überschreiben | to override the style | سبک را بازنویسی کردن
+Animationen reduzieren | to reduce animations | انیمیشن‌ها را کم کردن
+Das Layout zerschießt sich auf dem Handy. | The layout falls apart on mobile. | چیدمان روی گوشی به هم می‌ریزد.
+Der Button verschwindet hinter der Kopfzeile. | The button disappears behind the header. | دکمه پشت سربرگ پنهان می‌شود.
+Ohne Kontrast ist die Schrift kaum lesbar. | Without contrast the text is barely readable. | بدون تضاد، نوشته به‌سختی خوانده می‌شود.
+Jedes Formularfeld braucht eine Beschriftung. | Every form field needs a label. | هر فیلد فرم برچسب لازم دارد.
+Was im Browser gut aussieht, muss noch lange nicht zugänglich sein. | Looking good in the browser doesn't mean it's accessible. | ظاهر خوب در مرورگر به معنی دسترس‌پذیر بودن نیست.
+Die Änderung greift erst nach dem Leeren des Caches. | The change only takes effect after clearing the cache. | تغییر فقط پس از پاک‌کردن کش اعمال می‌شود.
+Die Seite wirkt überladen. | The page looks cluttered. | صفحه شلوغ و پرزرق‌وبرق به نظر می‌رسد.
+wie aus einem Guss | seamlessly unified | یکدست و منسجم
+den letzten Schliff bekommen | to get the final polish | پرداخت نهایی شدن

@@ -1,0 +1,32 @@
+# Programmieren | Programming
+## Testen & Qualität | Testing & Quality
+der Komponententest | unit test | آزمون واحد
+der Systemtest | system test | آزمون سیستم
+die Attrappe (Mock) | mock object | شیء ساختگی
+die Zusicherung | assertion | اسرشن (بررسی شرط در آزمون)
+die Testpyramide | test pyramid | هرم آزمون
+der flatternde Test | flaky test | آزمون ناپایدار
+die Randbedingung | boundary condition | شرط مرزی
+das Abnahmekriterium | acceptance criterion | معیار پذیرش
+die statische Analyse | static analysis | تحلیل ایستا
+die Codequalität | code quality | کیفیت کد
+die Umgebungsvariable | environment variable | متغیر محیطی
+die Testdaten | test data | داده‌های آزمایشی
+aussagekräftig | meaningful, telling | گویا و معنادار
+Tests automatisiert ausführen | to run tests automatically | آزمون‌ها را خودکار اجرا کردن
+ein Verhalten absichern | to safeguard a behaviour | رفتاری را با آزمون تضمین کردن
+die Anforderungen abdecken | to cover the requirements | الزامات را پوشش دادن
+einen Test fehlschlagen lassen | to make a test fail | آزمونی را عمداً ناموفق کردن
+Abhängigkeiten durch Attrappen ersetzen | to replace dependencies with mocks | وابستگی‌ها را با اشیای ساختگی جایگزین کردن
+eine Lücke aufdecken | to expose a gap | شکافی را آشکار کردن
+die Messlatte höher legen | to raise the bar | معیار را بالاتر بردن
+Ohne Tests traut sich niemand, etwas zu ändern. | Without tests nobody dares to change anything. | بدون آزمون کسی جرئت تغییر ندارد.
+Hohe Abdeckung garantiert noch keine Qualität. | High coverage doesn't guarantee quality. | پوشش بالا تضمین‌کنندهٔ کیفیت نیست.
+Der Test schlägt nur ab und zu fehl. | The test only fails now and then. | آزمون فقط گاهی شکست می‌خورد.
+Qualität darf nicht dem Zeitdruck geopfert werden. | Quality mustn't be sacrificed to time pressure. | کیفیت نباید فدای فشار زمان شود.
+Wir sollten das vor dem Release noch einmal durchspielen. | We should run through it once more before the release. | باید پیش از انتشار یک‌بار دیگر تمرینش کنیم.
+Ein guter Test prüft genau eine Sache. | A good test checks exactly one thing. | آزمون خوب دقیقاً یک چیز را می‌سنجد.
+Vorsicht ist besser als Nachsicht. | Better safe than sorry. | احتیاط شرط عقل است.
+bei genauerem Hinsehen | on closer inspection | با نگاه دقیق‌تر
+nichts dem Zufall überlassen | to leave nothing to chance | هیچ‌چیز را به بخت نسپردن
+hieb- und stichfest sein | to be watertight | مو لای درزش نرفتن

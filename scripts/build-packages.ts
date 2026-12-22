@@ -14,7 +14,7 @@ import { readContent, readTopics } from "./content.ts";
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
 
-const VERSION = "3.4.1";
+const VERSION = "3.5.0";
 const MIN_APP = "1.3.0";
 // Voices need the app that has their engine.
 const VOICE_APP = "1.4.0";

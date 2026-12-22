@@ -1,0 +1,26 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Angeln & Jagen | Fishing & Hunting
+die Schonzeit | close season | فصل ممنوعیت شکار و صید
+das Mindestmaß | minimum legal size | حداقل اندازهٔ مجاز
+der Beifang | bycatch | صید ناخواسته
+die Überfischung | overfishing | صید بی‌رویه
+der Fischbestand | fish stock | ذخیرهٔ ماهیان
+der Jagdschein | hunting licence | پروانهٔ شکار
+die Pirsch | stalking | شکار با کمین و تعقیب
+die Treibjagd | driven hunt | شکار با رماندن حیوانات
+die Beute | prey | شکار به‌دست‌آمده
+das Wildbret | game meat | گوشت شکار
+die Abschussquote | culling quota | سهمیهٔ مجاز شکار
+die Wilderei | poaching | شکار غیرقانونی
+der Wildbestand | wildlife population | جمعیت حیات وحش
+die Hege | game conservation | پرورش و حفاظت از حیات وحش
+die Waidgerechtigkeit | ethical hunting conduct | رعایت اخلاق شکار
+einen Köder auswerfen | to cast a bait | طعمه انداختن در آب
+einen Fisch drillen | to play a fish | ماهی را پای قلاب خسته کردن
+den Fang zurücksetzen | to release the catch | صید را رها کردن
+auf die Pirsch gehen | to go stalking | به کمین شکار رفتن
+Wild erlegen | to bag game | شکار را از پا درآوردن
+einen dicken Fisch an Land ziehen | to land a big catch | لقمهٔ چربی به دست آوردن
+Angeln ist vor allem eine Schule der Geduld. | Fishing is above all a lesson in patience. | ماهیگیری پیش از هر چیز تمرین صبر است.
+Über Sinn und Unsinn der Trophäenjagd wird heftig gestritten. | There is heated debate about the merits of trophy hunting. | دربارهٔ درست بودن شکار تفننی برای غنیمت بحث داغی هست.
+Ohne natürliche Feinde gerät das Gleichgewicht im Wald aus den Fugen. | Without natural predators the forest's balance falls apart. | بدون دشمنان طبیعی، تعادل جنگل به هم می‌خورد.

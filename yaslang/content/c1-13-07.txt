@@ -1,0 +1,26 @@
+# Berufe & Branchen | Professions & Industries
+## Finanzen & Buchhaltung | Finance & Accounting
+die Gewinn- und Verlustrechnung | profit and loss account | صورت سود و زیان
+die Rücklage | reserve funds | ذخیرهٔ مالی
+das Fremdkapital | borrowed capital | سرمایهٔ استقراضی
+der Deckungsbeitrag | contribution margin | حاشیهٔ مشارکت
+die Wirtschaftsprüfung | external audit | حسابرسی مستقل
+die Vorsteuer | input tax | مالیات بر ارزش‌افزودهٔ خرید
+die Steuerhinterziehung | tax evasion | فرار مالیاتی
+die Veruntreuung | embezzlement | اختلاس
+die Insolvenz | insolvency | ورشکستگی
+der Zahlungsverzug | late payment | تأخیر در پرداخت
+der Fehlbetrag | shortfall | کسری
+die Kennzahlenanalyse | ratio analysis | تحلیل نسبت‌های مالی
+Verluste verbuchen | to post losses | ثبت زیان
+Kosten veranschlagen | to estimate costs | برآورد کردن هزینه
+in die Miesen geraten | to go into the red | حساب منفی شدن
+ein Loch in die Kasse reißen | to blow a hole in the budget | دخل را خالی کردن
+die Bücher frisieren | to cook the books | دست بردن در حساب‌ها
+auf Pump leben | to live on credit | با قرض روزگار گذراندن
+Die Bilanz weist einen Überschuss aus. | The balance sheet shows a surplus. | ترازنامه مازاد نشان می‌دهد.
+Die Rechnung ist noch offen. | The invoice is still outstanding. | فاکتور هنوز تسویه نشده است.
+Wir müssen die Ausgaben drosseln. | We have to rein in spending. | باید جلوی خرج‌ها را بگیریم.
+Unterm Strich bleibt ein kleiner Gewinn. | The bottom line is a small profit. | ته حساب سود کمی می‌ماند.
+Ohne Beleg wird nichts gebucht. | Nothing is posted without a receipt. | بدون سند چیزی ثبت نمی‌شود.
+Die Zahlen sind geschönt. | The figures have been massaged. | ارقام را بزک کرده‌اند.

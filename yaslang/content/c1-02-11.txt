@@ -1,0 +1,29 @@
+# Umgangssprache | Colloquial Language
+## Abkürzungen | Abbreviations
+u. a. (unter anderem) | among other things | از جمله
+z. T. (zum Teil) | partly | تا حدی (مخفف)
+i. d. R. (in der Regel) | as a rule | معمولاً (مخفف)
+o. Ä. (oder Ähnliches) | or similar | یا مشابهِ آن
+sog. (sogenannt) | so-called | به‌اصطلاح (مخفف)
+vgl. (vergleiche) | cf. (compare) | مقایسه کنید (مخفف)
+m. E. (meines Erachtens) | in my view (IMO) | به نظرِ من (مخفف)
+i. A. (im Auftrag) | on behalf of, p.p. | از طرفِ (در امضا)
+i. V. (in Vertretung) | as deputy for | به نیابت از
+z. Hd. (zu Händen) | attn. (for the attention of) | به دستِ، برای تحویل به
+GmbH (Gesellschaft mit beschränkter Haftung) | Ltd. (limited company) | شرکت با مسئولیت محدود
+e. V. (eingetragener Verein) | registered association | انجمنِ ثبت‌شده
+DIN (Deutsches Institut für Normung) | German standards institute | مؤسسه‌ی استانداردِ آلمان
+ÖPNV (öffentlicher Personennahverkehr) | local public transport | حمل‌ونقلِ عمومیِ شهری
+TÜV (Technischer Überwachungsverein) | technical inspection (like an MOT) | سازمانِ معاینه‌ی فنی
+BAföG (Bundesausbildungsförderungsgesetz) | German student grant | کمک‌هزینه‌ی تحصیلیِ دولتی
+Azubi (Auszubildender) | apprentice | کارآموز
+Kita (Kindertagesstätte) | daycare centre | مهدکودک
+Krimi (Kriminalroman) | whodunnit | داستانِ جنایی
+Perso (Personalausweis) | ID card (informal) | کارتِ ملی
+Reha (Rehabilitation) | rehab | توان‌بخشی
+n. Chr. (nach Christus) | AD | میلادی
+u. A. w. g. (um Antwort wird gebeten) | RSVP | لطفاً پاسخ دهید (در دعوت‌نامه)
+s. o. (siehe oben) | see above | به بالا رجوع شود
+k. A. (keine Angabe) | n/a (not specified) | ذکر نشده
+VG (viele Grüße) | BW (best wishes) | با درود (مخفف)
+kA (keine Ahnung) | IDK (I don't know) | چه می‌دانم (مخفف)

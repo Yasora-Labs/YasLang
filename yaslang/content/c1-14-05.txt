@@ -1,0 +1,29 @@
+# Programmieren | Programming
+## C# & .NET | C# & .NET
+die verwaltete Umgebung | managed environment | محیط مدیریت‌شده
+die Assembly | assembly | اسمبلی (فایل کامپایل‌شده)
+die LINQ-Abfrage | LINQ query | پرس‌وجوی لینک
+der Lambda-Ausdruck | lambda expression | عبارت لامبدا
+die versiegelte Klasse | sealed class | کلاس مهرشده
+das Boxing | boxing | بسته‌بندی مقدار در شیء
+die Ressourcenfreigabe | resource disposal | آزادسازی منابع
+der Dienstcontainer | service container | ظرف سرویس‌ها
+die Konfigurationsdatei | configuration file | فایل پیکربندی
+die Aufgabe (Task) | task | تسک
+die Reflexion | reflection | بازتاب (رفلکشن)
+plattformübergreifend | cross-platform | چندسکویی
+eine Abfrage verzögert auswerten | to evaluate a query lazily | پرس‌وجو را با تأخیر ارزیابی کردن
+Ressourcen ordentlich freigeben | to release resources properly | منابع را درست آزاد کردن
+asynchrone Aufrufe durchgängig verwenden | to use async calls all the way through | فراخوانی‌های ناهم‌گام را سراسری به کار بردن
+ein NuGet-Paket hinzufügen | to add a NuGet package | بستهٔ نیوگت اضافه کردن
+den Dienst registrieren | to register the service | سرویس را ثبت کردن
+auf das Ergebnis blockierend warten | to block while waiting for the result | برای نتیجه با قفل‌کردن رشته منتظر ماندن
+Die Anwendung läuft inzwischen auch unter Linux. | The application now also runs on Linux. | برنامه حالا روی لینوکس هم اجرا می‌شود.
+Die Ausnahme wird weiter oben behandelt. | The exception is handled further up. | استثنا در لایهٔ بالاتر رسیدگی می‌شود.
+Wir sind noch auf einer veralteten Framework-Version. | We're still on an outdated framework version. | هنوز روی نسخهٔ قدیمی چارچوب هستیم.
+Nachträglich Typen zu ändern, zieht einen Rattenschwanz nach sich. | Changing types afterwards drags a whole chain of work behind it. | تغییر نوع‌ها بعداً کلی کار دنباله‌دار به همراه دارد.
+Die IDE schlägt automatisch Vereinfachungen vor. | The IDE suggests simplifications automatically. | محیط توسعه خودکار ساده‌سازی پیشنهاد می‌دهد.
+Vergiss nicht, die Verbindung zu schließen. | Don't forget to close the connection. | یادت نرود اتصال را ببندی.
+Das Problem tritt nur in der Produktionsumgebung auf. | The problem only occurs in production. | مشکل فقط در محیط عملیاتی پیش می‌آید.
+Die Dokumentation lässt zu wünschen übrig. | The documentation leaves something to be desired. | مستندات آن‌طور که باید نیست.
+unter der Haube | under the hood | در پشت صحنه و درون سیستم

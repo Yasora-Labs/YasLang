@@ -1,0 +1,25 @@
+# Berufe & Branchen | Professions & Industries
+## Recht & Kanzlei | Law Firm
+die Anwaltskanzlei | law office | دفتر وکالت
+der Beklagte | defendant in a civil case | خوانده
+der Angeklagte | accused | متهم
+die Verjährung | statute of limitations | مرور زمان
+das Beweismittel | piece of evidence | دلیل و مدرک
+die Unterlassungserklärung | cease-and-desist declaration | تعهدنامهٔ خودداری
+die Rechtsprechung | case law | رویهٔ قضایی
+der Präzedenzfall | precedent | پروندهٔ سابقه‌ساز
+das Gutachten | expert opinion | نظر کارشناسی
+die Haftung | legal liability | مسئولیت حقوقی
+der Streitwert | amount in dispute | ارزش خواسته
+die Unschuldsvermutung | presumption of innocence | اصل برائت
+Klage erheben | to file a lawsuit | اقامهٔ دعوا کردن
+Einspruch einlegen | to lodge an objection | ثبت اعتراض
+ein Urteil anfechten | to contest a judgment | اعتراض به حکم
+jemanden freisprechen | to acquit someone | تبرئه کردن
+Rechtsmittel ausschöpfen | to exhaust legal remedies | همهٔ راه‌های اعتراض را رفتن
+vor Gericht ziehen | to take the matter to court | کار را به دادگاه کشاندن
+sich in einer Grauzone bewegen | to operate in a grey area | در منطقهٔ خاکستری حرکت کردن
+Das Verfahren wurde eingestellt. | The proceedings were dropped. | رسیدگی به پرونده متوقف شد.
+Die Sache ist rechtlich nicht haltbar. | The case is not legally tenable. | این موضوع از نظر حقوقی قابل دفاع نیست.
+Ich rate Ihnen dringend von einem Prozess ab. | I strongly advise you against going to trial. | اکیداً توصیه می‌کنم وارد دادرسی نشوید.
+Wo kein Kläger, da kein Richter. | No plaintiff, no case. | تا شاکی نباشد، قاضی‌ای هم نیست.

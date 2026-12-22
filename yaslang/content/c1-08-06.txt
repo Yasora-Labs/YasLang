@@ -1,0 +1,24 @@
+# Gesundheit | Health
+## Krankenhaus | Hospital
+die Einweisung | hospital admission order | دستورِ بستری
+der Eingriff | procedure, operation | عملِ جراحی
+die Vollnarkose | general anaesthetic | بیهوشیِ کامل
+die örtliche Betäubung | local anaesthetic | بی‌حسیِ موضعی
+der Aufwachraum | recovery room | اتاقِ ریکاوری
+die Komplikation | complication | عارضه‌ی پیش‌بینی‌نشده
+der Krankenhauskeim | hospital superbug | میکروبِ بیمارستانی
+der Arztbrief | discharge letter | خلاصه‌پرونده‌ی پزشکی
+die Anschlussheilbehandlung | follow-on rehabilitation | توان‌بخشیِ پس از بستری
+ambulant | as an outpatient | سرپایی
+stationär | as an inpatient | با بستری
+jemanden einliefern | to rush someone to hospital | کسی را به بیمارستان رساندن
+sich einem Eingriff unterziehen | to undergo a procedure | تن به عمل دادن
+unters Messer kommen | to go under the knife | زیرِ تیغ رفتن
+die Wunde vernähen | to stitch up the wound | زخم را بخیه زدن
+jemanden auf eigenen Wunsch entlassen | to discharge someone at their own request | کسی را به خواستِ خودش مرخص کردن
+das Bett hüten | to stay in bed | بستری و خانه‌نشین ماندن
+auf dem Wege der Besserung sein | to be on the mend | رو به بهبود بودن
+Wann darf ich wieder nach Hause? | When can I go home? | کِی مرخص می‌شوم؟
+Sein Zustand ist stabil. | His condition is stable. | حالش پایدار است.
+Die Besuchszeit ist gleich vorbei. | Visiting hours are nearly over. | ساعتِ ملاقات دارد تمام می‌شود.
+Ab Mitternacht dürfen Sie nichts mehr zu sich nehmen. | Nothing by mouth after midnight. | از نیمه‌شب به بعد چیزی نخورید و ننوشید.

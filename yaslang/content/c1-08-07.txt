@@ -1,0 +1,25 @@
+# Gesundheit | Health
+## Notfall & Erste Hilfe | Emergency & First Aid
+der Rettungssanitäter | paramedic | امدادگرِ آمبولانس
+die Unfallstelle | accident scene | محلِ حادثه
+die Bewusstlosigkeit | unconsciousness | بیهوشی
+die Atemnot | breathing difficulty | دشواریِ تنفس
+die Verbrennung | burn | سوختگی
+die Verstauchung | sprain | رگ‌به‌رگ شدن
+der Knochenbruch | fracture | شکستگیِ استخوان
+die Gehirnerschütterung | concussion | ضربه‌ی مغزی
+die Vergiftung | poisoning | مسمومیت
+der Sonnenstich | sunstroke | آفتاب‌زدگی
+die Unterkühlung | hypothermia | افتِ دمای بدن
+ansprechbar | responsive | هوشیار و پاسخ‌گو
+lebensbedrohlich | life-threatening | تهدیدکننده‌ی جان
+einen Notruf absetzen | to make an emergency call | با اورژانس تماس گرفتن
+die Unfallstelle absichern | to secure the accident scene | محلِ حادثه را ایمن کردن
+die Blutung stillen | to stop the bleeding | خون‌ریزی را بند آوردن
+das Bewusstsein verlieren | to lose consciousness | از هوش رفتن
+sich etwas brechen | to break something (a bone) | استخوانی شکستن
+Wo genau ist der Unfallort? | Where exactly did it happen? | محلِ حادثه دقیقاً کجاست؟
+Legen Sie nicht auf! | Don't hang up! | قطع نکنید!
+Bewegen Sie die Person nicht. | Don't move the person. | مصدوم را تکان ندهید.
+Er hat sich an etwas verschluckt und bekommt keine Luft. | He's choking and can't breathe. | چیزی در گلویش پریده و نمی‌تواند نفس بکشد.
+Kühlen Sie die Stelle unter fließendem Wasser. | Cool the area under running water. | آن قسمت را زیر آبِ روان خنک کنید.

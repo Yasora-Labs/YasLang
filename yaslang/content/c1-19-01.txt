@@ -1,0 +1,26 @@
+# Gesellschaft & Welt | Society & World
+## Nachrichten & Medien | News & Media
+die Zeitungsente | false newspaper report | خبر ساختگی روزنامه
+die Meinungsmache | opinion manipulation | افکارسازی
+die Zensur | censorship | سانسور
+der Leitartikel | leading article | سرمقاله
+die Glosse | satirical column | ستون طنز کوتاه
+der Aufmacher | lead story | خبر اول
+die Gegendarstellung | published right of reply | جوابیه
+der öffentlich-rechtliche Rundfunk | public service broadcasting | رادیو و تلویزیون عمومی
+die Sensationsgier | hunger for sensation | عطش جنجال
+die Vorverurteilung | trial by media | محکوم کردن پیش از دادگاه
+die Quellenlage prüfen | to check what sources exist | وضعیت منابع را بررسی کردن
+etwas an die Öffentlichkeit bringen | to make something public | چیزی را علنی کردن
+einen Skandal aufdecken | to expose a scandal | رسوایی را افشا کردن
+die Tatsachen verdrehen | to distort the facts | واقعیت‌ها را تحریف کردن
+etwas unter den Tisch kehren | to sweep something under the carpet | چیزی را ماست‌مالی کردن
+ins Kreuzfeuer der Kritik geraten | to come under heavy criticism | آماج انتقادها شدن
+ausführlich über etwas berichten | to report on something at length | چیزی را مفصل گزارش دادن
+Wie aus gut unterrichteten Kreisen verlautet, ... | According to well-informed sources, ... | به گفتهٔ منابع آگاه...
+Die Meldung wurde inzwischen dementiert. | The report has since been denied. | خبر بعداً تکذیب شد.
+Die Angaben lassen sich nicht unabhängig überprüfen. | The information cannot be independently verified. | این اطلاعات را نمی‌توان مستقلاً راستی‌آزمایی کرد.
+Das Thema hat hohe Wellen geschlagen. | The issue caused quite a stir. | این موضوع سروصدای زیادی به پا کرد.
+Die Nachricht verbreitete sich wie ein Lauffeuer. | The news spread like wildfire. | خبر مثل برق پیچید.
+Der Beitrag ist sehr einseitig recherchiert. | The piece is researched very one-sidedly. | این گزارش خیلی یک‌طرفه تهیه شده.
+Ich scrolle viel zu oft durch schlechte Nachrichten. | I doomscroll far too often. | زیادی وقتم را صرف خواندن خبرهای بد می‌کنم.

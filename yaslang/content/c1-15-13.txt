@@ -1,0 +1,33 @@
+# IT, KI & SAP | IT, AI & SAP
+## UX & Design | UX & Design
+die Nutzerforschung | user research | پژوهش کاربر
+die Nutzerreise | user journey | سفر کاربر
+der Gebrauchstauglichkeitstest | usability test | آزمون کاربردپذیری
+der Klickprototyp | clickable prototype | نمونهٔ کلیک‌پذیر
+das Designsystem | design system | نظام طراحی
+die Gestaltungsrichtlinie | style guideline | راهنمای طراحی
+die visuelle Hierarchie | visual hierarchy | سلسله‌مراتب بصری
+der Weißraum | white space | فضای سفید
+die Lesefreundlichkeit | legibility | راحتی خواندن
+die Informationsarchitektur | information architecture | معماری اطلاعات
+die Benutzerführung | user guidance | هدایت کاربر
+der Schmerzpunkt | pain point | نقطهٔ درد
+das Leitmotiv | guiding theme | مضمون اصلی
+stimmig | coherent | هماهنگ و سنجیده
+aufdringlich | intrusive | مزاحم و آزاردهنده
+Annahmen mit Nutzern validieren | to validate assumptions with users | فرض‌ها را با کاربران سنجیدن
+Reibung im Ablauf verringern | to reduce friction in the flow | اصطکاک مسیر کار را کم کردن
+die Bedienung vereinfachen | to simplify operation | کار با آن را ساده کردن
+einen Entwurf überarbeiten | to revise a draft | طرح را بازنگری کردن
+das Augenmerk auf etwas richten | to focus attention on something | توجه را به چیزی معطوف کردن
+Der Nutzer weiß nicht, wo er klicken soll. | The user doesn't know where to click. | کاربر نمی‌داند کجا کلیک کند.
+Gutes Design fällt nicht auf. | Good design goes unnoticed. | طراحی خوب به چشم نمی‌آید.
+Die Befragten fanden den Bestellvorgang umständlich. | Respondents found the ordering process cumbersome. | پاسخ‌دهندگان روند سفارش را دست‌وپاگیر دانستند.
+Das wirkt altbacken. | That looks old-fashioned. | از مد افتاده به نظر می‌رسد.
+Die Buttons sind viel zu verspielt. | The buttons are far too playful. | دکمه‌ها زیادی بازیگوشانه‌اند.
+Wir sollten nicht an den Bedürfnissen vorbei entwickeln. | We shouldn't develop past what people need. | نباید بی‌توجه به نیاز کاربران بسازیم.
+Am Ende zählt das Erlebnis. | In the end the experience counts. | در نهایت تجربهٔ کاربر است که اهمیت دارد.
+ins rechte Licht rücken | to show in the right light | آن‌طور که باید جلوه دادن
+ein Auge für Details haben | to have an eye for detail | جزئیات‌بین بودن
+großen Anklang finden | to be very well received | با استقبال زیاد روبه‌رو شدن
+nach Schema F | by the book, mechanically | طبق قالب همیشگی و بی‌فکر

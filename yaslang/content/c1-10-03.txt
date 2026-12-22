@@ -1,0 +1,28 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Musik & Konzerte | Music & Concerts
+die Tonart | key (in music) | گام
+der Takt | bar, beat | میزان
+die Strophe | verse | بند
+das Klangbild | overall sound | رنگِ صدا
+die Akustik | acoustics | آکوستیک
+die Uraufführung | world premiere | نخستین اجرای جهانی
+die Vorband | support act | گروهِ پیش‌برنامه
+das Lebenswerk | life's work | حاصلِ عمر
+die Besetzungsliste | line-up | فهرستِ اعضای اجرا
+das Ensemble | ensemble | گروهِ نوازندگان
+die Kammermusik | chamber music | موسیقیِ مجلسی
+der Tonträger | recording medium | حاملِ صدا (سی‌دی و صفحه)
+das Debütalbum | debut album | آلبومِ اول
+eingängig | catchy | خوش‌آهنگ و به‌یادماندنی
+mitreißend | rousing | شورانگیز
+schief | off-key | فالش
+ein Stück interpretieren | to interpret a piece | قطعه‌ای را اجرا و تفسیر کردن
+nach Zugabe rufen | to call for an encore | درخواستِ اجرای دوباره کردن
+Das Konzert war restlos ausverkauft. | The concert was completely sold out. | بلیتِ کنسرت کاملاً تمام شده بود.
+Die Stimmung war am Kochen. | The atmosphere was electric. | سالن از هیجان می‌جوشید.
+Mir lief es kalt den Rücken herunter. | It sent shivers down my spine. | مو به تنم سیخ شد.
+Das Lied geht mir nicht mehr aus dem Kopf. | I can't get that song out of my head. | این آهنگ از سرم بیرون نمی‌رود.
+Er hat überhaupt kein musikalisches Gehör. | He's completely tone-deaf. | اصلاً گوشِ موسیقی ندارد.
+Der Ton macht die Musik. | It's not what you say but how you say it. | لحن است که معنا را می‌سازد.
+In diesem Album steckt viel Herzblut. | A lot of passion went into this album. | برای این آلبوم از جان مایه گذاشته‌اند.
+Live klingen sie noch besser als auf Platte. | They sound even better live than on record. | اجرای زنده‌شان از آلبوم هم بهتر است.

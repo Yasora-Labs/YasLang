@@ -1,0 +1,26 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Fotografie & Video | Photography & Video
+die Brennweite | focal length | فاصله‌ی کانونی
+die Tiefenschärfe | depth of field | عمقِ میدان
+die Bildkomposition | composition | ترکیب‌بندی
+die Körnung | grain | دانه‌دانگیِ تصویر
+die Momentaufnahme | snapshot | ثبتِ لحظه
+die Serienaufnahme | burst shooting | عکاسیِ پیاپی
+der Zeitraffer | time-lapse | تصویربرداریِ شتاب‌دار
+die Nachbearbeitung | post-processing | ویرایشِ پس از عکاسی
+die Drohne | drone | پهپاد
+das Recht am eigenen Bild | right to one's own image | حقِ هر کس بر تصویرِ خودش
+verwackelt | blurred by camera shake | تار از لرزشِ دست
+überbelichtet | overexposed | نورِ زیاد خورده
+unterbelichtet | underexposed | کم‌نور
+gestochen scharf | pin-sharp | مثلِ آینه واضح
+ein Motiv einfangen | to capture a subject | سوژه را شکار کردن
+auf den Auslöser drücken | to press the shutter | شاتر را زدن
+Bilder zuschneiden | to crop pictures | عکس‌ها را برش دادن
+einen Film schneiden | to edit footage | فیلم را تدوین کردن
+die Belichtung korrigieren | to adjust the exposure | نوردهی را اصلاح کردن
+Halt mal still! | Hold still a second! | یک لحظه تکان نخور!
+Rück ein Stück nach links. | Shift a bit to the left. | کمی برو سمتِ چپ.
+Das Licht ist gerade traumhaft. | The light is gorgeous right now. | نور الان محشر است.
+Man sieht dem Bild die Bearbeitung an. | You can tell the picture has been edited. | معلوم است عکس دست‌کاری شده.
+Ein Bild sagt mehr als tausend Worte. | A picture is worth a thousand words. | یک تصویر بهتر از هزار کلمه حرف می‌زند.

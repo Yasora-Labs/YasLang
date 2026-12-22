@@ -1,0 +1,26 @@
+# IT, KI & SAP | IT, AI & SAP
+## SAP Grundlagen | SAP Basics
+die Organisationseinheit | organisational unit | واحد سازمانی
+die Stammdaten | master data | داده‌های پایه
+die Bewegungsdaten | transaction data | داده‌های تراکنشی
+die Belegnummer | document number | شمارهٔ سند
+der Transportauftrag | transport request | درخواست انتقال تغییرات
+das Produktivsystem | production system | سیستم عملیاتی
+die Schnittstellenanbindung | interface connection | اتصال رابط‌ها
+die Variante | variant | گونهٔ ذخیره‌شدهٔ ورودی‌ها
+der Bericht | report | گزارش
+das Kachel-Menü | tile menu | منوی کاشی‌مانند
+integriert | integrated | یکپارچه
+einen Beleg buchen | to post a document | سند را ثبت کردن
+Stammdaten anlegen | to create master data | داده‌های پایه ایجاد کردن
+eine Rolle zuweisen | to assign a role | نقش اختصاص دادن
+Änderungen ins Produktivsystem transportieren | to transport changes to production | تغییرات را به سیستم عملیاتی منتقل کردن
+Daten aus dem Altsystem übernehmen | to migrate data from the legacy system | داده را از سیستم قدیمی منتقل کردن
+Der Beleg kann nicht gelöscht, nur storniert werden. | The document can't be deleted, only reversed. | سند را نمی‌شود حذف کرد، فقط می‌شود باطلش کرد.
+Die Stammdaten müssen sauber gepflegt sein. | Master data must be maintained properly. | داده‌های پایه باید مرتب نگهداری شوند.
+Die Umstellung wird das ganze Haus betreffen. | The changeover will affect the whole company. | این تغییر کل سازمان را درگیر می‌کند.
+Die Schulung der Anwender wird oft unterschätzt. | User training is often underestimated. | آموزش کاربران اغلب دست‌کم گرفته می‌شود.
+Die Fehlermeldung steht unten in der Statusleiste. | The error message appears at the bottom in the status bar. | پیام خطا پایین، در نوار وضعیت است.
+zentral gesteuert | centrally controlled | متمرکز مدیریت‌شده
+aus einem Guss laufen | to run as one integrated whole | یکپارچه و هماهنگ کار کردن
+in Fleisch und Blut übergehen | to become second nature | ملکهٔ ذهن شدن

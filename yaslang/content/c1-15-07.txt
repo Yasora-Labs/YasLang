@@ -1,0 +1,31 @@
+# IT, KI & SAP | IT, AI & SAP
+## Künstliche Intelligenz | Artificial Intelligence
+die Trainingsdaten | training data | داده‌های آموزشی
+das Vortraining | pre-training | پیش‌آموزش
+die Feinabstimmung | fine-tuning | تنظیم دقیق
+die Inferenz | inference | استنتاج مدل
+die Überanpassung | overfitting | بیش‌برازش
+die Verallgemeinerungsfähigkeit | generalisation ability | توان تعمیم
+die Gewichtung | weighting | وزن‌دهی
+das Belohnungssignal | reward signal | سیگنال پاداش
+die Nachvollziehbarkeit der Entscheidungen | explainability of decisions | توضیح‌پذیری تصمیم‌ها
+die Urheberrechtsfrage | copyright issue | مسئلهٔ حق مؤلف
+die Folgenabschätzung | impact assessment | ارزیابی پیامدها
+der Agent | agent | عامل هوشمند
+die Rechenleistung | computing power | توان محاسباتی
+vortrainiert | pretrained | از پیش آموزش‌دیده
+täuschend echt | deceptively real | به‌طرز فریبنده‌ای واقعی
+Muster in Daten erkennen | to recognise patterns in data | الگوها را در داده شناختن
+die Ergebnisse kritisch hinterfragen | to question the results critically | نتایج را نقادانه بررسی کردن
+Vorurteile fortschreiben | to perpetuate prejudices | پیش‌داوری‌ها را تداوم بخشیدن
+Arbeitsabläufe automatisieren | to automate workflows | روندهای کاری را خودکار کردن
+einen Menschen in der Schleife halten | to keep a human in the loop | انسان را در چرخهٔ تصمیم نگه داشتن
+Die Antwort klingt überzeugend, ist aber frei erfunden. | The answer sounds convincing but is completely made up. | پاسخ قانع‌کننده است ولی کاملاً ساختگی.
+Das Modell ist nur so gut wie seine Daten. | The model is only as good as its data. | مدل فقط به خوبی داده‌هایش است.
+Manche befürchten den Verlust ganzer Berufsbilder. | Some fear the loss of entire professions. | بعضی‌ها از حذف کامل بعضی شغل‌ها نگرانند.
+Die Technik entwickelt sich rasant. | The technology is developing at breakneck speed. | این فناوری با سرعتی سرسام‌آور پیش می‌رود.
+Wer haftet, wenn die KI falsch liegt? | Who is liable if the AI is wrong? | اگر هوش مصنوعی اشتباه کند، مسئول کیست؟
+Der Mensch behält das letzte Wort. | Humans keep the final say. | حرف آخر با انسان است.
+Die Grenzen zwischen echt und künstlich verschwimmen. | The lines between real and artificial are blurring. | مرز واقعی و ساختگی دارد محو می‌شود.
+Die Fähigkeiten werden oft überschätzt. | The capabilities are often overestimated. | توانایی‌ها اغلب دست‌بالا گرفته می‌شوند.
+die Büchse der Pandora öffnen | to open Pandora's box | جعبهٔ پاندورا را گشودن

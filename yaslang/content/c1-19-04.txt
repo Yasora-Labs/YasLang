@@ -1,0 +1,27 @@
+# Gesellschaft & Welt | Society & World
+## Umwelt & Klima | Environment & Climate
+der Ausstoß | emissions output | میزان انتشار
+die Klimaneutralität | climate neutrality | خنثی‌بودن اقلیمی
+die Versiegelung | sealing of land surfaces | پوشاندن خاک با آسفالت و بتن
+das Artensterben | mass extinction of species | انقراض گونه‌ها
+die Abholzung | deforestation | جنگل‌زدایی
+die Wasserknappheit | water scarcity | کم‌آبی
+die Dürreperiode | spell of drought | دورهٔ خشکسالی
+der Feinstaub | fine particulate matter | ذرات معلق ریز
+das Verursacherprinzip | polluter-pays principle | اصل «آلاینده می‌پردازد»
+die Kreislaufwirtschaft | circular economy | اقتصاد چرخشی
+die Nachhaltigkeit | sustainability | پایداری
+der ökologische Fußabdruck | ecological footprint | ردپای بوم‌شناختی
+die Grünfärberei | greenwashing | سبزنمایی
+der Kipppunkt | tipping point | نقطهٔ بی‌بازگشت
+die Schadstoffbelastung | pollution level | بار آلایندگی
+die Aufforstung | reforestation | درخت‌کاری دوباره
+Emissionen drosseln | to curb emissions | انتشار آلاینده‌ها را مهار کردن
+auf erneuerbare Energien umsteigen | to switch to renewables | به انرژی تجدیدپذیر روی آوردن
+Ressourcen schonen | to conserve resources | در منابع صرفه‌جویی کردن
+die Natur ausbeuten | to exploit nature | طبیعت را چپاول کردن
+die Umwelt belasten | to put a strain on the environment | به محیط زیست فشار آوردن
+Die Folgen werden künftige Generationen ausbaden müssen. | Future generations will have to pay for the consequences. | تاوانش را نسل‌های بعد باید بدهند.
+Die Gletscher ziehen sich rasant zurück. | The glaciers are retreating rapidly. | یخچال‌ها به‌سرعت عقب‌نشینی می‌کنند.
+Verzicht allein wird das Problem nicht lösen. | Going without alone won't solve the problem. | صرف پرهیز مشکل را حل نمی‌کند.
+Die Klimaziele sind kaum noch zu erreichen. | The climate targets can barely be met now. | دیگر رسیدن به اهداف اقلیمی بعید است.

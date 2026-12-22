@@ -1,0 +1,29 @@
+# Berufe & Branchen | Professions & Industries
+## Automobilindustrie | Automotive
+die Fertigungstiefe | vertical range of manufacture | عمق تولید داخلی
+die Taktzeit | cycle time | زمان چرخهٔ هر مرحلهٔ تولید
+das Fahrwerk | chassis / running gear | سیستم تعلیق و شاسی
+die Ladeinfrastruktur | charging infrastructure | زیرساخت شارژ
+die Typzulassung | type approval | تأییدیهٔ تیپ خودرو
+die Abgasnorm | emission standard | استاندارد آلایندگی
+der Flottenverbrauch | fleet fuel consumption | مصرف سوخت میانگین ناوگان
+die Plattformstrategie | platform strategy | راهبرد پلتفرم مشترک
+der Produktionsstandort | production site | محل تولید
+die Vorserie | pilot series | سری آزمایشی پیش از تولید انبوه
+der Prototyp geht in Serie | the prototype goes into series production | نمونهٔ اولیه وارد تولید انبوه می‌شود
+die Bänder stehen still | the assembly lines are at a standstill | خطوط تولید متوقف شده‌اند
+Marktanteile einbüßen | to lose market share | سهم بازار را از دست دادن
+auf Elektromobilität umrüsten | to retool for electric mobility | خط تولید را برای خودروی برقی تغییر دادن
+eine Zulassung beantragen | to apply for approval | درخواست مجوز دادن
+Teile just in time anliefern | to deliver parts just in time | قطعات را درست به‌موقع تحویل دادن
+Kosten auf die Zulieferer abwälzen | to pass costs on to suppliers | هزینه‌ها را به گردن تأمین‌کنندگان انداختن
+Die Branche steckt mitten im Strukturwandel. | The industry is in the middle of structural change. | این صنعت وسط تحول ساختاری است.
+Halbleiterengpässe haben die Auslieferungen verzögert. | Chip shortages have delayed deliveries. | کمبود تراشه تحویل‌ها را به تأخیر انداخته است.
+Das Werk steht auf dem Prüfstand. | The plant is under scrutiny. | آیندهٔ این کارخانه زیر سؤال است.
+Der Hersteller muss tausende Fahrzeuge zurückrufen. | The manufacturer has to recall thousands of vehicles. | سازنده باید هزاران خودرو را فراخوان کند.
+Die Marge ist stark unter Druck geraten. | The margin has come under heavy pressure. | حاشیهٔ سود به‌شدت تحت فشار قرار گرفته است.
+Wir müssen die Schnittstelle zwischen Entwicklung und Fertigung verbessern. | We need to improve the interface between development and manufacturing. | باید هماهنگی بین توسعه و تولید را بهتر کنیم.
+Der Konzern setzt voll auf den Elektroantrieb. | The group is betting fully on electric drive. | این شرکت تمام‌قد روی پیشرانهٔ برقی سرمایه‌گذاری کرده است.
+Der Gebrauchtwagenmarkt hat sich spürbar entspannt. | The used-car market has noticeably eased. | بازار خودروی دست‌دوم به‌طور محسوسی آرام‌تر شده است.
+die Vorreiterrolle übernehmen | to take on a pioneering role | نقش پیشگام را بر عهده گرفتن
+Das Auto ist nicht mehr nur Blech, sondern Software auf Rädern. | A car is no longer just sheet metal but software on wheels. | خودرو دیگر فقط آهن و ورق نیست، بلکه نرم‌افزاری روی چرخ است.

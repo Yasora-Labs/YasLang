@@ -1,0 +1,21 @@
+# Arbeit & Büro | Work & Office
+## Vertrag, Gehalt, Urlaub | Contract, Salary, Leave
+die Vertragsklausel | contract clause | بند قرارداد
+der Tarifvertrag | collective agreement | پیمان جمعی کار
+die Abzüge | deductions | کسورات
+das Bruttoeinkommen | gross income | درآمد ناخالص
+die betriebliche Altersvorsorge | company pension scheme | طرح بازنشستگی شرکتی
+das Wettbewerbsverbot | non-compete clause | منع رقابت
+die Nebentätigkeit | secondary employment | شغل جانبی
+der Resturlaub | remaining leave | مرخصی باقی‌مانده
+die Urlaubssperre | leave ban | ممنوعیت موقت مرخصی
+der Sonderurlaub | special leave | مرخصی ویژه
+ein Gehalt überweisen | to transfer a salary | واریز کردن حقوق
+Überstunden vergüten | to pay for overtime | اضافه‌کاری را پرداخت کردن
+unter Vorbehalt unterschreiben | to sign with reservations | با حفظ حق اعتراض امضا کردن
+am Hungertuch nagen | to be on the breadline | آه در بساط نداشتن
+Der Vertrag verlängert sich stillschweigend. | The contract renews automatically. | قرارداد خودبه‌خود تمدید می‌شود.
+Das Gehalt richtet sich nach Qualifikation. | Salary depends on qualifications. | حقوق بسته به صلاحیت‌هاست.
+Dreißig Urlaubstage sind vertraglich zugesichert. | Thirty days of leave are contractually guaranteed. | سی روز مرخصی در قرارداد تضمین شده است.
+Nicht genommener Urlaub verfällt Ende März. | Untaken leave expires at the end of March. | مرخصی استفاده‌نشده آخر مارس می‌سوزد.
+Netto bleibt davon deutlich weniger übrig. | After deductions considerably less is left. | بعد از کسورات خیلی کمتر دستت را می‌گیرد.

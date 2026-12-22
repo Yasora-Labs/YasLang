@@ -1,0 +1,27 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Stellenanzeigen | Job Ads
+das Aufgabengebiet | scope of duties | حیطهٔ وظایف
+der Berufseinsteiger | entry-level applicant | تازه‌وارد بازار کار
+die Festanstellung | permanent position | استخدام دائم
+die Teilzeitstelle | part-time post | شغل پاره‌وقت
+die Elternzeitvertretung | parental leave cover | جانشینی موقت مرخصی والدین
+die Zeitarbeitsfirma | temp agency | شرکت تأمین نیروی موقت
+der Personalvermittler | recruiter | واسطهٔ استخدام
+die Initiativbewerbung | speculative application | درخواست کار بدون آگهی
+die Kennziffer | reference number | کد آگهی
+der Eintrittstermin | start date | تاریخ شروع به کار
+die Zusatzleistungen | fringe benefits | مزایای جانبی
+die Weiterbildungsmöglichkeit | training opportunity | امکان آموزش تکمیلی
+die Aufstiegsmöglichkeit | promotion prospects | امکان ترقی
+die Voraussetzungen erfüllen | to meet the requirements | شرایط را داشتن
+von Vorteil sein | to be an advantage | مزیت به حساب آمدن
+zum nächstmöglichen Zeitpunkt | at the earliest possible date | در اولین فرصت ممکن
+Wir suchen Verstärkung für unser Team. | We're looking to strengthen our team. | برای تقویت تیم‌مان نیرو می‌خواهیم.
+Sie bringen ein abgeschlossenes Studium mit. | You hold a completed degree. | مدرک دانشگاهی تمام‌شده دارید.
+Verhandlungssicheres Englisch wird vorausgesetzt. | Business-fluent English is required. | تسلط کامل کاری بر انگلیسی پیش‌شرط است.
+Wir bieten ein leistungsgerechtes Gehalt. | We offer performance-related pay. | حقوقی متناسب با عملکرد می‌دهیم.
+Die Stelle ist zunächst auf zwei Jahre befristet. | The post is initially limited to two years. | این شغل در ابتدا دوساله است.
+Haben wir Ihr Interesse geweckt? | Have we caught your interest? | توجهتان جلب شد؟
+Wir freuen uns auf Ihre aussagekräftigen Unterlagen. | We look forward to your detailed application. | منتظر مدارک کامل و گویای شما هستیم.
+Schwerbehinderte werden bei gleicher Eignung bevorzugt. | Disabled applicants are preferred if equally qualified. | در شرایط برابر، اولویت با معلولان است.
+Die Anzeige klingt zu schön, um wahr zu sein. | The ad sounds too good to be true. | آگهی آن‌قدر خوب است که باورکردنی نیست.

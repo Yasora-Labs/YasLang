@@ -1,0 +1,19 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Anmeldung & Ämter | Registration & Public Offices
+die Meldepflicht | registration requirement | الزام ثبت سکونت
+die Terminvergabe | appointment allocation | نوبت‌دهی
+die Zuständigkeit der Behörde | jurisdiction of the authority | صلاحیت اداره
+die Rechtsbehelfsbelehrung | notice on legal remedies | راهنمای حق اعتراض
+die beglaubigte Übersetzung | certified translation | ترجمهٔ رسمی
+die Niederschrift | written record | صورت‌جلسه
+rechtskräftig | legally binding | قطعی و لازم‌الاجرا
+unverzüglich | without delay | بی‌درنگ
+einen Antrag einreichen | to file an application | درخواست تسلیم کردن
+Gebühren entrichten | to pay fees | هزینه‌ها را پرداختن
+den Antrag ablehnen | to reject the application | درخواست را رد کردن
+Bitte füllen Sie das Formular vollständig und leserlich aus. | Please fill in the form completely and legibly. | لطفاً فرم را کامل و خوانا پر کنید.
+Ihr Anliegen fällt nicht in unseren Zuständigkeitsbereich. | Your matter doesn't fall within our remit. | موضوع شما در حوزهٔ کار ما نیست.
+Die Bearbeitung kann mehrere Wochen in Anspruch nehmen. | Processing may take several weeks. | رسیدگی ممکن است چند هفته طول بکشد.
+Gegen diesen Bescheid können Sie innerhalb eines Monats Widerspruch erheben. | You may object to this notice within one month. | می‌توانید ظرف یک ماه به این ابلاغیه اعتراض کنید.
+der Amtsschimmel wiehert | red tape is running wild | بوروکراسی بیداد می‌کند
+auf die lange Bank schieben | to put off indefinitely | امروز و فردا کردن

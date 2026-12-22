@@ -1,0 +1,31 @@
+# IT, KI & SAP | IT, AI & SAP
+## SAP Module & Prozesse | SAP Modules & Processes
+das Controlling | management accounting | حسابداری مدیریت
+die Materialwirtschaft | materials management | مدیریت مواد
+die Produktionsplanung | production planning | برنامه‌ریزی تولید
+die Personalwirtschaft | human resources management | مدیریت منابع انسانی
+der Warenausgang | goods issue | خروج کالا
+der Zahlungslauf | payment run | اجرای دسته‌ای پرداخت
+die Stückliste | bill of materials | فهرست مواد
+der Arbeitsplan | routing | طرح عملیات ساخت
+der Fertigungsauftrag | production order | سفارش تولید
+die Bestandsführung | inventory management | مدیریت موجودی
+der Monatsabschluss | month-end closing | بستن حساب‌های ماه
+der Geschäftspartner | business partner | طرف تجاری
+der Kreditor | vendor, creditor | بستانکار (تأمین‌کننده)
+der Debitor | customer, debtor | بدهکار (مشتری)
+die Prozesskette | process chain | زنجیرهٔ فرایند
+eine Bestellung freigeben | to release a purchase order | سفارش خرید را تأیید کردن
+Rechnungen automatisch abgleichen | to match invoices automatically | فاکتورها را خودکار تطبیق دادن
+den Bestand fortschreiben | to update the stock | موجودی را به‌روز کردن
+Kosten auf Kostenstellen verrechnen | to allocate costs to cost centres | هزینه‌ها را به مراکز هزینه تخصیص دادن
+Vom Auftrag bis zum Zahlungseingang läuft alles durch ein System. | From order to payment receipt everything runs through one system. | از سفارش تا دریافت پول همه‌چیز در یک سیستم انجام می‌شود.
+Die Rechnung weicht von der Bestellung ab. | The invoice differs from the purchase order. | فاکتور با سفارش خرید نمی‌خواند.
+Der Wareneingang wurde noch nicht erfasst. | The goods receipt hasn't been recorded yet. | رسید کالا هنوز ثبت نشده است.
+Vor dem Abschluss müssen alle offenen Posten geklärt sein. | All open items must be cleared before closing. | پیش از بستن حساب‌ها باید همهٔ اقلام باز تعیین تکلیف شوند.
+Ein Fehler im Stammsatz zieht sich durch den ganzen Prozess. | An error in the master record runs through the whole process. | اشتباه در رکورد پایه تا آخر فرایند کشیده می‌شود.
+Das Fachteam kennt die Abläufe besser als die IT. | The business team knows the processes better than IT. | تیم تخصصی روندها را بهتر از بخش فناوری می‌شناسد.
+Wir passen lieber den Prozess an als die Software. | We'd rather adapt the process than the software. | ترجیح می‌دهیم فرایند را تغییر دهیم تا نرم‌افزار.
+Soll und Haben müssen übereinstimmen. | Debit and credit must match. | بدهکار و بستانکار باید با هم بخواند.
+in Rechnung stellen | to invoice | در فاکتور منظور کردن
+auf Lager haben | to have in stock | در انبار داشتن

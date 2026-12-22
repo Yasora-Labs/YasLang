@@ -1,0 +1,34 @@
+# Programmieren | Programming
+## JavaScript & TypeScript | JavaScript & TypeScript
+das Promise | promise | پرامیس
+die Callback-Funktion | callback function | تابع کال‌بک
+die Closure | closure | کلوژر (بستار)
+die Typinferenz | type inference | استنتاج نوع
+die Schnittstellendeklaration | interface declaration | اعلان اینترفیس
+der Vereinigungstyp | union type | نوع اجتماع
+die Typzusicherung | type assertion | تعیین صریح نوع
+die generischen Typen | generic types | نوع‌های عمومی (جنریک)
+die Destrukturierung | destructuring | تجزیهٔ ساختاری
+das Spread-Element | spread element | عملگر گسترش
+der Transpiler | transpiler | ترنسپایلر
+das Bündeln | bundling | دسته‌کردن فایل‌ها
+der Mikrotask | microtask | ریزوظیفه
+die strikte Gleichheit | strict equality | برابری سخت‌گیرانه
+die Typumwandlung | type coercion | تبدیل نوع
+undefiniert | undefined | تعریف‌نشده
+asynchron | asynchronous | ناهم‌گام
+auf eine Antwort warten, ohne zu blockieren | to wait for a response without blocking | بدون قفل‌کردن منتظر پاسخ ماندن
+Promises verketten | to chain promises | پرامیس‌ها را زنجیر کردن
+einen Fehler verschlucken | to swallow an error | خطا را بی‌صدا نادیده گرفتن
+Abhängigkeiten installieren | to install dependencies | وابستگی‌ها را نصب کردن
+den Typ einschränken | to narrow the type | نوع را محدودتر کردن
+den Zustand unveränderlich aktualisieren | to update state immutably | وضعیت را بدون دستکاری مستقیم به‌روز کردن
+Der Code wird erst beim Ausführen geprüft. | The code is only checked when it runs. | کد فقط هنگام اجرا بررسی می‌شود.
+Mit any hebelt man die Typprüfung aus. | Using any defeats type checking. | استفاده از any بررسی نوع را بی‌اثر می‌کند.
+Das Ganze endet schnell in der Callback-Hölle. | It quickly ends up in callback hell. | خیلی زود به جهنم کال‌بک‌های تودرتو می‌رسد.
+Die Variable ist zu diesem Zeitpunkt noch nicht befüllt. | The variable hasn't been filled in yet at that point. | متغیر در آن لحظه هنوز مقدار نگرفته است.
+Die Seite reagiert nicht mehr, weil die Schleife den Hauptthread blockiert. | The page stops responding because the loop blocks the main thread. | صفحه قفل می‌کند چون حلقه رشتهٔ اصلی را اشغال کرده است.
+Strenge Typen fangen viele Fehler vorab ab. | Strict types catch many errors in advance. | نوع‌های سخت‌گیرانه جلوی بسیاری از خطاها را از قبل می‌گیرند.
+Das Paket hat unzählige Unterabhängigkeiten. | The package has countless sub-dependencies. | این بسته بی‌شمار وابستگی فرعی دارد.
+aus dem Ruder laufen | to get out of hand | از کنترل خارج شدن
+durch die Hintertür | through the back door | از در پشتی

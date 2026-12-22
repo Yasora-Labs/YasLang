@@ -1,0 +1,27 @@
+# Tiere | Animals
+## Tierverhalten & Lebensräume | Animal Behaviour & Habitats
+das Balzverhalten | courtship behaviour | رفتار جفت‌یابی
+die Brutpflege | brood care | مراقبت از تخم و نوزادان
+der Winterschlaf | hibernation | خواب زمستانی
+die Winterstarre | cold torpor in reptiles | رخوت زمستانی
+das Beutetier | prey animal | طعمه
+der Fressfeind | natural predator | شکارچی طبیعی
+der Aasfresser | scavenger | لاشه‌خوار
+der Pflanzenfresser | herbivore | گیاه‌خوار
+der Allesfresser | omnivore | همه‌چیزخوار
+der Fluchtreflex | flight instinct | غریزهٔ فرار
+die Prägung | imprinting | نقش‌پذیری
+der Nestflüchter | precocial young animal | نوزاد زودپا
+das Feuchtgebiet | wetland | تالاب
+das Korallenriff | coral reef | صخرهٔ مرجانی
+die Artenschutzmaßnahme | species protection measure | اقدام حفاظت از گونه‌ها
+die artgerechte Haltung | species-appropriate husbandry | نگهداری متناسب با طبیعت حیوان
+in freier Wildbahn | in the wild | در حیات وحش
+auf Beutezug gehen | to go on the prowl | به دنبال شکار رفتن
+das Fell sträuben | to raise its hackles | موهای تن سیخ کردن
+sich tot stellen | to play dead | خود را به مردن زدن
+ein Junges säugen | to suckle a young one | به توله شیر دادن
+Die Glucke brütet ihre Eier aus. | The hen is hatching her eggs. | مرغ روی تخم‌هایش خوابیده.
+Wölfe jagen im Verband. | Wolves hunt as a group. | گرگ‌ها گروهی شکار می‌کنند.
+Durch die Straßen wird der Lebensraum zerschnitten. | Roads fragment the habitat. | جاده‌ها زیستگاه را تکه‌تکه می‌کنند.
+Ein in die Enge getriebenes Tier ist gefährlich. | A cornered animal is dangerous. | حیوانی که گیر افتاده خطرناک است.

@@ -1,0 +1,26 @@
+# Berufe & Branchen | Professions & Industries
+## Personalwesen | Human Resources
+die Personalbeschaffung | recruitment | تأمین نیروی انسانی
+die Personalentwicklung | staff development | توسعهٔ منابع انسانی
+das Auswahlverfahren | selection process | فرایند گزینش
+die Eignung | suitability | شایستگی و تناسب
+die engere Auswahl | shortlist | فهرست نهایی داوطلبان
+die Einarbeitungszeit | induction period | مدت آشنایی با کار
+die Arbeitsniederlegung | walkout | دست از کار کشیدن
+die Gleichbehandlung | equal treatment | رفتار برابر
+die Diskriminierung | discrimination | تبعیض
+die Vielfalt in der Belegschaft | workforce diversity | تنوع نیروی کار
+die Arbeitgebermarke | employer brand | برند کارفرمایی
+die Überqualifizierung | being overqualified | داشتن صلاحیت بیش از حد
+jemanden einstellen | to hire someone | کسی را استخدام کردن
+einen Vertrag entfristen | to make a contract permanent | دائمی کردن قرارداد موقت
+jemanden abmahnen | to issue someone a warning | به کسی اخطار کتبی دادن
+jemanden unter die Lupe nehmen | to scrutinise someone | کسی را زیر ذره‌بین گذاشتن
+zwischen die Stühle geraten | to fall between two stools | از اینجا رانده و از آنجا مانده شدن
+sich die Rosinen herauspicken | to cherry-pick | فقط بهترین‌ها را سوا کردن
+Wir haben Sie in die engere Wahl genommen. | We've shortlisted you. | شما جزو گزینه‌های نهایی هستید.
+Leider haben wir uns anderweitig entschieden. | Unfortunately we've decided on another candidate. | متأسفانه فرد دیگری را انتخاب کرده‌ایم.
+Ihre Unterlagen nehmen wir in unsere Datenbank auf. | We'll keep your application on file. | مدارکتان را در بانک اطلاعاتی نگه می‌داریم.
+Gute Fachkräfte sind heiß begehrt. | Good specialists are in hot demand. | نیروی متخصص خوب خیلی خواهان دارد.
+Die Stelle ist intern bereits vergeben. | The post has already been filled internally. | این جایگاه قبلاً به یکی از کارکنان خود شرکت داده شده است.
+Zufriedene Mitarbeiter bleiben länger. | Happy employees stay longer. | کارمند راضی بیشتر می‌ماند.

@@ -1,0 +1,33 @@
+# Lernen & Wissenschaft | Study & Science
+## Prüfungen | Exams
+die Prüfungsordnung | examination regulations | آیین‌نامهٔ امتحانات
+die Zulassungsvoraussetzung | admission requirement | پیش‌شرط شرکت در آزمون
+die Bestehensgrenze | pass mark | حد نصاب قبولی
+die Nachprüfung | resit examination | امتحان جبرانی
+der Drittversuch | third attempt | دفعهٔ سوم امتحان
+der Blackout | mental blank | قفل شدن ذهن
+der Notenspiegel | grade distribution | توزیع نمرات
+die Klausureinsicht | review of marked exam scripts | بازبینی برگهٔ امتحان
+der Täuschungsversuch | attempted cheating | اقدام به تقلب
+die Aufsichtsperson | invigilator | مراقب جلسه
+die Multiple-Choice-Aufgabe | multiple-choice question | سؤال چندگزینه‌ای
+die Transferaufgabe | application-of-knowledge question | سؤال کاربردی
+die Erörterung | argumentative essay | انشای استدلالی
+die Bewertungsskala | grading scale | مقیاس نمره‌دهی
+das Attest | medical certificate | گواهی پزشکی
+die Fristverlängerung | deadline extension | تمدید مهلت
+der Prüfling | examinee | داوطلب امتحان
+die Abschlussnote | final grade | معدل نهایی
+den Stoff pauken | to cram the material | مطالب را خرخوانی کردن
+auf den letzten Drücker lernen | to study at the very last minute | دقیقهٔ نود درس خواندن
+durch die Prüfung rasseln | to flunk the exam | در امتحان رد شدن
+mit Bravour bestehen | to pass with flying colours | با افتخار قبول شدن
+Einspruch gegen die Note erheben | to appeal against the grade | به نمره اعتراض رسمی کردن
+sich von einer Prüfung abmelden | to withdraw from an exam | از امتحان انصراف دادن
+Punkte verschenken | to throw away marks | نمره‌های مفت را از دست دادن
+Mir ist alles wie weggeblasen. | It's all gone clean out of my head. | همه‌چیز یک‌دفعه از ذهنم پرید.
+Die Fragen haben es in sich. | The questions are really tough. | سؤال‌ها حسابی سخت‌اند.
+Ich habe die Aufgabenstellung falsch gelesen. | I misread the question. | صورت سؤال را اشتباه خواندم.
+Die Klausur war halb so wild. | The exam wasn't nearly as bad as feared. | امتحان آن‌قدرها هم ترسناک نبود.
+Jetzt heißt es Zähne zusammenbeißen. | Now it's a matter of gritting your teeth. | حالا باید دندان روی جگر گذاشت.
+Das Ergebnis steht noch aus. | The result is still pending. | نتیجه هنوز نیامده.

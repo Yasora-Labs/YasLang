@@ -1,0 +1,26 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Aufenthalt & Visum | Residence & Visa
+der Aufenthaltstitel | residence title | مدرک اقامت
+die Blaue Karte EU | EU Blue Card | کارت آبی اتحادیهٔ اروپا
+der Lebensunterhalt | livelihood | هزینهٔ معیشت
+der Familiennachzug | family reunification | پیوستن خانواده
+die Duldung | temporary toleration of stay | تعلیق موقت اخراج
+die Visumpflicht | visa requirement | الزام روادید
+die Anerkennung des Abschlusses | recognition of a degree | ارزش‌یابی مدرک تحصیلی
+die Gültigkeitsdauer | validity period | مدت اعتبار
+die Härtefallregelung | hardship provision | مقررات موارد اضطراری
+befristet | limited in time | مدت‌دار
+unbefristet | unlimited in time | دائمی
+den Aufenthalt verlängern lassen | to have one's stay extended | اقامت را تمدید کردن
+die Einreise verweigern | to refuse entry | از ورود به کشور جلوگیری کردن
+das Aufenthaltsrecht verlieren | to lose the right of residence | حق اقامت را از دست دادن
+Nachweise über das Einkommen vorlegen | to submit proof of income | مدارک درآمد ارائه دادن
+den Pass hinterlegen | to hand in the passport | گذرنامه را تحویل دادن
+Ihre Aufenthaltserlaubnis läuft in drei Monaten ab. | Your residence permit expires in three months. | اجازهٔ اقامت شما سه ماه دیگر تمام می‌شود.
+Bitte kümmern Sie sich rechtzeitig um die Verlängerung. | Please arrange the extension in good time. | لطفاً به‌موقع برای تمدید اقدام کنید.
+Ich warte seit Monaten auf eine Rückmeldung. | I've been waiting for a reply for months. | ماه‌هاست منتظر جوابم.
+Die Regelungen wurden kürzlich verschärft. | The rules have recently been tightened. | مقررات اخیراً سخت‌گیرانه‌تر شده است.
+Ein Wechsel des Arbeitgebers muss gemeldet werden. | A change of employer must be reported. | تغییر کارفرما باید گزارش شود.
+Die Entscheidung liegt im Ermessen der Behörde. | The decision is at the authority's discretion. | تصمیم به صلاحدید اداره است.
+Er lebt seit Jahren mit einem ungewissen Status. | He has lived with an uncertain status for years. | او سال‌هاست با وضعیت نامعلوم زندگی می‌کند.
+in der Schwebe sein | to be up in the air | بلاتکلیف بودن

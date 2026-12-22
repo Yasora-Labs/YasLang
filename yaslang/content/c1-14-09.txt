@@ -1,0 +1,27 @@
+# Programmieren | Programming
+## SQL & Datenbanken | SQL & Databases
+die referenzielle Integrität | referential integrity | تمامیت ارجاعی
+die Isolationsstufe | isolation level | سطح جداسازی
+der Join | join | پیوند جدول‌ها
+die Unterabfrage | subquery | زیرپرس‌وجو
+der Abfrageplan | query plan | طرح اجرای پرس‌وجو
+der vollständige Tabellenscan | full table scan | پویش کامل جدول
+die Migration | migration | مهاجرت ساختار داده
+die Replikation | replication | همانندسازی
+die Datensicherung | data backup | پشتیبان‌گیری
+die Wiederherstellung | recovery | بازیابی
+die Einschränkung | constraint | محدودیت (قید)
+relational | relational | رابطه‌ای
+eine Abfrage optimieren | to optimise a query | پرس‌وجو را بهینه کردن
+Daten gruppieren und aggregieren | to group and aggregate data | داده‌ها را گروه‌بندی و تجمیع کردن
+eine Spalte ergänzen | to add a column | ستون اضافه کردن
+die Eingaben parametrisieren | to parameterise inputs | ورودی‌ها را پارامتری کردن
+sich gegen SQL-Injektion absichern | to protect against SQL injection | در برابر تزریق SQL ایمن شدن
+Ohne Index dauert die Suche ewig. | Without an index the search takes forever. | بدون ایندکس جست‌وجو یک عمر طول می‌کشد.
+Die Löschung ohne WHERE-Klausel hat alles vernichtet. | The delete without a WHERE clause destroyed everything. | دستور حذف بدون شرط همه‌چیز را از بین برد.
+Vor der Migration ziehen wir eine Sicherung. | We take a backup before the migration. | پیش از مهاجرت یک پشتیبان می‌گیریم.
+Die Werte sind in beiden Tabellen widersprüchlich. | The values contradict each other across the two tables. | مقدارها در دو جدول با هم نمی‌خوانند.
+Die Datenbank ist der Flaschenhals. | The database is the bottleneck. | پایگاه داده گلوگاه است.
+Manchmal lohnt sich bewusste Denormalisierung. | Sometimes deliberate denormalisation pays off. | گاهی نرمال‌زدایی آگاهانه می‌ارزد.
+Zwei Vorgänge sperren sich gegenseitig. | Two operations are locking each other. | دو عملیات همدیگر را قفل کرده‌اند.
+unwiderruflich | irrevocably | به‌طور برگشت‌ناپذیر

@@ -1,0 +1,25 @@
+# IT, KI & SAP | IT, AI & SAP
+## Internet & Konten | Internet & Accounts
+die Zwei-Faktor-Authentifizierung | two-factor authentication | احراز هویت دومرحله‌ای
+die Sicherheitsfrage | security question | پرسش امنیتی
+die Kontosperrung | account suspension | مسدودشدن حساب
+die Nutzungsbedingungen | terms of use | شرایط استفاده
+die Einwilligung | consent | رضایت
+die Privatsphäre-Einstellung | privacy setting | تنظیم حریم خصوصی
+der Werbeblocker | ad blocker | مسدودکنندهٔ تبلیغ
+der Tracker | tracker | ردیاب
+der Posteingang | inbox | صندوق ورودی
+die Kindersicherung | parental controls | کنترل والدین
+vertrauenswürdig | trustworthy | قابل‌اعتماد
+ein Konto einrichten | to set up an account | حساب باز کردن
+sich von allen Geräten abmelden | to sign out on all devices | از همهٔ دستگاه‌ها خارج شدن
+die Einwilligung widerrufen | to withdraw consent | رضایت خود را پس گرفتن
+Spuren im Netz hinterlassen | to leave traces online | در فضای مجازی ردّ پا گذاشتن
+auf einen Link hereinfallen | to fall for a link | فریب یک پیوند را خوردن
+Die Seite lädt und lädt. | The page just keeps loading. | صفحه همین‌طور در حال بارگذاری است.
+Bitte bestätigen Sie, dass Sie es wirklich sind. | Please confirm it's really you. | لطفاً تأیید کنید که واقعاً خودتان هستید.
+Mein Konto wurde offenbar gehackt. | My account has apparently been hacked. | ظاهراً حسابم هک شده است.
+Kostenlose Dienste bezahlt man oft mit seinen Daten. | You often pay for free services with your data. | برای خدمات رایگان اغلب با اطلاعاتت پول می‌دهی.
+Verwende niemals dasselbe Kennwort für mehrere Dienste. | Never use the same password for several services. | هرگز یک گذرواژه را برای چند سرویس به کار نبر.
+Das Kleingedruckte liest kaum jemand. | Hardly anyone reads the fine print. | کمتر کسی خط‌های ریز را می‌خواند.
+Ich habe die Benachrichtigungen stummgeschaltet. | I've muted the notifications. | اعلان‌ها را بی‌صدا کرده‌ام.

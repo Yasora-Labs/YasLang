@@ -1,0 +1,25 @@
+# Gesundheit | Health
+## Krankenkasse | Health Insurance
+die Versichertenkarte | insurance card | کارتِ بیمه
+die Pflegeversicherung | long-term care insurance | بیمه‌ی مراقبتِ بلندمدت
+der Leistungskatalog | schedule of covered benefits | فهرستِ خدماتِ تحتِ پوشش
+die Kostenübernahme | assumption of costs | تقبلِ هزینه
+die Kostenerstattung | reimbursement | بازپرداختِ هزینه
+die Wartezeit | qualifying period | دوره‌ی انتظارِ بیمه
+das Krankengeld | sickness benefit | مزایای ایامِ بیماری
+die Entgeltfortzahlung | continued pay during illness | ادامه‌ی پرداختِ حقوق در بیماری
+der Widerspruchsbescheid | decision on an appeal | رأیِ رسیدگی به اعتراض
+der Leistungsanspruch | entitlement to benefits | حقِ برخورداری از خدمات
+die Beitragsbemessungsgrenze | contribution assessment ceiling | سقفِ محاسبه‌ی حقِ بیمه
+beitragsfrei | exempt from contributions | معاف از حقِ بیمه
+pflichtversichert | compulsorily insured | مشمولِ بیمه‌ی اجباری
+erstattungsfähig | reimbursable | قابلِ بازپرداخت
+einen Antrag bewilligen | to approve an application | درخواست را تأیید کردن
+die Krankenkasse wechseln | to switch insurers | بیمه‌گر را عوض کردن
+in Vorleistung treten | to pay up front | اول از جیب پرداختن
+Übernimmt die Kasse diese Behandlung? | Does the insurer pay for this treatment? | بیمه این درمان را پوشش می‌دهد؟
+Das müssen Sie aus eigener Tasche bezahlen. | You'll have to pay for that yourself. | این را باید از جیبِ خودتان بدهید.
+Dafür ist eine vorherige Genehmigung erforderlich. | Prior authorisation is required for this. | برای این باید از قبل مجوز بگیرید.
+Die Bescheinigung wird elektronisch übermittelt. | The certificate is sent electronically. | گواهی به‌صورتِ الکترونیکی ارسال می‌شود.
+Sie fallen aus der Versicherungspflicht heraus. | You're no longer subject to compulsory insurance. | دیگر مشمولِ بیمه‌ی اجباری نیستید.
+Ich hätte gern eine schriftliche Begründung der Ablehnung. | I'd like written reasons for the refusal. | دلیلِ ردِ درخواست را کتبی می‌خواهم.

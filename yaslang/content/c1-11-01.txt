@@ -1,0 +1,27 @@
+# Arbeit & Büro | Work & Office
+## Arbeitsalltag | The Working Day
+das Tagesgeschäft | day-to-day business | کارهای جاری روزانه
+der Arbeitsablauf | workflow | روند کار
+das Arbeitspensum | workload | حجم کار
+der Stichtag | cut-off date | مهلت مقرر
+die Zuständigkeit | area of responsibility | حوزهٔ مسئولیت
+der Leerlauf | idle time | وقت بیکاری
+die Routineaufgabe | routine task | کار تکراری
+der Behördenkram | bureaucratic chores | کاغذبازی اداری
+die Priorisierung | prioritisation | اولویت‌بندی
+das Zeitfenster | time slot | بازهٔ زمانی
+Aufgaben delegieren | to delegate tasks | واگذار کردن کارها
+einen Vorgang bearbeiten | to process a case | رسیدگی به یک پرونده
+Rückstände aufarbeiten | to clear a backlog | رسیدگی به کارهای عقب‌افتاده
+sich einen Überblick verschaffen | to get an overview | یک دید کلی پیدا کردن
+in Arbeit ersticken | to be swamped with work | زیر بار کار غرق بودن
+den Feierabend einläuten | to call it a day | کار روز را تمام کردن
+Das hat heute oberste Priorität. | That is top priority today. | امروز این در اولویت اول است.
+Ich komme vor lauter Unterbrechungen zu nichts. | With all the interruptions I get nothing done. | از بس وسط کارم می‌پرند به هیچ کاری نمی‌رسم.
+Das fällt nicht in meinen Aufgabenbereich. | That's not within my remit. | این در حوزهٔ کاری من نیست.
+Ich habe den Kopf voll mit anderen Dingen. | My head is full of other things. | ذهنم پر از چیزهای دیگر است.
+Das erledige ich im Laufe des Vormittags. | I'll get that done during the morning. | تا پیش از ظهر انجامش می‌دهم.
+Bei uns ist gerade Land unter. | We're completely snowed under right now. | این روزها کارمان از سر و کول‌مان بالا می‌رود.
+Ich muss heute früher Schluss machen. | I have to finish early today. | امروز باید زودتر کار را تعطیل کنم.
+Lass uns das gleich vom Tisch kriegen. | Let's get this out of the way right now. | بیا همین الان قالش را بکنیم.
+Am Monatsende geht es hier immer drunter und drüber. | It's always chaos here at month end. | آخر ماه اینجا همیشه همه‌چیز قاطی می‌شود.

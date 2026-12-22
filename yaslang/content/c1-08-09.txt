@@ -1,0 +1,25 @@
+# Gesundheit | Health
+## Schwangerschaft & Baby | Pregnancy & Baby
+die Befruchtung | fertilisation | لقاح
+der errechnete Geburtstermin | due date | تاریخِ تقریبیِ زایمان
+der Mutterschutz | statutory maternity protection | حمایتِ قانونی از مادرِ باردار
+die Morgenübelkeit | morning sickness | تهوعِ صبحگاهی
+die Fehlgeburt | miscarriage | سقطِ خودبه‌خود
+der Mutterkuchen | placenta | جفت
+das Wochenbett | postnatal period | دوره‌ی نفاس
+der Säugling | infant | شیرخوار
+das Stillen | breastfeeding | شیردهی
+der Brutkasten | incubator | دستگاهِ نوزادِ نارس
+die Koliken | colic | دل‌پیچه‌ی نوزادی
+der wunde Po | nappy rash | سوختگیِ پای نوزاد
+die Impfempfehlung | vaccination recommendation | توصیه‌ی واکسیناسیون
+ein Kind austragen | to carry a child to term | بارداری را تا آخر رساندن
+die Wehen einleiten | to induce labour | زایمان را القا کردن
+ein Baby abstillen | to wean a baby | نوزاد را از شیر گرفتن
+Bäuerchen machen | to burp (of a baby) | آروغ زدنِ نوزاد
+Die Fruchtblase ist geplatzt. | Her waters have broken. | کیسه‌ی آبش پاره شده.
+Das Baby strampelt schon kräftig. | The baby is already kicking hard. | بچه دیگر حسابی لگد می‌زند.
+Der Kleine bekommt gerade Zähne. | The little one is teething. | کوچولو دارد دندان درمی‌آورد.
+Wir haben die halbe Nacht kein Auge zugetan. | We didn't sleep a wink half the night. | نصفِ شب را پلک نزدیم.
+Mutter und Kind sind wohlauf. | Mother and baby are doing well. | حالِ مادر و بچه خوب است.
+Sie ist ihrem Vater wie aus dem Gesicht geschnitten. | She's the spitting image of her father. | با پدرش مو نمی‌زند.

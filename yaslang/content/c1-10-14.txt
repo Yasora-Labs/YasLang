@@ -1,0 +1,27 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Gärtnern als Hobby | Gardening as a Hobby
+die Staude | perennial | گیاه علفی چندساله
+der Steckling | cutting | قلمه
+die Veredelung | grafting | پیوند زدن
+die Fruchtfolge | crop rotation | تناوب کشت
+die Mischkultur | companion planting | کشت مخلوط
+der Mulch | mulch | مالچ
+der Humus | humus | هوموس خاک
+die Staunässe | waterlogging | آب‌ماندگی در خاک
+der Nährstoffmangel | nutrient deficiency | کمبود مواد مغذی
+der Schädlingsbefall | pest infestation | آفت‌زدگی
+der Nützling | beneficial insect | حشرهٔ مفید
+der Mehltau | mildew | سفیدک
+die Keimung | germination | جوانه‌زنی
+der Rückschnitt | cutting back | هرس سخت
+die Bestäubung | pollination | گرده‌افشانی
+der Wildwuchs | uncontrolled growth | رشد خودرو و بی‌نظم
+die Blütenpracht | splendour of blossom | جلوهٔ باشکوه شکوفه‌ها
+die Pflanzen pikieren | to prick out seedlings | نشاها را جدا کردن و جابه‌جا کاشتن
+den Boden auflockern | to loosen the soil | خاک را سبک و پوک کردن
+winterhart sein | to be frost hardy | مقاوم به سرمای زمستان بودن
+wie Kraut und Rüben | all higgledy-piggledy | درهم‌وبرهم
+Die Tomaten vertragen keine Staunässe. | Tomatoes don't tolerate waterlogging. | گوجه‌فرنگی آب‌ماندگی را تحمل نمی‌کند.
+Beim Gärtnern kann ich herrlich abschalten. | Gardening lets me switch off wonderfully. | باغبانی حسابی ذهنم را آرام می‌کند.
+Nach den Eisheiligen darf alles ins Freie. | After the last spring frosts everything can go outside. | بعد از آخرین سرمای بهاره می‌شود همه‌چیز را بیرون کاشت.
+Ein naturnaher Garten darf ruhig etwas verwildern. | A near-natural garden may well go a bit wild. | باغ طبیعت‌دوست اشکالی ندارد کمی وحشی شود.

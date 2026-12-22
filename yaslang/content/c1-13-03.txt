@@ -1,0 +1,20 @@
+# Berufe & Branchen | Professions & Industries
+## Medizin & Pflege | Medicine & Nursing
+die Differentialdiagnose | differential diagnosis | تشخیص افتراقی
+das Krankheitsbild | clinical picture | تصویر بالینی
+die Wundversorgung | wound care | مراقبت از زخم
+das Druckgeschwür | pressure ulcer | زخم بستر
+die Pflegebedürftigkeit | need for care | نیازمندی به مراقبت
+die häusliche Pflege | home care | مراقبت در منزل
+die Palliativversorgung | palliative care | مراقبت تسکینی
+die Überweisung zum Facharzt | referral to a specialist | ارجاع به متخصص
+der Notdienst | emergency service | کشیک اورژانس
+die Ansteckungsgefahr | risk of infection | خطر سرایت
+Die Therapie schlägt an. | The treatment is working. | درمان دارد جواب می‌دهد.
+künstlich beatmen | to ventilate artificially | تنفس مصنوعی دادن با دستگاه
+dem Tod von der Schippe springen | to cheat death | از چنگ مرگ گریختن
+Der Zustand ist stabil, aber ernst. | The condition is stable but serious. | وضعیت پایدار ولی وخیم است.
+Die Werte liegen im Normbereich. | The values are within the normal range. | مقادیر در محدودهٔ طبیعی است.
+Der Patient muss zur Beobachtung bleiben. | The patient has to stay in for observation. | بیمار باید تحت نظر بماند.
+Die Heilung verläuft ohne Komplikationen. | Healing is proceeding without complications. | روند بهبود بدون عارضه پیش می‌رود.
+Viele Pflegekräfte arbeiten am Limit. | Many care staff are working at their limit. | بسیاری از پرستاران در آخرین حد توان کار می‌کنند.

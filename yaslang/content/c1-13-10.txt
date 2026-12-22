@@ -1,0 +1,32 @@
+# Berufe & Branchen | Professions & Industries
+## Gastronomie & Hotellerie | Hospitality Work
+das Gastgewerbe | hospitality industry | صنف هتل و رستوران
+die Küchenbrigade | kitchen brigade | تیم سلسله‌مراتبی آشپزخانه
+der Küchenchef | head chef | سرآشپز
+der Sommelier | wine waiter | متخصص سرو نوشیدنی
+die Spülkraft | dishwasher assistant | ظرف‌شوی آشپزخانه
+die Belegungsquote | occupancy rate | ضریب اشغال
+die Nebensaison | off season | فصل کم‌رونق
+die Hauptsaison | peak season | فصل پررونق
+die Überbuchung | overbooking | رزرو بیش از ظرفیت
+die Stornierungsgebühr | cancellation fee | جریمهٔ لغو رزرو
+der Wareneinsatz | cost of goods used | بهای مواد مصرفی
+das Tagesangebot | today's special | پیشنهاد روز
+die Gewerbeaufsicht | trade inspectorate | ادارهٔ بازرسی اماکن
+die Gästebewertung | guest review | نظر مهمانان
+die Aushilfe | temporary help | نیروی کمکی
+die Mehrwegverpackung | reusable packaging | بسته‌بندی چندبارمصرف
+die Portionsgröße | portion size | اندازهٔ هر پرس
+die Speisen anrichten | to plate the food | غذا را در بشقاب چیدن و آراستن
+ein Zimmer herrichten | to make up a room | اتاق را آماده کردن
+eine Reservierung stornieren | to cancel a booking | لغو رزرو
+Getränke ausschenken | to pour drinks | ریختن و سرو نوشیدنی
+den Laden schmeißen | to run the whole show | گرداندن کل بساط
+Heute wird jede Hand gebraucht. | It's all hands on deck today. | امروز به کمک همه نیاز داریم.
+jemandem das Wasser im Mund zusammenlaufen lassen | to make someone's mouth water | آب دهان کسی را راه انداختن
+die Zeche prellen | to leave without paying | پول نداده در رفتن
+Wir sind restlos ausgebucht. | We are completely booked up. | کاملاً پر هستیم و جا نداریم.
+Das Essen war eine Offenbarung. | The meal was a revelation. | غذا واقعاً معرکه بود.
+Die Branche leidet unter chronischem Personalmangel. | The industry suffers from chronic staff shortages. | این صنف از کمبود مزمن نیرو رنج می‌برد.
+Das Auge isst mit. | We eat with our eyes too. | ظاهر غذا هم مهم است.
+In der Küche muss jeder Handgriff sitzen. | In the kitchen every move has to be right. | در آشپزخانه هر حرکت دست باید دقیق باشد.

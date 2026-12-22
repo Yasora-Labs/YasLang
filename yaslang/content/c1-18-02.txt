@@ -1,0 +1,21 @@
+# Diskutieren & Vortragen | Discussing & Presenting
+## Argumentieren | Arguing a Point
+die Prämisse | premise | مقدمهٔ منطقی
+der Zirkelschluss | circular reasoning | دور باطل منطقی
+die Verallgemeinerung | generalisation | تعمیم
+die Gegenüberstellung | juxtaposition | مقایسهٔ رودررو
+der Widerspruch in sich | contradiction in terms | تناقض درونی
+die Ausflucht | evasive excuse | طفره
+die Spitzfindigkeit | hair-splitting | مته به خشخاش گذاشتن
+eine These untermauern | to back up a thesis | از فرضی با دلیل پشتیبانی کردن
+etwas ins Feld führen | to advance something as an argument | چیزی را به عنوان دلیل پیش کشیدن
+einen Einwand erheben | to raise an objection | ایراد گرفتن
+von falschen Voraussetzungen ausgehen | to start from false assumptions | از پیش‌فرض‌های غلط حرکت کردن
+Das Argument hinkt. | That argument is flawed. | این استدلال می‌لنگد.
+Daraus folgt keineswegs, dass er recht hat. | It by no means follows that he is right. | از این به هیچ وجه نتیجه نمی‌شود که حق با اوست.
+Einerseits mag das zutreffen, andererseits greift es zu weit. | That may apply on one hand, but on the other it goes too far. | از یک طرف شاید درست باشد، از طرف دیگر زیاده‌روی است.
+Das tut hier nichts zur Sache. | That's beside the point here. | این به بحث ما ربطی ندارد.
+Im Gegenteil, genau das Umgekehrte ist der Fall. | On the contrary, exactly the reverse is true. | برعکس، درست عکسش صادق است.
+Zugegeben, aber das ist nur die halbe Wahrheit. | Granted, but that's only half the story. | قبول، ولی این فقط نیمی از حقیقت است.
+Sie drehen mir das Wort im Mund herum. | You're twisting my words. | دارید حرفم را می‌پیچانید.
+Damit machen Sie es sich zu einfach. | You're making it too easy for yourself there. | دارید مسئله را زیادی ساده می‌کنید.

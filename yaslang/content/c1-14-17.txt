@@ -1,0 +1,34 @@
+# Programmieren | Programming
+## Softwarearchitektur | Software Architecture
+die Schichtenarchitektur | layered architecture | معماری لایه‌ای
+der Microservice | microservice | ریزسرویس
+die lose Kopplung | loose coupling | وابستگی سست
+die hohe Kohäsion | high cohesion | انسجام بالا
+die Verantwortlichkeit | responsibility | مسئولیت
+die Domäne | domain | حوزهٔ کاری
+die Modulgrenze | module boundary | مرز ماژول
+die ereignisgesteuerte Architektur | event-driven architecture | معماری رویدادمحور
+der Nachrichtenbroker | message broker | واسط پیام‌رسان
+die Erweiterbarkeit | extensibility | گسترش‌پذیری
+die Eventual-Konsistenz | eventual consistency | سازگاری نهایی
+der Single Point of Failure | single point of failure | تک‌نقطهٔ خرابی
+die Entwurfsentscheidung | design decision | تصمیم طراحی
+das Refactoring | refactoring | بازسازی کد
+das Architekturdiagramm | architecture diagram | نمودار معماری
+entkoppelt | decoupled | جداشده و مستقل
+überdimensioniert | oversized, over-engineered | بیش از حد بزرگ و پیچیده طراحی‌شده
+Abhängigkeiten umkehren | to invert dependencies | جهت وابستگی را برعکس کردن
+ein System schrittweise ablösen | to replace a system gradually | سامانه را به‌تدریج جایگزین کردن
+Zuständigkeiten klar trennen | to separate concerns clearly | مسئولیت‌ها را روشن از هم جدا کردن
+die Last horizontal verteilen | to scale out horizontally | بار را افقی پخش کردن
+eine Entscheidung festhalten und begründen | to record and justify a decision | تصمیم را ثبت و توجیه کردن
+Die Architektur ist mit dem Projekt organisch gewachsen. | The architecture has grown organically with the project. | معماری هم‌پای پروژه خودبه‌خود رشد کرده است.
+Jede Lösung hat ihren Preis. | Every solution has its price. | هر راه‌حلی بهایی دارد.
+Wir sollten nicht für Anforderungen bauen, die es noch nicht gibt. | We shouldn't build for requirements that don't exist yet. | نباید برای نیازهایی که هنوز وجود ندارند چیزی بسازیم.
+Ein Ausfall darf nicht das ganze System mitreißen. | One failure mustn't bring the whole system down. | خرابی یک بخش نباید کل سامانه را از کار بیندازد.
+Das Altsystem ist eine tickende Zeitbombe. | The legacy system is a ticking time bomb. | سامانهٔ قدیمی بمب ساعتی است.
+Die Verteilung bringt mehr Komplexität als Nutzen. | The distribution brings more complexity than benefit. | توزیع‌کردن بیشتر پیچیدگی می‌آورد تا سود.
+auf lange Sicht | in the long run | در درازمدت
+aus einer Hand | from a single source | یک‌جا و از یک منبع
+das große Ganze im Blick behalten | to keep the big picture in view | تصویر کلی را در نظر داشتن
+auf tönernen Füßen stehen | to rest on shaky ground | پایهٔ سستی داشتن

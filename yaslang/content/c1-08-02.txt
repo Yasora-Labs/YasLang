@@ -1,0 +1,29 @@
+# Gesundheit | Health
+## Arztbesuch | Seeing the Doctor
+die Anamnese | medical history taking | شرح‌حال
+die Verdachtsdiagnose | suspected diagnosis | تشخیصِ احتمالی
+die Sprechstundenhilfe | doctor's receptionist | منشیِ مطب
+das Blutbild | blood count | آزمایشِ شمارشِ خون
+die Zweitmeinung | second opinion | نظرِ پزشکِ دوم
+die Schweigepflicht | duty of confidentiality | رازداریِ پزشکی
+die Nachsorge | follow-up care | مراقبت‌های پس از درمان
+der Behandlungsverlauf | course of treatment | روندِ درمان
+jemanden abhorchen | to listen to someone's chest | با گوشی معاینه کردن
+jemanden abtasten | to palpate someone | با دست معاینه کردن
+jemanden an einen Spezialisten überweisen | to refer someone to a specialist | کسی را به متخصص ارجاع دادن
+einen Befund abklären | to investigate a finding | یافته‌ای را دقیق‌تر بررسی کردن
+auf nüchternen Magen erscheinen | to come in fasting | ناشتا مراجعه کردن
+sich durchchecken lassen | to get a full check-up | چکاپِ کامل دادن
+Seit wann haben Sie diese Beschwerden? | How long have you had these symptoms? | از کِی این ناراحتی‌ها را دارید؟
+Strahlt der Schmerz irgendwohin aus? | Does the pain spread anywhere? | درد به جای دیگری هم می‌زند؟
+Ist der Schmerz eher stechend oder dumpf? | Is it more of a sharp or a dull pain? | درد تیر می‌کشد یا گنگ است؟
+Gibt es in Ihrer Familie Vorerkrankungen? | Is there any relevant family history? | در خانواده سابقه‌ی بیماری دارید؟
+Bitte machen Sie den Oberkörper frei. | Please undress to the waist. | لطفاً بالاتنه را برهنه کنید.
+Halten Sie bitte kurz die Luft an. | Please hold your breath for a moment. | لطفاً یک لحظه نفستان را نگه دارید.
+Wir sollten das weiter beobachten. | We should keep an eye on this. | باید این مورد را زیر نظر داشته باشیم.
+Ihre Werte sind im grünen Bereich. | Your readings are within the normal range. | آزمایش‌هایتان در محدوده‌ی طبیعی است.
+Kein Grund zur Beunruhigung. | No cause for alarm. | جای نگرانی نیست.
+Schonen Sie sich in den nächsten Tagen. | Take it easy over the next few days. | چند روزِ آینده به خودتان فشار نیاورید.
+Bei Verschlimmerung kommen Sie bitte sofort wieder. | If it gets worse, come back straight away. | اگر بدتر شد، فوراً دوباره مراجعه کنید.
+Könnten Sie mir das bitte auf Laiendeutsch erklären? | Could you put that in layman's terms? | می‌شود این را به زبانِ ساده توضیح دهید؟
+Welche Behandlungsmöglichkeiten gibt es denn? | What treatment options are there? | چه راه‌های درمانی وجود دارد؟

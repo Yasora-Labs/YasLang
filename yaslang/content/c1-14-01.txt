@@ -1,0 +1,26 @@
+# Programmieren | Programming
+## Grundbegriffe des Programmierens | Programming Basics
+die Zuweisung | assignment | انتساب مقدار
+die Verzweigung | branch / conditional | انشعاب شرطی
+die Kontrollstruktur | control structure | ساختار کنترلی
+der Gültigkeitsbereich | scope | محدودهٔ دید متغیر
+die Nebenwirkung einer Funktion | side effect of a function | اثر جانبی تابع
+die Polymorphie | polymorphism | چندریختی
+die Abstraktion | abstraction | انتزاع
+der Kompilierfehler | compile error | خطای کامپایل
+die Speicherverwaltung | memory management | مدیریت حافظه
+die Seiteneffektfreiheit | purity (side-effect freedom) | بدون اثر جانبی بودن
+die Lesbarkeit | readability | خوانایی
+der Quelltext | source code | متن منبع برنامه
+die Bibliothek | library | کتابخانه
+veränderlich | mutable | تغییرپذیر
+unveränderlich | immutable | تغییرناپذیر
+über eine Liste iterieren | to iterate over a list | روی فهرست پیمایش کردن
+Code auslagern | to move code out into a separate unit | کد را به بخش جدا منتقل کردن
+hart codiert sein | to be hard-coded | در کد ثابت نوشته شده بودن
+Die Schleife läuft endlos. | The loop runs forever. | حلقه بی‌پایان اجرا می‌شود.
+Der Wert wird zur Laufzeit ermittelt. | The value is determined at runtime. | مقدار هنگام اجرا تعیین می‌شود.
+Man sollte dieselbe Logik nicht doppelt schreiben. | You shouldn't write the same logic twice. | نباید یک منطق را دو بار نوشت.
+Der Name der Funktion sagt nicht, was sie tut. | The function name doesn't say what it does. | اسم تابع نمی‌گوید چه کار می‌کند.
+Das lässt sich eleganter lösen. | That can be solved more elegantly. | این را می‌شود تمیزتر حل کرد.
+von Grund auf | from scratch | از پایه

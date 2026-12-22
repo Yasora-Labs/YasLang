@@ -1,0 +1,28 @@
+# Programmieren | Programming
+## Swift & iOS | Swift & iOS
+die Zustandsbindung | state binding | اتصال وضعیت
+die automatische Referenzzählung | automatic reference counting | شمارش خودکار ارجاع
+der Referenzzyklus | retain cycle | چرخهٔ ارجاع
+die schwache Referenz | weak reference | ارجاع ضعیف
+der Hauptthread | main thread | رشتهٔ اصلی
+die Signierung | code signing | امضای کد
+die Freigabeprüfung | app review | بازبینی انتشار
+die Sicherheitsabfrage | confirmation prompt | پرسش تأیید امنیتی
+die Schriftgrößenanpassung | dynamic type scaling | تنظیم خودکار اندازهٔ قلم
+ruckelfrei | smooth, without stutter | روان و بدون پرش
+ein Optional sicher entpacken | to safely unwrap an optional | مقدار اختیاری را امن باز کردن
+eine App im Store einreichen | to submit an app to the store | برنامه را برای انتشار در فروشگاه فرستادن
+die Zustimmung des Nutzers einholen | to obtain the user's consent | رضایت کاربر را گرفتن
+auf dem Gerät testen | to test on the device | روی خود دستگاه آزمایش کردن
+im Hintergrund laden | to load in the background | در پس‌زمینه بارگذاری کردن
+Die App wurde wegen eines Richtlinienverstoßes abgelehnt. | The app was rejected for violating a guideline. | برنامه به‌خاطر نقض دستورالعمل رد شد.
+Die Oberfläche darf nur vom Hauptthread aus verändert werden. | The UI may only be changed from the main thread. | رابط فقط باید از رشتهٔ اصلی تغییر کند.
+Ein erzwungenes Entpacken lässt die App abstürzen. | A forced unwrap makes the app crash. | باز کردن اجباری برنامه را از کار می‌اندازد.
+Die Animation läuft auf älteren Geräten stockend. | The animation stutters on older devices. | انیمیشن روی دستگاه‌های قدیمی گیر می‌کند.
+Die neue Version unterstützt den Dunkelmodus. | The new version supports dark mode. | نسخهٔ جدید از حالت تاریک پشتیبانی می‌کند.
+Wir legen großen Wert auf eine intuitive Bedienung. | We place great value on intuitive operation. | ما به استفادهٔ آسان و شهودی اهمیت زیادی می‌دهیم.
+Der Akku wird durch die Ortung stark belastet. | Location tracking drains the battery heavily. | موقعیت‌یابی باتری را شدید مصرف می‌کند.
+Nutzer verzeihen keine langen Ladezeiten. | Users don't forgive long loading times. | کاربران زمان بارگذاری طولانی را نمی‌بخشند.
+im Vorfeld | in the run-up | از پیش و پیشاپیش
+den Feinschliff geben | to give the finishing touches | دستی به سر و گوشش کشیدن
+reif für den Markt | ready for the market | آمادهٔ عرضه به بازار

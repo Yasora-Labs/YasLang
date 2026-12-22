@@ -1,0 +1,33 @@
+# Programmieren | Programming
+## Go & Rust | Go & Rust
+die Eigentümerschaft | ownership | مالکیت داده
+der Borrow Checker | borrow checker | بررسی‌کنندهٔ قرض‌گیری
+das Trait | trait | تریت
+der Aufzählungstyp | enum type | نوع شمارشی
+der Musterabgleich | pattern matching | تطبیق الگو
+die Fehlerrückgabe | returning errors | برگرداندن خطا به‌عنوان مقدار
+die Crate | crate | کریت (بستهٔ راست)
+die statische Binärdatei | static binary | فایل اجرایی مستقل
+die Parallelverarbeitung | parallel processing | پردازش موازی
+der gemeinsame Zustand | shared state | وضعیت مشترک
+die Sperre | lock | قفل
+der Datenwettlauf | data race | رقابت بر سر داده
+die Nullkosten-Abstraktion | zero-cost abstraction | انتزاع بدون هزینهٔ اضافی
+ressourcenschonend | resource-efficient | کم‌مصرف از نظر منابع
+Nachrichten über Kanäle austauschen | to exchange messages through channels | از راه کانال‌ها پیام ردوبدل کردن
+Fehler explizit behandeln | to handle errors explicitly | خطاها را صریح مدیریت کردن
+die Eigentümerschaft übertragen | to transfer ownership | مالکیت را منتقل کردن
+auf alle Worker warten | to wait for all workers | منتظر پایان کار همهٔ ورکرها ماندن
+für eine fremde Plattform kompilieren | to cross-compile | برای سکوی دیگری کامپایل کردن
+Der Compiler ist streng, aber hilfsbereit. | The compiler is strict but helpful. | کامپایلر سخت‌گیر ولی کمک‌رسان است.
+Was kompiliert, funktioniert meistens auch. | What compiles usually works too. | هرچه کامپایل شود معمولاً کار هم می‌کند.
+Go setzt bewusst auf Einfachheit. | Go deliberately relies on simplicity. | گو آگاهانه روی سادگی تکیه می‌کند.
+Die Bereitstellung besteht aus einer einzigen Datei. | Deployment consists of a single file. | استقرار فقط از یک فایل تشکیل می‌شود.
+Die Umstellung hat die Antwortzeiten halbiert. | The switch halved response times. | این تغییر زمان پاسخ را نصف کرد.
+Anfangs kämpft man ständig gegen den Borrow Checker. | At first you constantly fight the borrow checker. | اوایل مدام با بررسی‌کنندهٔ قرض‌گیری می‌جنگی.
+Ein blockierter Kanal legt das ganze Programm lahm. | A blocked channel paralyses the whole program. | یک کانال مسدود کل برنامه را فلج می‌کند.
+Die Community ist in den letzten Jahren stark gewachsen. | The community has grown strongly in recent years. | جامعهٔ کاربران در سال‌های اخیر خیلی بزرگ شده است.
+Bei Netzwerkdiensten spielt Go seine Stärken aus. | Go shows its strengths in network services. | گو در سرویس‌های شبکه برتری‌هایش را نشان می‌دهد.
+sich bewähren | to prove one's worth | امتحان خود را پس دادن
+im Keim ersticken | to nip in the bud | در نطفه خفه کردن
+Schritt halten | to keep pace | پابه‌پا پیش رفتن

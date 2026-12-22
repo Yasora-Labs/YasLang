@@ -1,0 +1,30 @@
+# Berufe & Branchen | Professions & Industries
+## Energie & Elektrotechnik | Energy & Electrical
+die Energiewende | energy transition | گذار انرژی
+die Grundlast | base load | بار پایه
+die Spitzenlast | peak load | بار اوج
+die Netzstabilität | grid stability | پایداری شبکه
+das Umspannwerk | substation | پست برق
+die Hochspannungsleitung | high-voltage line | خط فشار قوی
+der Wechselrichter | inverter | اینورتر
+der Gleichstrom | direct current | جریان مستقیم
+der Wechselstrom | alternating current | جریان متناوب
+der Fehlerstromschutzschalter | residual current device | کلید محافظ جان
+der Schaltplan | wiring diagram | نقشهٔ مدار
+die Versorgungssicherheit | security of supply | امنیت تأمین
+die Grundversorgung | default energy supply | تأمین پیش‌فرض برق و گاز
+die Einspeisevergütung | feed-in tariff | تعرفهٔ خرید برق تزریقی
+der Speicherbedarf | storage requirement | نیاز به ذخیره‌سازی
+Strom ins Netz einspeisen | to feed power into the grid | برق به شبکه تزریق کردن
+den Netzausbau beschleunigen | to speed up grid expansion | توسعهٔ شبکه را سرعت دادن
+Schwankungen ausgleichen | to balance out fluctuations | نوسانات را جبران کردن
+sich rechnen | to pay off / be economical | صرفهٔ اقتصادی داشتن
+die Abhängigkeit von Importen verringern | to reduce dependence on imports | وابستگی به واردات را کم کردن
+Die Anlage deckt den Eigenbedarf weitgehend. | The system largely covers own consumption. | این سامانه تا حد زیادی مصرف خود را تأمین می‌کند.
+Vor Arbeiten an der Leitung muss der Strom abgeschaltet werden. | The power must be switched off before working on the line. | پیش از کار روی خط باید برق قطع شود.
+Bei Flaute und Dunkelheit springen Reservekraftwerke ein. | When there is no wind or sun, backup plants step in. | در نبود باد و آفتاب، نیروگاه‌های ذخیره وارد می‌شوند.
+Der Elektriker hat die Verkabelung fachgerecht erneuert. | The electrician replaced the wiring to professional standards. | برق‌کار سیم‌کشی را اصولی نو کرد.
+Die Stromrechnung ist durch die Decke gegangen. | The electricity bill has gone through the roof. | قبض برق سر به فلک کشیده است.
+Die Netzbetreiber kommen mit dem Ausbau nicht hinterher. | Grid operators can't keep up with expansion. | گردانندگان شبکه از توسعه عقب مانده‌اند.
+Das Gerät zieht im Standby unnötig Strom. | The device draws power unnecessarily on standby. | این دستگاه در حالت آماده‌به‌کار بی‌دلیل برق می‌کشد.
+auf dem Trockenen sitzen | to be left high and dry | دست‌خالی ماندن

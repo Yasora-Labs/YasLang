@@ -1,0 +1,24 @@
+# Programmieren | Programming
+## Debugging & Fehler | Debugging & Errors
+die Fehlerursache | root cause | علت اصلی خطا
+die Aufrufliste | call stack | پشتهٔ فراخوانی
+das Fehlerbild | error symptom pattern | الگوی بروز خطا
+die Reproduzierbarkeit | reproducibility | تکرارپذیری
+der Grenzfall | edge case | حالت مرزی
+der sporadische Fehler | intermittent bug | خطای گه‌گاهی
+der Workaround | workaround | راه‌حل موقت دور زدن
+die Ausgabeanweisung | print statement | دستور چاپ برای بررسی
+die Schadensbegrenzung | damage limitation | کاهش خسارت
+nachvollziehbar | traceable, comprehensible | قابل پیگیری و درک
+die Variable im Auge behalten | to watch the variable | متغیر را زیر نظر گرفتن
+einen Fehler melden | to report a bug | خطا گزارش دادن
+das Symptom bekämpfen statt der Ursache | to treat the symptom, not the cause | به‌جای علت، علامت را درمان کردن
+Ich habe den Fehler endlich aufgespürt. | I've finally tracked down the bug. | بالاخره خطا را ردیابی کردم.
+Bei mir läuft es, woanders aber nicht. | It works on my machine but not elsewhere. | روی سیستم من کار می‌کند ولی جای دیگر نه.
+Der Fix hat einen neuen Fehler eingeschleppt. | The fix introduced a new bug. | رفع خطا یک خطای جدید وارد کرد.
+Seit dem letzten Update spinnt die Anmeldung. | Since the last update the login has been acting up. | از آخرین به‌روزرسانی ورود به‌هم ریخته است.
+Die Meldung ist völlig nichtssagend. | The message is completely uninformative. | پیام اصلاً هیچ اطلاعی نمی‌دهد.
+Kannst du die Schritte zur Reproduktion beschreiben? | Can you describe the steps to reproduce it? | می‌توانی مراحل بازتولید آن را توضیح دهی؟
+Manchmal hilft es, das Problem jemandem laut zu erklären. | Sometimes it helps to explain the problem aloud to someone. | گاهی بلند توضیح دادن مشکل برای کسی کمک می‌کند.
+Wir haben stundenlang an der falschen Stelle gesucht. | We spent hours looking in the wrong place. | ساعت‌ها جای اشتباهی را گشتیم.
+jemandem geht ein Licht auf | the penny drops | دوزاری کسی افتادن

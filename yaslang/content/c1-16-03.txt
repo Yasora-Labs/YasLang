@@ -1,0 +1,28 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Bank & Konto | Banking
+die Einzugsermächtigung | direct debit mandate | مجوز برداشت خودکار
+der Dispositionskredit | overdraft facility | اضافه‌برداشت مجاز
+die Überziehungszinsen | overdraft interest | بهرهٔ اضافه‌برداشت
+die Bonität | creditworthiness | اعتبار مالی
+das Darlehen | loan | وام
+die Tilgungsrate | repayment instalment | قسط بازپرداخت اصل وام
+die Zinsbindung | fixed interest period | دورهٔ ثابت‌بودن نرخ بهره
+die Sicherheiten | collateral | وثیقه
+der Bürge | guarantor | ضامن
+die Abbuchung | debit | برداشت از حساب
+die Überweisungsfrist | transfer deadline | مهلت انتقال وجه
+das Kreditlimit | credit limit | سقف اعتبار
+die Sperre der Karte | card block | مسدودی کارت
+zahlungsfähig | solvent | توانمند در پرداخت
+gebührenfrei | free of charge | بدون کارمزد
+ein Konto überziehen | to overdraw an account | بیش از موجودی برداشت کردن
+Geld vom Konto abbuchen | to debit money from the account | پول از حساب برداشتن
+ein Darlehen gewähren | to grant a loan | وام اعطا کردن
+Ohne Sicherheiten gibt es keinen Kredit. | There's no loan without collateral. | بدون وثیقه وامی در کار نیست.
+Die Überweisung ist noch nicht eingegangen. | The transfer hasn't arrived yet. | واریزی هنوز نرسیده است.
+Mein Konto ist mal wieder im Minus. | My account is overdrawn again. | باز حسابم منفی شده است.
+Die Bank hat den Antrag abschlägig beschieden. | The bank turned down the application. | بانک درخواست را رد کرده است.
+Bitte prüfen Sie die Abbuchung, sie ist mir unbekannt. | Please check this debit, I don't recognise it. | لطفاً این برداشت را بررسی کنید، آن را نمی‌شناسم.
+tief in der Kreide stehen | to be deep in debt | تا خرخره زیر قرض بودن
+auf großem Fuß leben | to live in grand style | ولخرجانه زندگی کردن
+jemandem den Geldhahn zudrehen | to cut off someone's funding | دست کسی را از پول کوتاه کردن

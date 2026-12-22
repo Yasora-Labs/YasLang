@@ -1,0 +1,34 @@
+# Programmieren | Programming
+## Algorithmen & Datenstrukturen | Algorithms & Data Structures
+die Laufzeitkomplexität | time complexity | پیچیدگی زمانی
+das Sortierverfahren | sorting method | روش مرتب‌سازی
+die binäre Suche | binary search | جست‌وجوی دودویی
+der Stapel | stack (data structure) | پشته
+die Warteschlange | queue (data structure) | صف (ساختار داده)
+die Kollision | collision | برخورد کلیدها
+der Binärbaum | binary tree | درخت دودویی
+der gerichtete Graph | directed graph | گراف جهت‌دار
+die Tiefensuche | depth-first search | جست‌وجوی عمق‌اول
+die Breitensuche | breadth-first search | جست‌وجوی سطح‌اول
+der gierige Algorithmus | greedy algorithm | الگوریتم حریصانه
+die dynamische Programmierung | dynamic programming | برنامه‌ریزی پویا
+die Heuristik | heuristic | روش ابتکاری
+die Abbruchbedingung | termination condition | شرط توقف
+das Teile-und-herrsche-Prinzip | divide-and-conquer principle | اصل تقسیم و حل
+quadratisch | quadratic | مربعی (رشد درجه دوم)
+logarithmisch | logarithmic | لگاریتمی
+Elemente einfügen und löschen | to insert and delete elements | عنصر درج و حذف کردن
+Zwischenergebnisse speichern | to store intermediate results | نتایج میانی را ذخیره کردن
+ein Problem in Teilprobleme zerlegen | to break a problem into subproblems | مسئله را به زیرمسئله‌ها شکستن
+den kürzesten Weg ermitteln | to find the shortest path | کوتاه‌ترین مسیر را پیدا کردن
+die Eingabegröße verdoppeln | to double the input size | اندازهٔ ورودی را دو برابر کردن
+Die naive Lösung skaliert nicht. | The naive solution doesn't scale. | راه‌حل ساده‌انگارانه مقیاس‌پذیر نیست.
+Wir tauschen Speicher gegen Rechenzeit. | We trade memory for computing time. | حافظه را با زمان محاسبه معاوضه می‌کنیم.
+Im schlimmsten Fall wächst der Aufwand exponentiell. | In the worst case the effort grows exponentially. | در بدترین حالت هزینهٔ کار نمایی رشد می‌کند.
+Die Liste muss vorher sortiert sein. | The list has to be sorted beforehand. | فهرست باید از قبل مرتب باشد.
+Die Rekursion läuft in einen Stapelüberlauf. | The recursion ends in a stack overflow. | بازگشت به سرریز پشته می‌انجامد.
+Für dieses Problem gibt es keine effiziente Lösung. | There's no efficient solution for this problem. | برای این مسئله راه‌حل کارآمدی وجود ندارد.
+Wahrscheinlich reicht eine grobe Näherung. | A rough approximation will probably do. | احتمالاً یک تقریب کلی کافی است.
+der springende Punkt | the crux of the matter | نکتهٔ اصلی
+Schritt für Schritt vorgehen | to proceed step by step | قدم‌به‌قدم پیش رفتن
+eine harte Nuss knacken | to crack a tough nut | گره سختی را باز کردن

@@ -1,0 +1,31 @@
+# Berufe & Branchen | Professions & Industries
+## Chemie & Pharma | Chemicals & Pharma
+der Hilfsstoff | excipient | مادهٔ کمکی
+die Verträglichkeit | tolerability | تحمل‌پذیری
+die Zulassungsbehörde | regulatory authority | سازمان صدور مجوز دارو
+die Probandin | (female) trial subject | آزمودنی (زن)
+das Placebo | placebo | دارونما
+der Patentschutz | patent protection | حمایت ثبت اختراع
+die Reinraumbedingungen | cleanroom conditions | شرایط اتاق تمیز
+der Gefahrstoff | hazardous substance | مادهٔ خطرناک
+der Abzug | fume hood | هود آزمایشگاه
+die Haltbarkeit | shelf life | مدت ماندگاری
+das Ausgangsmaterial | starting material | مادهٔ اولیه
+das Zwischenprodukt | intermediate | محصول میانی
+ätzend | corrosive | خورنده
+entzündlich | flammable | اشتعال‌پذیر
+die Ausbeute | yield | بازده واکنش
+eine Synthese durchführen | to carry out a synthesis | سنتز انجام دادن
+ein Präparat auf den Markt bringen | to launch a preparation | دارویی را به بازار عرضه کردن
+die Zulassung erteilen | to grant approval | مجوز صادر کردن
+vom Markt nehmen | to withdraw from the market | از بازار جمع کردن
+an einem Impfstoff forschen | to research a vaccine | روی واکسن تحقیق کردن
+die Dosis schrittweise erhöhen | to increase the dose gradually | مقدار مصرف را کم‌کم بالا بردن
+unter Verschluss aufbewahren | to keep under lock and key | در جای قفل‌دار نگه داشتن
+Die Studie hat die Erwartungen nicht erfüllt. | The trial did not meet expectations. | این کارآزمایی انتظارات را برآورده نکرد.
+Die Charge wurde wegen Verunreinigungen gesperrt. | The batch was blocked due to contamination. | این سری ساخت به‌خاطر آلودگی متوقف شد.
+Ein Zusammenhang lässt sich nicht ausschließen. | A link cannot be ruled out. | نمی‌توان وجود ارتباط را رد کرد.
+Das Medikament ist rezeptpflichtig. | The medicine is prescription-only. | این دارو فقط با نسخه فروخته می‌شود.
+Die Entwicklung eines neuen Wirkstoffs dauert oft über zehn Jahre. | Developing a new active ingredient often takes over ten years. | ساخت یک مادهٔ مؤثرهٔ جدید اغلب بیش از ده سال طول می‌کشد.
+Die Chemie zwischen den Kollegen stimmt. | The colleagues get on well together. | همکارها با هم خوب می‌جوشند.
+in großem Maßstab | on a large scale | در مقیاس بزرگ

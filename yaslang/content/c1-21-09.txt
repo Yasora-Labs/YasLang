@@ -1,0 +1,26 @@
+# Grammatik & Wortschatz-Basics | Grammar & Core Words
+## Passiv & Konjunktiv | Passive & Conditionals
+das Vorgangspassiv | dynamic passive | مجهول فرایندی
+die Passiversatzform | passive substitute construction | ساخت جانشین مجهول
+Ihm wird vorgeworfen, Gelder veruntreut zu haben. | He is accused of having embezzled funds. | به اختلاس متهم است.
+Das Problem ist nicht so leicht zu lösen. | The problem is not so easily solved. | این مشکل به این آسانی حل‌شدنی نیست.
+Der Fehler ließ sich rasch beheben. | The error could be quickly remedied. | خطا زود برطرف شد.
+Die Unterlagen sind bis Montag einzureichen. | The documents must be submitted by Monday. | مدارک باید تا دوشنبه تحویل شوند.
+Sie bekam den Wagen ersetzt. | She had the car replaced for her. | ماشینش را برایش جایگزین کردند.
+Das Gerät gehört repariert. | That device needs repairing. | این دستگاه باید تعمیر شود.
+Der Minister sagte, er habe davon nichts gewusst. | The minister said he had known nothing about it. | وزیر گفت از آن خبر نداشته است.
+Sie behauptet, sie sei zu Hause gewesen. | She maintains that she was at home. | ادعا می‌کند در خانه بوده.
+Es sei darauf hingewiesen, dass die Frist abläuft. | It should be noted that the deadline is expiring. | لازم به ذکر است که مهلت رو به پایان است.
+Man nehme zwei Eier und etwas Mehl. | Take two eggs and a little flour. | دو تخم‌مرغ و کمی آرد بردارید.
+Hätte ich bloß auf dich gehört! | If only I had listened to you! | کاش به حرفت گوش داده بودم!
+Wäre da nicht der Lärm, wäre die Wohnung perfekt. | If it weren't for the noise, the flat would be perfect. | اگر سروصدا نبود، آپارتمان بی‌نقص بود.
+Beinahe wäre ich die Treppe hinuntergefallen. | I very nearly fell down the stairs. | نزدیک بود از پله‌ها بیفتم.
+An deiner Stelle würde ich nicht zögern. | In your place I wouldn't hesitate. | من جای تو بودم معطل نمی‌کردم.
+Ohne deine Hilfe hätte ich es nie geschafft. | Without your help I'd never have managed it. | بدون کمک تو هرگز از پسش برنمی‌آمدم.
+Selbst wenn ich wollte, könnte ich nicht. | Even if I wanted to, I couldn't. | حتی اگر می‌خواستم هم نمی‌توانستم.
+Wüsste ich es, würde ich es dir sagen. | If I knew, I'd tell you. | اگر می‌دانستم، به تو می‌گفتم.
+Würden Sie mir das bitte schriftlich geben? | Would you kindly give me that in writing? | می‌شود لطفاً این را کتبی به من بدهید؟
+Darüber wird noch zu reden sein. | That will still need to be discussed. | هنوز باید درباره‌اش صحبت کرد.
+Es wurde bis spät in die Nacht gefeiert. | The celebrations went on late into the night. | تا دیروقت شب جشن برپا بود.
+Die Entscheidung will wohlüberlegt getroffen werden. | The decision needs to be made with care. | این تصمیم باید سنجیده گرفته شود.
+Er sei sehr beschäftigt, ließ er ausrichten. | He sent word that he was very busy. | پیغام داد که سرش خیلی شلوغ است.

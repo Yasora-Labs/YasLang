@@ -1,0 +1,29 @@
+# IT, KI & SAP | IT, AI & SAP
+## Data Science & Analytics | Data Science & Analytics
+die Datenerhebung | data collection | گردآوری داده
+die Stichprobe | sample | نمونهٔ آماری
+die Grundgesamtheit | population (statistics) | جامعهٔ آماری
+die Standardabweichung | standard deviation | انحراف معیار
+die Regression (Statistik) | regression analysis | رگرسیون
+die Verteilung | distribution | توزیع
+die Visualisierung | visualisation | نمایش تصویری داده
+das Dashboard | dashboard | داشبورد
+das Datenlager | data warehouse | انبار داده
+der Störfaktor | confounding factor | عامل مخدوش‌کننده
+die Prognose | forecast | پیش‌بینی
+aussagefähig | meaningful, conclusive | گویا و قابل‌استناد
+verzerrt | skewed | منحرف و سوگیرانه
+eine Hypothese überprüfen | to test a hypothesis | فرضیه‌ای را آزمودن
+Trends ableiten | to derive trends | روندها را استخراج کردن
+Werte gegenüberstellen | to compare values side by side | مقادیر را در مقابل هم گذاشتن
+Schlüsse ziehen | to draw conclusions | نتیجه‌گیری کردن
+die Ergebnisse grafisch aufbereiten | to present results graphically | نتایج را به‌صورت نموداری آماده کردن
+Korrelation ist nicht gleich Kausalität. | Correlation is not causation. | همبستگی به معنی علیت نیست.
+Die Zahlen lassen mehrere Deutungen zu. | The figures allow several interpretations. | از این ارقام چند برداشت می‌شود کرد.
+Der Anstieg ist statistisch nicht signifikant. | The increase is not statistically significant. | این افزایش از نظر آماری معنادار نیست.
+Mit Statistik lässt sich fast alles belegen. | Statistics can be used to prove almost anything. | با آمار تقریباً هر چیزی را می‌شود ثابت کرد.
+Die Daten sprechen eine eindeutige Sprache. | The data speak loud and clear. | داده‌ها خیلی روشن حرف می‌زنند.
+Müll rein, Müll raus. | Garbage in, garbage out. | ورودی آشغال، خروجی آشغال.
+Wir sollten vorsichtig sein, ehe wir daraus Schlüsse ziehen. | We should be careful before drawing conclusions from it. | پیش از نتیجه‌گیری باید احتیاط کنیم.
+einer Sache auf den Zahn fühlen | to probe something thoroughly | ته‌وتوی چیزی را درآوردن
+aus dem Bauch heraus entscheiden | to decide on gut feeling | از روی حس درونی تصمیم گرفتن

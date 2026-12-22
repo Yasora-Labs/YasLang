@@ -1,0 +1,27 @@
+# Berufe & Branchen | Professions & Industries
+## Bildung & Erziehung | Teaching & Childcare
+der Bildungsauftrag | educational mandate | رسالت آموزشی
+die Unterrichtsgestaltung | lesson design | طراحی تدریس
+die Bezugsperson | attachment figure | فرد مرجع کودک
+die Frühförderung | early intervention | حمایت و پرورش زودهنگام
+die Lernschwäche | learning difficulty | ضعف یادگیری
+die Leistungsbeurteilung | performance assessment | ارزشیابی تحصیلی
+der Frontalunterricht | teacher-centred lessons | تدریس یک‌طرفهٔ معلم‌محور
+die Elternarbeit | work with parents | همکاری با والدین
+die Disziplinlosigkeit | lack of discipline | بی‌انضباطی
+der Schulabbrecher | school dropout | ترک‌تحصیل‌کرده
+die Wissensvermittlung | transfer of knowledge | انتقال دانش
+das Erfolgserlebnis | sense of achievement | تجربهٔ شیرین موفقیت
+die Trotzphase | defiant phase | دورهٔ لجبازی
+die Selbstständigkeit fördern | to foster independence | استقلال کودک را تقویت کردن
+auf jedes Kind eingehen | to respond to each child | به نیاز هر کودک توجه کردن
+ein Kind überfordern | to overstretch a child | بیش از توان از کودک خواستن
+die Neugier wecken | to arouse curiosity | کنجکاوی برانگیختن
+mit gutem Zureden | with gentle encouragement | با حرف خوش و دلگرمی
+jemandem etwas einbläuen | to drum something into someone | چیزی را به‌زور در کلهٔ کسی فرو کردن
+bei jemandem fällt der Groschen | the penny drops for someone | دوزاری کسی افتادن
+Kinder lernen am Vorbild. | Children learn by example. | کودکان از الگو یاد می‌گیرند.
+Lernen soll vor allem Freude machen. | Above all, learning should be enjoyable. | یادگیری پیش از هر چیز باید لذت‌بخش باشد.
+Jedes Kind entwickelt sich in seinem eigenen Tempo. | Every child develops at their own pace. | هر کودک با سرعت خودش رشد می‌کند.
+Die Klassen sind hoffnungslos überfüllt. | The classes are hopelessly overcrowded. | کلاس‌ها به‌شدت شلوغ‌اند.
+Lob wirkt meist stärker als Tadel. | Praise usually works better than blame. | تشویق معمولاً از سرزنش کارسازتر است.

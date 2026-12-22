@@ -1,0 +1,32 @@
+# Programmieren | Programming
+## Java & Kotlin | Java & Kotlin
+die abstrakte Klasse | abstract class | کلاس انتزاعی
+die Überladung | overloading | سربارگذاری متد
+die Überschreibung | overriding | بازنویسی متد
+der Zugriffsmodifikator | access modifier | تعیین‌کنندهٔ سطح دسترسی
+die Annotation | annotation | حاشیه‌نویسی کد
+die Nullsicherheit | null safety | ایمنی در برابر مقدار تهی
+die Erweiterungsfunktion | extension function | تابع الحاقی
+die Datenklasse | data class | کلاس داده
+die Koroutine | coroutine | کوروتین
+der Thread-Pool | thread pool | مخزن رشته‌ها
+die Verklemmung | deadlock | بن‌بست
+die Wettlaufsituation | race condition | وضعیت رقابتی
+die Abhängigkeitsinjektion | dependency injection | تزریق وابستگی
+das Build-Werkzeug | build tool | ابزار ساخت
+die Ausnahmehierarchie | exception hierarchy | سلسله‌مراتب استثناها
+typsicher | type-safe | ایمن از نظر نوع
+von einer Klasse erben | to inherit from a class | از کلاسی ارث بردن
+Zugriffe synchronisieren | to synchronise access | دسترسی‌ها را هم‌گام کردن
+eine Nullreferenz verursachen | to cause a null reference | خطای ارجاع تهی ایجاد کردن
+die Vererbungstiefe begrenzen | to limit inheritance depth | عمق وراثت را محدود کردن
+Die Anwendung verbraucht mit der Zeit immer mehr Arbeitsspeicher. | The application uses more and more memory over time. | برنامه به‌مرور حافظهٔ بیشتری مصرف می‌کند.
+Kotlin lässt sich problemlos mit Java mischen. | Kotlin can be mixed with Java without trouble. | می‌شود کاتلین و جاوا را بی‌دردسر کنار هم به کار برد.
+Komposition ist oft besser als Vererbung. | Composition is often better than inheritance. | ترکیب اغلب بهتر از وراثت است.
+Der Server stürzt unter hoher Last ab. | The server crashes under heavy load. | سرور زیر بار سنگین از کار می‌افتد.
+Die Warnung darf man nicht einfach unterdrücken. | You mustn't simply suppress the warning. | نباید هشدار را صرفاً خاموش کرد.
+Der Compiler meckert, weil der Typ nicht passt. | The compiler complains because the type doesn't fit. | کامپایلر غر می‌زند چون نوع جور درنمی‌آید.
+Das ist viel Boilerplate für wenig Nutzen. | That's a lot of boilerplate for little benefit. | این کلی کد تکراری برای فایدهٔ ناچیز است.
+Die Migration auf die neue Version lief reibungslos. | The migration to the new version went smoothly. | مهاجرت به نسخهٔ جدید بی‌مشکل پیش رفت.
+schlank halten | to keep lean | سبک و کم‌حجم نگه داشتن
+über den eigenen Schatten springen | to overcome one's inhibitions | بر تردیدهای خود غلبه کردن

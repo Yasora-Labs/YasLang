@@ -1,0 +1,31 @@
+# IT, KI & SAP | IT, AI & SAP
+## Netzwerke | Networks
+das Standardgateway | default gateway | درگاه پیش‌فرض
+die Firewall | firewall | دیوار آتش
+der DNS-Server | DNS server | سرور نام دامنه
+die Namensauflösung | name resolution | تبدیل نام به نشانی
+der Durchsatz | throughput | توان گذردهی
+die Netztopologie | network topology | توپولوژی شبکه
+die Verkabelung | cabling | کابل‌کشی
+der Funkkanal | radio channel | کانال رادیویی
+die Signalstärke | signal strength | قدرت سیگنال
+das virtuelle private Netzwerk | virtual private network | شبکهٔ خصوصی مجازی
+die Portweiterleitung | port forwarding | هدایت درگاه
+die Segmentierung | segmentation | بخش‌بندی شبکه
+das Handshake-Verfahren | handshake procedure | روند دست‌دهی
+drahtlos | wireless | بی‌سیم
+kabelgebunden | wired | سیمی
+eine Adresse dynamisch zuweisen | to assign an address dynamically | نشانی را پویا اختصاص دادن
+den Datenverkehr filtern | to filter traffic | ترافیک داده را پالایش کردن
+die Route nachverfolgen | to trace the route | مسیر را ردیابی کردن
+eine Verbindung aufbauen | to establish a connection | اتصال برقرار کردن
+den Server anpingen | to ping the server | سرور را پینگ کردن
+das Netz in Segmente unterteilen | to divide the network into segments | شبکه را بخش‌بندی کردن
+Die Pakete gehen unterwegs verloren. | Packets are being lost on the way. | بسته‌ها در مسیر گم می‌شوند.
+Der Empfang ist im Keller miserabel. | Reception is terrible in the basement. | آنتن در زیرزمین افتضاح است.
+Offenbar blockiert die Firewall den Zugriff. | Apparently the firewall is blocking access. | ظاهراً دیوار آتش دسترسی را مسدود می‌کند.
+Die Leitung ist völlig überlastet. | The line is completely overloaded. | خط کاملاً زیر بار است.
+Ein Gerät mit doppelter Adresse legt alles lahm. | A device with a duplicate address paralyses everything. | دستگاهی با نشانی تکراری همه‌چیز را فلج می‌کند.
+Das Netz ist stabil, solange niemand daran herumspielt. | The network is stable as long as no one fiddles with it. | تا کسی دست‌کاری‌اش نکند شبکه پایدار است.
+Die Störung ließ sich auf ein defektes Kabel zurückführen. | The fault was traced back to a defective cable. | ریشهٔ اختلال یک کابل خراب بود.
+einen guten Draht zu jemandem haben | to get on well with someone | با کسی رابطهٔ خوبی داشتن

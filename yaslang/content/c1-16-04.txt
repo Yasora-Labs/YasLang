@@ -1,0 +1,25 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Versicherungen | Insurance
+die gesetzliche Krankenkasse | statutory health insurer | صندوق بیمهٔ درمان دولتی
+die Versicherungssumme | sum insured | مبلغ تعهد بیمه
+die Prämie | premium | حق بیمه
+der Selbstbehalt | deductible | فرانشیز
+der Leistungsausschluss | exclusion of benefits | استثنای پوشش
+die Schadensregulierung | claim settlement | رسیدگی و تسویهٔ خسارت
+der Gutachter | assessor | کارشناس ارزیاب
+die grobe Fahrlässigkeit | gross negligence | سهل‌انگاری فاحش
+haftbar | liable | مسئول از نظر حقوقی
+abgesichert | covered, secured | تحت پوشش
+den Vertrag widerrufen | to revoke the contract | از قرارداد انصراف دادن
+für den Schaden aufkommen | to pay for the damage | خسارت را جبران کردن
+sich gegen Risiken absichern | to insure against risks | خود را در برابر خطرها ایمن کردن
+die Leistung verweigern | to refuse to pay out | از پرداخت خسارت خودداری کردن
+Die Versicherung übernimmt den Schaden nicht. | The insurance won't cover the damage. | بیمه این خسارت را نمی‌پردازد.
+Lesen Sie das Kleingedruckte, bevor Sie unterschreiben. | Read the small print before you sign. | پیش از امضا ریزنوشته‌ها را بخوانید.
+Die Beiträge sind schon wieder gestiegen. | The contributions have gone up again. | حق بیمه باز بالا رفته است.
+Bei grober Fahrlässigkeit kann die Leistung gekürzt werden. | In cases of gross negligence the payout may be reduced. | در صورت سهل‌انگاری فاحش ممکن است غرامت کم شود.
+Halten Sie bitte Fotos als Beleg bereit. | Please have photos ready as evidence. | لطفاً عکس‌ها را به‌عنوان مدرک آماده داشته باشید.
+Ich bin doppelt versichert, das ist unnötig. | I'm insured twice, which is pointless. | دوبار بیمه‌ام که بیهوده است.
+es darauf ankommen lassen | to take one's chances | دل به دریا زدن و ریسک کردن
+mit einem blauen Auge davonkommen | to get off lightly | قسر دررفتن
+im Regen stehen gelassen werden | to be left in the lurch | تنها و بی‌پشتوانه رها شدن

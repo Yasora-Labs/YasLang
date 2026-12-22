@@ -1,0 +1,26 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Handy- & Internetvertrag | Phone & Internet Contracts
+die stillschweigende Verlängerung | automatic renewal by default | تمدید خودکار و ضمنی
+das Sonderkündigungsrecht | special right of termination | حق فسخ ویژه
+die Preisanpassungsklausel | price adjustment clause | بند تغییر قیمت
+die Bereitstellungsgebühr | setup fee | هزینهٔ راه‌اندازی
+die Grundgebühr | basic monthly fee | آبونمان ماهانه
+die Datenautomatik | automatic data top-up | افزایش خودکار حجم
+die Drittanbietersperre | third-party billing block | مسدودسازی هزینهٔ خدمات شرکت‌های ثالث
+die Schadensersatzpauschale | flat-rate compensation | غرامت مقطوع
+der Widerruf | revocation of a contract | انصراف از قرارداد
+die Widerrufsbelehrung | cancellation policy notice | اطلاعیهٔ حق انصراف
+die Vertragsbestätigung | contract confirmation | تأییدیهٔ قرارداد
+die Störungsstelle | fault reporting service | مرکز رسیدگی به خرابی
+den Vertrag auslaufen lassen | to let the contract expire | اجازه دادن که قرارداد تمام شود
+sich in eine Kostenfalle locken lassen | to fall into a cost trap | در دام هزینه‌های پنهان افتادن
+die Abbuchung zurückbuchen lassen | to have a direct debit reversed | برداشت خودکار را برگشت زدن
+Widerspruch gegen die Rechnung einlegen | to formally dispute the bill | رسماً به صورت‌حساب اعتراض کردن
+die zugesicherte Bandbreite unterschreiten | to fall below the guaranteed speed | از سرعت تضمین‌شده پایین‌تر بودن
+jemandem einen Vertrag aufschwatzen | to talk someone into a contract | قراردادی را به کسی قالب کردن
+Der Vertrag verlängert sich automatisch, sofern Sie nicht kündigen. | The contract renews automatically unless you cancel. | اگر فسخ نکنید، قرارداد خودبه‌خود تمدید می‌شود.
+Bitte bestätigen Sie mir den Eingang meiner Kündigung schriftlich. | Please confirm receipt of my cancellation in writing. | لطفاً دریافت درخواست فسخم را کتباً تأیید کنید.
+Ich mache hiermit von meinem Widerrufsrecht Gebrauch. | I hereby exercise my right of withdrawal. | بدین‌وسیله از حق انصرافم استفاده می‌کنم.
+Die versprochene Geschwindigkeit wird nicht annähernd erreicht. | The promised speed isn't even close to being reached. | سرعت حتی به آنچه وعده داده بودند نزدیک هم نمی‌شود.
+Nach Ablauf des Aktionszeitraums verdoppelt sich der Preis. | The price doubles once the promotional period ends. | بعد از پایان دورهٔ تخفیف قیمت دو برابر می‌شود.
+Am Telefon klang das Angebot noch ganz anders. | On the phone the offer sounded quite different. | پای تلفن پیشنهاد یک چیز دیگر بود.

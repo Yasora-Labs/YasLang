@@ -1,0 +1,26 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Verträge & Rechte | Contracts & Rights
+die Sittenwidrigkeit | immorality under contract law | مغایرت با اخلاق حسنه
+die Nichtigkeit | nullity | بطلان
+die Anfechtung | contesting of a contract | درخواست ابطال
+die Rechtsgrundlage | legal basis | مبنای قانونی
+die Vertragsstrafe | contractual penalty | وجه التزام
+die Geschäftsfähigkeit | legal capacity | اهلیت قانونی
+die Zahlungsverpflichtung | payment obligation | تعهد پرداخت
+der Verzug | default | تأخیر در انجام تعهد
+die Treuepflicht | duty of loyalty | تعهد وفاداری قراردادی
+das Gewohnheitsrecht | customary law | حقوق عرفی
+die Vertragsfreiheit | freedom of contract | آزادی قراردادی
+einen Vertrag rechtsgültig abschließen | to conclude a legally valid contract | قرارداد معتبر قانونی بستن
+eine Klausel für unwirksam erklären | to declare a clause invalid | بندی را بی‌اعتبار اعلام کردن
+jemanden in Verzug setzen | to put someone in default | به کسی اخطار تأخیر دادن
+Ansprüche verjähren lassen | to let claims become time-barred | اجازه دادن که مطالبات مشمول مرور زمان شوند
+seine Rechte einklagen | to enforce one's rights in court | حقوق خود را از راه دادگاه مطالبه کردن
+gegen Treu und Glauben verstoßen | to breach good faith | برخلاف حسن نیت عمل کردن
+eine Einigung erzielen | to reach an agreement | به توافق رسیدن
+auf etwas vertraglich Anspruch haben | to be contractually entitled to something | طبق قرارداد نسبت به چیزی حق داشتن
+im Zweifel zugunsten des Verbrauchers | in case of doubt in the consumer's favour | در صورت تردید به نفع مصرف‌کننده
+unter Vorbehalt | with reservation of rights | با حفظ حقوق
+Mündliche Absprachen sind ebenfalls bindend. | Verbal agreements are binding too. | توافق‌های شفاهی هم الزام‌آورند.
+Darauf hast du einen Rechtsanspruch. | You have a legal entitlement to that. | از نظر قانونی حقت است.
+Lies das lieber zweimal, bevor du unterschreibst. | Better read that twice before you sign. | قبل از امضا بهتر است دو بار بخوانی‌اش.

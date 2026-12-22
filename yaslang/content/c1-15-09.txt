@@ -1,0 +1,27 @@
+# IT, KI & SAP | IT, AI & SAP
+## Agile & Scrum | Agile & Scrum
+das agile Vorgehen | agile approach | رویکرد چابک
+die Sprintplanung | sprint planning | برنامه‌ریزی اسپرینت
+das Produkt-Backlog | product backlog | فهرست کارهای محصول
+die Nutzererzählung | user story | داستان کاربر
+die Schätzrunde | estimation session | جلسهٔ برآورد
+die Entwicklungsgeschwindigkeit | velocity | سرعت تیم
+die Definition of Done | definition of done | تعریف «انجام‌شده»
+die Verschwendung | waste | اتلاف
+die Kanban-Tafel | kanban board | تابلوی کانبان
+iterativ | iterative | تکرارشونده
+schätzungsweise | roughly | به‌تخمین
+Anforderungen verfeinern | to refine requirements | الزامات را دقیق‌تر کردن
+Aufgaben herunterbrechen | to break tasks down | کارها را خرد کردن
+Feedback in kurzen Zyklen einholen | to gather feedback in short cycles | در چرخه‌های کوتاه بازخورد گرفتن
+ein Sprintziel festlegen | to set a sprint goal | هدف اسپرینت را تعیین کردن
+Wir haben uns im Sprint übernommen. | We overcommitted in the sprint. | در این اسپرینت زیادی قول دادیم.
+Die Story ist noch nicht reif für die Umsetzung. | The story isn't ready to be implemented yet. | این داستان هنوز آمادهٔ پیاده‌سازی نیست.
+Was lief gut, was können wir verbessern? | What went well, what can we improve? | چه چیزی خوب پیش رفت و چه چیزی را می‌شود بهتر کرد؟
+Das Meeting zieht sich unnötig in die Länge. | The meeting is dragging on unnecessarily. | جلسه بی‌خودی طولانی می‌شود.
+Agilität ist mehr als ein Haufen Rituale. | Agility is more than a bunch of rituals. | چابکی چیزی بیش از مشتی آیین است.
+Lass uns das Thema für später parken. | Let's park that topic for later. | این موضوع را فعلاً کنار بگذاریم.
+Das Ziel haben wir nur knapp verfehlt. | We only just missed the goal. | فقط کمی تا هدف مانده بود.
+den Kurs korrigieren | to correct course | مسیر را اصلاح کردن
+auf Augenhöhe zusammenarbeiten | to work together as equals | برابر و هم‌سطح همکاری کردن
+den Ball flach halten | to keep things low-key | ماجرا را بزرگ نکردن

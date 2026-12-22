@@ -1,0 +1,29 @@
+# Gesundheit | Health
+## Zahnarzt | Dentist
+das Zahnfleischbluten | bleeding gums | خونریزیِ لثه
+die Parodontitis | periodontitis | بیماریِ پیشرفته‌ی لثه
+die Zahnreinigung | dental cleaning | جرم‌گیری
+die Wurzelbehandlung | root canal treatment | عصب‌کشی
+die Brücke | bridge | بریجِ دندان
+das Implantat | implant | ایمپلنت
+die Prothese | dentures | دندانِ مصنوعی
+die Betäubungsspritze | anaesthetic injection | آمپولِ بی‌حسی
+der Bohrer | drill | متهٔ دندان‌پزشکی
+der Abdruck | impression (mould) | قالب‌گیری
+die Zahnspange | braces | سیم‌کشیِ دندان
+die Aufbissschiene | bite guard | نایت‌گارد
+der Heil- und Kostenplan | treatment and cost plan | طرحِ درمان و برآوردِ هزینه
+der Zahnzwischenraum | gap between teeth | فاصله‌ی بین دندان‌ها
+kälteempfindlich | sensitive to cold | حساس به سرما
+entzündet | inflamed | ملتهب
+locker | loose | لق
+ein Loch ausbohren | to drill out a cavity | پوسیدگی را تراشیدن
+mit den Zähnen knirschen | to grind one's teeth | دندان‌قروچه کردن
+sich die Zähne bleichen lassen | to have one's teeth whitened | دندان‌ها را سفید کردن
+Mir ist eine Plombe herausgefallen. | A filling has fallen out. | پرکردگیِ دندانم افتاده.
+Beim Zubeißen zieht es höllisch. | It hurts like hell when I bite down. | وقتی گاز می‌زنم حسابی تیر می‌کشد.
+Meine Backe ist ganz dick. | My cheek is all swollen. | لپم حسابی باد کرده.
+Bitte weit aufmachen. | Open wide, please. | لطفاً دهانتان را کامل باز کنید.
+Einmal ausspülen, bitte. | Rinse, please. | لطفاً دهانتان را بشویید.
+Die Betäubung lässt langsam nach. | The anaesthetic is slowly wearing off. | بی‌حسی کم‌کم دارد می‌رود.
+Zwei Stunden lang bitte nichts essen. | Please don't eat anything for two hours. | تا دو ساعت چیزی نخورید.
