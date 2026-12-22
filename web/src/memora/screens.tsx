@@ -59,6 +59,12 @@ const languageOf = (name: string) => (/deutsch|german/i.test(name) ? "de" : /eng
 const short = (name: string) => name.split("::").pop()!.replace(/^Reza /, "").replace(/^\d+\s+/, "");
 const study = (deck: string) => navigate(`/study?deck=${encodeURIComponent(deck)}`);
 const toStudy = (d: DeckNode) => d.new + d.learning + d.review;
+/** Cards in study under a deck. Stats leaves out suspended cards, so a switched-off reverse side isn't counted twice. */
+function inStudy(rows: NonNullable<Stats["decks"]>, name: string) {
+  let cards = 0, learned = 0;
+  for (const r of rows) if (r.deck === name || r.deck.startsWith(`${name}::`)) (cards += r.cards), (learned += r.cards - r.new);
+  return { cards, learned };
+}
 const tops = (decks: DeckNode[]) => decks.filter((d) => d.depth === 0 && !d.archived && d.cards > 0);
 
 /** Days in a row with at least one review, counted back from today (or from yesterday before today's first). */
@@ -74,7 +80,7 @@ export function MemoraHome() {
   const { m, n, dir, lang, date } = useText();
   const { data, failed, retry } = useLoaded(async () => {
     const [decks, stats] = await Promise.all([api.decks(), api.stats({}, 365)]);
-    return { decks: tops(decks), streak: streakOf(stats.days) };
+    return { decks: tops(decks), rows: stats.decks ?? [], streak: streakOf(stats.days) };
   });
   const left = data?.decks.reduce((s, d) => s + toStudy(d), 0) ?? 0;
   const done = data?.decks.reduce((s, d) => s + d.doneToday, 0) ?? 0;
@@ -120,7 +126,7 @@ export function MemoraHome() {
                   <div className="mm-counts">
                     <div><b>{n(d.learning + d.review)}</b><span>{m("due")}</span></div>
                     <div><b>{n(d.new)}</b><span>{m("new")}</span></div>
-                    <div><b>{n(d.cards - d.unseen)}</b><span>{m("learned")}</span></div>
+                    <div><b>{n(inStudy(data.rows, d.name).learned)}</b><span>{m("learned")}</span></div>
                   </div>
                   <button type="button" className="mm-quiet" disabled={!toStudy(d)} onClick={() => study(d.name)}>
                     {toStudy(d) ? m("study") : m("finished")}
@@ -147,7 +153,9 @@ const iconOf = (name: string) => ICONS.find(([re]) => re.test(name))?.[1] ?? Pen
 
 export function MemoraLibrary() {
   const { m, n, dir } = useText();
-  const { data, failed, retry } = useLoaded(() => api.decks());
+  const { data: loaded, failed, retry } = useLoaded(() => Promise.all([api.decks(), api.stats({}, 1)]));
+  const data = loaded?.[0];
+  const rows = loaded?.[1].decks ?? [];
   const [filter, setFilter] = useState<"all" | "de" | "en">("all");
   const [query, setQuery] = useState("");
   const groups = useMemo(() => {
@@ -179,16 +187,17 @@ export function MemoraLibrary() {
       {data && !groups.length && <p className="mm-muted">{m("none")}</p>}
       {groups.map(({ top, shown }) => (
         <section key={top.id} className="mm-section">
-          <h2 dir="ltr">{short(top.name)} · {n(top.cards)} {m("cards")}</h2>
+          <h2 dir="ltr">{short(top.name)} · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
           <div className="mm-tiles">
             {shown.map((d) => {
               const Icon = iconOf(d.name);
+              const { cards, learned } = inStudy(rows, d.name);
               return (
                 <button key={d.id} type="button" className="mm-tile" onClick={() => study(d.name)}>
                   <Icon size={22} strokeWidth={1.5} aria-hidden="true" />
                   <b dir="ltr">{query ? d.name.slice(top.name.length + 2).split("::").map(short).join(" · ") : short(d.name)}</b>
-                  <small>{n(d.cards - d.unseen)} / {n(d.cards)} {m("learned")}</small>
-                  <span className="mm-bar"><i style={{ width: `${(100 * (d.cards - d.unseen)) / Math.max(1, d.cards)}%` }} /></span>
+                  <small>{n(learned)} / {n(cards)} {m("learned")}</small>
+                  <span className="mm-bar"><i style={{ width: `${(100 * learned) / Math.max(1, cards)}%` }} /></span>
                 </button>
               );
             })}

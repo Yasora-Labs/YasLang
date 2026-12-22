@@ -54,7 +54,8 @@ const ALL_GROUPS = [
   { id: "keys", label: "Keyboard", icon: Keyboard },
   { id: "about", label: "About", icon: Info },
 ] as const;
-const GROUPS = ALL_GROUPS.filter((g) => g.id !== "plugins" || !isNativeApp());
+// YasMemora sends nothing and offers no AI or plugin services, so those groups stay out.
+const GROUPS = ALL_GROUPS.filter((g) => (typeof __YASLANG__ === "undefined" ? g.id !== "plugins" || !isNativeApp() : !["plugins", "ai", "privacy"].includes(g.id)));
 type GroupId = (typeof ALL_GROUPS)[number]["id"];
 const isGroup = (id: string): id is GroupId => GROUPS.some((g) => g.id === id);
 const groupLabel = (id: GroupId) => tr(`settings.section.${id}`);
@@ -642,7 +643,7 @@ export function SettingsPage() {
     data: tr(serverless() ? "settings.page.introDataBrowser" : "settings.page.introDataLocal"),
     privacy: tr("settings.page.introPrivacy"),
     keys: tr("settings.page.introKeyboard"),
-    about: rich(tr("settings.page.introAbout", { version: saved.version ?? "" })),
+    about: typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.introAbout", { version: saved.version ?? "" })) : "Learn. Remember. Master.",
   };
 
   const summary: Record<GroupId, string> = {
@@ -654,7 +655,7 @@ export function SettingsPage() {
     data: tr("settings.page.dataSummary"),
     privacy: tr("settings.page.privacySummary"),
     keys: tr("settings.page.keyboardSummary"),
-    about: tr("settings.page.version", { version: saved.version ?? "" }).trim(),
+    about: typeof __YASLANG__ === "undefined" ? tr("settings.page.version", { version: saved.version ?? "" }).trim() : "YasMemora 1.0.2",
   };
 
   const body = (g: GroupId, deferred: boolean) => {
@@ -1025,7 +1026,7 @@ export function SettingsPage() {
                     <span data-settings-title className="sr-only">{tr("settings.page.etude_6ae937")}</span>
                     <Wordmark className="text-[1.35rem] leading-none" />
                     <div className="mt-1 text-[13px] text-muted-foreground">
-                      {rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> })}
+                      {typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> }) : `YasMemora 1.0.2 · Yasora Labs · Etude ${saved.version ?? ""} · FSRS-6 · AGPL-3.0`}
                     </div>
                   </div>
                 </div>

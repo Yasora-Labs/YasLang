@@ -66,8 +66,12 @@ html[data-memora] { --mm-nav: 64px; --mm-rail: 208px; }
   .mm-room { padding-bottom: 32px; }
 }
 
-.mm-page { width: 100%; max-width: 1120px; margin: 0 auto; padding: 20px 16px 8px; font-variant-numeric: tabular-nums; }
-@media (min-width: 640px) { .mm-page { padding: 28px 32px 8px; } }
+html[data-memora] .cal-shell { padding-top: env(safe-area-inset-top); }
+/* Scrolled content stays out from under the status bar. */
+html[data-memora] body::before { content: ""; position: fixed; z-index: 44; inset: 0 0 auto 0; height: env(safe-area-inset-top); background: var(--background); }
+
+.mm-page { width: 100%; max-width: 1120px; margin: 0 auto; padding: calc(20px + env(safe-area-inset-top)) 16px 8px; font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) { .mm-page { padding: calc(28px + env(safe-area-inset-top)) 32px 8px; } }
 .mm-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
 .mm-head h1 { font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
 .mm-head p { color: var(--muted-foreground); font-size: 0.875rem; }
