@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.3.1
+
+- Voices are at the top of Learning packages, and the "download a voice" message opens them.
+
 ## YasMemora 1.3.0
 
 - A speech engine in the app reads any card aloud, also your own, without a connection.

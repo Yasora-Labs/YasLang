@@ -129,6 +129,41 @@ export function MemoraPackages() {
       <header className="mm-head"><h1>{m("packages")}</h1></header>
       {failed && <button type="button" className="mm-quiet" onClick={load}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("failed")}</button>}
       {!list && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
+      {voices.length > 0 && (
+        <section className="mm-section mm-glass">
+          <h2><Volume2 size={18} strokeWidth={1.5} aria-hidden="true" /> {m("voices")}</h2>
+          <p className="mm-muted">{m("voicesHint")}</p>
+          {(["de", "en"] as const).map((code) => (
+            <div key={code}>
+              <h3>{m(code === "de" ? "german" : "english")}</h3>
+              {voices.filter((v) => v.language === code).map((v) => {
+                const mine = job?.id === v.id ? job : null;
+                const current = chosen()[code];
+                const inUse = current?.id === v.id && current.version === v.version;
+                return (
+                  <div key={v.id} className="mm-voice">
+                    <span><b dir="ltr">{v.name}</b> <span className="mm-muted">· {m(v.gender)} · {size(v.model.size)}</span></span>
+                    {mine ? (
+                      <span className="mm-actions">
+                        <span className="mm-muted" role="status">{mine.state === "failed" ? mine.error : mine.state === "installing" ? m("installing") : `${size(mine.done)} / ${size(mine.total)}`}</span>
+                        {mine.state !== "loading" && mine.state !== "installing" && <button type="button" className="mm-primary" onClick={() => speakWith(v)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
+                        {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel([v.model, v.config])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
+                      </span>
+                    ) : inUse ? (
+                      <span className="mm-actions">
+                        <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("inUse")}</span>
+                        <button type="button" className="mm-quiet" onClick={() => speak(code === "de" ? "Guten Tag! So klingt meine Stimme." : "Hello! This is how my voice sounds.", code)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("listen")}</button>
+                      </span>
+                    ) : (
+                      <button type="button" className="mm-quiet" disabled={!!job || compareVersions(APP_VERSION, v.minAppVersion) < 0} onClick={() => speakWith(v)}><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m(onDevice.includes(voiceKey(v.model.sha256)) ? "use" : "download")}</button>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          ))}
+        </section>
+      )}
       {list && (["de", "en"] as const).map((code) => (
         <section key={code} className="mm-section">
           <h2>{m(code === "de" ? "german" : "english")}</h2>
@@ -180,41 +215,6 @@ export function MemoraPackages() {
           </div>
         </section>
       ))}
-      {voices.length > 0 && (
-        <section className="mm-section mm-glass">
-          <h2><Volume2 size={18} strokeWidth={1.5} aria-hidden="true" /> {m("voices")}</h2>
-          <p className="mm-muted">{m("voicesHint")}</p>
-          {(["de", "en"] as const).map((code) => (
-            <div key={code}>
-              <h3>{m(code === "de" ? "german" : "english")}</h3>
-              {voices.filter((v) => v.language === code).map((v) => {
-                const mine = job?.id === v.id ? job : null;
-                const current = chosen()[code];
-                const inUse = current?.id === v.id && current.version === v.version;
-                return (
-                  <div key={v.id} className="mm-voice">
-                    <span><b dir="ltr">{v.name}</b> <span className="mm-muted">· {m(v.gender)} · {size(v.model.size)}</span></span>
-                    {mine ? (
-                      <span className="mm-actions">
-                        <span className="mm-muted" role="status">{mine.state === "failed" ? mine.error : mine.state === "installing" ? m("installing") : `${size(mine.done)} / ${size(mine.total)}`}</span>
-                        {mine.state !== "loading" && mine.state !== "installing" && <button type="button" className="mm-primary" onClick={() => speakWith(v)}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("retry")}</button>}
-                        {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel([v.model, v.config])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
-                      </span>
-                    ) : inUse ? (
-                      <span className="mm-actions">
-                        <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("inUse")}</span>
-                        <button type="button" className="mm-quiet" onClick={() => speak(code === "de" ? "Guten Tag! So klingt meine Stimme." : "Hello! This is how my voice sounds.", code)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("listen")}</button>
-                      </span>
-                    ) : (
-                      <button type="button" className="mm-quiet" disabled={!!job || compareVersions(APP_VERSION, v.minAppVersion) < 0} onClick={() => speakWith(v)}><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m(onDevice.includes(voiceKey(v.model.sha256)) ? "use" : "download")}</button>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          ))}
-        </section>
-      )}
       {list && <p className="mm-muted mm-credits" dir="ltr">{[...new Set(list.map((p) => p.credits).filter(Boolean))].join(" ")}</p>}
       <section className="mm-section mm-glass">
         <h2>{m("storage")}</h2>
