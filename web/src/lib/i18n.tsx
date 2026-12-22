@@ -183,7 +183,9 @@ export function showPseudoOption(): boolean {
 }
 
 export function t(key: string, params?: TranslateParams): string {
-  return activeTranslate(key, params);
+  const text = activeTranslate(key, params);
+  // YasMemora builds carry their own name in every language; the catalogs stay as upstream ships them.
+  return typeof __YASLANG__ === "undefined" ? text : text.replace(/\bEtude\b/g, "YasMemora");
 }
 
 export function cardStrings(): { locale: LocaleId; strings: Record<string, unknown>; stringLocales: Record<string, string> } {
