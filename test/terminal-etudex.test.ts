@@ -276,7 +276,8 @@ if (!wasm) {
       const { create, server, request } = await fixture(t);
       const { id } = await create();
       const ws = connect(server, id);
-      ws.send({ type: "input", data: "trap '' HUP TERM; sleep 30 & echo background=$!\r" });
+      // zsh would otherwise refuse the first `exit` while a job is running.
+      ws.send({ type: "input", data: "setopt NO_CHECK_JOBS 2>/dev/null; trap '' HUP TERM; sleep 30 & echo background=$!\r" });
       const pid = Number((await ws.wait(/background=\d+/)).match(/background=(\d+)/)?.[1]);
       assert.ok(pid > 0);
       try {
