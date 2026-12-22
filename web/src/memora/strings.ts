@@ -24,6 +24,7 @@ const TEXT = {
   all: ["All", "Alle", "همه"],
   search: ["Search topics", "Themen suchen", "جستجوی موضوع"],
   cards: ["cards", "Karten", "کارت"],
+  open: ["Open", "Öffnen", "باز کردن"],
   none: ["Nothing matches", "Keine Treffer", "موردی پیدا نشد"],
   noDecks: ["No learning content yet", "Noch keine Lerninhalte", "هنوز محتوای آموزشی ندارید"],
   reviews30: ["Reviews, last 30 days", "Wiederholungen, letzte 30 Tage", "مرورها در ۳۰ روز گذشته"],

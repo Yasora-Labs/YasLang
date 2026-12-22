@@ -37,7 +37,9 @@ export function MemoraLibrary() {
   const data = loaded?.[0];
   const rows = loaded?.[1].decks ?? [];
   const topic = useLocation().params.get("topic");
-  const [filter, setFilter] = useState<"all" | "de" | "en">("all");
+  // Home opens a language's page; the choice stays in the address so Back returns to it.
+  const asked = useLocation().params.get("lang");
+  const filter = asked === "de" || asked === "en" ? asked : "all";
   const [query, setQuery] = useState("");
   const all = (data ?? []).filter((d) => !d.archived);
   const childrenOf = (d: DeckNode) => all.filter((c) => c.depth === d.depth + 1 && c.name.startsWith(`${d.name}::`));
@@ -62,7 +64,7 @@ export function MemoraLibrary() {
     return (
       <div className="mm-page" dir={dir}>
         <header className="mm-head">
-          <button type="button" className="mm-quiet" onClick={() => navigate("/library")}>
+          <button type="button" className="mm-quiet" onClick={() => history.back()}>
             {dir === "rtl" ? <ChevronRight size={18} strokeWidth={1.5} aria-hidden="true" /> : <ChevronLeft size={18} strokeWidth={1.5} aria-hidden="true" />}
             {m("library")}
           </button>
@@ -93,7 +95,7 @@ export function MemoraLibrary() {
         </label>
         <div className="mm-seg" role="group">
           {(["all", "de", "en"] as const).map((v) => (
-            <button key={v} type="button" aria-pressed={filter === v} onClick={() => setFilter(v)}>
+            <button key={v} type="button" aria-pressed={filter === v} onClick={() => navigate(v === "all" ? "/library" : `/library?lang=${v}`, { replace: true })}>
               {m(v === "all" ? "all" : v === "de" ? "german" : "english")}
             </button>
           ))}
@@ -105,7 +107,10 @@ export function MemoraLibrary() {
       {groups.map(({ top, shown }) => (
         <section key={top.id} className="mm-section">
           <h2><bdi dir="ltr">{short(top.name)}</bdi> · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
-          <Suspense fallback={null}><NewCategory parent={top.name} changed={retry} /></Suspense>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+            <button type="button" className="mm-quiet" onClick={() => study(top.name)}><Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}</button>
+            <Suspense fallback={null}><NewCategory parent={top.name} changed={retry} /></Suspense>
+          </div>
           <div className="mm-tiles">
             {shown.map((d) => (
               <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)}

@@ -658,7 +658,7 @@ export function SettingsPage() {
     data: tr("settings.page.dataSummary"),
     privacy: tr("settings.page.privacySummary"),
     keys: tr("settings.page.keyboardSummary"),
-    about: typeof __YASLANG__ === "undefined" ? tr("settings.page.version", { version: saved.version ?? "" }).trim() : "YasMemora 1.4.0",
+    about: typeof __YASLANG__ === "undefined" ? tr("settings.page.version", { version: saved.version ?? "" }).trim() : "YasMemora 1.4.1",
   };
 
   const body = (g: GroupId, deferred: boolean) => {
@@ -1029,7 +1029,7 @@ export function SettingsPage() {
                     <span data-settings-title className="sr-only">{tr("settings.page.etude_6ae937")}</span>
                     <Wordmark className="text-[1.35rem] leading-none" />
                     <div className="mt-1 text-[13px] text-muted-foreground">
-                      {typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> }) : "YasMemora 1.4.0 · Yasora Labs · FSRS-6 · AGPL-3.0 · based on Etude"}
+                      {typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> }) : "YasMemora 1.4.1 · Yasora Labs · FSRS-6 · AGPL-3.0 · based on Etude"}
                     </div>
                   </div>
                 </div>

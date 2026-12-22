@@ -1,5 +1,10 @@
 # Changelog
 
+## YasMemora 1.4.1
+
+- Home shows one card per language; opening it lists the levels and their sections.
+- A voice button on Home and on the study screen switches between the female and male voice.
+
 ## YasMemora 1.4.0
 
 - Supertonic voices (female and male) read German and English much more accurately, one download for both.

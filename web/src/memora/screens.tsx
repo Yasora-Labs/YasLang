@@ -5,6 +5,7 @@ import { Logo } from "@/components/logo";
 import { api, type DeckNode, type Stats } from "@/lib/api";
 import { navigate } from "@/lib/router";
 import { PETALS } from "./petals";
+import { VoiceSwitch } from "./speed";
 import { setLang, useText, type Lang } from "./strings";
 
 const NAV = [
@@ -62,6 +63,15 @@ const titleOf = (m: Word, name: string) => {
 };
 /** The language a top-level deck teaches, from its name. */
 export const languageOf = (name: string) => (/deutsch|german/i.test(name) ? "de" : /english|englisch/i.test(name) ? "en" : null);
+/** The top-level decks of one language together; any other deck stands alone. */
+const byLanguage = (decks: DeckNode[]) => {
+  const groups = new Map<string, DeckNode[]>();
+  for (const d of decks) {
+    const key = languageOf(d.name) ?? d.name;
+    groups.set(key, [...(groups.get(key) ?? []), d]);
+  }
+  return [...groups.values()].map((list) => [languageOf(list[0].name), list] as const);
+};
 export const short = (name: string) => name.split("::").pop()!.replace(/^Reza /, "").replace(/^\d+\s+/, "");
 export const study = (deck: string) => navigate(`/study?deck=${encodeURIComponent(deck)}`);
 const toStudy = (d: DeckNode) => d.new + d.learning + d.review;
@@ -99,6 +109,8 @@ export function MemoraHome() {
           <h1>{m("today")}</h1>
           <p>{date(new Date(), { weekday: "long", day: "numeric", month: "long" })}</p>
         </div>
+        <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+        <VoiceSwitch />
         <label className="mm-quiet">
         <Languages size={18} strokeWidth={1.5} aria-hidden="true" />
         <select className="mm-select" aria-label="Language" value={lang} onChange={(e) => setLang(e.target.value as Lang)}>
@@ -107,6 +119,7 @@ export function MemoraHome() {
           <option value="fa">فارسی</option>
         </select>
         </label>
+        </div>
       </header>
       {failed && <Failed retry={retry} />}
       {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
@@ -139,18 +152,20 @@ export function MemoraHome() {
             </div>
           </div>
           <section className="mm-section mm-queues">
-            {data.decks.map((d) => {
+            {byLanguage(data.decks).map(([code, decks]) => {
+              const sum = (f: (d: DeckNode) => number) => decks.reduce((s, d) => s + f(d), 0);
+              const title = code ? m(code === "de" ? "german" : "english") : titleOf(m, decks[0].name);
               return (
-                <article key={d.id} className="mm-queue mm-glass">
-                  <h3>{titleOf(m, d.name)}</h3>
+                <article key={code ?? decks[0].id} className="mm-queue mm-glass">
+                  <h3>{title}</h3>
+                  <p className="mm-muted" dir="ltr">{decks.map((d) => / [ABC]\d$/.exec(d.name)?.[0].trim() ?? short(d.name)).join(" · ")} — {n(sum((d) => inStudy(data.rows, d.name).cards))} {m("cards")}</p>
                   <div className="mm-counts">
-                    <div><b>{n(d.learning + d.review)}</b><span>{m("due")}</span></div>
-                    <div><b>{n(d.new)}</b><span>{m("new")}</span></div>
-                    <div><b>{n(inStudy(data.rows, d.name).learned)}</b><span>{m("learned")}</span></div>
+                    <div><b>{n(sum((d) => d.learning + d.review))}</b><span>{m("due")}</span></div>
+                    <div><b>{n(sum((d) => d.new))}</b><span>{m("new")}</span></div>
+                    <div><b>{n(sum((d) => inStudy(data.rows, d.name).learned))}</b><span>{m("learned")}</span></div>
                   </div>
-                  <button type="button" className="mm-quiet" disabled={!toStudy(d)} onClick={() => study(d.name)}>
-                    <Play size={18} strokeWidth={1.5} aria-hidden="true" />
-                    {toStudy(d) ? m("study") : m("finished")}
+                  <button type="button" className="mm-quiet" onClick={() => navigate(code ? `/library?lang=${code}` : `/library?topic=${encodeURIComponent(decks[0].name)}`)}>
+                    <Library size={18} strokeWidth={1.5} aria-hidden="true" />{m("open")}
                   </button>
                 </article>
               );

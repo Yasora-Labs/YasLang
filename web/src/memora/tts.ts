@@ -16,6 +16,10 @@ export const chosen = (): Partial<Record<Lang, Chosen>> => {
   for (const lang of ["de", "en"] as const) if (all[lang] && !all[lang].parts) delete all[lang];
   return all;
 };
+const HAVE = "yasmemora.voices.have";
+/** The voices whose files are on this device, one per style, for switching without the downloads page. */
+export const downloaded = (): { female: boolean; voice: Chosen }[] => JSON.parse(localStorage.getItem(HAVE) ?? "[]");
+export const setDownloaded = (list: ReturnType<typeof downloaded>) => localStorage.setItem(HAVE, JSON.stringify(list));
 export const choose = (lang: Lang, voice: Chosen) => localStorage.setItem(CHOICE, JSON.stringify({ ...chosen(), [lang]: voice }));
 
 let worker: Worker | null = null;

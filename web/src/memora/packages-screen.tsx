@@ -6,7 +6,7 @@ import { api } from "@/lib/api";
 import { navigate } from "@/lib/router";
 import { APP_VERSION, compareVersions, discard, download, manifest, unpack, voiceFiles, PACKAGES_URL, type Package, type PackFile, type Voice } from "./packages";
 import { useText } from "./strings";
-import { choose, chosen, speak, voiceKey, warm, VOICE_CACHE, type Lang } from "./tts";
+import { choose, chosen, setDownloaded, speak, voiceKey, warm, VOICE_CACHE, type Chosen, type Lang } from "./tts";
 
 // This screen's own words, kept with it so they load only when it opens.
 const WORDS = {
@@ -136,10 +136,16 @@ export function MemoraPackages() {
   }
   // `keep`: progress, settings and anything already filled in stay as they are.
   const install = (p: Package) => run(p.id, [p], async (bytes) => api.importPack(await unpack(bytes), false, true), () => localStorage.setItem(RECORD, JSON.stringify({ ...recorded(), [p.id]: { version: p.version } })));
+  useEffect(() => {
+    if (!voices.length) return;
+    const ready = voices.filter((v) => v.language === "de" && voiceFiles(v).every((f) => onDevice.includes(voiceKey(f.sha256))));
+    setDownloaded(ready.map((v) => ({ female: v.gender === "female", voice: { id: v.id, version: v.version, parts: Object.fromEntries(Object.entries(v.parts).map(([k, f]) => [k, f.sha256])) as Chosen["parts"] } })));
+  }, [voices, onDevice]);
   async function speakWith(v: Voice) {
     const cache = await caches.open(VOICE_CACHE);
     const missing: PackFile[] = [];
-    for (const f of voiceFiles(v)) if (!(await cache.match(voiceKey(f.sha256)))) missing.push(f);
+    // Every voice's small style file comes along, so switching voices needs no second download.
+    for (const f of [...voiceFiles(v), ...voices.map((o) => o.parts.style)]) if (!missing.some((x) => x.sha256 === f.sha256) && !(await cache.match(voiceKey(f.sha256)))) missing.push(f);
     await run(v.id, missing, (bytes, f) => cache.put(voiceKey(f.sha256), new Response(bytes)), () => {
       const voice = { id: v.id, version: v.version, parts: Object.fromEntries(Object.entries(v.parts).map(([k, f]) => [k, f.sha256])) as Record<keyof typeof v.parts, string> };
       choose(v.language, voice);
