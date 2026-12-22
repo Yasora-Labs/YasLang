@@ -1,15 +1,20 @@
 <h1><img src="web/public/logo.svg" width="30" height="30" align="absmiddle" alt=""> YasMemora</h1>
 
-Flashcards for studying German and English side by side, on Android, the web and the Mac. Offline, with no account.
+**Learn. Remember. Master.** Flashcards for German and English, on Android, iPhone and iPad, the web, Mac and Windows. Offline, with no account.
 
-YasMemora is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6. It is not affiliated with or endorsed by the Etude project.
+A Yasora Labs product, sister to YasNava.
+
+YasMemora (formerly YasLang) is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6. It is not affiliated with or endorsed by the Etude project.
 
 - Separate German and English queues, with the other language on the back of each card.
 - Previous, Flip, Audio, Skip, Next, Again/Hard/Good/Easy, "I know it" and Preview.
-- A study home with language and topic tiles, progress and a planner.
+- Home with today's queue, daily progress and streak; a topic library with search; review history and forecast; a calendar.
+- Interface in English, German or Persian (right to left).
 - FSRS-6 spaced repetition.
 
 The released installers include the German and English card collection with its audio. A build from source starts empty.
+
+Upgrading from YasLang keeps your cards and progress: the Android application id and the desktop collection folder are unchanged.
 
 ## iPhone and iPad
 
@@ -33,6 +38,10 @@ To put your own collection inside a private build, set `SEED=<backup.zip>` for A
 On Mac and Windows, turn on sync in Settings and pick a folder inside Google Drive (Google Drive for desktop). Use the same folder and password on each computer. The collection is encrypted before it is written there.
 
 Android has no live sync. Move progress with Settings, Data, Download backup (save it to Google Drive) and Restore; restoring replaces the whole collection on that device.
+
+## Brand
+
+The mark is the Yasora jasmine with an open book at its heart. `node brand/make_icons.mjs` regenerates every icon; vector variants are in `brand/out/`. Colours: midnight navy #101828, lavender #B6A6FA, jasmine white #F8F9FF, soft gold #E9CA82.
 
 ## License
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## YasMemora 1.0.2
+
+- YasLang is now YasMemora, with a jasmine mark shared with YasNava.
+- New Home, Library and Progress screens, one dark and light theme, and a single navigation bar on every platform.
+- English, German and Persian interface.
+- Upstream greeting, product tour and account banner are off.
+- Released card collections contain no review history.
+
 ## YasLang 1.0
 
 Based on Etude 3.9.6.
