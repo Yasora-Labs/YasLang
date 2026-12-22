@@ -244,7 +244,7 @@ export default defineConfig({
   },
   // Vite swaps a bare `process.env` for `{}`, so the core's `process.env[name]` (API keys, see
   // worker-core.ts) would always be empty. Point it at the object shims/globals.ts creates instead.
-  define: { __ETUDE_BROWSER__: "true", "process.env": "globalThis.process.env", "process.env.NODE_ENV": JSON.stringify("production"), "import.meta.env.VITE_APP_BASE": JSON.stringify(webBase) },
+  define: { __YASLANG__: "true", __ETUDE_BROWSER__: "true", "process.env": "globalThis.process.env", "process.env.NODE_ENV": JSON.stringify("production"), "import.meta.env.VITE_APP_BASE": JSON.stringify(webBase) },
   worker: { format: "es" },
   optimizeDeps: { exclude: ["@sqlite.org/sqlite-wasm"] },
   server: { fs: { allow: [here("../..")] }, headers: { "Cross-Origin-Opener-Policy": "same-origin", "Cross-Origin-Embedder-Policy": "require-corp" } },

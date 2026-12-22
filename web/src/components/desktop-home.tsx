@@ -462,7 +462,7 @@ export function DesktopHome({ active = true, onEntry }: { active?: boolean; onEn
     </button>
   );
 
-  const market = (
+  const market = typeof __YASLANG__ === "undefined" && (
     <HomeSection title={t("home.market.title")} link={t("home.market.seeAll")} onOpen={openMarket}>
       <HomeCoverShelf compact decks={summary.discovery.freeMarketDecks}
         onSelect={(deck) => navigate(deck.installed && deck.deckName ? `/deck?name=${enc(deck.deckName)}`
@@ -550,7 +550,7 @@ export function DesktopHome({ active = true, onEntry }: { active?: boolean; onEn
                     {discoveryExpanded ? t("home.footer.hideSuggestions") : t("home.footer.showSuggestions")}
                   </CommandItem>
                 )}
-                <CommandItem icon={<Store />} onSelect={openMarket}>{t("home.footer.exploreFreeMarket")}</CommandItem>
+                {typeof __YASLANG__ === "undefined" && <CommandItem icon={<Store />} onSelect={openMarket}>{t("home.footer.exploreFreeMarket")}</CommandItem>}
                 <DropdownMenuSeparator />
                 <CommandItem icon={<Settings2 />} onSelect={() => navigate("/settings#appearance")}>
                   {t("home.menu.defaultStartScreen")}
@@ -646,7 +646,7 @@ export function DesktopHome({ active = true, onEntry }: { active?: boolean; onEn
               {caughtUp && latest && <button type="button" className="home-tool" onClick={() => openNote(latest.id)}>
                 <FileText size={16} />{t("home.caughtUp.openRecentNote")}
               </button>}
-              {tinyCollection && (
+              {typeof __YASLANG__ === "undefined" && tinyCollection && (
                 <button
                   type="button"
                   data-home-market-shortcut

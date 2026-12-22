@@ -9,7 +9,7 @@ YasLang is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6. It is no
 - A study home with language and topic tiles, progress and a planner.
 - FSRS-6 spaced repetition.
 
-No cards or audio are included: import your own collection or deck.
+The released installers include the German and English card collection with its audio. A build from source starts empty.
 
 ## Build
 
@@ -22,7 +22,7 @@ sh scripts/build-apk.sh            # Android; needs the Android SDK and Java 21
 npm run build && node desktop/build.ts   # desktop installers, in desktop/dist/out/
 ```
 
-To put your own collection inside a private build, set `SEED=<backup.zip>` for Android or `SEED_DIR=<folder with etude.db and media/>` for the desktop. Never share such a build.
+To put your own collection inside a private build, set `SEED=<backup.zip>` for Android or `SEED_DIR=<folder with etude.db and media/>` for the desktop. Such a build shares that collection and its review history with whoever gets it.
 
 ## Sync
 

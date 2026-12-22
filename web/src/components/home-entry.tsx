@@ -48,7 +48,7 @@ function HomeSync({ summary }: { summary: HomeSummary }) {
     : status.lastSync ? t("shell.sync.syncedOnDate", { date: fmtDateTime(status.lastSync) })
     : t("sync.state.notSyncedYet");
   return (
-    <button type="button" className="home-entry-sync" onClick={() => navigate(status?.configured ? "/settings#sync" : "/settings#account")}>
+    <button type="button" hidden={typeof __YASLANG__ !== "undefined"} className="home-entry-sync" onClick={() => navigate(status?.configured ? "/settings#sync" : "/settings#account")}>
       {invite ? <><span>{t("home.entry.existing")} · </span>{t("home.entry.sync")}</> : label}
     </button>
   );
@@ -140,7 +140,7 @@ export function HomeEntry({ summary, phone, composer, onSessionChange, onFinish,
           onSessionChange={onSessionChange} onFinish={onFinish} />
       </Suspense>
       <div className="home-entry-paths">
-        <button type="button" onClick={() => navigate("/market?kind=deck&filter=free")}>
+        <button type="button" hidden={typeof __YASLANG__ !== "undefined"} onClick={() => navigate("/market?kind=deck&filter=free")}>
           <span>{t("home.entry.free")}</span><ArrowRight size={15} aria-hidden="true" />
         </button>
         <AnkiImportButton className="home-entry-import">

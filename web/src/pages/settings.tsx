@@ -1057,7 +1057,7 @@ export function SettingsPage() {
                 description={tr("feedback.settingsDescription")}
                 stackAside
                 aside={
-                  <div className="flex gap-2" data-feedback-buttons>
+                  typeof __YASLANG__ === "undefined" && <div className="flex gap-2" data-feedback-buttons>
                     <Action variant="outline" onClick={() => openFeedback({ kind: "bug", screen: "settings" })}>
                       <Bug className="size-4" />
                       {tr("feedback.reportBug")}

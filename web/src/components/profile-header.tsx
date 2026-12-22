@@ -343,8 +343,8 @@ export function ProfileHeader({ acct, inner, onSignIn }: { acct: AccountStatus |
               ) : (
                 <>
                   <span>{t("settings.profile.onlyOnThisDevice")}</span>
-                  <span aria-hidden data-dot className="text-muted-foreground/50 @max-[22rem]/ph:hidden">·</span>
-                  <button type="button" onClick={onSignIn ?? goToSignIn} className="font-semibold text-primary underline-offset-2 hover:underline" data-profile-signin>{t("settings.profile.signInToSync")}</button>
+                  {typeof __YASLANG__ === "undefined" && <><span aria-hidden data-dot className="text-muted-foreground/50 @max-[22rem]/ph:hidden">·</span>
+                  <button type="button" onClick={onSignIn ?? goToSignIn} className="font-semibold text-primary underline-offset-2 hover:underline" data-profile-signin>{t("settings.profile.signInToSync")}</button></>}
                 </>
               )}
             </div>

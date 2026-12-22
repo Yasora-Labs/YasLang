@@ -20,7 +20,7 @@ export function AccountFlow({
   const { t } = useI18n();
   const destinationFields = (
     <div className="flex flex-col gap-4 text-sm">
-      {!folder.trim() && <TextInput label={t("sync.field.server")} value={server} onChange={setServer} placeholder={DEFAULT_SERVER} mono autoComplete="url" hint={t("sync.setup.serverHint")} />}
+      {typeof __YASLANG__ === "undefined" && !folder.trim() && <TextInput label={t("sync.field.server")} value={server} onChange={setServer} placeholder={DEFAULT_SERVER} mono autoComplete="url" hint={t("sync.setup.serverHint")} />}
       {!isLocal() && !isNativeApp() && <TextInput label={t("sync.setup.folderLabel")} value={folder} onChange={setFolder} placeholder="/home/you/Etude" mono autoComplete="off" hint={t("sync.setup.folderHint")} action={<ChooseFolder onPick={setFolder} />} />}
     </div>
   );
@@ -81,7 +81,7 @@ export function AccountFlow({
                     : setupLead
             }
           />}
-          {(choosing ? !folder.trim() : status.kind === "cloud") && (
+          {typeof __YASLANG__ === "undefined" && (choosing ? !folder.trim() : status.kind === "cloud") && (
             <TextInput label={t("sync.field.email")} type="email" value={email} onChange={setEmail} autoComplete="email" inputMode="email" placeholder={t("sync.field.emailPlaceholder")} />
           )}
           {choosing && (acctSignedIn ? (
@@ -94,9 +94,9 @@ export function AccountFlow({
           ) : destinationFields)}
           {problem && <Notice>{problem}</Notice>}
           <div className="flex flex-wrap items-center gap-2">
-            <Button type="submit" size="sm" className="phone:h-10 gap-1.5 h-8" disabled={!!busy}>
+            <Button type="submit" size="sm" className="phone:h-10 gap-1.5 h-8" disabled={!!busy || (typeof __YASLANG__ !== "undefined" && choosing && !folder.trim())}>
               {(busy === "setup" || busy === "signin") && <Loader2 className="size-4 animate-spin" />}
-              {choosing && folder.trim() ? t("sync.setup.useThisFolder") : t("sync.setup.sendCode")}
+              {choosing && (folder.trim() || typeof __YASLANG__ !== "undefined") ? t("sync.setup.useThisFolder") : t("sync.setup.sendCode")}
             </Button>
             {changing ? (
               <Button

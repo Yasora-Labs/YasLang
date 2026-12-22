@@ -651,7 +651,7 @@ export function ShareDialog({ noteId, noteTitle, status, onClose, onChanged }: {
         {!signedIn ? (
           <div className="share-signin">
             <DialogDescription className="text-[13.5px]">{t("notes.share.signInDesc")}</DialogDescription>
-            <button type="button" className="lib-primary share-primary" onClick={() => (onClose(), navigate("/settings#account"))}>{t("notes.share.openSettingsAccount")}</button>
+            {typeof __YASLANG__ === "undefined" && <button type="button" className="lib-primary share-primary" onClick={() => (onClose(), navigate("/settings#account"))}>{t("notes.share.openSettingsAccount")}</button>}
           </div>
         ) : (
           <>

@@ -351,7 +351,7 @@ const RouteHost = memo(function RouteHost({
     if (path === "/stats") return <StatsPage key={params.get("deck") ?? "__all"} deck={params.get("deck") ?? undefined} />;
     if (path === "/agenda" || path === "/calendar") return <LazyAgendaPage />;
     if (path === "/settings") return <LazySettingsPage />;
-    if (path === "/market") return <LazyMarketPage />;
+    if (path === "/market" && typeof __YASLANG__ === "undefined") return <LazyMarketPage />;
     if (path === "/course") return <LazyCoursePage key={params.get("id")} id={params.get("id") ?? ""} />;
     if (path.startsWith("/plugin/")) {
       const ps = parsePluginScreenRoute(path);

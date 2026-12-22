@@ -13,12 +13,12 @@ All platforms SHALL use the engine in `src/core` through the same HTTP API. Desk
 - **WHEN** a rule in `src/core` changes
 - **THEN** every platform build picks it up without platform-specific code
 
-### Requirement: Public builds carry no cards
-Released installers SHALL contain no collection. A private build MAY carry one, set by `SEED` (Android) or `SEED_DIR` (desktop), and MUST NOT be published.
+### Requirement: Released installers carry the card collection
+Released installers SHALL contain the owner's card collection, set by `SEED` (Android) or `SEED_DIR` (desktop), with no sync account or keys in it. A build without either variable SHALL start empty.
 
 #### Scenario: Release build
-- **WHEN** a release is built without `SEED` and `SEED_DIR`
-- **THEN** the installer holds no database or media
+- **WHEN** a release is installed on a device with an empty app
+- **THEN** the card collection is there after the first launch
 
 ### Requirement: Sync through Google Drive on desktop
 Mac and Windows SHALL sync through an encrypted shared folder, which may live in Google Drive. Android has no live sync and moves progress by backup and restore.

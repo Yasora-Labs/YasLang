@@ -48,7 +48,7 @@ export const appChunkGroups: CodeSplittingGroup[] = [
 
 export default defineConfig({
   root: fileURLToPath(new URL(".", import.meta.url)),
-  define: { __ETUDE_BROWSER__: "false" },
+  define: { __YASLANG__: "true", __ETUDE_BROWSER__: "false" },
   plugins: [excalidrawLocalFonts(), react(), tailwindcss()],
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
   server: {

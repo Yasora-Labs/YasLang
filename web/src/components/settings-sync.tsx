@@ -163,7 +163,7 @@ export function SyncSection({ direct = false }: { direct?: boolean }) {
   // keeps its real status, errors, and unlock/recovery controls in view.
   const local = status && !status.configured && !acctSignedIn;
   const needsSignIn = viaAccountSignin && status?.configured;
-  const accountPanel = <AccountSection key="account" />;
+  const accountPanel = typeof __YASLANG__ === "undefined" && <AccountSection key="account" />;
   return (
     <div className="flex scroll-mt-24 flex-col gap-4" id="sync">
       {direct && !recoveryKey && (
@@ -176,11 +176,11 @@ export function SyncSection({ direct = false }: { direct?: boolean }) {
       {local ? (
         <div>
           <p className="settings-sync-local">{t(isLocal() && !isNativeApp() ? "settings.page.savedBrowser" : "settings.page.savedDevice")}</p>
-          <button type="button" data-settings-title className="settings-sync-toggle" aria-expanded={showAccount} onClick={() => setShowAccount(!showAccount)}>
+          {typeof __YASLANG__ === "undefined" && <button type="button" data-settings-title className="settings-sync-toggle" aria-expanded={showAccount} onClick={() => setShowAccount(!showAccount)}>
             <ChevronRight className="size-4 shrink-0" /> {t("settings.page.syncAcross")}
-          </button>
+          </button>}
           {showAccount && <div className="pb-4">{accountPanel}</div>}
-          <button type="button" data-settings-title className="settings-sync-toggle" aria-expanded={otherEmail} disabled={!!busy} onClick={() => {
+          <button type="button" hidden={typeof __YASLANG__ !== "undefined" && (isLocal() || isNativeApp())} data-settings-title className="settings-sync-toggle" aria-expanded={otherEmail} disabled={!!busy} onClick={() => {
             setOtherEmail(!otherEmail);
             setAdvanced(true);
             setError(null);

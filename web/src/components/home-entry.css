@@ -34,6 +34,7 @@
   background: var(--home-hover);
   border-color: color-mix(in oklab, var(--foreground) 15%, transparent);
 }
+.home-entry-sync[hidden], .home-entry-paths > button[hidden] { display: none; }
 .home-entry-sync {
   display: inline-flex;
   align-items: center;

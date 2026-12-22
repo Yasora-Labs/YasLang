@@ -377,9 +377,10 @@ async function respond(request: Extract<WorkerRequest, { id: number }>) {
 // ------------------------------------------------- telemetry
 // Anonymous error reports and usage counts from the browser and phone apps (Settings → Privacy, src/core/telemetry.ts).
 // The page says where it runs; a dev build or an automated browser sends nothing.
+declare const __YASLANG__: boolean;
 let telemetryStarted: Promise<void> = Promise.resolve();
 async function startWorkerTelemetry(hello: { platform?: string; automated?: boolean }) {
-  if (import.meta.env.DEV) return;
+  if (import.meta.env.DEV || typeof __YASLANG__ !== "undefined") return;
   try {
     await ready;
     const { startTelemetry, osFromUserAgent } = await import("../core/telemetry.ts");
