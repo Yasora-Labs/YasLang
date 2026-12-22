@@ -1,10 +1,10 @@
-import { Check, ChevronLeft, ChevronRight, Eye, FlipHorizontal2, SkipForward, Volume2 } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Eye, FlipHorizontal2, Gauge, RotateCcw, SkipForward, Volume2, Zap } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 /** Card navigation that never records a review, except "I know it". */
-export function StudyControls({ preview, canFlip, onPreview, onPrevious, onFlip, onNext, onSkip, onAudio, onKnow }: {
-  preview: boolean; canFlip: boolean; onPreview: () => void; onPrevious: () => void; onFlip: () => void; onNext: () => void; onSkip: () => void; onAudio: () => void; onKnow?: () => void;
+export function StudyControls({ preview, canFlip, direct, onPreview, onPrevious, onFlip, onNext, onSkip, onAudio, onKnow }: {
+  preview: boolean; canFlip: boolean; onPreview: () => void; onPrevious: () => void; onFlip: () => void; onNext: () => void; onSkip: () => void; onAudio: () => void; onKnow?: (rating?: 1 | 2 | 3 | 4) => void; direct?: boolean;
 }) {
   const { t } = useI18n();
   const items = [
@@ -13,10 +13,26 @@ export function StudyControls({ preview, canFlip, onPreview, onPrevious, onFlip,
     { id: "audio", label: t("study.control.audio"), icon: Volume2, onClick: onAudio },
     { id: "skip", label: t("study.control.skip"), icon: SkipForward, onClick: onSkip },
     { id: "next", label: t("study.control.next"), icon: ChevronRight, onClick: onNext },
-    ...(onKnow ? [{ id: "know", label: t("study.control.know"), icon: Check, onClick: onKnow }] : []),
+    ...(onKnow && !direct ? [{ id: "know", label: t("study.control.know"), icon: Check, onClick: () => onKnow() }] : []),
     { id: "preview", label: t("study.control.preview"), icon: Eye, onClick: onPreview, pressed: preview },
   ];
+  const grades = [
+    { rating: 1, label: t("study.rating.again"), icon: RotateCcw },
+    { rating: 2, label: t("study.rating.hard"), icon: Gauge },
+    { rating: 3, label: t("study.rating.good"), icon: Check },
+    { rating: 4, label: t("study.rating.easy"), icon: Zap },
+  ] as const;
   return (
+    <>
+    {direct && onKnow && (
+      <div className="mm-grades" role="group" aria-label={t("study.control.know")}>
+        {grades.map((g) => (
+          <button key={g.rating} id={`study-grade-${g.rating}`} type="button" data-rating={g.rating} onClick={() => onKnow(g.rating)}>
+            <g.icon className="size-4" aria-hidden="true" />{g.label}
+          </button>
+        ))}
+      </div>
+    )}
     <div className="grid auto-cols-fr grid-flow-col gap-1 pb-2 [@media(max-height:500px)]:fixed [@media(max-height:500px)]:right-2 [@media(max-height:500px)]:top-24 [@media(max-height:500px)]:z-30 [@media(max-height:500px)]:w-16 [@media(max-height:500px)]:grid-flow-row" role="toolbar" aria-label={t("study.control.toolbar")}>
       {items.map((i) => (
         <button key={i.id} id={`study-${i.id}`} type="button" onClick={i.onClick} disabled={"disabled" in i && i.disabled} aria-pressed={"pressed" in i ? i.pressed : undefined}
@@ -25,5 +41,6 @@ export function StudyControls({ preview, canFlip, onPreview, onPrevious, onFlip,
         </button>
       ))}
     </div>
+    </>
   );
 }

@@ -35,6 +35,7 @@ const TEXT = {
   byLanguage: ["By language", "Nach Sprache", "به تفکیک زبان"],
   learning: ["Learning", "Am Lernen", "در حال یادگیری"],
   total: ["Total", "Gesamt", "کل"],
+  loading: ["Loading", "Lädt", "در حال بارگیری"],
   failed: ["Couldn't load. Try again", "Laden fehlgeschlagen. Erneut versuchen", "بارگیری نشد. دوباره تلاش کنید"],
 } as const;
 

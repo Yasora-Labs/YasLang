@@ -46,7 +46,11 @@ startActivity();
 // A new build of the app on the server: this window reloads itself on it at a safe moment.
 startLiveReload();
 
-if (typeof __YASLANG__ !== "undefined") document.documentElement.dataset.memora = "";
+if (typeof __YASLANG__ !== "undefined") {
+  document.documentElement.dataset.memora = "";
+  // Blur is costly on weak devices; they get the same surfaces, solid.
+  if ((navigator.hardwareConcurrency || 8) <= 4) document.documentElement.dataset.glass = "solid";
+}
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

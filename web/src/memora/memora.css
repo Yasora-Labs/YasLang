@@ -1,68 +1,52 @@
 /* YasMemora: one theme over the shared tokens, plus the pieces only its screens use. */
+/* Surfaces and colours follow YasNava's jasmine glass: charcoal and ivory, lavender, a lit top edge. */
 html[data-memora] {
-  --background: #f8f9ff;
-  --foreground: #101828;
-  --card: #ffffff;
-  --card-foreground: #101828;
-  --popover: #ffffff;
-  --popover-foreground: #101828;
-  --primary: #4b3f99;
-  --primary-foreground: #ffffff;
-  --secondary: #eceefb;
-  --secondary-foreground: #101828;
-  --muted: #eceefb;
-  --muted-foreground: #4f5870;
-  --accent: #e6e8f8;
-  --accent-foreground: #101828;
-  --border: rgb(16 24 40 / 12%);
-  --ring: #6d5fd0;
-  --highlight: #8a6a1f;
-  --radius: 0.625rem;
+  --background: #f1ece3; --foreground: #1c1b22; --card: #faf6ee; --card-foreground: #1c1b22; --popover: #faf6ee; --popover-foreground: #1c1b22;
+  --primary: #5b4596; --primary-foreground: #ffffff; --secondary: #e9e3d8; --secondary-foreground: #1c1b22; --muted: #e9e3d8; --muted-foreground: #55505f;
+  --accent: #e6dff2; --accent-foreground: #1c1b22; --border: rgb(67 62 84 / 16%); --ring: #7d63b8; --highlight: #8a6a1f; --radius: 0.75rem;
+  --glass: rgb(250 246 238 / 72%); --glass-edge: rgb(125 99 184 / 22%); --glass-lit: rgb(255 255 255 / 70%); --glass-shadow: 0 10px 24px rgb(30 22 60 / 10%); --blur: 28px;
+  --c-lavender: #6a4fb3; --c-blue: #1f5fae; --c-amber: #8a5a00; --c-turquoise: #0b6e73; --c-rose: #a8325f; --c-indigo: #3f48a8; --c-green: #2f7040; --c-coral: #a84430;
 }
 html[data-memora].dark {
-  --background: #101828;
-  --foreground: #f8f9ff;
-  --card: #172135;
-  --card-foreground: #f8f9ff;
-  --popover: #172135;
-  --popover-foreground: #f8f9ff;
-  --primary: #b6a6fa;
-  --primary-foreground: #101828;
-  --secondary: #202b42;
-  --secondary-foreground: #f8f9ff;
-  --muted: #202b42;
-  --muted-foreground: #a9b1c6;
-  --accent: #222e47;
-  --accent-foreground: #f8f9ff;
-  --border: rgb(248 249 255 / 10%);
-  --ring: #b6a6fa;
-  --highlight: #e9ca82;
+  --background: #101116; --foreground: #faf6ee; --card: #181a22; --card-foreground: #faf6ee; --popover: #232532; --popover-foreground: #faf6ee;
+  --primary: #c5b2f2; --primary-foreground: #101116; --secondary: #232532; --secondary-foreground: #faf6ee; --muted: #232532; --muted-foreground: #bdb6c8;
+  --accent: #2b2d3c; --accent-foreground: #faf6ee; --border: rgb(211 196 238 / 16%); --ring: #c5b2f2; --highlight: #d6b16a;
+  --glass: rgb(24 26 34 / 52%); --glass-edge: rgb(211 196 238 / 18%); --glass-lit: rgb(255 255 255 / 12%); --glass-shadow: 0 10px 24px rgb(0 0 0 / 22%);
+  --c-lavender: #c5b2f2; --c-blue: #8fc0ff; --c-amber: #e8bd6a; --c-turquoise: #6fd6d2; --c-rose: #f3a0bd; --c-indigo: #a9b0ff; --c-green: #93d0a0; --c-coral: #ffa38c;
+}
+/* Low light from two corners, so the glass has something to carry. */
+html[data-memora] { background: radial-gradient(60vmax 50vmax at 0% 0%, rgb(125 99 184 / 20%), transparent 70%), radial-gradient(55vmax 45vmax at 100% 100%, rgb(214 177 106 / 11%), transparent 70%), var(--background); background-attachment: fixed; }
+html[data-memora] body { background: transparent; }
+html[data-memora][data-glass="solid"] { --glass: var(--card); --blur: 0px; }
+@media (prefers-reduced-transparency: reduce) { html[data-memora] { --glass: var(--card); --blur: 0px; } }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { html[data-memora] { --glass: var(--card); } }
+
+/* One glass surface for everything that floats: panels, navigation, dialogs, menus and notices. */
+.mm-glass, .mm-nav, html[data-memora] :is([data-slot="dialog-content"], [data-slot="alert-dialog-content"], [data-slot="sheet-content"], [data-slot="popover-content"], [data-slot="select-content"], [data-slot="dropdown-menu-content"], [data-sonner-toast]) {
+  background: var(--glass) !important; border: 1px solid var(--glass-edge) !important; box-shadow: inset 0 1px 1px var(--glass-lit), var(--glass-shadow) !important;
+  -webkit-backdrop-filter: blur(var(--blur)) saturate(140%); backdrop-filter: blur(var(--blur)) saturate(140%);
 }
 
-html[data-memora] { --mm-nav: 64px; --mm-rail: 208px; }
+html[data-memora] { --mm-nav: 64px; }
 
 .mm-nav {
-  position: fixed; z-index: 45; inset: auto 0 0 0; display: grid; grid-template-columns: repeat(5, 1fr);
-  background: var(--card); border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom);
+  position: fixed; z-index: 45; inset: auto 8px calc(8px + env(safe-area-inset-bottom)) 8px; display: grid; grid-template-columns: repeat(5, 1fr);
+  border-radius: 24px; padding: 4px;
 }
 .mm-nav button {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
-  min-height: var(--mm-nav); font-size: 0.75rem; color: var(--muted-foreground); border-radius: 8px;
+  min-height: 56px; font-size: 0.75rem; color: var(--muted-foreground); border-radius: 20px;
 }
-.mm-nav button[aria-current="page"] { color: var(--foreground); }
+.mm-nav button[aria-current="page"] { color: var(--foreground); background: var(--accent); }
 .mm-nav button[aria-current="page"] svg { color: var(--primary); }
 .mm-nav .mm-brand { display: none; }
-.mm-room { padding-bottom: calc(var(--mm-nav) + env(safe-area-inset-bottom) + 16px); }
+.mm-room { padding-bottom: calc(var(--mm-nav) + env(safe-area-inset-bottom) + 24px); }
 @media (min-width: 900px) {
-  .mm-nav {
-    inset: 0 auto 0 0; width: var(--mm-rail); display: flex; flex-direction: column; gap: 4px; padding: 16px 12px;
-    border-top: 0; border-inline-end: 1px solid var(--border);
-  }
-  .mm-nav button { flex-direction: row; justify-content: flex-start; gap: 12px; min-height: 40px; padding: 0 12px; font-size: 0.875rem; }
-  .mm-nav button[aria-current="page"] { background: var(--accent); }
+  .mm-nav { inset: 8px auto auto 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; width: max-content; }
+  .mm-nav button { flex-direction: row; gap: 8px; min-height: 40px; padding: 0 16px; font-size: 0.875rem; }
   .mm-nav button:hover { background: var(--accent); }
-  .mm-nav .mm-brand { display: flex; align-items: center; gap: 8px; padding: 4px 12px 20px; font-weight: 600; font-size: 1rem; }
-  .mm-shell { padding-inline-start: var(--mm-rail); }
+  .mm-nav .mm-brand { display: flex; align-items: center; gap: 8px; padding: 0 16px 0 12px; font-weight: 600; font-size: 0.9375rem; }
+  .mm-shell { padding-top: 64px; }
   .mm-room { padding-bottom: 32px; }
 }
 
@@ -80,54 +64,90 @@ html[data-memora] body::before { content: ""; position: fixed; z-index: 44; inse
 .mm-muted { color: var(--muted-foreground); font-size: 0.875rem; }
 
 /* Today: the jasmine fills one petal for each fifth of the day's cards. */
-.mm-today { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; }
-.mm-meter { width: 112px; height: 112px; }
+.mm-today { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; border-radius: 28px; padding: 20px; }
+.mm-meter { width: 120px; height: 120px; }
 .mm-meter path { fill: transparent; stroke: var(--muted-foreground); stroke-width: 1.4; stroke-linejoin: round; transition: fill 0.2s; }
 .mm-meter path[data-on] { fill: var(--primary); stroke: var(--primary); }
 .mm-meter circle { fill: var(--highlight); }
 .mm-figure { font-size: 2rem; font-weight: 600; line-height: 1.1; }
 
 .mm-queues { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
-.mm-queue { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: grid; gap: 12px; }
+.mm-queue { border-radius: 24px; padding: 16px; display: grid; gap: 12px; }
 .mm-queue h3 { font-size: 1.125rem; font-weight: 600; }
-.mm-counts { display: flex; gap: 20px; }
+.mm-counts { display: flex; gap: 24px; }
 .mm-counts b { display: block; font-size: 1.25rem; font-weight: 600; }
 .mm-counts span { font-size: 0.75rem; color: var(--muted-foreground); }
 
 .mm-primary, .mm-quiet {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px;
-  border-radius: 10px; font-size: 0.875rem; font-weight: 600;
+  border-radius: 14px; font-size: 0.875rem; font-weight: 600; transition: background-color 0.15s, transform 0.1s;
 }
-.mm-primary { background: var(--primary); color: var(--primary-foreground); }
-.mm-primary:disabled { opacity: 0.45; }
-.mm-quiet { border: 1px solid var(--border); }
+.mm-primary { background: var(--primary); color: var(--primary-foreground); box-shadow: inset 0 1px 1px var(--glass-lit); }
+.mm-primary:disabled, .mm-quiet:disabled { opacity: 0.45; }
+.mm-quiet { border: 1px solid var(--glass-edge); background: var(--glass); }
 .mm-quiet:hover { background: var(--accent); }
+.mm-primary:active, .mm-quiet:active, .mm-tile:active { transform: scale(0.98); }
+.mm-select { background: transparent; font-weight: 600; min-height: 40px; }
+.mm-select option { background: var(--popover); color: var(--popover-foreground); }
+.mm-title { font-size: 1.5rem; font-weight: 600; margin-bottom: 16px; }
 
-/* Library: rows, not a wall of cards. */
+/* Library: translucent without blur, so a long grid stays smooth. */
 .mm-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-.mm-tools input { flex: 1 1 200px; min-height: 44px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); }
-.mm-seg { display: inline-flex; border: 1px solid var(--border); border-radius: 10px; padding: 2px; }
-.mm-seg button { min-height: 40px; padding: 0 14px; border-radius: 8px; font-size: 0.875rem; color: var(--muted-foreground); }
+.mm-search { flex: 1 1 200px; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 14px; border: 1px solid var(--glass-edge); background: var(--glass); }
+.mm-search svg { color: var(--muted-foreground); }
+.mm-search input { flex: 1; min-width: 0; background: transparent; min-height: 40px; outline: 0; }
+.mm-search:focus-within { border-color: var(--ring); }
+.mm-seg { display: inline-flex; border: 1px solid var(--glass-edge); background: var(--glass); border-radius: 14px; padding: 2px; }
+.mm-seg button { min-height: 40px; padding: 0 16px; border-radius: 12px; font-size: 0.875rem; color: var(--muted-foreground); }
 .mm-seg button[aria-pressed="true"] { background: var(--accent); color: var(--foreground); }
-.mm-tiles { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+.mm-tiles { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
 .mm-tile {
-  display: grid; grid-template-columns: 24px 1fr; gap: 0 12px; align-items: center; text-align: start; padding: 12px 14px;
-  border: 1px solid var(--border); border-radius: 12px; background: var(--card); min-height: 72px;
+  display: grid; grid-template-columns: 40px 1fr 16px; gap: 0 12px; align-items: center; text-align: start; padding: 12px 14px; min-height: 72px;
+  border: 1px solid var(--glass-edge); border-radius: 20px; background: var(--glass); box-shadow: inset 0 1px 1px var(--glass-lit);
+  transition: background-color 0.15s, transform 0.1s;
 }
 .mm-tile:hover { background: var(--accent); }
-.mm-tile svg { color: var(--primary); grid-row: span 2; }
+.mm-tile[data-hue="lavender"] { --hue: var(--c-lavender); } .mm-tile[data-hue="blue"] { --hue: var(--c-blue); }
+.mm-tile[data-hue="amber"] { --hue: var(--c-amber); } .mm-tile[data-hue="turquoise"] { --hue: var(--c-turquoise); }
+.mm-tile[data-hue="rose"] { --hue: var(--c-rose); } .mm-tile[data-hue="indigo"] { --hue: var(--c-indigo); }
+.mm-tile[data-hue="green"] { --hue: var(--c-green); } .mm-tile[data-hue="coral"] { --hue: var(--c-coral); }
+.mm-icon { grid-row: span 2; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; color: var(--hue); background: color-mix(in srgb, var(--hue) 14%, transparent); }
 .mm-tile b { font-size: 0.9375rem; font-weight: 500; }
-.mm-tile small { color: var(--muted-foreground); font-size: 0.75rem; }
-.mm-bar { grid-column: 2; height: 4px; margin-top: 6px; border-radius: 2px; background: var(--muted); overflow: hidden; }
-.mm-bar i { display: block; height: 100%; background: var(--primary); }
+.mm-go { color: var(--muted-foreground); grid-row: span 2; grid-column: 3; }
+.mm-tile small { grid-column: 2; color: var(--muted-foreground); font-size: 0.75rem; }
+.mm-bar { grid-column: 2 / 4; height: 4px; margin-top: 6px; border-radius: 2px; background: var(--muted); overflow: hidden; }
+.mm-bar i { display: block; height: 100%; background: var(--hue, var(--primary)); }
 
 /* Progress */
+.mm-stats, section.mm-section.mm-glass { border-radius: 24px; padding: 16px 20px; }
+.mm-section.mm-glass { margin-top: 12px; }
 .mm-stats { display: flex; flex-wrap: wrap; gap: 32px; }
-.mm-chart { display: flex; align-items: flex-end; gap: 2px; height: 160px; border-bottom: 1px solid var(--border); }
-.mm-chart i { flex: 1; background: var(--primary); border-radius: 2px 2px 0 0; min-height: 0; }
+.mm-chart { display: flex; align-items: flex-end; gap: 4px; height: 144px; border-bottom: 1px solid var(--border); }
+.mm-chart i { flex: 1; max-width: 32px; background: var(--primary); border-radius: 4px 4px 0 0; }
 .mm-chart i[data-quiet] { background: var(--muted-foreground); opacity: 0.55; }
 .mm-axis { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted-foreground); margin-top: 4px; }
 .mm-table { width: 100%; font-size: 0.875rem; }
-.mm-table th, .mm-table td { text-align: end; padding: 8px 0; border-bottom: 1px solid var(--border); font-weight: 400; }
-.mm-table th:first-child, .mm-table td:first-child { text-align: start; }
+.mm-table th, .mm-table td { text-align: end; padding: 8px 0 8px 8px; border-bottom: 1px solid var(--border); font-weight: 400; }
+.mm-table th:first-child, .mm-table td:first-child { text-align: start; padding-left: 0; }
 .mm-table thead th { color: var(--muted-foreground); }
+
+/* Grading from the front of the card. */
+.mm-grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 8px; }
+.mm-grades button {
+  display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; border-radius: 14px; font-size: 0.8125rem; font-weight: 600;
+  border: 1px solid var(--glass-edge); background: var(--glass); box-shadow: inset 0 1px 1px var(--glass-lit);
+}
+.mm-grades button[data-rating="1"] { color: var(--c-coral); } .mm-grades button[data-rating="2"] { color: var(--c-amber); }
+.mm-grades button[data-rating="3"] { color: var(--c-green); } .mm-grades button[data-rating="4"] { color: var(--c-blue); }
+@media (min-width: 640px) { .mm-grades { max-width: 560px; width: 100%; margin-inline: auto; } }
+@media (prefers-reduced-motion: reduce) { .mm-primary, .mm-quiet, .mm-tile, .mm-meter path { transition: none; } }
+
+/* The shared screens sit on the same glass. */
+html[data-memora] .st-paper { background: var(--glass) !important; border: 1px solid var(--glass-edge) !important; box-shadow: inset 0 1px 1px var(--glass-lit), var(--glass-shadow) !important; }
+html[data-memora] :is(.settings-block, .cal-rail) { background: var(--glass); box-shadow: inset 0 1px 1px var(--glass-lit); }
+html[data-memora] .cal-rail { -webkit-backdrop-filter: blur(var(--blur)); backdrop-filter: blur(var(--blur)); }
+
+/* Full-height screens stop above the navigation. */
+html[data-memora] .mm-room:has(> .screen-fill) .screen-fill { height: calc(100dvh - var(--mm-nav) - env(safe-area-inset-bottom) - 24px); min-height: 0; }
+html[data-memora] .mm-room:has(> .screen-fill) { padding-bottom: 0; }
+@media (min-width: 900px) { html[data-memora] .mm-room:has(> .screen-fill) .screen-fill { height: calc(100dvh - 64px); } }

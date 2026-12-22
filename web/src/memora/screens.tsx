@@ -1,9 +1,10 @@
 // Home, Library, Progress and the navigation of YasMemora, on the same API every platform serves.
-import { useEffect, useMemo, useState } from "react";
-import { BookOpen, Briefcase, CalendarDays, ChartColumn, House, Library, Link2, Mic, PenLine, Puzzle, Settings, SpellCheck } from "lucide-react";
+import { useEffect, useState } from "react";
+import { CalendarDays, ChartColumn, ChevronLeft, ChevronRight, House, Languages, Library, Play, RotateCw, Search, Settings } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { api, type DeckNode, type Stats } from "@/lib/api";
-import { navigate } from "@/lib/router";
+import { navigate, useLocation } from "@/lib/router";
+import { topicOf } from "./icons";
 import { PETALS } from "./petals";
 import { setLang, useText, type Lang } from "./strings";
 
@@ -51,7 +52,7 @@ function useLoaded<T>(load: () => Promise<T>) {
 
 function Failed({ retry }: { retry(): void }) {
   const { m } = useText();
-  return <button type="button" className="mm-quiet" onClick={retry}>{m("failed")}</button>;
+  return <button type="button" className="mm-quiet" onClick={retry}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("failed")}</button>;
 }
 
 /** The language a top-level deck teaches, from its name. */
@@ -93,17 +94,21 @@ export function MemoraHome() {
           <h1>{m("today")}</h1>
           <p>{date(new Date(), { weekday: "long", day: "numeric", month: "long" })}</p>
         </div>
-        <select className="mm-quiet" aria-label="Language" value={lang} onChange={(e) => setLang(e.target.value as Lang)}>
+        <label className="mm-quiet">
+        <Languages size={18} strokeWidth={1.5} aria-hidden="true" />
+        <select className="mm-select" aria-label="Language" value={lang} onChange={(e) => setLang(e.target.value as Lang)}>
           <option value="en">English</option>
           <option value="de">Deutsch</option>
           <option value="fa">فارسی</option>
         </select>
+        </label>
       </header>
       {failed && <Failed retry={retry} />}
+      {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
       {data && !data.decks.length && <p className="mm-muted">{m("noDecks")}</p>}
       {data && !!data.decks.length && (
         <>
-          <div className="mm-today">
+          <div className="mm-today mm-glass">
             <svg className="mm-meter" viewBox="10 8 88 88" role="img" aria-label={`${n(done)} / ${n(done + left)}`}>
               {PETALS.map((d, i) => <path key={i} d={d} data-on={i < petals || undefined} />)}
               <circle cx="54" cy="54" r="9" />
@@ -113,6 +118,7 @@ export function MemoraHome() {
               <div className="mm-muted">{m("toStudy")}</div>
               <div className="mm-muted">{n(done)} {m("done")} · {n(data.streak)} {m("streak")}</div>
               <button type="button" className="mm-primary" style={{ marginTop: 12 }} disabled={!next} onClick={() => next && study(next.name)}>
+                <Play size={18} strokeWidth={1.5} aria-hidden="true" />
                 {next ? m("study") : m("finished")}
               </button>
             </div>
@@ -121,7 +127,7 @@ export function MemoraHome() {
             {data.decks.map((d) => {
               const code = languageOf(d.name);
               return (
-                <article key={d.id} className="mm-queue">
+                <article key={d.id} className="mm-queue mm-glass">
                   <h3>{code === "de" ? m("german") : code === "en" ? m("english") : short(d.name)}</h3>
                   <div className="mm-counts">
                     <div><b>{n(d.learning + d.review)}</b><span>{m("due")}</span></div>
@@ -129,6 +135,7 @@ export function MemoraHome() {
                     <div><b>{n(inStudy(data.rows, d.name).learned)}</b><span>{m("learned")}</span></div>
                   </div>
                   <button type="button" className="mm-quiet" disabled={!toStudy(d)} onClick={() => study(d.name)}>
+                    <Play size={18} strokeWidth={1.5} aria-hidden="true" />
                     {toStudy(d) ? m("study") : m("finished")}
                   </button>
                 </article>
@@ -141,40 +148,72 @@ export function MemoraHome() {
   );
 }
 
-const ICONS: [RegExp, typeof BookOpen][] = [
-  [/gramm/i, SpellCheck],
-  [/wortschatz|vocab/i, BookOpen],
-  [/redewend|idiom/i, Mic],
-  [/satz|sentence/i, Puzzle],
-  [/collocat|verbind/i, Link2],
-  [/beruf|business|work|sap/i, Briefcase],
-];
-const iconOf = (name: string) => ICONS.find(([re]) => re.test(name))?.[1] ?? PenLine;
+/** A category, or one of its subtopics, with its icon, progress and the count of cards in study. */
+function Tile({ deck, rows, onClick, drill, label }: { deck: DeckNode; rows: NonNullable<Stats["decks"]>; onClick(): void; drill?: boolean; label?: string }) {
+  const { m, n, dir } = useText();
+  const { icon: Icon, hue } = topicOf(deck.name);
+  const { cards, learned } = inStudy(rows, deck.name);
+  const Chevron = dir === "rtl" ? ChevronLeft : ChevronRight;
+  const Action = drill ? Chevron : Play;
+  return (
+    <button type="button" className="mm-tile" data-hue={hue} onClick={onClick}>
+      <span className="mm-icon"><Icon size={20} strokeWidth={1.5} aria-hidden="true" /></span>
+      <b dir="ltr">{label ?? short(deck.name)}</b>
+      <Action className="mm-go" size={16} strokeWidth={1.5} aria-hidden="true" />
+      <small>{n(learned)} / {n(cards)} {m("learned")}</small>
+      <span className="mm-bar"><i style={{ width: `${(100 * learned) / Math.max(1, cards)}%` }} /></span>
+    </button>
+  );
+}
 
 export function MemoraLibrary() {
   const { m, n, dir } = useText();
   const { data: loaded, failed, retry } = useLoaded(() => Promise.all([api.decks(), api.stats({}, 1)]));
   const data = loaded?.[0];
   const rows = loaded?.[1].decks ?? [];
+  const topic = useLocation().params.get("topic");
   const [filter, setFilter] = useState<"all" | "de" | "en">("all");
   const [query, setQuery] = useState("");
-  const groups = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return tops(data ?? [])
-      .filter((top) => filter === "all" || languageOf(top.name) === filter)
-      .map((top) => {
-        const under = (data ?? []).filter((d) => !d.archived && d.name.startsWith(`${top.name}::`));
-        // Searching reaches every subtopic; browsing shows one level.
-        const shown = under.filter((d) => (q ? d.name.slice(top.name.length).toLowerCase().includes(q) : d.depth === 1));
-        return { top, shown: under.length || q ? shown : [top] };
-      })
-      .filter((g) => g.shown.length);
-  }, [data, filter, query]);
+  const all = (data ?? []).filter((d) => !d.archived);
+  const childrenOf = (d: DeckNode) => all.filter((c) => c.depth === d.depth + 1 && c.name.startsWith(`${d.name}::`));
+  const open = (d: DeckNode) => (childrenOf(d).length ? navigate(`/library?topic=${encodeURIComponent(d.name)}`) : study(d.name));
+  const chosen = topic ? all.find((d) => d.name === topic) : undefined;
+  const q = query.trim().toLowerCase();
+  const groups = tops(data ?? [])
+    .filter((top) => filter === "all" || languageOf(top.name) === filter)
+    .map((top) => ({
+      top,
+      // Searching reaches every subtopic; browsing shows the categories.
+      shown: all.filter((d) => d.name.startsWith(`${top.name}::`) && (q ? d.name.slice(top.name.length).toLowerCase().includes(q) : d.depth === 1)),
+    }))
+    .filter((g) => g.shown.length);
+  if (chosen) {
+    return (
+      <div className="mm-page" dir={dir}>
+        <header className="mm-head">
+          <button type="button" className="mm-quiet" onClick={() => navigate("/library")}>
+            {dir === "rtl" ? <ChevronRight size={18} strokeWidth={1.5} aria-hidden="true" /> : <ChevronLeft size={18} strokeWidth={1.5} aria-hidden="true" />}
+            {m("library")}
+          </button>
+          <button type="button" className="mm-primary" onClick={() => study(chosen.name)}>
+            <Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}
+          </button>
+        </header>
+        <h1 className="mm-title" dir="ltr">{short(chosen.name)}</h1>
+        <div className="mm-tiles">
+          {childrenOf(chosen).map((d) => <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)} />)}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="mm-page" dir={dir}>
       <header className="mm-head"><h1>{m("library")}</h1></header>
       <div className="mm-tools">
-        <input type="search" aria-label={m("search")} placeholder={m("search")} value={query} onChange={(e) => setQuery(e.target.value)} />
+        <label className="mm-search">
+          <Search size={18} strokeWidth={1.5} aria-hidden="true" />
+          <input type="search" aria-label={m("search")} placeholder={m("search")} value={query} onChange={(e) => setQuery(e.target.value)} />
+        </label>
         <div className="mm-seg" role="group">
           {(["all", "de", "en"] as const).map((v) => (
             <button key={v} type="button" aria-pressed={filter === v} onClick={() => setFilter(v)}>
@@ -184,23 +223,16 @@ export function MemoraLibrary() {
         </div>
       </div>
       {failed && <Failed retry={retry} />}
+      {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
       {data && !groups.length && <p className="mm-muted">{m("none")}</p>}
       {groups.map(({ top, shown }) => (
         <section key={top.id} className="mm-section">
           <h2 dir="ltr">{short(top.name)} · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
           <div className="mm-tiles">
-            {shown.map((d) => {
-              const Icon = iconOf(d.name);
-              const { cards, learned } = inStudy(rows, d.name);
-              return (
-                <button key={d.id} type="button" className="mm-tile" onClick={() => study(d.name)}>
-                  <Icon size={22} strokeWidth={1.5} aria-hidden="true" />
-                  <b dir="ltr">{query ? d.name.slice(top.name.length + 2).split("::").map(short).join(" · ") : short(d.name)}</b>
-                  <small>{n(learned)} / {n(cards)} {m("learned")}</small>
-                  <span className="mm-bar"><i style={{ width: `${(100 * learned) / Math.max(1, cards)}%` }} /></span>
-                </button>
-              );
-            })}
+            {shown.map((d) => (
+              <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)}
+                label={q ? d.name.slice(top.name.length + 2).split("::").map(short).join(" · ") : undefined} />
+            ))}
           </div>
         </section>
       ))}
@@ -237,22 +269,23 @@ export function MemoraProgress() {
     <div className="mm-page" dir={dir}>
       <header className="mm-head"><h1>{m("progress")}</h1></header>
       {failed && <Failed retry={retry} />}
+      {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
       {data && s && (
         <>
-          <div className="mm-stats">
+          <div className="mm-stats mm-glass">
             <div><div className="mm-figure">{pct(s.trueRetention.rate)}</div><div className="mm-muted">{m("retention")}</div></div>
             <div><div className="mm-figure">{pct(data.target)}</div><div className="mm-muted">{m("target")}</div></div>
             <div><div className="mm-figure">{n(s.cards.total - s.cards.new)}</div><div className="mm-muted">{m("learned")} / {n(s.cards.total)}</div></div>
           </div>
-          <section className="mm-section">
+          <section className="mm-section mm-glass">
             <h2>{m("reviews30")}</h2>
             {history.some((d) => d.reviews) ? <Bars values={history.map((d) => d.reviews)} days={history.map((d) => d.day)} /> : <p className="mm-muted">{m("noReviews")}</p>}
           </section>
-          <section className="mm-section">
+          <section className="mm-section mm-glass">
             <h2>{m("forecast")}</h2>
             <Bars quiet values={ahead.map((d) => d.due)} days={ahead.map((d) => d.day)} />
           </section>
-          <section className="mm-section">
+          <section className="mm-section mm-glass">
             <h2>{m("byLanguage")}</h2>
             <table className="mm-table">
               <thead><tr><th scope="col" /><th scope="col">{m("learned")}</th><th scope="col">{m("learning")}</th><th scope="col">{m("retention")}</th><th scope="col">{m("total")}</th></tr></thead>

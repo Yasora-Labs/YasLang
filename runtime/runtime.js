@@ -581,6 +581,18 @@ function isEmptyField(el) {
 }
 
 function forwardKeys() {
+  // A sideways swipe on the card moves between cards. Controls, drawings and text selection keep their own gestures.
+  let from = null;
+  window.addEventListener("touchstart", (e) => {
+    const own = e.target instanceof Element && e.target.closest("input, textarea, select, button, audio, video, canvas, svg, [draggable=true], pre, table");
+    from = e.touches.length === 1 && !own ? [e.touches[0].clientX, e.touches[0].clientY] : null;
+  }, { passive: true });
+  window.addEventListener("touchend", (e) => {
+    if (!from || !window.getSelection()?.isCollapsed) return;
+    const dx = e.changedTouches[0].clientX - from[0], dy = e.changedTouches[0].clientY - from[1];
+    from = null;
+    if (Math.abs(dx) > 80 && Math.abs(dx) > 2 * Math.abs(dy)) send("key", { key: dx < 0 ? "SwipeLeft" : "SwipeRight" });
+  }, { passive: true });
   window.addEventListener("keydown", (e) => {
     if (e.isComposing || e.keyCode === 229) return;
     const typing = e.target instanceof HTMLElement && (e.target.matches("input, textarea, select, [contenteditable]") || e.target.isContentEditable);

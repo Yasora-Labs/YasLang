@@ -614,11 +614,11 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
   }, [flipping, load, preview, undo]);
 
   /** Rate Good without turning the card over. */
-  const know = useCallback(async () => {
+  const know = useCallback(async (rating: Rating = 3) => {
     if (cardGen !== cardGenRef.current || !card || phase !== "answer" || flipping || busy.current) return;
     busy.current = true;
     try {
-      const receipt = await api.rate(card.cardId, 3, { durationMs: Date.now() - shownAt.current });
+      const receipt = await api.rate(card.cardId, rating, { durationMs: Date.now() - shownAt.current });
       recordReview(card, receipt, true);
       seen.current = [];
       emitPluginReview({ cardId: card.cardId, rating: 3, deck: card.deck, durationMs: Date.now() - shownAt.current });
@@ -732,6 +732,10 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
       return;
     }
     if (phase === "answer") {
+      // YasMemora grades a card straight from its front, without showing the answer.
+      if (typeof __YASLANG__ !== "undefined" && !preview && card?.scheduler.ratings !== false && ["1", "2", "3", "4"].includes(key)) return void know(Number(key) as Rating);
+      if (key === "SwipeLeft") return void move(false);
+      if (key === "SwipeRight") return void previous();
       if (key === "Mod+Enter" || ((key === " " || key === "Enter") && card?.grader === "self")) reveal();
       return;
     }
@@ -1002,7 +1006,8 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
               onNext={() => move(false)}
               onSkip={() => move(true)}
               onAudio={() => (flip?.key === currentKey && flip?.side === "back" ? backFrame.current : frame.current)?.playAudio({ scope: "all" })}
-              onKnow={!preview && phase === "answer" ? () => void know() : undefined}
+              onKnow={!preview && phase === "answer" ? (rating) => void know(rating) : undefined}
+              direct={typeof __YASLANG__ !== "undefined" && card?.scheduler.ratings !== false}
             />
           )}
           {hasAsk && !followUp.sawChat && !chatting && <AskTab fun={fun} onClick={followUp.openChat} />}
