@@ -1,0 +1,109 @@
+# Wohnen & Haushalt | Home & Household
+## Wohnungssuche | Flat Hunting
+die Wohnungsanzeige | the flat advert | آگهی اجاره‌ی خانه
+der Makler | the estate agent | مشاور املاک
+die Maklerprovision | the agent's commission | کمیسیون مشاور املاک
+die Kaltmiete | the rent excluding bills | اجاره‌ی خالص بدون هزینه‌ها
+die Warmmiete | the rent including bills | اجاره با هزینه‌ها
+die Kaution | the deposit | ودیعه
+die Selbstauskunft | the tenant's self-disclosure form | فرم معرفی متقاضی
+der Gehaltsnachweis | the proof of income | مدرک درآمد
+die Schufa-Auskunft | the credit report | گزارش اعتبار مالی
+der Besichtigungstermin | the viewing appointment | وقت بازدید
+der Vermieter | the landlord | موجر
+der Nachmieter | the new tenant taking over | مستأجر جایگزین
+die Ablöse | the fee for taking over fittings | مبلغی که بابت وسایل مستأجر قبلی پرداخت می‌شود
+der Mietvertrag | the tenancy agreement | اجاره‌نامه
+die Kündigungsfrist | the notice period | مهلت اعلام فسخ
+die Staffelmiete | the stepped rent | اجاره‌ی پلکانی
+der Wohnberechtigungsschein | the social housing eligibility certificate | گواهی استحقاق مسکن اجتماعی
+das WG-Casting | the flatmate interview | مصاحبه برای هم‌خانه شدن
+die Zwischenmiete | the sublet | اجاره‌ی موقت
+die Mietpreisbremse | the rent cap | سقف قانونی افزایش اجاره
+die Lage | the location | موقعیت مکانی
+die Verkehrsanbindung | the transport links | دسترسی به حمل‌ونقل عمومی
+auf Wohnungssuche sein | to be flat hunting | دنبال خانه بودن
+eine Anzeige aufgeben | to place an advert | آگهی دادن
+auf eine Anzeige antworten | to reply to an advert | به آگهی پاسخ دادن
+einen Besichtigungstermin vereinbaren | to arrange a viewing | وقت بازدید گرفتن
+die Unterlagen einreichen | to hand in the documents | مدارک را تحویل دادن
+den Vertrag unterschreiben | to sign the contract | قرارداد را امضا کردن
+die Kaution hinterlegen | to pay the deposit | ودیعه گذاشتن
+den Zuschlag bekommen | to be chosen | انتخاب شدن برای خانه
+in die engere Wahl kommen | to make the shortlist | به مرحله‌ی نهایی رسیدن
+eine Bürgschaft vorlegen | to provide a guarantor's statement | ضمانت‌نامه ارائه کردن
+die Miete aushandeln | to negotiate the rent | سر اجاره چانه زدن
+das Budget überschreiten | to be over budget | از بودجه بیشتر شدن
+einen Suchauftrag anlegen | to set up a search alert | هشدار جست‌وجو تنظیم کردن
+zur Untermiete wohnen | to rent as a subtenant | دست‌دوم اجاره‌نشین بودن
+die Wohnung räumen | to vacate the flat | خانه را تخلیه کردن
+Abstriche machen müssen | to have to compromise | مجبور به کوتاه آمدن شدن
+die Fühler ausstrecken | to put out feelers | این‌ور و آن‌ور سپردن
+sich im besten Licht zeigen | to present yourself in the best light | خود را به بهترین شکل نشان دادن
+eine Wohnung an Land ziehen | to land a flat | خانه‌ای را جور کردن
+Mietwucher anzeigen | to report rent extortion | اجاره‌ی گزافِ غیرقانونی را گزارش کردن
+ein echtes Schnäppchen | a real bargain | معامله‌ی خیلی خوب
+die Nadel im Heuhaufen suchen | to look for a needle in a haystack | در انبار کاه دنبال سوزن گشتن
+Das ist doch reine Abzocke. | That's a total rip-off. | این که سرکیسه کردن است.
+Die Miete ist gesalzen. | The rent is steep. | اجاره سر به فلک می‌کشد.
+Da greif lieber schnell zu. | You'd better snap it up. | تا از دست نرفته بگیرش.
+Die Sache hat einen Haken. | There's a catch. | یک جای کار می‌لنگد.
+Das kann ich mir abschminken. | I can forget about that. | باید قیدش را بزنم.
+Unter der Hand findet man eher was. | You're more likely to find something through the grapevine. | از راه آشنا راحت‌تر جا پیدا می‌شود.
+Vitamin B hilft ungemein. | Connections help enormously. | پارتی خیلی کار راه می‌اندازد.
+Ich habe schon die Nase voll von Besichtigungen. | I'm sick to death of viewings. | دیگر از بازدید خانه حالم به هم می‌خورد.
+Ist die Wohnung noch zu haben? | Is the flat still available? | خانه هنوز اجاره نرفته؟
+Ab wann ist die Wohnung frei? | When is the flat available from? | خانه از کی خالی است؟
+Wie hoch sind die Nebenkosten? | How much are the service charges? | هزینه‌های جانبی چقدر است؟
+Sind Haustiere erlaubt? | Are pets allowed? | نگهداری حیوان خانگی مجاز است؟
+Ist die Einbauküche in der Miete enthalten? | Is the fitted kitchen included in the rent? | آشپزخانه‌ی کابینت‌دار جزو اجاره است؟
+Warum zieht der jetzige Mieter aus? | Why is the current tenant moving out? | مستأجر فعلی چرا دارد می‌رود؟
+Wie lange läuft der Vertrag? | How long does the contract run? | قرارداد چند وقت است؟
+Ist der Vertrag befristet? | Is it a fixed-term contract? | قرارداد مدت‌دار است؟
+Muss ich eine Provision zahlen? | Do I have to pay commission? | باید کمیسیون بدهم؟
+Wie viele Interessenten gibt es noch? | How many other people are interested? | چند متقاضی دیگر هستند؟
+Bis wann geben Sie Bescheid? | By when will you let us know? | تا کی خبر می‌دهید؟
+Kann ich die Wohnung auch per Video besichtigen? | Can I view the flat by video as well? | می‌شود خانه را تصویری هم دید؟
+Wie ist die Nachbarschaft so? | What are the neighbours like? | همسایه‌ها چطورند؟
+Gibt es in der Nähe eine Kita? | Is there a daycare centre nearby? | این نزدیکی مهدکودک هست؟
+Ich interessiere mich sehr für Ihr Inserat. | I'm very interested in your listing. | به آگهی شما خیلی علاقه‌مندم.
+Ich bin in ungekündigter Festanstellung. | I have a permanent job and haven't been given notice. | استخدام رسمی‌ام و سر کارم هستم.
+Die Unterlagen schicke ich Ihnen heute noch. | I'll send you the documents today. | مدارک را همین امروز برایتان می‌فرستم.
+Ich bin Nichtraucher und habe keine Haustiere. | I don't smoke and I have no pets. | سیگاری نیستم و حیوان خانگی ندارم.
+Ich könnte sofort einziehen. | I could move in straight away. | می‌توانم فوراً اسباب‌کشی کنم.
+Leider liegt das über meinem Limit. | I'm afraid that's above my limit. | متأسفانه از سقف توانم بیشتر است.
+Wir haben uns für jemand anderen entschieden. | We've decided on someone else. | شخص دیگری را انتخاب کرده‌ایم.
+Das Angebot klingt zu schön, um wahr zu sein. | The offer sounds too good to be true. | این پیشنهاد زیادی خوب است که واقعی باشد.
+Überweisen Sie nie Geld vor der Besichtigung. | Never transfer money before a viewing. | هیچ‌وقت قبل از بازدید پول واریز نکنید.
+Zwei Monatsmieten Kaution sind hier üblich. | A deposit of two months' rent is usual here. | این‌جا ودیعه‌ی معادل دو ماه اجاره رایج است.
+In der Anzeige stand etwas anderes. | The advert said something different. | در آگهی چیز دیگری نوشته بود.
+Auf Fotos sah alles viel größer aus. | Everything looked much bigger in the photos. | در عکس‌ها همه‌چیز خیلی بزرگ‌تر به نظر می‌رسید.
+Am Ende waren dreißig Leute bei der Besichtigung. | In the end thirty people turned up to the viewing. | آخرش سی نفر آمده بودند بازدید.
+Wir suchen ab März ein neues Zuhause. | We're looking for a new home from March. | از مارس دنبال خانه‌ی جدیدیم.
+Die Wohnung wird provisionsfrei vermietet. | The flat is let with no agent's fee. | خانه بدون کمیسیون اجاره داده می‌شود.
+Erstbezug nach Sanierung. | First occupancy after refurbishment. | اولین سکونت بعد از بازسازی.
+die Bonität | the creditworthiness | اعتبار مالی
+die Mietschuldenfreiheitsbescheinigung | the certificate of no rent arrears | گواهی نداشتن بدهی اجاره
+die Indexmiete | the index-linked rent | اجاره‌ی وابسته به شاخص تورم
+der Mietspiegel | the local rent index | جدول اجاره‌بهای منطقه
+die Hausverwaltung | the property management | شرکت مدیریت ساختمان
+die Eigenbedarfskündigung | the notice for the owner's own use | فسخ قرارداد به دلیل نیاز شخصی مالک
+die Wohnungsnot | the housing shortage | بحران کمبود مسکن
+die Eigentumswohnung | the owner-occupied flat | آپارتمان ملکی
+die Randlage | the location on the edge of town | موقعیت حاشیه‌ی شهر
+die Untervermietung | the subletting | اجاره دادنِ دست‌دوم
+bezahlbaren Wohnraum finden | to find affordable housing | مسکن مقرون‌به‌صرفه پیدا کردن
+den Vertrag auf versteckte Klauseln prüfen | to check the contract for hidden clauses | بندهای پنهان قرارداد را بررسی کردن
+im Voraus zahlen | to pay in advance | پیشاپیش پرداخت کردن
+Lies das Kleingedruckte genau. | Read the small print carefully. | ریزنوشته‌های قرارداد را با دقت بخوان.
+Endlich hat es geklappt! | It's finally worked out! | بالاخره جور شد!
+die Besichtigungsschlange | the queue for a viewing | صف بازدید خانه
+die Wohnungsbörse | the property listings portal | سامانه‌ی آگهی مسکن
+auf der Warteliste stehen | to be on the waiting list | در فهرست انتظار بودن
+eine Mappe mit Unterlagen zusammenstellen | to put together an application pack | پوشه‌ی مدارک آماده کردن
+Könnten wir einen anderen Termin finden? | Could we find another time? | می‌شود وقت دیگری هماهنگ کنیم؟
+Ich würde die Wohnung sehr gern nehmen. | I'd love to take the flat. | خیلی دوست دارم این خانه را بگیرم.
+Ist das Schwarze Brett noch voller Gesuche? | Is the notice board still full of wanted ads? | تابلوی اعلانات هنوز پر از آگهی متقاضیان است؟
+Die Konkurrenz schläft nicht. | The competition never sleeps. | رقبا بیکار ننشسته‌اند.
+Wir nehmen, was wir kriegen können. | We'll take what we can get. | هرچه گیرمان بیاید می‌گیریم.
+Suchen Sie eher zentral oder im Grünen? | Are you looking for something central or somewhere leafy? | بیشتر دنبال مرکز شهرید یا جای سرسبز؟

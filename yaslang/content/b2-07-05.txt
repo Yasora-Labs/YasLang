@@ -1,0 +1,108 @@
+# Reisen & Verkehr | Travel & Transport
+## Fahrrad | Cycling
+der Sattel | the saddle | زین
+der Lenker | the handlebars | فرمان دوچرخه
+die Fahrradkette | the bicycle chain | زنجیر دوچرخه
+die Gangschaltung | the gears | سیستم دنده
+das Pedal | the pedal | رکاب
+die Speiche | the spoke | پرّه‌ی چرخ
+die Felge | the rim | رینگ
+der Schlauch | the inner tube | تیوب
+das Flickzeug | the puncture repair kit | وسایل پنچرگیری
+die Luftpumpe | the air pump | تلمبه
+das Fahrradschloss | the bike lock | قفل دوچرخه
+der Gepäckträger | the luggage rack on a bike | ترک‌بند
+das Schutzblech | the mudguard | گلگیر دوچرخه
+der Fahrradhelm | the cycling helmet | کلاه ایمنی دوچرخه‌سواری
+der Radweg | the cycle path | مسیر دوچرخه
+das Lastenrad | the cargo bike | دوچرخه‌ی باری
+das Rennrad | the racing bike | دوچرخه‌ی کورسی
+die Rücktrittbremse | the back-pedal brake | ترمز پایی
+der Gegenwind | the headwind | باد مخالف
+die Steigung | the uphill gradient | سربالایی
+in die Pedale treten | to pedal hard | محکم رکاب زدن
+das Fahrrad abschließen | to lock the bike | دوچرخه را قفل کردن
+die Kette ölen | to oil the chain | زنجیر را روغن زدن
+den Reifen aufpumpen | to pump up the tyre | لاستیک را باد کردن
+ein Loch flicken | to patch a puncture | پنچری گرفتن
+den Sattel höher stellen | to raise the saddle | زین را بالاتر بردن
+einen Gang runterschalten | to change down a gear | دنده را سبک کردن
+freihändig fahren | to ride without hands | بدون دست دوچرخه راندن
+nebeneinander fahren | to ride side by side | کنار هم رکاب زدن
+im Windschatten fahren | to ride in someone's slipstream | پشت سر کسی در پناه باد راندن
+ein Handzeichen geben | to give a hand signal | با دست علامت دادن
+das Rad schieben | to push the bike | دوچرخه را با دست بردن
+vom Rad absteigen | to get off the bike | از دوچرخه پیاده شدن
+aufs Rad steigen | to get on the bike | سوار دوچرخه شدن
+eine Radtour unternehmen | to go on a bike tour | گردش با دوچرخه رفتن
+bergab rollen | to coast downhill | سرازیری رها رفتن
+außer Puste sein | to be out of breath | از نفس افتادن
+Muskelkater haben | to have sore muscles | بدن‌درد عضلانی داشتن
+einen Sturz abfangen | to break a fall | خود را هنگام افتادن نگه داشتن
+in der Straßenbahnschiene hängen bleiben | to get caught in a tram rail | چرخ در ریل تراموا گیر کردن
+die Klingel betätigen | to ring the bell | زنگ زدن با زنگ دوچرخه
+ein Fahrrad ausleihen | to rent a bike | دوچرخه کرایه کردن
+der Drahtesel | the old bike | خر آهنی
+der Kampfradler | the aggressive cyclist | دوچرخه‌سوار پرخاشگر
+der Schönwetterfahrer | the fair-weather cyclist | دوچرخه‌سوار روزهای آفتابی
+Ich habe einen Achter im Rad. | My wheel is buckled. | چرخم تاب برداشته.
+Er strampelt sich ganz schön ab. | He's really slogging away. | دارد حسابی جان می‌کند.
+Mir ist die Puste ausgegangen. | I've run out of puff. | دیگر نفسم درنیامد.
+Jetzt geht's nur noch bergab. | It's all downhill from here. | از اینجا به بعد دیگر سرازیری است.
+Radfahren verlernt man nicht. | You never forget how to ride a bike. | دوچرخه‌سواری از یاد آدم نمی‌رود.
+Ich bin klatschnass geworden. | I got soaked to the skin. | مثل موش آب‌کشیده شدم.
+Die Kette ist schon wieder abgesprungen. | The chain has come off again. | زنجیر دوباره دررفت.
+Mein Hinterreifen ist platt. | My back tyre is flat. | لاستیک عقبم پنچر است.
+Jemand hat mir das Vorderrad geklaut. | Someone's pinched my front wheel. | یکی چرخ جلویم را دزدیده.
+Die Bremsklötze sind abgefahren. | The brake pads are worn out. | لنت‌های ترمز ساییده شده‌اند.
+Das Licht funktioniert nicht. | The light isn't working. | چراغ کار نمی‌کند.
+Wo kann ich mein Rad sicher abstellen? | Where can I leave my bike safely? | دوچرخه‌ام را کجا امن بگذارم؟
+Gibt es hier einen Fahrradverleih? | Is there a bike hire place here? | اینجا کرایه‌ی دوچرخه هست؟
+Was kostet das Rad pro Tag? | How much is the bike per day? | کرایه‌ی دوچرخه روزی چقدر است؟
+Kannst du mir kurz die Pumpe leihen? | Can you lend me your pump for a sec? | یک لحظه تلمبه‌ات را قرض می‌دهی؟
+Ist die Strecke auch für Anfänger geeignet? | Is the route suitable for beginners too? | این مسیر برای تازه‌کارها هم مناسب است؟
+Wie viele Höhenmeter sind das? | How much climbing is that? | چقدر ارتفاع بالا می‌رود؟
+Hält der Akku die ganze Tour durch? | Will the battery last the whole tour? | باتری تا آخر گردش دوام می‌آورد؟
+Muss man als Erwachsener einen Helm tragen? | Do adults have to wear a helmet? | بزرگ‌سال‌ها هم باید کلاه ایمنی بگذارند؟
+Darf man hier gegen die Einbahnstraße radeln? | Can you cycle against the one-way traffic here? | اینجا می‌شود خلاف یک‌طرفه رکاب زد؟
+Könnten Sie meine Schaltung neu einstellen? | Could you adjust my gears? | می‌شود دنده‌هایم را تنظیم کنید؟
+Seit ich pendle, fahre ich jeden Tag zwölf Kilometer. | Since I started commuting I ride twelve kilometres a day. | از وقتی سرکار رفت‌وآمد می‌کنم روزی دوازده کیلومتر رکاب می‌زنم.
+Mit dem Rad bin ich schneller als mit dem Auto. | I'm faster by bike than by car. | با دوچرخه زودتر از ماشین می‌رسم.
+Bei dem Regen lasse ich das Rad stehen. | I'm leaving the bike at home in this rain. | در این باران دوچرخه را نمی‌برم.
+Das E-Bike hat meinen Arbeitsweg verändert. | The e-bike has transformed my commute. | دوچرخه‌ی برقی راه کارم را زیرورو کرده.
+Zieh die Schrauben lieber noch mal nach. | You'd better tighten the screws again. | بهتر است پیچ‌ها را دوباره سفت کنی.
+Fahr nicht so dicht an den parkenden Autos vorbei. | Don't ride so close to the parked cars. | این‌قدر نزدیک ماشین‌های پارک‌شده نرو.
+Vorsicht, gleich geht eine Autotür auf! | Careful, a car door is about to open! | مواظب باش، الان درِ ماشین باز می‌شود!
+Der Radweg endet plötzlich im Nichts. | The cycle path suddenly ends nowhere. | مسیر دوچرخه یک‌دفعه بی‌سرانجام تمام می‌شود.
+Autofahrer übersehen uns beim Rechtsabbiegen oft. | Drivers often miss us when turning right. | راننده‌ها موقع گردش به راست اغلب ما را نمی‌بینند.
+Ohne Licht riskiert man ein Bußgeld. | Riding without lights risks a fine. | بدون چراغ رفتن جریمه دارد.
+Ich habe das Rad codieren lassen. | I had the bike security-marked. | روی دوچرخه‌ام کد شناسایی حک کرده‌ام.
+Den Diebstahl habe ich der Polizei gemeldet. | I reported the theft to the police. | سرقت را به پلیس گزارش دادم.
+Ein gutes Schloss ist nicht gerade billig. | A good lock doesn't come cheap. | قفل خوب ارزان هم نیست.
+Der Sattel drückt nach einer Stunde. | The saddle gets uncomfortable after an hour. | زین بعد از یک ساعت اذیت می‌کند.
+Der Rahmen ist mir eine Nummer zu groß. | The frame is a size too big for me. | تنه‌ی دوچرخه یک سایز برایم بزرگ است.
+Unser Kleiner fährt schon ohne Stützräder. | Our little one rides without stabilisers already. | کوچولویمان دیگر بدون چرخ کمکی می‌راند.
+Wir fahren den Elberadweg in Etappen. | We're doing the Elbe cycle route in stages. | مسیر دوچرخه‌ی کنار اِلبه را مرحله‌به‌مرحله می‌رویم.
+Nach der Steigung haben wir eine Pause verdient. | We've earned a break after that climb. | بعد از این سربالایی یک استراحت حقمان است.
+Nimm Regenzeug mit, es zieht sich zu. | Take rain gear, it's clouding over. | لباس بارانی ببر، هوا دارد می‌گیرد.
+Die Stadt baut das Radwegenetz aus. | The city is expanding its cycle network. | شهر دارد شبکه‌ی مسیر دوچرخه را گسترش می‌دهد.
+Bei Nässe ist das Kopfsteinpflaster spiegelglatt. | The cobbles are as slippery as glass when wet. | سنگفرش وقتی خیس باشد مثل آینه لیز است.
+Ich habe mir das Knie aufgeschürft. | I grazed my knee. | زانویم خراشیده شد.
+Die reflektierenden Streifen machen dich gut sichtbar. | The reflective strips make you easy to see. | نوارهای شب‌رنگ باعث می‌شوند خوب دیده شوی.
+Frühjahrsputz für das Rad ist längst überfällig. | The bike is long overdue for a spring clean. | وقت تمیزکاری بهاره‌ی دوچرخه خیلی وقت است گذشته.
+die Fahrradtasche | the pannier | خورجین دوچرخه
+der Dynamo | the dynamo | دینام
+der Fahrradständer | the bike stand | جک دوچرخه
+der Reflektor | the reflector | شب‌نما
+die Fahrradwerkstatt | the bike repair shop | دوچرخه‌سازی
+das Trikot | the cycling jersey | پیراهن دوچرخه‌سواری
+die Fahrradstraße | the street where bikes have priority | خیابان ویژه‌ی دوچرخه
+das Rad in die Bahn mitnehmen | to take the bike on the train | دوچرخه را با قطار بردن
+die Bremsen nachstellen | to adjust the brakes | ترمزها را تنظیم کردن
+beim Abbiegen den Arm ausstrecken | to stick your arm out when turning | موقع پیچیدن دست را دراز کردن
+aus dem Sattel gehen | to stand up on the pedals | از زین بلند شدن و رکاب زدن
+sich auf den Sattel schwingen | to hop on your bike | پریدن روی زین
+Radelst du heute ins Büro? | Are you cycling to the office today? | امروز با دوچرخه می‌روی اداره؟
+Halt mal an, mein Schnürsenkel hängt in der Kette. | Stop a moment, my shoelace is caught in the chain. | وایسا، بند کفشم لای زنجیر رفته.
+Mein Fahrrad hat schon bessere Tage gesehen. | My bike has seen better days. | دوچرخه‌ام دوران خوشش را پشت سر گذاشته.
+An der roten Ampel müssen auch Radfahrer halten. | Cyclists have to stop at red lights too. | دوچرخه‌سوارها هم باید پشت چراغ قرمز بایستند.

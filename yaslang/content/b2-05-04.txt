@@ -1,0 +1,112 @@
+# Essen & Kochen | Food & Cooking
+## Backen | Baking
+der Hefeteig | the yeast dough | خمیر مخمری
+der Mürbeteig | the shortcrust pastry | خمیر تارت
+der Rührteig | the cake batter | مایهٔ کیک
+der Blätterteig | the puff pastry | خمیر هزارلا
+das Backpulver | the baking powder | بکینگ پودر
+das Natron | the bicarbonate of soda | جوش شیرین
+die Trockenhefe | the dried yeast | مخمر خشک
+der Puderzucker | the icing sugar | پودر قند
+der Vanillezucker | the vanilla sugar | شکر وانیلی
+die Kuvertüre | the cooking chocolate | شکلات روکش
+der Zuckerguss | the icing | روکش شکری
+die Streusel | the crumble topping | خرده‌خمیر ترد روی کیک
+die Glasur | the glaze | لعاب روی شیرینی
+der Tortenboden | the cake base | کف کیک
+die Springform | the springform tin | قالب کمربندی
+das Backblech | the baking tray | سینی فر
+das Backpapier | the baking paper | کاغذ روغنی
+der Teigschaber | the dough scraper | لیسک
+die Kruste | the crust | پوستهٔ نان
+die Krume | the crumb | مغز نان
+der Sauerteig | the sourdough | خمیرترش
+das Gebäck | the pastries | شیرینی و نان‌قندی
+der Napfkuchen | the ring cake | کیک قالب حلقه‌ای
+den Teig kneten | to knead the dough | خمیر را ورز دادن
+den Teig gehen lassen | to let the dough rise | گذاشتن تا خمیر ور بیاید
+die Form einfetten | to grease the tin | قالب را چرب کردن
+Mehl sieben | to sieve flour | آرد الک کردن
+die Eier trennen | to separate the eggs | زرده و سفیده را جدا کردن
+Butter schaumig rühren | to cream the butter | کره را زدن تا پوک شود
+das Mehl unterheben | to fold in the flour | آرد را آرام قاطی کردن
+die Sahne steif schlagen | to whip the cream | خامه را فرم دادن
+Kekse ausstechen | to cut out biscuits | با کاتر بیسکویت درآوردن
+den Kuchen aus der Form stürzen | to turn the cake out of the tin | کیک را از قالب برگرداندن
+den Kuchen auskühlen lassen | to let the cake cool | گذاشتن تا کیک خنک شود
+die Torte mit Früchten belegen | to top the cake with fruit | روی کیک میوه چیدن
+goldbraun backen | to bake until golden brown | تا طلایی شدن پختن
+die Stäbchenprobe machen | to do the skewer test | با خلال تست پخت کردن
+bei Umluft backen | to bake with the fan on | با فن فر پختن
+auf der mittleren Schiene | on the middle shelf | در طبقهٔ وسط فر
+den Teig dritteln | to divide the dough into three | خمیر را سه قسمت کردن
+die Brötchen mit Ei bestreichen | to brush the rolls with egg | روی نان‌ها تخم‌مرغ مالیدن
+die Masse in die Form füllen | to pour the mixture into the tin | مایه را داخل قالب ریختن
+Zimt darüberstreuen | to sprinkle cinnamon over it | رویش دارچین پاشیدن
+im Ofen zusammenfallen | to collapse in the oven | در فر خوابیدن
+Der Kuchen ist in der Mitte noch roh. | The cake is still raw in the middle. | وسط کیک هنوز خام است.
+Der Teig klebt an den Fingern. | The dough is sticking to my fingers. | خمیر به انگشت‌ها می‌چسبد.
+Mein Hefeteig will einfach nicht aufgehen. | My yeast dough just won't rise. | خمیرم اصلاً ور نمی‌آید.
+Das ist kalter Kaffee. | That's old news. | این که حرف کهنه است.
+Nichts als Krümel übrig. | Nothing but crumbs left. | فقط خرده‌هایش مانده.
+Die gehen weg wie warme Semmeln. | They're selling like hot cakes. | مثل نان داغ می‌فروشند.
+Er hat kleine Brötchen gebacken. | He had to climb down and be modest. | کوتاه آمد و دست‌وپایش را جمع کرد.
+Das kriegen wir schon gebacken. | We'll manage it. | از پسش برمی‌آییم.
+Das ist das Sahnehäubchen obendrauf. | That's the icing on the cake. | این دیگر آخرِ خوشی است.
+Man kann nicht alles haben. | You can't have your cake and eat it. | هم خدا و هم خرما نمی‌شود.
+Er will ein Stück vom Kuchen abhaben. | He wants a slice of the pie. | او هم سهمی از این سفره می‌خواهد.
+Das Rezept ist idiotensicher. | The recipe is foolproof. | این دستور ردخور ندارد.
+Der Ofen ist aus. | That's the end of it. | دیگر تمام شد.
+Ich bin eine totale Backniete. | I'm totally hopeless at baking. | در شیرینی‌پزی پاک بی‌استعدادم.
+Frisch gebacken schmeckt es am besten. | It tastes best fresh out of the oven. | تازه از فر درآمده‌اش خوشمزه‌تر است.
+Das ganze Haus duftet nach Zimt. | The whole house smells of cinnamon. | تمام خانه بوی دارچین گرفته.
+Heute backe ich einen Marmorkuchen. | Today I'm baking a marble cake. | امروز کیک مرمری می‌پزم.
+Wann muss der Kuchen aus dem Ofen? | When does the cake need to come out? | کیک کی باید از فر دربیاید؟
+Stell dir den Wecker, sonst verbrennt er. | Set a timer or it'll burn. | ساعت بگذار وگرنه می‌سوزد.
+Mach die Ofentür nicht zu früh auf. | Don't open the oven door too early. | در فر را زود باز نکن.
+Die Zutaten sollten Zimmertemperatur haben. | The ingredients should be at room temperature. | مواد باید هم‌دمای محیط باشند.
+Beim Backen muss man genau abwiegen. | With baking you have to weigh precisely. | در شیرینی‌پزی باید دقیق وزن کرد.
+Die Plätzchen sind zu dunkel geworden. | The biscuits have gone too dark. | شیرینی‌ها زیادی برشته شدند.
+Der Boden ist steinhart geworden. | The base has gone rock hard. | کف کیک مثل سنگ شده.
+Das Brot ist außen knusprig und innen saftig. | The bread is crispy outside and moist inside. | نان بیرونش ترد و داخلش نرم و آبدار است.
+Kann man den Teig auch einfrieren? | Can the dough be frozen too? | خمیر را هم می‌شود فریز کرد؟
+Der Teig muss eine Stunde im Kühlschrank ruhen. | The dough has to rest in the fridge for an hour. | خمیر باید یک ساعت در یخچال بماند.
+Ich nehme weniger Zucker, als im Rezept steht. | I use less sugar than the recipe says. | کمتر از مقدار دستور شکر می‌ریزم.
+Ohne Ei hält der Teig schlecht zusammen. | Without egg the dough doesn't hold together well. | بدون تخم‌مرغ خمیر خوب به هم نمی‌چسبد.
+Zum Geburtstag backe ich dir eine Torte. | I'll bake you a cake for your birthday. | برای تولدت کیک می‌پزم.
+Darf ich die Schüssel auslecken? | Can I lick the bowl? | می‌شود کاسه را لیس بزنم؟
+Die Füllung läuft an den Seiten heraus. | The filling is oozing out at the sides. | مواد داخلش از کناره‌ها بیرون می‌زند.
+Ein Stück Kuchen geht immer. | There's always room for a slice of cake. | برای یک تکه کیک همیشه جا هست.
+Vor Weihnachten stehe ich stundenlang in der Küche. | Before Christmas I spend hours in the kitchen. | قبل از کریسمس ساعت‌ها در آشپزخانه‌ام.
+Der Bäcker nimmt noch echten Sauerteig. | The baker still uses real sourdough. | نانوا هنوز خمیرترش واقعی استفاده می‌کند.
+Die Teigmenge reicht für zwei Bleche. | There's enough dough for two trays. | این مقدار خمیر برای دو سینی کافی است.
+Lass die Brötchen noch zehn Minuten drin. | Leave the rolls in for ten more minutes. | بگذار نان‌ها ده دقیقهٔ دیگر بمانند.
+Am Ende kommt ein Klecks Sahne drauf. | A dollop of cream goes on at the end. | آخر سر یک قاشق خامه رویش می‌گذاریم.
+der Kuchenteller | the cake plate | بشقاب کیک
+der Tortenheber | the cake slice | کاردک کیک
+die Muffinform | the muffin tin | قالب مافین
+das Nudelholz | the rolling pin | وردنه
+die Backmischung | the cake mix | پودر کیک آماده
+die Buttercreme | the buttercream | کرم کره‌ای
+der Lebkuchen | the gingerbread | نان زنجبیلی
+der Käsekuchen | the cheesecake | چیزکیک
+der Zwetschgenkuchen | the plum cake | کیک آلو
+die Hefeschnecke | the yeast bun | نان حلزونی
+der Teigling | the dough piece | چانهٔ خمیر
+die Backzeit | the baking time | زمان پخت در فر
+der Vorteig | the starter dough | خمیرمایهٔ اولیه
+die Prise Salz nicht vergessen | to remember the pinch of salt | یادت نرود نوک قاشق نمک
+Muster in den Teig ritzen | to score patterns into the dough | روی خمیر طرح انداختن
+den Kuchen mit Puderzucker bestäuben | to dust the cake with icing sugar | روی کیک پودر قند الک کردن
+Schokolade im Wasserbad schmelzen | to melt chocolate over hot water | شکلات را بن‌ماری آب کردن
+das Weizenmehl | the wheat flour | آرد گندم
+das Roggenbrot | the rye bread | نان چاودار
+die Plätzchendose | the biscuit tin | قوطی شیرینی
+der Spritzbeutel | the piping bag | قیف خامه‌زنی
+das Nussgebäck | the nut pastry | شیرینی گردویی
+die Torte verzieren | to decorate the cake | کیک را تزیین کردن
+den Teig abgedeckt stehen lassen | to leave the dough covered | خمیر را روپوشیده گذاشتن
+die Hefe in lauwarmer Milch auflösen | to dissolve the yeast in lukewarm milk | مخمر را در شیر ولرم حل کردن
+Selbstgebackenes kommt immer gut an. | Home baking always goes down well. | شیرینی خانگی همیشه طرفدار دارد.
+Hast du den Kuchen selbst gemacht? | Did you make the cake yourself? | کیک را خودت درست کردی؟
+Der Rand ist schon angebrannt. | The edge is already burnt. | لبه‌اش سوخته.

@@ -1,0 +1,106 @@
+# Wohnen & Haushalt | Home & Household
+## Umzug | Moving House
+der Umzugswagen | the removal van | ماشین اسباب‌کشی
+das Umzugsunternehmen | the removal company | شرکت حمل اثاثیه
+der Möbelpacker | the removal man | کارگر اسباب‌کشی
+der Umzugskarton | the moving box | کارتن اسباب‌کشی
+das Klebeband | the packing tape | چسب نواری
+die Luftpolsterfolie | the bubble wrap | پلاستیک حباب‌دار
+die Sackkarre | the sack truck | چرخ دستی بار
+der Tragegurt | the carrying strap | تسمه‌ی حمل بار
+das Halteverbotsschild | the no-parking sign | تابلوی توقف ممنوع
+die Ummeldung | the change of address registration | ثبت نشانی جدید
+das Einwohnermeldeamt | the residents' registration office | اداره‌ی ثبت سکونت
+der Nachsendeauftrag | the mail forwarding order | درخواست ارسال نامه‌ها به نشانی جدید
+die Wohnungsübergabe | the handover of the flat | تحویل خانه
+das Übergabeprotokoll | the handover report | صورت‌جلسه‌ی تحویل
+der Zählerstand | the meter reading | رقم کنتور
+der Umzugshelfer | the moving helper | کمک‌دست اسباب‌کشی
+der Transportschaden | the damage in transit | آسیب حین حمل‌ونقل
+die Haftpflichtversicherung | the liability insurance | بیمه‌ی مسئولیت مدنی
+der Möbellift | the furniture lift | بالابر اثاثیه
+die Schönheitsreparatur | the cosmetic repair | تعمیرات ظاهری هنگام تخلیه
+Kartons packen | to pack boxes | کارتن‌ها را بستن
+die Kisten beschriften | to label the boxes | روی کارتن‌ها نوشتن
+die Möbel auseinanderbauen | to take the furniture apart | اسباب و مبلمان را باز کردن
+das Bett wieder aufbauen | to put the bed back together | تخت را دوباره سر هم کردن
+einen Transporter mieten | to hire a van | وانت اجاره کردن
+ein Angebot einholen | to get a quote | استعلام قیمت گرفتن
+ausmisten, bevor man packt | to clear out before packing | قبل از بستن وسایل، خرت‌وپرت‌ها را دور ریختن
+den Sperrmüll anmelden | to book a bulky waste collection | برای بردن زباله‌ی حجیم نوبت گرفتن
+sich beim Amt ummelden | to register your new address | نشانی جدید را در اداره ثبت کردن
+den Internetanschluss mitnehmen | to transfer your internet connection | اینترنت را به خانه‌ی جدید منتقل کردن
+den Strom anmelden | to set up the electricity account | برق خانه را به نام خود کردن
+die Schlüssel übergeben | to hand over the keys | کلیدها را تحویل دادن
+die Wohnung besenrein hinterlassen | to leave the flat swept clean | خانه را جاروکرده تحویل دادن
+die Löcher zuspachteln | to fill the holes | سوراخ‌های دیوار را بتونه کردن
+die Wände weißeln | to whitewash the walls | دیوارها را سفید کردن
+alles ordnungsgemäß dokumentieren | to document everything properly | همه‌چیز را درست ثبت کردن
+beim Tragen mit anpacken | to lend a hand with the carrying | در جابه‌جایی بار کمک کردن
+sich einen Bruch heben | to do yourself an injury lifting | از بلند کردن بار فتق گرفتن
+in die neue Wohnung einziehen | to move into the new flat | به خانه‌ی جدید نقل‌مکان کردن
+von zu Hause ausziehen | to move out of your parents' home | از خانه‌ی پدری مستقل شدن
+Sonderurlaub für den Umzug beantragen | to apply for moving leave | برای اسباب‌کشی مرخصی ویژه گرفتن
+die Zelte abbrechen | to pack up and leave | بار و بندیل را جمع کردن و رفتن
+auf gepackten Koffern sitzen | to be all packed and ready to go | چمدان‌به‌دست آماده‌ی رفتن بودن
+mit Sack und Pack | with bag and baggage | با تمام دار و ندار
+ein Fass ohne Boden | a bottomless pit | چاه بی‌ته
+Das Chaos ist perfekt. | It's complete chaos. | بلبشوی کامل است.
+Wir haben das im Handumdrehen geschafft. | We got it done in no time. | در یک چشم به هم زدن تمامش کردیم.
+Alles ging drunter und drüber. | Everything was topsy-turvy. | همه‌چیز قروقاطی شد.
+Viele Hände, schnelles Ende. | Many hands make light work. | یک دست صدا ندارد.
+Mir tun alle Knochen weh. | Every bone in my body aches. | تمام استخوان‌هایم درد می‌کند.
+Hast du am Samstag Zeit zum Schleppen? | Are you free on Saturday to help carry stuff? | شنبه وقت داری بیایی بار ببریم؟
+Die Pizza geht auf mich. | The pizza's on me. | پیتزا مهمان من.
+Vorsicht, da ist Geschirr drin! | Careful, there's crockery in there! | مواظب باش، توش ظرف است!
+Fass mal da drüben mit an. | Grab hold of that end. | آن سرش را تو بگیر.
+Auf drei heben wir an. | We lift on three. | با شماره‌ی سه بلند می‌کنیم.
+Der Schrank passt nicht durch die Tür. | The wardrobe won't fit through the door. | کمد از در رد نمی‌شود.
+Wir müssen das Sofa hochkant tragen. | We'll have to carry the sofa on its side. | باید کاناپه را عمودی ببریم.
+Wo soll die Kiste hin? | Where does this box go? | این کارتن را کجا بگذارم؟
+Stell das erst mal in den Flur. | Put it in the hall for now. | فعلاً بگذارش توی راهرو.
+Ich finde den Wasserkocher nicht. | I can't find the kettle. | کتری برقی را پیدا نمی‌کنم.
+In welchem Karton sind die Ladekabel? | Which box are the charging cables in? | سیم‌های شارژر توی کدام کارتن است؟
+Haben wir die Zähler abgelesen? | Have we read the meters? | کنتورها را خواندیم؟
+Die Schlüssel gebe ich morgen ab. | I'm handing the keys in tomorrow. | کلیدها را فردا تحویل می‌دهم.
+Wann bekomme ich die Kaution zurück? | When will I get my deposit back? | ودیعه‌ام کی برمی‌گردد؟
+Der Kratzer war schon vorher da. | The scratch was already there. | این خط از قبل بود.
+Bitte tragen Sie das ins Protokoll ein. | Please note that in the report. | لطفاً این را در صورت‌جلسه بنویسید.
+Wir ziehen Ende des Monats um. | We're moving at the end of the month. | آخر ماه اسباب‌کشی داریم.
+Der Umzug hat mich ein Vermögen gekostet. | The move cost me a fortune. | اسباب‌کشی برایم خیلی آب خورد.
+Kannst du mir die neue Adresse schicken? | Can you send me your new address? | نشانی جدیدت را برایم می‌فرستی؟
+Meine Anschrift hat sich geändert. | My address has changed. | نشانی‌ام عوض شده است.
+Habt ihr euch schon eingelebt? | Have you settled in yet? | جا افتاده‌اید؟
+Wir leben noch zwischen Kartons. | We're still living out of boxes. | هنوز وسط کارتن‌ها زندگی می‌کنیم.
+Nie wieder ziehe ich im Hochsommer um. | I'm never moving in midsummer again. | دیگر هرگز وسط تابستان اسباب‌کشی نمی‌کنم.
+Der Möbelwagen steht im Stau. | The removal van is stuck in traffic. | ماشین اثاثیه در ترافیک گیر کرده.
+Wir haben den Umzug von der Steuer abgesetzt. | We claimed the move against tax. | هزینه‌ی اسباب‌کشی را از مالیات کم کردیم.
+Der Arbeitgeber übernimmt die Umzugskosten. | The employer is covering the moving costs. | هزینه‌ی جابه‌جایی را کارفرما می‌دهد.
+die Meldebescheinigung | the certificate of residence | گواهی سکونت
+die Wohnungsgeberbestätigung | the landlord's confirmation of residence | تأییدیه‌ی سکونت از موجر
+die Endreinigung | the final clean | نظافت نهایی
+die Entrümpelung | the house clearance | خالی کردن خانه از وسایل اضافی
+das Lagerabteil | the storage unit | انبار اجاره‌ای
+die Packliste | the packing list | فهرست وسایل بسته‌بندی‌شده
+die Umzugspauschale | the flat-rate moving allowance | کمک‌هزینه‌ی مقطوع اسباب‌کشی
+das Übergangsquartier | the temporary accommodation | محل اقامت موقت
+der Tapetenwechsel | the change of scenery | تغییر آب‌وهوا
+der Neuanfang | the fresh start | شروع دوباره
+die Eingewöhnung | the settling in | جا افتادن در محیط تازه
+ins Ausland übersiedeln | to relocate abroad | به خارج کوچ کردن
+die Möbel zwischenlagern | to put the furniture into storage | مبلمان را موقتاً انبار کردن
+die alten Sachen verschenken | to give away your old things | وسایل قدیمی را بخشیدن
+den Umzug minutiös planen | to plan the move down to the minute | اسباب‌کشی را دقیق و موبه‌مو برنامه‌ریزی کردن
+zerbrechliche Sachen gut einwickeln | to wrap fragile things well | وسایل شکستنی را خوب پیچیدن
+die Waschmaschine abklemmen | to disconnect the washing machine | لوله‌ها و برق لباس‌شویی را جدا کردن
+den Kühlschrank rechtzeitig abtauen | to defrost the fridge in good time | یخچال را به‌موقع برفک‌زدایی کردن
+die Bank über die neue Adresse informieren | to notify the bank of your new address | نشانی جدید را به بانک اطلاع دادن
+bei den Nachbarn klingeln und sich vorstellen | to ring the neighbours' bells and introduce yourself | زنگ همسایه‌ها را زدن و خود را معرفی کردن
+der Umzugsstress | the stress of moving | فشار و استرس اسباب‌کشی
+die Küche ausbauen und mitnehmen | to take out the kitchen and bring it with you | آشپزخانه را باز کردن و با خود بردن
+den Briefkasten neu beschriften | to put your name on the new letterbox | اسم را روی صندوق پستی جدید نوشتن
+Kommt der Transporter durch die Einfahrt? | Will the van get through the driveway? | وانت از ورودی رد می‌شود؟
+Pack das Wichtigste in eine separate Tasche. | Put the essentials in a separate bag. | وسایل ضروری را در یک کیف جدا بگذار.
+Wir sind gerade erst hergezogen. | We've only just moved here. | تازه به این‌جا نقل‌مکان کرده‌ایم.
+Irgendwas geht beim Umzug immer kaputt. | Something always gets broken in a move. | در اسباب‌کشی همیشه یک چیزی می‌شکند.
+Wir haben viel zu viel Kram. | We've got far too much stuff. | خیلی زیادی خرت‌وپرت داریم.

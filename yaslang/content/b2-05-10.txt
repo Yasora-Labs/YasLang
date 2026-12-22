@@ -1,0 +1,109 @@
+# Essen & Kochen | Food & Cooking
+## Fleisch & Fisch | Meat & Fish
+das Rindfleisch | the beef | گوشت گاو
+das Schweinefleisch | the pork | گوشت خوک
+das Lammfleisch | the lamb | گوشت بره
+das Geflügel | the poultry | گوشت ماکیان
+die Hähnchenbrust | the chicken breast | سینهٔ مرغ
+die Hähnchenkeule | the chicken leg | ران مرغ
+das Hackfleisch | the minced meat | گوشت چرخ‌کرده
+das Kotelett | the chop | گوشت دنده‌دار
+das Filet | the fillet | فیله
+die Haxe | the knuckle | ماهیچه
+die Leber | the liver | جگر
+die Niere | the kidney | قلوه
+der Speck | the bacon | بیکن
+der Aufschnitt | the cold cuts | کالباس ورقه‌ای
+der Lachs | the salmon | ماهی آزاد
+die Forelle | the trout | ماهی قزل‌آلا
+der Kabeljau | the cod | ماهی روغن
+der Thunfisch | the tuna | ماهی تن
+der Hering | the herring | شاه‌ماهی
+die Sardine | the sardine | ساردین
+die Garnele | the prawn | میگو
+die Muschel | the mussel | صدف
+die Gräte | the fishbone | تیغ ماهی
+die Schuppen | the scales | فلس
+die Sehne | the sinew | زردپی
+die Fettschicht | the layer of fat | لایهٔ چربی
+der Knochen | the bone | استخوان
+die Metzgerei | the butcher's | قصابی
+die Fischtheke | the fish counter | پیشخوان ماهی
+das Fleisch durchbraten | to cook the meat through | گوشت را کامل پختن
+ein Steak medium braten | to cook a steak medium | استیک را نیم‌پز پختن
+den Fisch ausnehmen | to gut the fish | شکم ماهی را خالی کردن
+die Gräten entfernen | to remove the bones from the fish | تیغ‌های ماهی را درآوردن
+das Fett wegschneiden | to trim off the fat | چربی را جدا کردن
+das Fleisch in Streifen schneiden | to cut the meat into strips | گوشت را نواری بریدن
+das Hackfleisch krümelig braten | to brown the mince until crumbly | گوشت چرخ‌کرده را تفت دادن تا دانه‌دانه شود
+Frikadellen formen | to shape meatballs | کوفته‌قلقلی درست کردن
+das Hähnchen marinieren | to marinate the chicken | مرغ را مزه‌دار کردن
+die Spieße auf den Grill legen | to put the skewers on the grill | سیخ‌ها را روی منقل گذاشتن
+rohes Fleisch getrennt lagern | to store raw meat separately | گوشت خام را جدا نگه داشتن
+Fleisch auftauen lassen | to let the meat defrost | گذاشتن تا یخ گوشت باز شود
+den Fisch räuchern | to smoke fish | ماهی را دودی کردن
+artgerecht gehalten werden | to be raised in species-appropriate conditions | در شرایط مناسب گونه پرورش یافتن
+aus Wildfang stammen | to be wild-caught | صید طبیعی بودن
+aus Zuchtbetrieben kommen | to come from fish farms | پرورشی بودن
+ein Tier schächten | to slaughter an animal ritually | دام را ذبح شرعی کردن
+zart wie Butter sein | to be as tender as butter | مثل حلوا نرم بودن
+Das Fleisch ist zäh wie Leder. | The meat is as tough as old boots. | گوشت مثل لاستیک سفت است.
+Das ist mir wurscht. | I don't give a hoot. | برایم مهم نیست.
+Er will mich nur durch den Kakao ziehen. | He's just taking the mickey out of me. | فقط می‌خواهد دستم بیندازد.
+Da ist er wie ein Fisch im Wasser. | He's in his element there. | آنجا مثل ماهی در آب است.
+Sie ist stumm wie ein Fisch. | She won't say a word. | لام تا کام حرف نمی‌زند.
+Das ist weder Fisch noch Fleisch. | It's neither one thing nor the other. | نه رومی روم است نه زنگی زنگ.
+kleine Fische sein | to be small fry | خرده‌پا بودن
+Ich habe Schwein gehabt. | I got lucky. | شانس آوردم.
+Das Hähnchen ist innen noch rosa. | The chicken is still pink inside. | داخل مرغ هنوز صورتی است.
+Geflügel muss immer ganz durchgegart sein. | Poultry must always be cooked right through. | گوشت مرغ باید همیشه کاملاً بپزد.
+Hackfleisch sollte am selben Tag verbraucht werden. | Mince should be used the same day. | گوشت چرخ‌کرده را باید همان روز مصرف کرد.
+Der Fisch riecht nicht mehr frisch. | The fish doesn't smell fresh any more. | ماهی دیگر بوی تازگی نمی‌دهد.
+Frischer Fisch hat klare Augen. | Fresh fish has clear eyes. | ماهی تازه چشم‌های شفافی دارد.
+Vorsicht, da könnten noch Gräten drin sein. | Careful, there might still be bones in it. | مواظب باش، شاید هنوز تیغ داشته باشد.
+Wie möchten Sie Ihr Steak? | How would you like your steak? | استیکتان چقدر پخته باشد؟
+Gut durch, bitte. | Well done, please. | کاملاً پخته، لطفاً.
+Innen darf es ruhig noch rosa sein. | It can still be pink inside. | وسطش می‌تواند هنوز صورتی باشد.
+Ein halbes Kilo Gulasch vom Rind, bitte. | Half a kilo of beef for goulash, please. | نیم کیلو گوشت خورشتی گاو لطفاً.
+Drehen Sie mir das Fleisch bitte durch den Wolf? | Could you mince the meat for me, please? | گوشت را برایم چرخ می‌کنید؟
+Würden Sie den Fisch filetieren? | Would you fillet the fish? | ماهی را فیله می‌کنید؟
+Ist das Fleisch halal? | Is the meat halal? | این گوشت حلال است؟
+Ich esse kein Schweinefleisch. | I don't eat pork. | من گوشت خوک نمی‌خورم.
+Ist in der Wurst Schwein drin? | Is there pork in the sausage? | در این سوسیس گوشت خوک هست؟
+Das Lamm war butterzart. | The lamb was beautifully tender. | گوشت بره خیلی لطیف بود.
+Der Lachs ist mir zu trocken geraten. | My salmon came out too dry. | ماهی آزادم زیادی خشک شد.
+Vom Grill schmeckt es einfach am besten. | It just tastes best off the grill. | کبابی‌اش چیز دیگری است.
+Die Kohle ist noch nicht richtig durchgeglüht. | The charcoal isn't properly glowing yet. | زغال هنوز خوب گر نگرفته.
+Leg noch ein paar Würstchen auf. | Put a few more sausages on. | چند تا سوسیس دیگر بگذار.
+Freitags gibt es bei uns oft Fisch. | We often have fish on Fridays. | جمعه‌ها اغلب ماهی داریم.
+Ich esse immer seltener Fleisch. | I eat meat less and less often. | روزبه‌روز کمتر گوشت می‌خورم.
+Gutes Fleisch hat eben seinen Preis. | Good meat has its price. | گوشت خوب قیمت خودش را دارد.
+Die Überfischung der Meere ist ein großes Problem. | Overfishing of the seas is a big problem. | صید بی‌رویهٔ دریاها مشکل بزرگی است.
+Achte auf das Siegel für nachhaltigen Fang. | Look for the sustainable fishing label. | به نشان صید پایدار دقت کن.
+Der Metzger hat mir die Knochen für die Brühe mitgegeben. | The butcher gave me the bones for stock. | قصاب استخوان‌ها را برای آب‌گوشت به من داد.
+Lass das Steak kurz vor dem Braten Zimmertemperatur annehmen. | Let the steak come to room temperature before frying. | بگذار استیک قبل از سرخ کردن هم‌دمای محیط شود.
+Dafür braucht man eine richtig heiße Pfanne. | You need a really hot pan for that. | برای این کار تابهٔ حسابی داغ لازم است.
+die Lammschulter | the lamb shoulder | سردست بره
+die Entenbrust | the duck breast | سینهٔ اردک
+der Truthahn | the turkey | بوقلمون
+die Wachtel | the quail | بلدرچین
+das Kalbfleisch | the veal | گوشت گوساله
+die Rinderbrühe | the beef broth | آب گوشت گاو
+die Frikadelle | the meat patty | کتلت گوشت
+die Bratwurst | the fried sausage | سوسیس کبابی
+der Kaviar | the caviar | خاویار
+der Stör | the sturgeon | ماهی خاویاری
+der Karpfen | the carp | ماهی کپور
+der Zander | the pike-perch | ماهی سوف
+die Krabbe | the crab | خرچنگ
+der Tintenfisch | the squid | ماهی مرکب
+die Fischstäbchen | the fish fingers | فیش‌فینگر
+Beim Fisch löst sich die Panade ab. | The breadcrumbs are coming off the fish. | روکش سوخاری ماهی دارد کنده می‌شود.
+das Fleisch klopfen | to tenderise the meat | گوشت را بیفتک‌کوب زدن
+das Rippchen | the spare rib | دندهٔ کبابی
+die Pastete | the pâté | پاته
+das Räucherfleisch | the smoked meat | گوشت دودی
+den Braten mit Bratensaft übergießen | to baste the roast | آب گوشت را روی کباب ریختن
+Die Wurst ist in der Pfanne aufgeplatzt. | The sausage burst in the pan. | سوسیس در تابه ترکید.
+Der Braten fällt fast vom Knochen. | The meat is almost falling off the bone. | گوشت دارد از استخوان جدا می‌شود.
+Gibt es den Fisch auch ohne Haut? | Can I get the fish without the skin? | ماهی بدون پوست هم دارید؟

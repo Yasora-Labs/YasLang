@@ -1,0 +1,102 @@
+# Gefühle & Persönlichkeit | Feelings & Personality
+## Charakter | Character
+die Zuverlässigkeit | reliability | قابل‌اعتماد بودن
+die Ehrlichkeit | honesty | صداقت
+die Großzügigkeit | generosity | دست‌ودل‌بازی
+die Hartnäckigkeit | persistence | سماجت
+die Sturheit | stubbornness | یک‌دندگی
+die Eitelkeit | vanity | خودپسندی
+der Geiz | stinginess | خساست
+die Geduld | patience | صبر و حوصله
+das Einfühlungsvermögen | empathy | قدرت همدلی
+das Selbstbewusstsein | self-confidence | اعتمادبه‌نفس
+die Schüchternheit | shyness | کم‌رویی
+die Aufgeschlossenheit | open-mindedness | روشن‌فکری و پذیرا بودن
+die Gewissenhaftigkeit | conscientiousness | وظیفه‌شناسی
+die Schlagfertigkeit | quick-wittedness | حاضرجوابی
+die Charakterstärke | strength of character | قوت شخصیت
+die Macke | quirk | اخلاق عجیب‌وغریب
+der Draufgänger | daredevil | آدم بی‌کله و نترس
+die Frohnatur | cheerful soul | آدم خوش‌مشرب
+der Miesepeter | grouch | آدم غرغرو و بدعنق
+ein dickes Fell haben | to be thick-skinned | پوست‌کلفت بودن
+gut mit Menschen umgehen können | to be good with people | مردم‌دار بودن
+auf andere Rücksicht nehmen | to be considerate of others | ملاحظه‌ی دیگران را کردن
+zu seinem Wort stehen | to keep your word | سر قول خود ماندن
+Verantwortung übernehmen | to take responsibility | مسئولیت پذیرفتن
+sich in den Vordergrund drängen | to push yourself into the limelight | خود را جلو انداختن
+kein Blatt vor den Mund nehmen | to not mince your words | رک و بی‌پرده حرف زدن
+sein Licht unter den Scheffel stellen | to hide your light under a bushel | توانایی‌های خود را پنهان کردن
+das Herz am rechten Fleck haben | to have your heart in the right place | خوش‌قلب بودن
+mit beiden Beinen auf dem Boden stehen | to have your feet firmly on the ground | واقع‌بین بودن
+über seinen eigenen Schatten springen | to overcome your own inhibitions | پا روی عادت خود گذاشتن
+sich leicht beeinflussen lassen | to be easily influenced | زود تحت تأثیر قرار گرفتن
+andere vorschnell verurteilen | to judge others too quickly | زود درباره‌ی دیگران قضاوت کردن
+Fehler offen eingestehen | to admit mistakes openly | رک و راست اشتباه خود را پذیرفتن
+einen starken Willen besitzen | to be strong-willed | اراده‌ی قوی داشتن
+Humor beweisen | to show a sense of humour | اهل شوخی بودن را نشان دادن
+zu Übertreibungen neigen | to tend to exaggerate | اهل اغراق بودن
+nichts auf sich sitzen lassen | to not take anything lying down | هیچ حرفی را بی‌جواب نگذاشتن
+über Leichen gehen | to stop at nothing | برای رسیدن به هدف از هیچ‌چیز نگذشتن
+jemanden um den Finger wickeln | to wrap someone around your little finger | کسی را روی انگشت خود چرخاندن
+es faustdick hinter den Ohren haben | to be a sly one | هفت‌خط بودن
+Er ist eine ehrliche Haut. | He's an honest soul. | آدم صاف و ساده‌ای است.
+Sie ist ein echtes Arbeitstier. | She's a real workhorse. | واقعاً خستگی‌ناپذیر کار می‌کند.
+Er ist ein Morgenmuffel. | He's grumpy in the mornings. | صبح‌ها بداخلاق است.
+Sie ist mit allen Wassern gewaschen. | She knows every trick in the book. | هزارتا چم‌وخم بلد است.
+Er ist ein Hansdampf in allen Gassen. | He's into everything. | توی هر سوراخی سرک می‌کشد.
+Sie ist eine graue Maus. | She's a bit of a wallflower. | آدم بی‌سروصدا و کم‌پیدایی است.
+Er hat eine lange Leitung. | He's slow on the uptake. | دوزاری‌اش دیر می‌افتد.
+Sie lässt sich nicht in die Karten schauen. | She keeps her cards close to her chest. | دستش را رو نمی‌کند.
+Er ist ein Fähnchen im Wind. | He changes with every wind. | حزبِ باد است.
+Sie ist ein Sonnenschein. | She's a ray of sunshine. | مثل آفتاب دلگرم‌کننده است.
+Er ist ein Pfennigfuchser. | He's a penny-pincher. | آدم ناخن‌خشکی است.
+Sie hat Haare auf den Zähnen. | She's a tough customer. | زبانِ تندوتیزی دارد.
+Er ist ein Schlitzohr. | He's a crafty devil. | آدم آب‌زیرکاهی است.
+Auf ihn ist immer Verlass. | You can always count on him. | همیشه می‌شود رویش حساب کرد.
+Wie würdest du dich selbst beschreiben? | How would you describe yourself? | خودت را چطور توصیف می‌کنی؟
+Was schätzt du an deinen Freunden am meisten? | What do you value most in your friends? | در دوستانت بیشتر از همه چه چیزی را قدر می‌دانی؟
+Ich bin eher ein Einzelgänger. | I'm more of a loner. | من بیشتر آدم تنهایی‌ام.
+Ich neige dazu, alles zu zerdenken. | I tend to overthink everything. | عادت دارم همه‌چیز را زیادی سبک‌سنگین کنم.
+Geduld ist nicht gerade meine Stärke. | Patience isn't exactly my strong point. | صبر خیلی هم نقطه‌ی قوت من نیست.
+Er kann keine Kritik vertragen. | He can't take criticism. | تاب شنیدن انتقاد را ندارد.
+Sie drängt anderen nie ihre Meinung auf. | She never forces her opinion on others. | هیچ‌وقت نظرش را به دیگران تحمیل نمی‌کند.
+Er ist zu gutmütig und wird oft ausgenutzt. | He's too good-natured and often taken advantage of. | زیادی خوش‌قلب است و اغلب از او سوءاستفاده می‌شود.
+Hinter seiner rauen Schale steckt ein weicher Kern. | Underneath that rough exterior he's a softie. | پشت ظاهر خشنش دل نرمی دارد.
+Wer sie zum ersten Mal trifft, hält sie oft für arrogant. | People meeting her for the first time often think she's arrogant. | کسی که بار اول می‌بیندش، اغلب فکر می‌کند متکبر است.
+Er ist mit dem Alter milder geworden. | He's mellowed with age. | با بالا رفتن سن ملایم‌تر شده.
+Sie sagt, was sie denkt, auch wenn es unbequem ist. | She says what she thinks, even when it's awkward. | حرف دلش را می‌زند، حتی اگر خوشایند نباشد.
+Ich kann schlecht Nein sagen. | I'm bad at saying no. | نه گفتن برایم سخت است.
+Er ist von Natur aus neugierig. | He's curious by nature. | ذاتاً کنجکاو است.
+Sie bleibt auch unter Druck besonnen. | She stays level-headed even under pressure. | حتی زیر فشار هم سنجیده رفتار می‌کند.
+Seine Unpünktlichkeit ist sprichwörtlich. | His lateness is proverbial. | دیر آمدنش زبانزد است.
+Ich halte mich für einen aufrichtigen Menschen. | I consider myself a sincere person. | خودم را آدم روراستی می‌دانم.
+Charakter zeigt sich erst in schwierigen Zeiten. | Character only shows in hard times. | شخصیت آدم در روزهای سخت معلوم می‌شود.
+Sie hat eine gewinnende Art. | She has a winning way about her. | رفتار دل‌نشینی دارد.
+Er spielt sich gern auf. | He likes to throw his weight around. | دوست دارد خودی نشان بدهد.
+Du bist viel zu nachgiebig mit ihm. | You give in to him far too easily. | زیادی در برابرش کوتاه می‌آیی.
+Ich mag Leute, die über sich selbst lachen können. | I like people who can laugh at themselves. | از آدم‌هایی خوشم می‌آید که می‌توانند به خودشان بخندند.
+zuvorkommend | obliging and courteous | مؤدب و خوش‌خدمت
+tollpatschig | clumsy | دست‌وپاچلفتی
+wankelmütig | fickle | دمدمی‌مزاج
+nachtragend | unforgiving | کینه‌توز
+ausgeglichen | even-tempered | متعادل
+weltoffen | cosmopolitan in outlook | پذیرای دنیا و فرهنگ‌های دیگر
+pflichtbewusst | dutiful | مسئولیت‌شناس
+hinterhältig | underhand | آب‌زیرکاه و بدخواه
+bodenständig | down-to-earth | خاکی و بی‌ادعا
+eigensinnig | wilful | خودرأی
+gesellig | sociable | اهل معاشرت
+verschlossen | reserved | تودار
+unbekümmert | carefree | بی‌خیال
+wissbegierig | eager to learn | تشنه‌ی یادگیری
+feinfühlig | sensitive to others | ظریف‌طبع و حساس
+die Weitsicht | foresight | دوراندیشی
+die Gutgläubigkeit | gullibility | زودباوری
+jedem nach dem Mund reden | to tell everyone what they want to hear | مطابق میل هر کسی حرف زدن
+Zivilcourage zeigen | to show the courage to speak up | شجاعت مدنی نشان دادن
+Er ist ein Sturkopf. | He's pig-headed. | آدم کله‌شقی است.
+Sie tut keiner Fliege etwas zuleide. | She wouldn't hurt a fly. | آزارش به مورچه هم نمی‌رسد.
+Er macht gern aus allem ein Drama. | He likes to turn everything into a drama. | دوست دارد از هر چیزی ماجرا بسازد.
+Welche Eigenschaft würdest du gern ablegen? | Which trait would you like to get rid of? | دوست داری کدام خصلتت را کنار بگذاری؟
+So kenne ich dich gar nicht. | That's not like you at all. | این روی تو را ندیده بودم.

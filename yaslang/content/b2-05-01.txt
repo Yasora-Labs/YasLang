@@ -1,0 +1,110 @@
+# Essen & Kochen | Food & Cooking
+## Lebensmittel | Groceries
+das Grundnahrungsmittel | the staple food | مادهٔ غذایی اصلی
+die Konserve | the tinned food | کنسرو
+die Tiefkühlkost | the frozen food | مواد غذایی منجمد
+das Mindesthaltbarkeitsdatum | the best-before date | تاریخ «بهترین زمان مصرف»
+das Verbrauchsdatum | the use-by date | تاریخ انقضا
+das Haltbarmittel | the preservative | مادهٔ نگهدارنده
+der Zusatzstoff | the additive | مادهٔ افزودنی
+die Zutatenliste | the list of ingredients | فهرست مواد تشکیل‌دهنده
+das Vollkornprodukt | the wholegrain product | محصول سبوس‌دار
+die Hülsenfrucht | the pulse | حبوبات
+das Milchprodukt | the dairy product | فراوردهٔ لبنی
+der Aufstrich | the spread | خوراک مالیدنی روی نان
+die Fertigpackung | the pre-packed item | کالای بسته‌بندی‌شده
+das Großgebinde | the bulk pack | بستهٔ عمده
+die Eigenmarke | the own brand | برند خود فروشگاه
+die Nachfüllpackung | the refill pack | بستهٔ یدکی
+der Vorrat | the supply | ذخیره
+das Leergut | the empties | بطری‌های خالی مرجوعی
+der Pfandbon | the deposit receipt | رسید پول ودیعهٔ بطری
+die Frischetheke | the fresh food counter | پیشخوان مواد تازه
+Vorräte anlegen | to stock up on supplies | آذوقه ذخیره کردن
+die Regale auffüllen | to restock the shelves | قفسه‌ها را دوباره پر کردن
+auf das Haltbarkeitsdatum achten | to check the date on the packaging | به تاریخ مصرف دقت کردن
+das Kleingedruckte auf der Packung lesen | to read the small print on the pack | نوشته‌های ریز روی بسته را خواندن
+einen Einkaufszettel schreiben | to write a shopping list | لیست خرید نوشتن
+den Wocheneinkauf erledigen | to do the weekly shop | خرید هفتگی را انجام دادن
+Lebensmittel verschwenden | to waste food | مواد غذایی را هدر دادن
+etwas kühl und trocken lagern | to store something in a cool, dry place | چیزی را در جای خشک و خنک نگه داشتن
+die Kühlkette unterbrechen | to break the cold chain | زنجیرهٔ سرما را قطع کردن
+beim Einkaufen auf den Preis schauen | to watch the prices when shopping | موقع خرید حواس به قیمت بودن
+etwas im Angebot kaufen | to buy something on offer | چیزی را با تخفیف خریدن
+etwas auf Vorrat kaufen | to buy something to have in stock | چیزی را برای ذخیره خریدن
+Pfandflaschen zurückbringen | to take back deposit bottles | بطری‌های ودیعه‌دار را پس دادن
+die Verpackung aufreißen | to rip open the packaging | بسته‌بندی را پاره کردن
+etwas vor dem Verfall retten | to save something before it goes off | چیزی را پیش از خراب شدن نجات دادن
+aus der Region stammen | to be locally produced | محصول همان منطقه بودن
+ohne Gentechnik hergestellt sein | to be produced without genetic engineering | بدون دستکاری ژنتیکی تولید شدن
+im Überfluss vorhanden sein | to be available in abundance | به‌وفور موجود بودن
+den Gürtel enger schnallen | to tighten one's belt | کمربندها را سفت بستن
+Das geht ganz schön ins Geld. | That really adds up. | این حسابی خرج برمی‌دارد.
+Das ist reine Abzocke! | That's a total rip-off! | این که دیگر سرگردنه است!
+Das ist ja fast geschenkt. | That's practically free. | این که تقریباً مفت است.
+Der Kühlschrank ist gähnend leer. | The fridge is completely empty. | تو یخچال پرنده پر نمی‌زند.
+Ich habe nichts mehr im Haus. | I've got nothing left in the house. | دیگر هیچی تو خانه ندارم.
+Die Preise sind durch die Decke gegangen. | Prices have gone through the roof. | قیمت‌ها سر به فلک کشیده.
+Das kannst du getrost vergessen, das ist abgelaufen. | Forget it, it's past its date. | ولش کن، تاریخش گذشته.
+Wir sind versorgt bis zum Gehtnichtmehr. | We're stocked up to the eyeballs. | تا دلت بخواهد آذوقه داریم.
+Ich habe mich beim Einkaufen völlig verzettelt. | I completely lost track while shopping. | موقع خرید حسابی حواسم پرت شد.
+Da hast du ein Schnäppchen gemacht. | You got a real bargain there. | خرید مفتی کردی.
+Mit knurrendem Magen sollte man nicht einkaufen. | You shouldn't shop on an empty stomach. | آدم نباید با شکم گرسنه خرید برود.
+Das Zeug hält ewig. | That stuff lasts forever. | این چیز انگار خراب‌شدنی نیست.
+Ich muss noch schnell was besorgen. | I need to quickly pick something up. | باید سریع یک چیزی بگیرم.
+Die Milch hat einen Stich. | The milk has turned slightly. | شیر کمی ترش شده.
+Was soll ich dir mitbringen? | What shall I bring you? | چی برایت بیاورم؟
+Haben wir noch genug Eier da? | Do we still have enough eggs? | هنوز تخم‌مرغ کافی داریم؟
+Schreib Hefe mit auf den Zettel. | Put yeast on the list too. | مخمر را هم تو لیست بنویس.
+Wo finde ich bitte die Kichererbsen? | Excuse me, where can I find the chickpeas? | ببخشید، نخود کجاست؟
+Die Nudeln sind leider ausverkauft. | I'm afraid the pasta is sold out. | متأسفانه ماکارونی تمام شده.
+Kommt die Lieferung heute noch? | Is the delivery still coming today? | محمولهٔ امروز هنوز می‌رسد؟
+Haben Sie das auch in einer größeren Packung? | Do you have this in a bigger pack too? | این را در بستهٔ بزرگ‌تر هم دارید؟
+Ist das Produkt laktosefrei? | Is this product lactose-free? | این محصول بدون لاکتوز است؟
+Kann Spuren von Nüssen enthalten. | May contain traces of nuts. | ممکن است مقدار بسیار کمی آجیل داشته باشد.
+Nach dem Öffnen im Kühlschrank aufbewahren. | Refrigerate after opening. | پس از باز کردن در یخچال نگهداری شود.
+Innerhalb von drei Tagen verbrauchen. | Use within three days. | ظرف سه روز مصرف شود.
+Der Joghurt ist seit gestern abgelaufen. | The yoghurt went out of date yesterday. | ماست از دیروز تاریخش گذشته.
+Ich kaufe lieber lose Ware, um Müll zu vermeiden. | I prefer buying loose goods to avoid waste. | برای کم شدن زباله ترجیح می‌دهم فله بخرم.
+Seit die Preise gestiegen sind, vergleiche ich viel mehr. | Since prices went up, I compare much more. | از وقتی قیمت‌ها بالا رفته خیلی بیشتر مقایسه می‌کنم.
+Die Bio-Eier sind mir ehrlich gesagt zu teuer. | To be honest, the organic eggs are too expensive for me. | راستش تخم‌مرغ ارگانیک برایم زیادی گران است.
+An der Kasse gibt es nur noch Kartenzahlung. | It's card payment only at this till. | در این صندوق فقط با کارت می‌شود پرداخت کرد.
+Könnten Sie mir bitte dreihundert Gramm abwiegen? | Could you weigh out three hundred grams for me, please? | می‌شود لطفاً سیصد گرم برایم بکشید؟
+Darf es ein bisschen mehr sein? | Is it all right if it's a bit over? | کمی بیشتر بشود اشکالی ندارد؟
+Die Lieferung ist unvollständig angekommen. | The delivery arrived incomplete. | سفارش ناقص رسیده است.
+Ich würde das gern reklamieren, die Dose ist verbeult. | I'd like to return this; the tin is dented. | می‌خواهم این را برگردانم، قوطی‌اش قُر شده.
+Der Supermarkt wirft abends vieles weg. | The supermarket throws a lot away in the evening. | سوپرمارکت شب‌ها خیلی چیزها را دور می‌ریزد.
+Frische Ware kommt immer dienstags rein. | Fresh stock always comes in on Tuesdays. | جنس تازه همیشه سه‌شنبه‌ها می‌آید.
+Bevor du neu kaufst, schau in die Vorratskammer. | Before buying more, look in the pantry. | قبل از اینکه دوباره بخری، انبار را نگاه کن.
+das Speiseöl | the cooking oil | روغن خوراکی
+der Essig | the vinegar | سرکه
+das Paniermehl | the breadcrumbs | پودر سوخاری
+die Haferflocken | the oat flakes | پرک جو دوسر
+der Würfelzucker | the sugar cubes | قند
+das Tomatenmark | the tomato purée | رب گوجه‌فرنگی
+die Speisestärke | the cornflour | نشاستهٔ خوراکی
+die Brühwürfel | the stock cubes | قالب‌های عصاره
+der Reisvorrat | the rice supply | ذخیرهٔ برنج
+die Kichererbsen aus der Dose | the tinned chickpeas | نخود کنسروی
+eine Packung Butter | a pack of butter | یک بسته کره
+ein Netz Zwiebeln | a net of onions | یک توری پیاز
+ein Bund Petersilie | a bunch of parsley | یک دسته جعفری
+ein Becher Sahne | a pot of cream | یک لیوان خامه
+eine Tube Senf | a tube of mustard | یک تیوب خردل
+ein Glas Honig | a jar of honey | یک شیشه عسل
+ein Sack Kartoffeln | a sack of potatoes | یک گونی سیب‌زمینی
+eine Stange Lauch | a leek | یک ساقه تره‌فرنگی
+Die Butter ist schon wieder teurer geworden. | Butter has gone up again. | کره باز گران‌تر شده.
+Reicht das Brot noch bis Montag? | Will the bread last until Monday? | نان تا دوشنبه می‌رسد؟
+Ich habe die Hälfte im Laden vergessen. | I left half of it in the shop. | نصف خریدها را در مغازه جا گذاشتم.
+das Lebensmittelgeschäft | the grocer's | خواربارفروشی
+der Unverpacktladen | the zero-waste shop | فروشگاه بدون بسته‌بندی
+den Kühlschrank auffüllen | to fill up the fridge | یخچال را پر کردن
+die Einkaufstüten schleppen | to lug the shopping bags | کیسه‌های خرید را به‌زور بردن
+Lebensmittel an die Tafel spenden | to donate food to the food bank | مواد غذایی به بانک غذا اهدا کردن
+etwas aufbrauchen | to use something up | چیزی را تا ته مصرف کردن
+Der Reis geht zur Neige. | We're running low on rice. | برنج دارد ته می‌کشد.
+Ohne Liste vergesse ich die Hälfte. | Without a list I forget half of it. | بدون لیست نصف چیزها یادم می‌رود.
+Kannst du auf dem Heimweg Brot holen? | Can you pick up some bread on the way home? | سر راه برگشت نان می‌گیری؟
+Riech mal an der Sahne, ist die noch gut? | Smell the cream, is it still all right? | خامه را بو کن ببین هنوز سالم است؟
+Die Dosen halten sich jahrelang. | Tins keep for years. | قوطی‌ها سال‌ها می‌مانند.

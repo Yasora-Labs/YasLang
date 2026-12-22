@@ -1,0 +1,96 @@
+# Reisen & Verkehr | Travel & Transport
+## Hotel & Unterkunft | Hotel & Lodging
+die Unterkunft | the accommodation | محل اقامت
+die Rezeption | the reception desk | پذیرش
+das Doppelzimmer | the double room | اتاق دونفره
+das Einzelzimmer | the single room | اتاق یک‌نفره
+das Zweibettzimmer | the twin room | اتاق دوتخته‌ی جدا
+die Ferienwohnung | the holiday flat | آپارتمان اقامتی
+die Pension | the guesthouse | مهمان‌سرا
+die Jugendherberge | the youth hostel | خوابگاه جوانان
+der Mehrbettraum | the dormitory | اتاق چندتخته
+die Halbpension | half board | اقامت با دو وعده غذا
+die Vollpension | full board | اقامت با سه وعده غذا
+das Frühstücksbuffet | the breakfast buffet | بوفه‌ی صبحانه
+die Kurtaxe | the visitor's tax | عوارض گردشگری
+die Schlüsselkarte | the key card | کارت درِ اتاق
+der Zimmerservice | room service | سرویس داخل اتاق
+das Zimmermädchen | the chambermaid | خانم نظافتچی اتاق
+die Minibar | the minibar | یخچال کوچک اتاق
+das Zustellbett | the extra bed | تخت اضافه
+der Meerblick | the sea view | چشم‌انداز دریا
+ein Zimmer reservieren | to reserve a room | اتاق رزرو کردن
+an der Rezeption einchecken | to check in at reception | در پذیرش ثبت ورود کردن
+das Zimmer räumen | to vacate the room | اتاق را تخلیه کردن
+den Meldeschein ausfüllen | to fill in the registration form | فرم ثبت مشخصات را پر کردن
+kostenlos stornieren | to cancel free of charge | بدون هزینه لغو کردن
+um eine Woche verlängern | to extend by a week | یک هفته تمدید کردن
+sich beim Empfang beschweren | to complain at the front desk | در پذیرش شکایت کردن
+die Handtücher wechseln | to change the towels | حوله‌ها را عوض کردن
+das Bett beziehen | to make up the bed with fresh linen | ملافه‌ی تخت را کشیدن
+eine Nacht dranhängen | to add on a night | یک شب دیگر هم ماندن
+ein Upgrade bekommen | to get an upgrade | ارتقای اتاق گرفتن
+den Weckdienst bestellen | to request a wake-up call | سرویس بیدارباش خواستن
+das Gepäck unterstellen | to leave your luggage | چمدان را امانت گذاشتن
+privat vermieten | to rent out privately | خصوصی اجاره دادن
+bei Freunden unterkommen | to stay with friends | پیش دوستان ماندن
+kein Auge zutun | not to sleep a wink | پلک روی هم نگذاشتن
+wie ein Murmeltier schlafen | to sleep like a log | مثل خرس خوابیدن
+ab vom Trubel liegen | to be away from the hustle and bustle | دور از شلوغی بودن
+Hier lässt es sich aushalten. | One could get used to this. | اینجا بد نمی‌گذرد.
+Da fühlt man sich wie zu Hause. | You feel right at home there. | آدم احساس می‌کند خانه‌ی خودش است.
+Das war sein Geld nicht wert. | It wasn't worth the money. | ارزش پولش را نداشت.
+Wir sind ausgebucht. | We're fully booked. | اتاق خالی نداریم.
+Ich habe auf meinen Namen reserviert. | I have a reservation under my name. | به اسم خودم رزرو کرده‌ام.
+Haben Sie noch ein Zimmer frei? | Do you have a room free? | اتاق خالی دارید؟
+Ist das Frühstück im Preis inbegriffen? | Is breakfast included in the price? | صبحانه در قیمت حساب شده؟
+Bis wann muss ich auschecken? | What time do I have to check out? | تا چه ساعتی باید اتاق را تحویل بدهم؟
+Ab wann können wir ins Zimmer? | From what time can we get into the room? | از چه ساعتی می‌توانیم وارد اتاق شویم؟
+Wie lautet das WLAN-Passwort? | What's the Wi-Fi password? | رمز وای‌فای چیست؟
+Gibt es einen Parkplatz am Haus? | Is there parking on the premises? | خود هتل پارکینگ دارد؟
+Könnte ich ein ruhigeres Zimmer bekommen? | Could I have a quieter room? | می‌شود یک اتاق ساکت‌تر به من بدهید؟
+Können Sie uns ein Taxi rufen? | Could you call us a taxi? | می‌شود برایمان تاکسی بگیرید؟
+Dürfen wir den Hund mitbringen? | May we bring the dog? | می‌توانیم سگمان را هم بیاوریم؟
+Wann wird das Frühstück serviert? | What time is breakfast served? | صبحانه چه ساعتی سرو می‌شود؟
+Kann ich einen späten Check-out bekommen? | Could I have a late check-out? | می‌شود دیرتر اتاق را تحویل بدهم؟
+Das Zimmer geht zur Straße raus. | The room faces the street. | اتاق رو به خیابان است.
+Die Dusche wird nicht warm. | The shower won't get hot. | دوش آب گرم ندارد.
+Im Bad schimmelt es. | There's mould in the bathroom. | حمام کپک زده.
+Die Heizung lässt sich nicht abstellen. | The heating won't turn off. | شوفاژ خاموش نمی‌شود.
+Die Wände sind dünn wie Papier. | The walls are paper-thin. | دیوارها مثل کاغذ نازک‌اند.
+Nebenan wird bis nachts gefeiert. | People next door party into the night. | اتاق بغلی تا نصف شب بزن‌وبکوب دارند.
+Das Bett ist viel zu durchgelegen. | The mattress sags far too much. | تشک تخت حسابی فرو رفته.
+Die Bettwäsche war nicht frisch. | The bed linen wasn't clean. | ملافه‌ها تمیز نبودند.
+Mein Schlüssel funktioniert nicht. | My key doesn't work. | کلیدم کار نمی‌کند.
+Es wurde zweimal abgebucht. | I've been charged twice. | دو بار از حسابم برداشت شده.
+Diese Position auf der Rechnung verstehe ich nicht. | I don't understand this item on the bill. | این ردیف صورت‌حساب را متوجه نمی‌شوم.
+Ich hätte gern eine Quittung für die Firma. | I'd like a receipt for my company. | یک رسید برای شرکت می‌خواهم.
+Der Aufzug ist leider außer Betrieb. | I'm afraid the lift is out of order. | متأسفانه آسانسور خراب است.
+Bitte nicht stören! | Please do not disturb! | لطفاً مزاحم نشوید!
+Die Zimmer werden täglich gereinigt. | The rooms are cleaned daily. | اتاق‌ها هر روز نظافت می‌شوند.
+Rauchen ist in allen Räumen untersagt. | Smoking is prohibited in all rooms. | کشیدن سیگار در تمام اتاق‌ها ممنوع است.
+Der Schlüssel liegt in der Schlüsselbox. | The key is in the key safe. | کلید توی صندوقچه‌ی کلید است.
+Die Endreinigung kostet extra. | The final cleaning costs extra. | نظافت پایانی هزینه‌ی جدا دارد.
+Den Müll bitte vor der Abreise rausbringen. | Please take the rubbish out before you leave. | لطفاً قبل از رفتن زباله‌ها را بیرون ببرید.
+Die Gastgeberin hat uns herzlich empfangen. | Our host gave us a warm welcome. | میزبان با گرمی از ما استقبال کرد.
+Die Lage ist unschlagbar. | The location can't be beaten. | موقعیتش حرف ندارد.
+Zum Strand sind es nur ein paar Schritte. | It's only a few steps to the beach. | تا ساحل چند قدم بیشتر نیست.
+Für eine Nacht reicht es allemal. | It'll certainly do for one night. | برای یک شب کاملاً کافی است.
+Wir hätten gern ein Zimmer mit Balkon. | We'd like a room with a balcony. | یک اتاق بالکن‌دار می‌خواهیم.
+In der Hochsaison sind die Preise gesalzen. | Prices are steep in high season. | در فصل شلوغ قیمت‌ها سرسام‌آور است.
+Außerhalb der Saison bekommt man Rabatt. | You get a discount out of season. | خارج از فصل تخفیف می‌دهند.
+Das Frühstück ließ keine Wünsche offen. | The breakfast left nothing to be desired. | صبحانه چیزی کم نداشت.
+Im Schrank fehlen Kleiderbügel. | There are no hangers in the wardrobe. | در کمد چوب‌لباسی نیست.
+Könnten Sie mir ein Bügeleisen leihen? | Could you lend me an iron? | می‌شود یک اتو به من امانت بدهید؟
+Der Safe im Zimmer lässt sich nicht öffnen. | The safe in the room won't open. | گاوصندوق اتاق باز نمی‌شود.
+Nach Mitternacht kommt man nur mit Code rein. | After midnight you can only get in with a code. | بعد از نیمه‌شب فقط با رمز می‌شود وارد شد.
+der Hotelpage | the porter | پیشخدمت حمل چمدان
+das Kopfkissen | the pillow | بالش
+die Buchungsplattform | the booking platform | سامانه‌ی رزرو
+ein Zimmer kurzfristig buchen | to book a room at short notice | دقیقه‌ی آخر اتاق گرفتن
+die Koffer aufs Zimmer bringen | to take the bags up to the room | چمدان‌ها را به اتاق بردن
+den Schlüssel abgeben | to hand in the key | کلید را تحویل دادن
+im Preis nachlassen | to knock something off the price | از قیمت کم کردن
+Könnten wir noch ein Handtuch bekommen? | Could we get another towel? | می‌شود یک حوله‌ی دیگر بدهید؟
+Wir haben die Nacht durchgeschlafen. | We slept right through the night. | تا صبح یک‌سره خوابیدیم.
+Ich kann die Unterkunft nur weiterempfehlen. | I can only recommend the place. | این اقامتگاه را حتماً پیشنهاد می‌کنم.

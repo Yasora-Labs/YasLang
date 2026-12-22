@@ -1,0 +1,105 @@
+# Reisen & Verkehr | Travel & Transport
+## Camping & Outdoor | Camping & Outdoors
+das Zelt | the tent | چادر
+der Schlafsack | the sleeping bag | کیسه‌خواب
+die Isomatte | the sleeping mat | زیرانداز عایق
+die Luftmatratze | the air bed | تشک بادی
+die Zeltplane | the tent canvas | پارچه‌ی چادر
+der Campingkocher | the camping stove | اجاق سفری
+die Stirnlampe | the head torch | چراغ پیشانی
+das Taschenmesser | the pocket knife | چاقوی جیبی
+der Wohnwagen | the caravan | کاروان
+das Wohnmobil | the motorhome | خودروی خانه‌دار
+der Stellplatz | the pitch | جای مخصوص چادر یا کاروان
+die Feuerstelle | the fire pit | جای آتش
+das Lagerfeuer | the campfire | آتش اردو
+die Kühlbox | the cool box | یخدان
+der Wanderrucksack | the hiking rucksack | کوله‌پشتی کوه‌پیمایی
+die Mückenplage | the plague of mosquitoes | هجوم پشه‌ها
+die Zecke | the tick | کنه
+die Blase am Fuß | the blister on the foot | تاول پا
+das Trinkwasser | drinking water | آب آشامیدنی
+ein Zelt aufbauen | to pitch a tent | چادر زدن
+das Zelt abbrechen | to strike camp | چادر را جمع کردن
+die Heringe einschlagen | to hammer in the pegs | میخ‌های چادر را کوبیدن
+wild campen | to camp wild | خارج از کمپ چادر زدن
+im Freien übernachten | to sleep outdoors | زیر آسمان خوابیدن
+Holz sammeln | to gather wood | هیزم جمع کردن
+ein Feuer entfachen | to light a fire | آتش روشن کردن
+das Feuer löschen | to put out the fire | آتش را خاموش کردن
+auf dem Kocher kochen | to cook on the stove | روی اجاق سفری غذا پختن
+eine Wanderung antreten | to set off on a hike | پیاده‌روی کوهستانی را شروع کردن
+den Gipfel erklimmen | to climb to the summit | به قله رسیدن
+dem markierten Pfad folgen | to follow the marked trail | از مسیر علامت‌گذاری‌شده رفتن
+vom Weg abkommen | to stray from the path | از مسیر خارج شدن
+den Proviant einpacken | to pack the provisions | آذوقه برداشتن
+nach Pilzen suchen | to look for mushrooms | دنبال قارچ گشتن
+im See schwimmen | to swim in the lake | در دریاچه شنا کردن
+Müll wieder mitnehmen | to take your rubbish away with you | زباله را با خود برگرداندن
+sich vor Mücken schützen | to protect yourself from mosquitoes | خود را از پشه حفظ کردن
+eine Zecke entfernen | to remove a tick | کنه را درآوردن
+unter freiem Himmel | under the open sky | زیر آسمان باز
+mitten in der Pampa | in the middle of nowhere | وسط ناکجاآباد
+über Stock und Stein | over hill and dale | از کوه و دشت و سنگلاخ
+querfeldein laufen | to walk cross-country | بی‌راهه زدن
+eine Frostbeule sein | to be someone who always feels cold | سرمایی بودن
+Wir kommen ohne Komfort klar. | We manage without home comforts. | بدون امکانات رفاهی هم سر می‌کنیم.
+Ich bin kein Zeltmensch. | I'm not a camping person. | من اهل چادر و این حرف‌ها نیستم.
+Das ist Urlaub vom Feinsten. | That's a holiday at its best. | این یعنی تعطیلات درجه‌یک.
+Die Mücken haben mich zerstochen. | The mosquitoes have eaten me alive. | پشه‌ها سوراخ‌سوراخم کرده‌اند.
+Ich habe gefroren wie ein Schneider. | I was freezing to death. | از سرما داشتم یخ می‌زدم.
+Die Nacht war alles andere als erholsam. | The night was anything but restful. | شب اصلاً آرامش‌بخش نبود.
+Ein Gewitter zieht auf. | A thunderstorm is coming. | دارد رعدوبرق می‌شود.
+Das Zelt steht schief. | The tent is lopsided. | چادر کج ایستاده.
+Es hat durch die Naht reingeregnet. | Rain got in through the seam. | از درز باران آمد تو.
+Der Wind hat unser Vorzelt weggerissen. | The wind tore our awning away. | باد سایبان جلوی چادر را کند و برد.
+Die Gaskartusche ist leer. | The gas cartridge is empty. | کپسول گاز خالی شده.
+Hast du an das Feuerzeug gedacht? | Did you remember the lighter? | فندک را یادت بود؟
+Wo dürfen wir unser Zelt aufschlagen? | Where may we pitch our tent? | کجا می‌توانیم چادر بزنیم؟
+Ist offenes Feuer hier erlaubt? | Are open fires allowed here? | آتش روشن کردن اینجا مجاز است؟
+Gibt es auf dem Platz warme Duschen? | Are there hot showers on the site? | کمپ دوش آب گرم دارد؟
+Kann man das Wasser aus dem Hahn trinken? | Is the tap water safe to drink? | آب این شیر قابل نوشیدن است؟
+Wo können wir Strom anschließen? | Where can we hook up to the electricity? | کجا می‌توانیم برق وصل کنیم؟
+Was kostet ein Stellplatz pro Nacht? | How much is a pitch per night? | هر شب یک جای چادر چقدر است؟
+Ab wann ist Nachtruhe? | What time does quiet time start? | ساعت سکوت شبانه از کی است؟
+Wie lange dauert der Rundweg? | How long does the circular walk take? | مسیر دایره‌ای چقدر طول می‌کشد؟
+Ist der Aufstieg sehr steil? | Is the ascent very steep? | سربالایی خیلی تند است؟
+Haben wir noch genug Wasser dabei? | Do we still have enough water with us? | هنوز آب کافی همراهمان هست؟
+Lass uns umkehren, bevor es dunkel wird. | Let's turn back before it gets dark. | بیا قبل از تاریک شدن برگردیم.
+Zieh feste Schuhe an. | Wear sturdy shoes. | کفش محکم بپوش.
+Nimm lieber eine zweite Schicht mit. | Better take an extra layer. | بهتر است یک لباس اضافه هم ببری.
+Der Wetterbericht meldet Nachtfrost. | The forecast says there'll be a frost overnight. | هواشناسی خبر یخ‌زدگی شبانه داده.
+Bei Waldbrandgefahr ist Grillen untersagt. | Barbecues are banned when there's a risk of forest fire. | وقتی خطر آتش‌سوزی جنگل هست کباب کردن ممنوع است.
+Lebensmittel sollte man nicht offen liegen lassen. | Food shouldn't be left lying around. | خوراکی را نباید روباز رها کرد.
+Im Dunkeln bin ich über eine Zeltschnur gestolpert. | I tripped over a guy rope in the dark. | در تاریکی پایم به طناب چادر گیر کرد.
+Wir haben bis spät am Feuer gesessen. | We sat by the fire until late. | تا دیروقت دور آتش نشستیم.
+Nachts sieht man hier unzählige Sterne. | You can see countless stars here at night. | شب‌ها اینجا بی‌شمار ستاره دیده می‌شود.
+Morgens weckt einen das Vogelgezwitscher. | The birdsong wakes you in the morning. | صبح‌ها صدای پرنده‌ها آدم را بیدار می‌کند.
+Die Ruhe hier ist unbezahlbar. | The peace and quiet here is priceless. | آرامش اینجا را با هیچ‌چیز نمی‌شود عوض کرد.
+Frische Luft macht hungrig. | Fresh air gives you an appetite. | هوای تازه آدم را گرسنه می‌کند.
+Die Dosensuppe schmeckte plötzlich wie ein Festmahl. | Tinned soup suddenly tasted like a feast. | سوپ کنسروی یک‌دفعه مزه‌ی غذای ضیافت می‌داد.
+Wir haben Stockbrot über der Glut gebacken. | We baked twist bread over the embers. | روی زغال، نان چوبی پختیم.
+Der Weg ist nach dem Regen total matschig. | The path is a mudbath after the rain. | بعد از باران راه پر گِل شده.
+Meine Füße sind voller Blasen. | My feet are covered in blisters. | پاهایم پر از تاول است.
+Das Gewicht des Rucksacks unterschätzt man leicht. | It's easy to underestimate the weight of a rucksack. | آدم راحت وزن کوله را دست‌کم می‌گیرد.
+Zum Glück hatten wir eine Plane als Regenschutz. | Luckily we had a tarp as rain cover. | خوشبختانه یک مشمع برای محافظت از باران داشتیم.
+Der Campingplatz ist im August hoffnungslos überfüllt. | The campsite is hopelessly crowded in August. | کمپ در ماه اوت به‌شدت شلوغ است.
+Mit dem Wohnmobil sind wir völlig unabhängig. | With the motorhome we're completely independent. | با ماشین خانه‌دار کاملاً مستقلیم.
+Die Nachbarn haben die halbe Nacht gegrölt. | The neighbours bawled half the night. | همسایه‌های کمپ نصف شب عربده کشیدند.
+Bitte das Grauwasser nur an der Entsorgungsstation ablassen. | Please empty grey water only at the disposal point. | لطفاً آب خاکستری را فقط در محل تخلیه خالی کنید.
+Ein Erste-Hilfe-Set gehört in jeden Rucksack. | A first-aid kit belongs in every rucksack. | بسته‌ی کمک‌های اولیه باید در هر کوله‌ای باشد.
+Ohne Handyempfang sollte man jemandem die Route nennen. | Without phone signal, tell someone your route. | جایی که آنتن نیست باید مسیرت را به کسی خبر بدهی.
+Die Kinder fanden das Zelten das reinste Abenteuer. | The children thought camping was a real adventure. | بچه‌ها چادرنشینی را یک ماجراجویی تمام‌عیار می‌دانستند.
+der Klappstuhl | the folding chair | صندلی تاشو
+das Moskitonetz | the mosquito net | پشه‌بند
+die Wanderstöcke | the walking poles | عصای کوه‌نوردی
+der Kompass | the compass | قطب‌نما
+das Mückenspray | the insect repellent | اسپری ضدپشه
+die Schutzhütte | the mountain shelter | پناهگاه کوهستان
+den Rucksack schultern | to shoulder your rucksack | کوله را روی دوش انداختن
+eine Rast einlegen | to take a rest | توقف کوتاهی برای استراحت کردن
+die Luftmatratze aufpusten | to blow up the air bed | تشک بادی را باد کردن
+Spuren lesen | to read animal tracks | رد پا را خواندن
+Pack die Badehose ein. | Pack your swimming trunks. | مایو یادت نرود.
+Mir knurrt der Magen. | My stomach is rumbling. | شکمم قاروقور می‌کند.
+Wir haben uns im Nebel fast verirrt. | We almost got lost in the fog. | نزدیک بود در مه گم شویم.

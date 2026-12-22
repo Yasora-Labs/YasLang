@@ -1,0 +1,109 @@
+# Reisen & Verkehr | Travel & Transport
+## Bus & Bahn | Bus & Train
+der Fahrplan | the timetable | برنامه‌ی حرکت
+die Verspätung | the delay | تأخیر
+der Anschlusszug | the connecting train | قطار بعدی در مسیر
+das Gleis | the platform | سکو
+der Bahnsteig | the station platform | سکوی ایستگاه
+der Fahrkartenautomat | the ticket machine | دستگاه فروش بلیت
+die Zeitkarte | the season ticket | بلیت دوره‌ای
+die Sitzplatzreservierung | the seat reservation | رزرو صندلی
+der Schienenersatzverkehr | the rail replacement service | اتوبوس جایگزین قطار
+die Zugbindung | the restriction to a specific train | محدودیت بلیت به یک قطار مشخص
+der Zugbegleiter | the train conductor | مأمور قطار
+die Fahrkartenkontrolle | the ticket inspection | کنترل بلیت
+das Großraumabteil | the open-plan carriage | واگن بدون کوپه
+die Gepäckablage | the luggage rack | قفسه‌ی بار
+die Endstation | the terminus | ایستگاه آخر
+das Schwarzfahren | fare dodging | بدون بلیت سوار شدن
+die Oberleitung | the overhead line | سیم برق بالاسری
+der Ruhebereich | the quiet zone | بخش بی‌سروصدای قطار
+der Streik der Lokführer | the train drivers' strike | اعتصاب رانندگان قطار
+eine Fahrkarte lösen | to buy a ticket | بلیت خریدن
+die Fahrkarte entwerten | to validate a ticket | بلیت را باطل کردن
+in die Straßenbahn einsteigen | to get on the tram | سوار تراموا شدن
+am Hauptbahnhof umsteigen | to change at the central station | در ایستگاه مرکزی خط عوض کردن
+den Anschluss verpassen | to miss the connection | به قطار بعدی نرسیدن
+den Zug gerade noch erwischen | to just catch the train | دقیقه‌ی آخر به قطار رسیدن
+Verspätung haben | to be running late | تأخیر داشتن
+ersatzlos ausfallen | to be cancelled with no replacement | بدون جایگزین لغو شدن
+auf offener Strecke stehen bleiben | to stop in the middle of the line | وسط راه متوقف شدن
+außerplanmäßig halten | to make an unscheduled stop | توقف خارج از برنامه کردن
+in umgekehrter Wagenreihung einfahren | to arrive with the coaches in reverse order | با ترتیب واگن برعکس وارد شدن
+das Abo kündigen | to cancel the subscription | اشتراک را لغو کردن
+eine Entschädigung beantragen | to claim compensation | درخواست غرامت کردن
+den Halteknopf drücken | to press the stop button | دکمه‌ی توقف را زدن
+die Türen blockieren | to block the doors | مانع بسته‌شدن درها شدن
+sich an der Halteschlaufe festhalten | to hold on to the strap | دستگیره‌ی آویز را گرفتن
+jemandem den Sitzplatz anbieten | to offer someone your seat | جای خود را به کسی تعارف کردن
+ein Ticket stornieren | to cancel a ticket | بلیت را کنسل کردن
+auf den nächsten Bus ausweichen | to take the next bus instead | به اتوبوس بعدی پناه بردن
+dicht an dicht stehen | to stand packed together | چسبیده به هم ایستادن
+wie die Sardinen in der Büchse | packed like sardines | مثل ساردین توی قوطی
+nur noch Bahnhof verstehen | not to understand a thing | هیچ‌چیز نفهمیدن
+Der Zug ist abgefahren. | That ship has sailed. | دیگر کار از کار گذشته است.
+Die Bahn kommt, wann sie will. | The train turns up whenever it likes. | قطار هر وقت دلش بخواهد می‌آید.
+Mir ist der Bus vor der Nase weggefahren. | The bus pulled off right in front of me. | اتوبوس جلوی چشمم رفت.
+Wir sind auf der Strecke liegen geblieben. | We got stranded on the line. | وسط مسیر ماندیم.
+Das läuft heute alles nach Plan. | Everything's running to plan today. | امروز همه‌چیز طبق برنامه پیش می‌رود.
+Ich bin mit Ach und Krach reingekommen. | I only just squeezed in. | به هر بدبختی‌ای بود خودم را رساندم تو.
+Wir sitzen hier schon eine Ewigkeit fest. | We've been stuck here for ages. | یک عمر است اینجا گیر کرده‌ایم.
+Ich bin beim Schwarzfahren erwischt worden. | I got caught without a ticket. | بدون بلیت گیر افتادم.
+Fährt dieser Bus zum Krankenhaus? | Does this bus go to the hospital? | این اتوبوس به بیمارستان می‌رود؟
+Von welchem Gleis fährt der Zug nach Hamburg? | Which platform does the Hamburg train leave from? | قطار هامبورگ از کدام سکو حرکت می‌کند؟
+Muss ich unterwegs umsteigen? | Do I have to change on the way? | باید بین راه قطار عوض کنم؟
+Gilt das Ticket auch in der U-Bahn? | Is the ticket valid on the underground too? | این بلیت در مترو هم اعتبار دارد؟
+Entschuldigung, das ist mein reservierter Platz. | Excuse me, that's my reserved seat. | ببخشید، این صندلی رزرو من است.
+Kann ich mein Fahrrad mitnehmen? | Can I take my bike on board? | می‌توانم دوچرخه‌ام را بیاورم؟
+Gibt es eine Ermäßigung für Studierende? | Is there a student discount? | برای دانشجوها تخفیف دارد؟
+Wann geht die letzte Bahn? | When does the last train leave? | آخرین قطار کی حرکت می‌کند؟
+Wie oft fährt die Linie fünf? | How often does route five run? | خط پنج هر چند وقت یک‌بار می‌آید؟
+Sollte der Zug nicht längst da sein? | Shouldn't the train have arrived long ago? | قطار نباید خیلی وقت پیش می‌رسید؟
+Könnten Sie mir beim Koffer helfen? | Could you help me with my suitcase? | می‌شود در جابه‌جایی چمدان کمکم کنید؟
+Wo muss ich aussteigen? | Where do I need to get off? | کجا باید پیاده شوم؟
+Können Sie mir Bescheid geben, wenn wir da sind? | Could you let me know when we get there? | وقتی رسیدیم خبرم می‌کنید؟
+Die Fahrkarten, bitte! | Tickets, please! | بلیت‌ها، لطفاً!
+Bitte alle aussteigen, der Zug endet hier. | All change please, this train terminates here. | همه پیاده شوند، قطار اینجا ایستگاه آخرش است.
+Vorsicht an der Bahnsteigkante! | Mind the edge of the platform! | مراقب لبه‌ی سکو باشید!
+Zurückbleiben, bitte! | Stand clear of the doors, please! | از درها فاصله بگیرید، لطفاً!
+Nächster Halt: Marktplatz. | Next stop: Market Square. | ایستگاه بعد: میدان بازار.
+Der Zug verkehrt heute nur bis Mannheim. | Today the train only runs as far as Mannheim. | قطار امروز فقط تا مانهایم می‌رود.
+Wir bitten um Entschuldigung für die Unannehmlichkeiten. | We apologise for any inconvenience. | از مشکل پیش‌آمده پوزش می‌خواهیم.
+Grund dafür ist eine Signalstörung. | This is due to a signal failure. | علتش خرابی علائم راه‌آهن است.
+Es sind Personen im Gleis. | There are people on the tracks. | افرادی روی ریل هستند.
+Der Zug wird heute auf Gleis acht bereitgestellt. | The train will depart from platform eight today. | قطار امروز روی سکوی هشت قرار می‌گیرد.
+Ich sitze im falschen Zug. | I'm on the wrong train. | سوار قطار اشتباهی شده‌ام.
+Mein Handy mit dem Ticket ist gerade ausgegangen. | My phone with the ticket has just died. | گوشی‌ام که بلیت تویش بود همین الان خاموش شد.
+Ich habe meine Jacke im Zug liegen lassen. | I left my jacket on the train. | کاپشنم را در قطار جا گذاشتم.
+Der Automat nimmt keine Scheine an. | The machine won't take notes. | دستگاه اسکناس قبول نمی‌کند.
+Ich brauche eine einfache Fahrt nach Bremen. | I need a single to Bremen. | یک بلیت یک‌طرفه به برمن می‌خواهم.
+Hin und zurück wäre günstiger. | A return would be cheaper. | رفت‌وبرگشت ارزان‌تر درمی‌آید.
+Mit dem Frühbucherrabatt zahlst du fast nur die Hälfte. | With the early-booking discount you pay barely half. | با تخفیف خرید زودهنگام تقریباً نصف قیمت می‌دهی.
+Ich pendle lieber mit der Bahn als im Stau zu stehen. | I'd rather commute by train than sit in traffic. | ترجیح می‌دهم با قطار رفت‌وآمد کنم تا در ترافیک بمانم.
+In der Bahn kann ich wenigstens lesen. | At least I can read on the train. | دست‌کم در قطار می‌توانم مطالعه کنم.
+Das WLAN bricht alle paar Minuten ab. | The Wi-Fi drops every few minutes. | وای‌فای هر چند دقیقه قطع می‌شود.
+Die Klimaanlage ist mal wieder ausgefallen. | The air conditioning has packed up again. | تهویه دوباره از کار افتاده.
+Der Busfahrer hat extra auf mich gewartet. | The bus driver waited especially for me. | راننده‌ی اتوبوس مخصوصاً برایم صبر کرد.
+Wegen der Baustelle wird die Haltestelle verlegt. | The stop is being moved because of the roadworks. | ایستگاه به‌خاطر کارهای عمرانی جابه‌جا می‌شود.
+Die Anschlüsse in Frankfurt werden nicht garantiert. | Connections in Frankfurt are not guaranteed. | رسیدن به قطارهای بعدی در فرانکفورت تضمین نمی‌شود.
+Bei einer Stunde Verspätung bekommt man Geld zurück. | You get money back for an hour's delay. | برای یک ساعت تأخیر پول برمی‌گردانند.
+Ich schaffe es nicht mehr, nimm ruhig den früheren. | I won't make it, go ahead and take the earlier one. | من نمی‌رسم، تو با قطار زودتر برو.
+Am Wochenende fahren die Busse nur stündlich. | At weekends the buses only run hourly. | آخر هفته‌ها اتوبوس فقط ساعتی یک‌بار می‌آید.
+Steig bloß nicht hinten ein, der Wagen wird abgekoppelt. | Don't get on at the back, that coach gets uncoupled. | واگن‌های عقب سوار نشو، جدا می‌شوند.
+Die Rolltreppe ist kaputt, nehmen wir den Aufzug. | The escalator's broken, let's take the lift. | پله‌برقی خراب است، برویم با آسانسور.
+der Liniennetzplan | the route network map | نقشه‌ی خطوط
+die Monatskarte | the monthly pass | بلیت ماهانه
+das Bordbistro | the on-board café | کافه‌ی داخل قطار
+die Weichenstörung | the points failure | خرابی سوزن ریل
+der Nachtzug | the night train | قطار شبانه
+auf dem Gang stehen müssen | to have to stand in the corridor | مجبور شدن در راهرو ایستادن
+den Sparpreis ergattern | to snap up the saver fare | بلیت ارزان را قاپیدن
+in die falsche Richtung fahren | to travel the wrong way | در جهت اشتباه رفتن
+die Notbremse ziehen | to pull the emergency brake | ترمز اضطراری را کشیدن
+jemanden zum Bahnhof bringen | to see someone to the station | کسی را تا ایستگاه رساندن
+Der Zug ist brechend voll. | The train is absolutely crammed. | قطار تا خرخره پر است.
+Ich sitze auf heißen Kohlen. | I'm on tenterhooks. | دل توی دلم نیست.
+Haben Sie eine BahnCard? | Do you have a BahnCard discount card? | کارت تخفیف راه‌آهن دارید؟
+Wird der Anschlusszug auf uns warten? | Will the connecting train wait for us? | قطار بعدی منتظرمان می‌ماند؟
+Hält dieser Zug auch in Göttingen? | Does this train stop at Göttingen too? | این قطار در گوتینگن هم توقف می‌کند؟
+Der Bus hatte sich um eine Viertelstunde verspätet. | The bus was a quarter of an hour late. | اتوبوس یک ربع دیر کرده بود.

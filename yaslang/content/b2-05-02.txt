@@ -1,0 +1,111 @@
+# Essen & Kochen | Food & Cooking
+## Obst & Gemüse | Fruit & Vegetables
+die Aprikose | the apricot | زردآلو
+der Pfirsich | the peach | هلو
+die Pflaume | the plum | آلو
+die Quitte | the quince | به
+die Feige | the fig | انجیر
+der Granatapfel | the pomegranate | انار
+die Dattel | the date | خرما
+die Honigmelone | the honeydew melon | طالبی
+die Johannisbeere | the currant | انگورفرنگی
+die Stachelbeere | the gooseberry | انگور فرنگی خاردار
+die Zuckerrübe | the sugar beet | چغندر قند
+die Rote Bete | the beetroot | چغندر لبویی
+der Kohlrabi | the kohlrabi | کلم قمری
+der Rosenkohl | the Brussels sprouts | کلم بروکسل
+die Aubergine | the aubergine | بادمجان
+die Zucchini | the courgette | کدو سبز
+der Sellerie | the celery | کرفس
+der Fenchel | the fennel | رازیانه
+die Pastinake | the parsnip | هویج سفید
+der Mangold | the chard | برگ چغندر
+der Feldsalat | the lamb's lettuce | کاهوی بره
+die Kresse | the cress | شاهی
+das Kerngehäuse | the core | مغز میوه
+der Kern | the stone | هسته
+die Schale | the peel | پوست میوه
+das Fruchtfleisch | the flesh | گوشت میوه
+das Obst waschen | to wash the fruit | میوه را شستن
+die Schale abziehen | to take the skin off | پوست را کندن
+den Stein entfernen | to remove the stone | هسته را درآوردن
+in Saison sein | to be in season | در فصل خودش بودن
+frisch vom Feld kommen | to come fresh from the field | تازه از مزرعه رسیدن
+Gemüse aus eigenem Anbau | home-grown vegetables | سبزی دست‌کاشت خودمان
+eine Druckstelle haben | to be bruised | لک ضربه داشتن
+faule Stellen wegschneiden | to cut away the rotten bits | قسمت‌های خراب را بریدن
+die Früchte reifen lassen | to let the fruit ripen | گذاشتن تا میوه برسد
+grün geerntet werden | to be picked unripe | کال چیده شدن
+das Gemüse putzen | to trim the vegetables | سبزی را پاک کردن
+Kräuter fein hacken | to chop herbs finely | سبزی را ریز خرد کردن
+die Gurke in Scheiben hobeln | to slice the cucumber thinly | خیار را ورقه‌ورقه رنده کردن
+Beeren pflücken | to pick berries | توت چیدن
+Obst einkochen | to preserve fruit | کمپوت درست کردن
+Gemüse sauer einlegen | to pickle vegetables | ترشی انداختن
+die Ernte einbringen | to bring in the harvest | محصول را برداشت کردن
+ein Kilo Tomaten abwiegen lassen | to have a kilo of tomatoes weighed | دادن تا یک کیلو گوجه بکشند
+die Kerne ausspucken | to spit out the pips | تخمه‌ها را تف کردن
+Obst in mundgerechte Stücke schneiden | to cut fruit into bite-sized pieces | میوه را لقمه‌ای خرد کردن
+Die Banane ist schon ganz braun. | The banana has gone completely brown. | موز کاملاً قهوه‌ای شده.
+Die Avocado ist noch steinhart. | The avocado is still rock hard. | آووکادو هنوز مثل سنگ سفت است.
+Das ist doch für die Katz. | That's a complete waste of effort. | این کار آب در هاون کوبیدن است.
+Damit kannst du keinen Blumentopf gewinnen. | That won't get you anywhere. | با این کار به جایی نمی‌رسی.
+Da haben wir den Salat! | Now we're in a mess! | حالا بیا و درستش کن!
+Er hat mich ausgepresst wie eine Zitrone. | He squeezed me dry. | تا قطرهٔ آخر شیره‌ام را کشید.
+Sie hat Tomaten auf den Augen. | She can't see what's right in front of her. | جلوی پایش را هم نمی‌بیند.
+Das habe ich für einen Apfel und ein Ei bekommen. | I got it for next to nothing. | این را تقریباً مفت خریدم.
+Mit dem ist nicht gut Kirschen essen. | You don't want to get on the wrong side of him. | با او نمی‌شود کنار آمد.
+Alles in Butter, die Ernte war super. | All good, the harvest was great. | همه چیز ردیف است، محصول عالی بود.
+Äpfel mit Birnen vergleichen | to compare apples and oranges | مقایسهٔ دو چیز بی‌ربط
+in den sauren Apfel beißen | to bite the bullet | تن به کار ناخوشایند دادن
+die beleidigte Leberwurst spielen | to be in a huff | قهر کردن و بُغ کردن
+Die Erdbeeren schmecken dieses Jahr nach nichts. | The strawberries taste of nothing this year. | توت‌فرنگی امسال هیچ مزه‌ای ندارد.
+Diese Trauben sind kernlos, oder? | These grapes are seedless, aren't they? | این انگورها بی‌دانه‌اند، نه؟
+Die Kirschen sind zuckersüß. | The cherries are sweet as sugar. | گیلاس‌ها مثل قند شیرین‌اند.
+Darf ich eine Traube probieren? | May I try a grape? | اجازه هست یک دانه انگور بچشم؟
+Wann gibt es wieder deutschen Spargel? | When will there be German asparagus again? | مارچوبهٔ آلمانی دوباره کی می‌آید؟
+Spargel gibt es nur von April bis Juni. | Asparagus is only available from April to June. | مارچوبه فقط از فروردین تا خرداد پیدا می‌شود.
+Die Zwiebeln treiben schon aus. | The onions are already sprouting. | پیازها جوانه زده‌اند.
+Kartoffeln bitte dunkel lagern. | Please store potatoes in the dark. | سیب‌زمینی را لطفاً در جای تاریک نگه دارید.
+Grüne Stellen an Kartoffeln sollte man wegschneiden. | Green patches on potatoes should be cut off. | قسمت‌های سبز سیب‌زمینی را باید برید.
+Wäschst du den Salat oder soll ich? | Are you washing the lettuce, or shall I? | کاهو را تو می‌شویی یا من بشویم؟
+Die Melone klingt hohl, die ist reif. | The melon sounds hollow, it's ripe. | خربزه صدای توخالی می‌دهد، رسیده است.
+Bananen sollte man getrennt von Äpfeln aufbewahren. | Bananas should be kept apart from apples. | موز را بهتر است جدا از سیب نگه داشت.
+Zitrusfrüchte sind reich an Vitamin C. | Citrus fruit is rich in vitamin C. | مرکبات سرشار از ویتامین سی هستند.
+Dieses Gemüse enthält viele Ballaststoffe. | This vegetable contains a lot of fibre. | این سبزی فیبر زیادی دارد.
+Ich esse Paprika am liebsten roh. | I like peppers best raw. | فلفل دلمه‌ای را خام بیشتر دوست دارم.
+Der Brokkoli sollte noch bissfest sein. | The broccoli should still have some bite. | بروکلی باید هنوز کمی سفت باشد.
+Kann man die Schale mitessen? | Can you eat the skin too? | پوستش را هم می‌شود خورد؟
+Sind die Zitronen unbehandelt? | Are the lemons unwaxed? | لیموها بدون مواد شیمیایی‌اند؟
+Der Apfel ist von innen wurmstichig. | The apple has a worm in it. | سیب از تو کرم‌خورده است.
+Nimm lieber die festen Tomaten. | Take the firm tomatoes rather. | بهتر است گوجه‌های سفت را برداری.
+Im Winter greife ich eher zu Kohl und Wurzelgemüse. | In winter I tend to go for cabbage and root vegetables. | زمستان بیشتر سراغ کلم و سبزی‌های ریشه‌ای می‌روم.
+Auf dem Wochenmarkt ist das Obst oft günstiger. | Fruit is often cheaper at the weekly market. | میوه در بازار هفتگی اغلب ارزان‌تر است.
+Die Pfirsiche sind zu reif zum Transportieren. | The peaches are too ripe to transport. | هلوها آن‌قدر رسیده‌اند که نمی‌شود جابه‌جایشان کرد.
+Wir haben so viele Zucchini, dass wir sie verschenken. | We've got so many courgettes we're giving them away. | آن‌قدر کدو داریم که داریم خیرات می‌کنیم.
+Mein Nachbar baut Gurken im Gewächshaus an. | My neighbour grows cucumbers in a greenhouse. | همسایه‌ام در گلخانه خیار می‌کارد.
+Aus überreifen Früchten wird gute Marmelade. | Overripe fruit makes good jam. | از میوه‌های زیادی‌رسیده مربای خوبی درمی‌آید.
+Kinder mögen Gemüse oft nur, wenn es lustig aussieht. | Children often only like vegetables if they look fun. | بچه‌ها اغلب فقط وقتی سبزی بامزه باشد دوستش دارند.
+Fünf Portionen Obst und Gemüse am Tag werden empfohlen. | Five portions of fruit and veg a day are recommended. | روزی پنج وعده میوه و سبزی توصیه می‌شود.
+das Suppengemüse | the soup vegetables | سبزی سوپ
+die Frühlingszwiebel | the spring onion | پیازچه
+die Knoblauchzehe | the garlic clove | حبهٔ سیر
+die Ingwerwurzel | the root ginger | ریشهٔ زنجبیل
+die Kichererbsensprossen | the chickpea sprouts | جوانهٔ نخود
+der Kürbiskern | the pumpkin seed | تخمهٔ کدو
+das Trockenobst | the dried fruit | میوهٔ خشک
+die Sauerkirsche | the sour cherry | آلبالو
+die Maulbeere | the mulberry | توت
+die Berberitze | the barberry | زرشک
+die unreife Pflaume | the unripe plum | گوجه‌سبز
+die Obstschale | the fruit bowl | ظرف میوه
+der Gemüsestand | the vegetable stall | غرفهٔ سبزی‌فروشی
+Schälst du mir bitte eine Orange? | Could you peel me an orange, please? | لطفاً یک پرتقال برایم پوست می‌کنی؟
+die Wassermelone | the watermelon | هندوانه
+die Heidelbeere | the blueberry | بلوبری
+der Spinat | the spinach | اسفناج
+das Obst der Saison | the seasonal fruit | میوهٔ فصل
+das Gemüse im Ofen rösten | to roast the vegetables in the oven | سبزیجات را در فر برشته کردن
+Die Mandarinen lassen sich leicht schälen. | The mandarins are easy to peel. | نارنگی‌ها راحت پوست کنده می‌شوند.
+Iss den Apfel, bevor er schrumpelig wird. | Eat the apple before it goes wrinkly. | سیب را تا چروک نشده بخور.
+Der Spinat fällt beim Kochen total zusammen. | Spinach shrinks right down when cooked. | اسفناج موقع پختن حسابی آب می‌رود.

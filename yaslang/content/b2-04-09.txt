@@ -1,0 +1,99 @@
+# Wohnen & Haushalt | Home & Household
+## Nebenkosten & Hausordnung | Utilities & House Rules
+die Nebenkostenabrechnung | the annual service charge statement | صورت‌حساب سالانه‌ی هزینه‌های جانبی
+die Nachzahlung | the back payment | مبلغ تسویه‌ی بدهی
+die Rückerstattung | the refund | بازپرداخت
+die Vorauszahlung | the advance payment | پیش‌پرداخت
+die Heizkosten | the heating costs | هزینه‌ی گرمایش
+der Stromverbrauch | the electricity consumption | مصرف برق
+die Müllgebühren | the refuse collection charges | عوارض زباله
+die Grundsteuer | the property tax | مالیات ملک
+der Winterdienst | the snow clearing service | خدمات برف‌روبی
+die Treppenhausreinigung | the stairwell cleaning | نظافت راه‌پله
+der Verteilerschlüssel | the apportionment formula | شیوه‌ی سرشکن کردن هزینه‌ها
+der Heizkostenverteiler | the heat cost allocator | کنتور سهم گرمایش
+der Abschlag | the monthly instalment | قسط علی‌الحساب
+der Stromanbieter | the electricity supplier | شرکت تأمین‌کننده‌ی برق
+der Grundpreis | the standing charge | هزینه‌ی ثابت
+der Rundfunkbeitrag | the broadcasting fee | حق اشتراک رادیو و تلویزیون عمومی
+die Nachtruhe | the night-time quiet | سکوت شبانه
+die Mittagsruhe | the midday quiet period | سکوت ظهرگاهی
+die Ruhestörung | the noise disturbance | مزاحمت صوتی
+der Fluchtweg | the escape route | راه فرار اضطراری
+der Fahrradkeller | the bike cellar | انبار دوچرخه
+der Rauchmelder | the smoke detector | آشکارساز دود
+die Abrechnung prüfen | to check the statement | صورت‌حساب را بررسی کردن
+Widerspruch einlegen | to lodge an objection | رسماً اعتراض کردن
+Belege einsehen | to inspect the receipts | اسناد هزینه را دیدن
+die Kosten umlegen | to pass the costs on | هزینه‌ها را بین مستأجرها سرشکن کردن
+die Vorauszahlung anpassen | to adjust the advance payment | مبلغ پیش‌پرداخت را تغییر دادن
+den Zähler ablesen | to read the meter | کنتور را خواندن
+den Anbieter wechseln | to switch supplier | شرکت ارائه‌دهنده را عوض کردن
+per Dauerauftrag zahlen | to pay by standing order | با دستور پرداخت ماهانه پرداختن
+eine Einzugsermächtigung erteilen | to set up a direct debit | مجوز برداشت خودکار دادن
+die Ruhezeiten einhalten | to observe the quiet hours | ساعت سکوت را رعایت کردن
+gegen die Hausordnung verstoßen | to break the house rules | قوانین ساختمان را زیر پا گذاشتن
+Rücksicht auf die Nachbarn nehmen | to be considerate towards the neighbours | مراعات همسایه‌ها را کردن
+sich beim Vermieter beschweren | to complain to the landlord | پیش صاحب‌خانه شکایت کردن
+eine Abmahnung bekommen | to receive a formal warning | اخطار رسمی گرفتن
+die Kehrwoche machen | to do your week of cleaning duty | نظافت هفتگی نوبتی ساختمان را انجام دادن
+den Gehweg streuen | to grit the pavement | روی پیاده‌رو شن یا نمک پاشیدن
+den Hausflur freihalten | to keep the hallway clear | راهروی ساختمان را خالی نگه داشتن
+die Musik auf Zimmerlautstärke drehen | to turn the music down to a reasonable level | صدای موسیقی را تا حد داخل خانه کم کردن
+Strom sparen | to save electricity | در مصرف برق صرفه‌جویی کردن
+die Heizung herunterdrehen | to turn the heating down | شوفاژ را کم کردن
+zu Buche schlagen | to make a dent in your budget | خرج قابل‌توجهی روی دست گذاشتن
+ins Geld gehen | to get expensive | خیلی آب خوردن
+der Hausdrache | the building's battleaxe | همسایه‌ی غرغرو و پاچه‌گیر
+ein Paragrafenreiter | a stickler for rules | مُلانقطیِ قانون
+Das ist ja Wucher! | That's daylight robbery! | این که سر گردنه است!
+Die Kosten laufen uns davon. | Costs are running away with us. | خرج‌ها دارد از دستمان درمی‌رود.
+Wir müssen den Gürtel enger schnallen. | We have to tighten our belts. | باید کمربندها را سفت کنیم.
+Du heizt ja zum Fenster raus. | You're heating the whole street. | داری کوچه را گرم می‌کنی.
+Kann man hier nicht mal in Ruhe schlafen? | Can't a person get any sleep around here? | یعنی نمی‌شود این‌جا یک خواب راحت داشت؟
+Könnten Sie bitte etwas leiser sein? | Could you please be a bit quieter? | می‌شود لطفاً یک کم آرام‌تر باشید؟
+Entschuldigung, das war mir nicht bewusst. | Sorry, I didn't realise. | ببخشید، حواسم نبود.
+Wir feiern am Samstag, es könnte lauter werden. | We're having a party on Saturday, so it might get noisy. | شنبه مهمانی داریم، شاید یک کم سروصدا شود.
+Sonntags wird nicht gebohrt. | No drilling on Sundays. | یکشنبه‌ها دریل‌کاری ممنوع است.
+Bitte keine Fahrräder im Treppenhaus abstellen. | Please don't leave bikes in the stairwell. | لطفاً دوچرخه در راه‌پله نگذارید.
+Die Haustür ist ab 20 Uhr abzuschließen. | The front door must be locked from 8 pm. | درِ ساختمان از ساعت بیست باید قفل شود.
+Das Rauchen im Treppenhaus ist untersagt. | Smoking in the stairwell is prohibited. | سیگار کشیدن در راه‌پله ممنوع است.
+Laut Hausordnung ist das nicht gestattet. | That isn't permitted under the house rules. | طبق قوانین ساختمان این مجاز نیست.
+Wer ist diese Woche mit dem Flur dran? | Who's on hallway duty this week? | این هفته نوبت تمیز کردن راهرو با کیست؟
+Wohin kommt der Biomüll? | Where does the food waste go? | زباله‌ی تر را کجا باید انداخت؟
+Die Papiertonne quillt über. | The paper bin is overflowing. | سطل کاغذ سرریز شده.
+Jemand hat wieder falsch getrennt. | Someone's sorted the rubbish wrongly again. | باز یکی زباله‌ها را اشتباه تفکیک کرده.
+Ich muss dieses Jahr kräftig nachzahlen. | I've got a hefty back payment this year. | امسال باید کلی پول تسویه بدهم.
+Wir bekommen zweihundert Euro zurück. | We're getting two hundred euros back. | دویست یورو پس می‌گیریم.
+Warum sind die Heizkosten so gestiegen? | Why have the heating costs gone up so much? | چرا هزینه‌ی گرمایش این‌قدر بالا رفته؟
+Was genau ist in den Nebenkosten enthalten? | What exactly is included in the service charges? | هزینه‌های جانبی دقیقاً شامل چه چیزهایی است؟
+Ist das Wasser in der Miete inbegriffen? | Is water included in the rent? | پول آب جزو اجاره است؟
+Diese Position darf nicht umgelegt werden. | This item can't be passed on to tenants. | این قلم را نمی‌شود پای مستأجر نوشت.
+Die Abrechnung kam viel zu spät. | The statement arrived far too late. | صورت‌حساب خیلی دیر رسید.
+Bitte überweisen Sie den Betrag bis zum Monatsende. | Please transfer the amount by the end of the month. | لطفاً مبلغ را تا آخر ماه واریز کنید.
+Kann ich das in Raten abstottern? | Can I pay it off bit by bit? | می‌شود کم‌کم و قسطی بدهم؟
+Am Freitag wird das Wasser abgestellt. | The water is being turned off on Friday. | جمعه آب را قطع می‌کنند.
+Nächste Woche werden die Zähler abgelesen. | The meters are being read next week. | هفته‌ی آینده کنتورها را می‌خوانند.
+Bei uns im Haus kennt jeder jeden. | Everyone knows everyone in our building. | در ساختمان ما همه همدیگر را می‌شناسند.
+Reden hilft meistens mehr als ein Anwalt. | Talking usually helps more than a lawyer. | حرف زدن معمولاً بیشتر از وکیل کار راه می‌اندازد.
+die Betriebskosten | the operating costs | هزینه‌های بهره‌برداری
+das Hausgeld | the owners' monthly service charge | شارژ ماهانه‌ی مالکان
+die Instandhaltungsrücklage | the maintenance reserve | ذخیره‌ی تعمیرات ساختمان
+der Mieterverein | the tenants' association | انجمن مستأجران
+die Kilowattstunde | the kilowatt hour | کیلووات‌ساعت
+die Preisgarantie | the price guarantee | تضمین قیمت
+die Mahnung | the payment reminder | اخطار پرداخت
+die Schlichtungsstelle | the arbitration board | مرجع حل اختلاف
+das Gemeinschaftseigentum | the common property | مشاعات
+die Sondernutzung | the exclusive right of use | حق استفاده‌ی اختصاصی
+fristgerecht widersprechen | to object within the deadline | در مهلت مقرر اعتراض کردن
+die Tonnen an die Straße stellen | to put the bins out on the street | سطل‌های زباله را کنار خیابان گذاشتن
+ein Paket für die Nachbarn annehmen | to take in a parcel for the neighbours | بسته‌ی همسایه را تحویل گرفتن
+der Verbrauchsausweis | the energy consumption certificate | گواهی مصرف انرژی
+die Gartenpflegekosten | the garden maintenance costs | هزینه‌ی نگهداری فضای سبز
+den Müll trennen | to separate the rubbish | زباله‌ها را تفکیک کردن
+eine Frist verstreichen lassen | to let a deadline pass | گذاشتن تا مهلت بگذرد
+Da hat sich jemand verrechnet. | Someone's got their sums wrong. | یکی حساب را اشتباه کرده.
+Das geht mir gehörig auf den Keks. | That really gets on my nerves. | این حسابی روی اعصابم است.
+Hängen Sie bitte nichts aus dem Fenster. | Please don't hang anything out of the window. | لطفاً چیزی از پنجره آویزان نکنید.
+Seit wann gilt diese Regelung? | Since when has this rule applied? | این مقررات از کی اجرا می‌شود؟

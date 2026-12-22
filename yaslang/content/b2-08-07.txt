@@ -1,0 +1,87 @@
+# Gesundheit | Health
+## Notfall & Erste Hilfe | Emergency & First Aid
+der Notarzt | the emergency doctor | پزشک اورژانس
+die Notaufnahme | the emergency department | بخش اورژانس
+der Notruf | the emergency call | تماس اضطراری
+die Rettungsleitstelle | the emergency control centre | مرکز اعزام اورژانس
+der Sanitäter | the paramedic | امدادگر
+der Ersthelfer | the first aider | اولین امدادرسان
+die Rettungsdecke | the emergency blanket | پتوی نجات
+der Defibrillator | the defibrillator | دستگاه شوک قلبی
+die stabile Seitenlage | the recovery position | وضعیت ایمن به پهلو
+die Herzdruckmassage | chest compressions | ماساژ قلبی
+die Mund-zu-Mund-Beatmung | mouth-to-mouth resuscitation | تنفس دهان‌به‌دهان
+der Druckverband | the pressure bandage | پانسمان فشاری
+die Gehirnerschütterung | concussion | ضربه‌ی مغزی خفیف
+der Knochenbruch | the broken bone | شکستگی استخوان
+die Verstauchung | the sprain | پیچ‌خوردگی
+die Verbrennung | the burn | سوختگی
+die Vergiftung | poisoning | مسمومیت
+der Schlaganfall | the stroke | سکته‌ی مغزی
+der Herzinfarkt | the heart attack | سکته‌ی قلبی
+der Sonnenstich | sunstroke | آفتاب‌زدگی
+die Unterkühlung | hypothermia | افت دمای بدن
+der Stromschlag | the electric shock | برق‌گرفتگی
+die Platzwunde | the laceration | شکاف پوست بر اثر ضربه
+die Atemwege freimachen | to clear the airway | راه تنفس را باز کردن
+den Puls fühlen | to feel for a pulse | نبض گرفتن
+den Notruf absetzen | to make the emergency call | با اورژانس تماس گرفتن
+die Blutung stillen | to stop the bleeding | خونریزی را بند آوردن
+jemanden wiederbeleben | to resuscitate someone | کسی را احیا کردن
+das Bewusstsein verlieren | to lose consciousness | بی‌هوش شدن
+wieder zu sich kommen | to regain consciousness | به حال آمدن
+sich den Arm brechen | to break your arm | دست خود را شکستن
+sich den Fuß verstauchen | to sprain your ankle | پای خود پیچ خوردن
+sich die Finger verbrennen | to burn your fingers | انگشت خود را سوزاندن
+die Wunde unter Wasser kühlen | to cool the burn under water | سوختگی را زیر آب خنک کردن
+Ruhe bewahren | to keep calm | آرامش خود را حفظ کردن
+jemanden beruhigen | to calm someone down | کسی را آرام کردن
+auf Hilfe warten | to wait for help | منتظر کمک ماندن
+unterlassene Hilfeleistung | failure to render assistance | خودداری از کمک به مصدوم
+jemanden aus der Gefahrenzone bringen | to get someone out of danger | کسی را از محل خطر دور کردن
+in Lebensgefahr schweben | to be in mortal danger | در خطر مرگ بودن
+erste Anzeichen erkennen | to recognise the first signs | نشانه‌های اولیه را تشخیص دادن
+mit Blaulicht fahren | to drive with blue lights flashing | با آژیر و چراغ گردان رفتن
+jede Sekunde zählt | every second counts | هر ثانیه حیاتی است
+einen kühlen Kopf bewahren | to keep a cool head | خونسردی خود را حفظ کردن
+wie ein Häufchen Elend dasitzen | to sit there looking utterly miserable | مثل موش آب‌کشیده و درمانده نشستن
+Er ist umgekippt. | He keeled over. | یکهو ولو شد روی زمین.
+Sie hat sich böse wehgetan. | She's hurt herself badly. | بدجوری آسیب دیده.
+Er blutet wie verrückt. | He's bleeding like mad. | خونش بند نمی‌آید.
+Hilfe, hier liegt jemand bewusstlos! | Help, someone's lying here unconscious! | کمک! یک نفر اینجا بی‌هوش افتاده!
+Rufen Sie sofort einen Krankenwagen! | Call an ambulance immediately! | فوراً آمبولانس خبر کنید!
+Die Notrufnummer ist in ganz Europa die 112. | The emergency number throughout Europe is 112. | شماره‌ی اضطراری در سراسر اروپا ۱۱۲ است.
+Wo genau sind Sie? | Where exactly are you? | دقیقاً کجا هستید؟
+Was ist passiert? | What's happened? | چه اتفاقی افتاده؟
+Wie viele Verletzte gibt es? | How many people are injured? | چند نفر زخمی شده‌اند؟
+Legen Sie nicht auf, bis ich es sage. | Don't hang up until I tell you to. | تا وقتی نگفتم گوشی را قطع نکنید.
+Atmet die Person noch? | Is the person still breathing? | آن شخص هنوز نفس می‌کشد؟
+Er ist nicht ansprechbar. | He's not responding. | جواب نمی‌دهد و واکنشی ندارد.
+Können Sie mich hören? | Can you hear me? | صدایم را می‌شنوید؟
+Bleiben Sie ganz ruhig liegen. | Lie completely still. | کاملاً بی‌حرکت دراز بکشید.
+Nicht bewegen, vielleicht ist der Rücken verletzt. | Don't move them, their back may be injured. | تکانش ندهید، شاید کمرش آسیب دیده باشد.
+Hilfe ist schon unterwegs. | Help is already on the way. | کمک در راه است.
+Ist hier zufällig ein Arzt? | Is there a doctor here by any chance? | اینجا احیاناً پزشک هست؟
+Holen Sie bitte den Verbandskasten aus dem Auto. | Please get the first aid kit from the car. | لطفاً جعبه‌ی کمک‌های اولیه را از ماشین بیاورید.
+Drücken Sie fest auf die Wunde. | Press hard on the wound. | محکم روی زخم فشار بدهید.
+Wir wechseln uns bei der Herzmassage ab. | We'll take turns doing chest compressions. | ماساژ قلبی را نوبتی انجام می‌دهیم.
+Das Kind hat etwas Giftiges verschluckt. | The child has swallowed something poisonous. | بچه چیز سمی قورت داده.
+Sie hat eine heftige allergische Reaktion. | She's having a severe allergic reaction. | واکنش حساسیتی شدیدی نشان داده.
+Sein Gesicht hängt auf einer Seite herunter. | One side of his face is drooping. | یک طرف صورتش افتاده.
+Ich habe plötzlich starke Schmerzen in der Brust. | I suddenly have a bad pain in my chest. | یک‌دفعه درد شدیدی در سینه‌ام پیچیده.
+Mir ist jemand ins Auto gefahren. | Someone has driven into my car. | یک نفر با ماشین به من زد.
+Ich glaube, mein Handgelenk ist gebrochen. | I think my wrist is broken. | فکر کنم مچ دستم شکسته.
+Die Wunde muss wahrscheinlich genäht werden. | The wound will probably need stitches. | زخم احتمالاً بخیه لازم دارد.
+Wann waren Sie zuletzt gegen Tetanus geimpft? | When did you last have a tetanus jab? | آخرین بار کی واکسن کزاز زده‌اید؟
+Bei Feuer keinen Aufzug benutzen. | In case of fire, do not use the lift. | هنگام آتش‌سوزی از آسانسور استفاده نکنید.
+Ziehen Sie vorher den Stecker. | Pull the plug out first. | اول دوشاخه را از برق بکشید.
+Ich habe den Kurs vor Jahren gemacht, aber alles vergessen. | I did the course years ago but I've forgotten everything. | سال‌ها پیش دوره‌اش را دیدم ولی همه‌چیز یادم رفته.
+Lieber einmal zu oft anrufen als zu spät. | Better to call once too often than too late. | بهتر است بی‌مورد زنگ بزنی تا دیر زنگ بزنی.
+die Giftnotrufzentrale | the poison control centre | مرکز اطلاع‌رسانی مسمومیت
+der Rettungshubschrauber | the rescue helicopter | بالگرد امداد
+die Trage | the stretcher | برانکارد
+die Halskrause | the neck brace | گردن‌بند طبی
+die Sirene | the siren | آژیر
+die Schiene anlegen | to apply a splint | آتل بستن
+der Insektenstich | the insect sting | نیش حشره
+der Schlangenbiss | the snake bite | مارگزیدگی

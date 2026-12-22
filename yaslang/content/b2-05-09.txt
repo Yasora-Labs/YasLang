@@ -1,0 +1,109 @@
+# Essen & Kochen | Food & Cooking
+## Küchen der Welt | World Cuisines
+die Küche eines Landes | a country's cuisine | آشپزی یک کشور
+das Nationalgericht | the national dish | غذای ملی
+die Spezialität | the speciality | غذای مخصوص
+die Delikatesse | the delicacy | خوراک نفیس
+das Fladenbrot | the flatbread | نان تخت
+die Teigtasche | the dumpling | پیراشکی
+der Spieß | the skewer | سیخ
+der Schmorbraten | the braised roast | گوشت دم‌پخت
+das Currygericht | the curry dish | غذای کاری
+die Kokosmilch | the coconut milk | شیر نارگیل
+die Sojasoße | the soy sauce | سس سویا
+die Meeresfrüchte | the seafood | غذاهای دریایی
+die Antipasti | the antipasti | پیش‌غذای ایتالیایی
+die Tapas | the tapas | تاپاس (لقمه‌های اسپانیایی)
+die Mezze | the mezze | مزه‌های مدیترانه‌ای
+das Streetfood | the street food | غذای خیابانی
+der Sauerbraten | the marinated pot roast | گوشت سرکه‌خوابانده
+die Maultaschen | the Swabian pasta parcels | راویولی شوابی
+die Spätzle | the egg noodles | رشتهٔ تخم‌مرغی آلمانی
+das Sauerkraut | the sauerkraut | کلم ترش
+die Essstäbchen | the chopsticks | چاپستیک
+die Tischsitten | the table manners | آداب سفره
+mit Stäbchen essen | to eat with chopsticks | با چاپستیک غذا خوردن
+mit den Händen essen | to eat with one's hands | با دست غذا خوردن
+die Gäste bewirten | to entertain the guests | از مهمان‌ها پذیرایی کردن
+traditionell zubereitet werden | to be prepared the traditional way | به روش سنتی پخته شدن
+über Holzkohle grillen | to grill over charcoal | روی زغال کباب کردن
+im Lehmofen backen | to bake in a clay oven | در تنور پختن
+von jemandes Kultur geprägt sein | to be shaped by a culture | از فرهنگی تأثیر گرفته بودن
+Gewürze aus aller Welt | spices from all over the world | ادویه از سراسر دنیا
+sich durch die Stadt probieren | to eat one's way around the city | غذاهای شهر را یکی‌یکی امتحان کردن
+authentisch schmecken | to taste authentic | مزهٔ اصیل دادن
+dem Geschmack der Gäste anpassen | to adapt to guests' tastes | با ذائقهٔ مهمان‌ها تطبیق دادن
+ein Rezept über Generationen weitergeben | to hand down a recipe through generations | دستور پختی را نسل به نسل منتقل کردن
+zum Fest auftischen | to serve up for the feast | برای جشن سر سفره آوردن
+die Fastenzeit brechen | to break the fast | افطار کردن
+sich an fremde Gerichte wagen | to venture into unfamiliar dishes | دل به امتحان غذای ناآشنا دادن
+eine Speise halal zubereiten | to prepare food halal | غذا را حلال آماده کردن
+den Tisch üppig decken | to lay a lavish table | سفرهٔ رنگین چیدن
+zum Tee einladen | to invite someone for tea | برای چای دعوت کردن
+Die persische Küche ist für ihre Reisgerichte bekannt. | Persian cuisine is famous for its rice dishes. | آشپزی ایرانی به غذاهای برنجی‌اش معروف است.
+Safran gibt dem Reis seine goldene Farbe. | Saffron gives the rice its golden colour. | زعفران به برنج رنگ طلایی می‌دهد.
+Die knusprige Reiskruste ist heiß begehrt. | Everyone fights over the crispy rice crust. | ته‌دیگ خیلی طرفدار دارد.
+Bei uns isst man Joghurt zu fast allem. | Where I'm from, people eat yoghurt with almost everything. | پیش ما ماست کنار تقریباً همه‌چیز خورده می‌شود.
+In Deutschland gibt es unzählige Brotsorten. | There are countless kinds of bread in Germany. | در آلمان بی‌شمار نوع نان هست.
+Italienisches Essen kommt überall gut an. | Italian food goes down well everywhere. | غذای ایتالیایی همه‌جا طرفدار دارد.
+Die indische Küche ist mir manchmal zu scharf. | Indian food is sometimes too hot for me. | غذای هندی گاهی برایم زیادی تند است.
+Sushi habe ich erst in Deutschland probiert. | I only tried sushi once I was in Germany. | سوشی را اولین بار در آلمان امتحان کردم.
+Ich vermisse das Essen aus der Heimat. | I miss the food from home. | دلم برای غذای وطن تنگ شده.
+Die türkischen Imbisse sind aus Deutschland nicht wegzudenken. | Germany is unimaginable without its Turkish snack bars. | آلمان بدون دکه‌های ترکی قابل تصور نیست.
+Der Appetit kommt beim Essen. | Appetite comes with eating. | اشتها موقع خوردن باز می‌شود.
+Liebe geht durch den Magen. | The way to a man's heart is through his stomach. | راه دل از شکم می‌گذرد.
+Da isst das Auge mit. | You eat with your eyes too. | ظاهر غذا هم مهم است.
+Gut Ding will Weile haben, auch beim Schmoren. | Good things take time, stews included. | کار خوب وقت می‌خواهد، خورش هم همین‌طور.
+Bei der Oma gibt es immer Nachschlag. | At grandma's there are always seconds. | خانهٔ مادربزرگ همیشه یک بشقاب دیگر هم می‌کشند.
+Nimm dir ruhig noch, es ist genug da. | Do help yourself to more, there's plenty. | باز هم بکش، زیاد است.
+In meiner Familie lehnt man zuerst höflich ab. | In my family you politely refuse at first. | در خانوادهٔ ما اول تعارف می‌کنند.
+Wie heißt dieses Gericht auf Deutsch? | What is this dish called in German? | اسم این غذا به آلمانی چیست؟
+Woraus besteht die Füllung? | What is the filling made of? | مواد داخلش چیست؟
+Schmeckt das ähnlich wie bei euch? | Does it taste like the one back home? | مزه‌اش شبیه مال شماست؟
+Dieses Lokal kocht wie in Neapel. | This place cooks like in Naples. | این رستوران مثل ناپل آشپزی می‌کند.
+Das Gericht stammt ursprünglich aus dem Libanon. | The dish originally comes from Lebanon. | این غذا در اصل لبنانی است.
+Jede Region hat ihre eigene Variante. | Every region has its own version. | هر منطقه‌ای نوع خودش را دارد.
+Bei Festen kommt oft ein ganzes Lamm auf den Tisch. | At festivals a whole lamb is often served. | در جشن‌ها اغلب یک برهٔ کامل سر سفره می‌آید.
+Zum Neujahrsfest gibt es Fisch und Kräuterreis. | For New Year there's fish and herb rice. | عید نوروز سبزی‌پلو با ماهی داریم.
+Ich würde dich gern mal persisch bekochen. | I'd love to cook you a Persian meal sometime. | دوست دارم یک بار برایت غذای ایرانی بپزم.
+Probier mal, das kennst du bestimmt nicht. | Have a taste, I bet you don't know this. | بچش، حتماً این را نمی‌شناسی.
+Wir haben uns für Thailändisch entschieden. | We've decided on Thai. | تصمیم گرفتیم غذای تایلندی بخوریم.
+Die Franzosen nehmen sich fürs Essen viel Zeit. | The French take plenty of time over meals. | فرانسوی‌ها برای غذا حسابی وقت می‌گذارند.
+In Japan gilt Schlürfen nicht als unhöflich. | In Japan, slurping isn't considered rude. | در ژاپن هورت کشیدن بی‌ادبی نیست.
+Mexikanisches Essen lebt von Mais und Chili. | Mexican food is built on maize and chilli. | غذای مکزیکی با ذرت و فلفل زنده است.
+Die griechische Küche setzt viel auf Olivenöl. | Greek cuisine relies heavily on olive oil. | آشپزی یونانی روی روغن زیتون خیلی تکیه دارد.
+Fusionsküche verbindet verschiedene Traditionen. | Fusion cuisine combines different traditions. | آشپزی تلفیقی سنت‌های مختلف را کنار هم می‌گذارد.
+Manche Zutaten bekommt man nur im Asialaden. | Some ingredients you can only get at an Asian shop. | بعضی مواد را فقط فروشگاه آسیایی دارد.
+Im Orientladen finde ich getrocknete Limetten. | I find dried limes at the Middle Eastern shop. | لیمو عمانی را از فروشگاه شرقی پیدا می‌کنم.
+der Döner | the doner kebab | دونر کباب
+das Falafel | the falafel | فلافل
+der Hummus | the hummus | حمص
+das Kebab | the kebab | کباب
+der Borschtsch | the borscht | سوپ برش
+die Paella | the paella | پائیا
+das Risotto | the risotto | ریزوتو
+die Gnocchi | the gnocchi | نیوکی
+die Frühlingsrolle | the spring roll | رول بهاره
+die Ramensuppe | the ramen | سوپ رامن
+der Kräutereintopf | the herb stew | خورش سبزی
+die Schwarzwälder Kirschtorte | the Black Forest gateau | کیک جنگل سیاه
+der Kartoffelsalat | the potato salad | سالاد سیب‌زمینی
+die Brezel | the pretzel | پرتزل
+das Schnitzel | the schnitzel | شنیتسل
+die Currywurst | the curried sausage | سوسیس با سس کاری
+das Baklava | the baklava | باقلوا
+die Tajine | the tagine | تاجین
+sich ans Gastgeberland anpassen | to adapt to the host country | خود را با کشور میزبان وفق دادن
+die Küche der Nachbarländer kennenlernen | to get to know neighbouring cuisines | با آشپزی کشورهای همسایه آشنا شدن
+eine Mahlzeit gemeinsam teilen | to share a meal together | یک وعده غذا را با هم خوردن
+die Esskultur | the food culture | فرهنگ غذایی
+das Familienrezept | the family recipe | دستور پخت خانوادگی
+der Wok | the wok | تابهٔ گود چینی
+die Fladen aus dem Steinofen | the flatbreads from the stone oven | نان‌های تنور سنگی
+Gerichte aus der Kindheit nachkochen | to recreate childhood dishes | غذاهای دوران کودکی را دوباره پختن
+Was isst man bei euch zum Frühstück? | What do people eat for breakfast where you're from? | پیش شما صبحانه چی می‌خورند؟
+Hast du schon mal afghanisch gegessen? | Have you ever had Afghan food? | تا حالا غذای افغانی خورده‌ای؟
+In Spanien isst man sehr spät zu Abend. | In Spain people eat dinner very late. | در اسپانیا خیلی دیر شام می‌خورند.
+Jeder bringt ein Gericht aus seiner Heimat mit. | Everyone brings a dish from their home country. | هر کس یک غذا از کشور خودش می‌آورد.
+Am Essen lernt man ein Land am besten kennen. | Food is the best way to get to know a country. | از راه غذا بهتر از هر چیز می‌شود کشوری را شناخت.
+Das deutsche Abendbrot ist meistens kalt. | The German evening meal is usually cold. | شام آلمانی‌ها معمولاً سرد است.

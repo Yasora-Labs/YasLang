@@ -4,7 +4,6 @@ Erzählen Sie etwas über sich. | Tell me about yourself. | کمی از خودت
 Warum haben Sie sich bei uns beworben? | Why did you apply to us? | چرا برای شرکت ما درخواست دادید؟
 Was wissen Sie über unser Unternehmen? | What do you know about our company? | درباره‌ی شرکت ما چه می‌دانید؟
 Warum möchten Sie Ihre jetzige Stelle verlassen? | Why do you want to leave your current job? | چرا می‌خواهید شغل فعلی‌تان را ترک کنید؟
-Wo sehen Sie sich in fünf Jahren? | Where do you see yourself in five years? | پنج سال دیگر خودتان را کجا می‌بینید؟
 Was sind Ihre größten Stärken? | What are your greatest strengths? | بزرگ‌ترین نقاط قوت شما چیست؟
 Und woran müssen Sie noch arbeiten? | And what do you still need to work on? | و روی چه چیزی هنوز باید کار کنید؟
 Warum sollten wir gerade Sie einstellen? | Why should we hire you? | چرا باید دقیقاً شما را استخدام کنیم؟
@@ -25,7 +24,6 @@ Zurzeit arbeite ich als Projektleiter. | I'm currently working as a project mana
 In meiner jetzigen Rolle bin ich für das Team verantwortlich. | In my current role I'm responsible for the team. | در نقش فعلی‌ام مسئول تیم هستم.
 Ich habe mehrere Jahre Erfahrung in diesem Bereich. | I have several years' experience in this field. | چند سال در این زمینه سابقه دارم.
 Ich suche eine neue Herausforderung. | I'm looking for a new challenge. | دنبال چالش تازه‌ای هستم.
-Ich möchte mich fachlich weiterentwickeln. | I want to develop professionally. | می‌خواهم از نظر تخصصی رشد کنم.
 Dort habe ich wenig Entwicklungsmöglichkeiten. | I have little room to grow there. | آنجا امکان پیشرفت کمی دارم.
 Ihre Stellenausschreibung hat mich sofort angesprochen. | Your job ad appealed to me straight away. | آگهی شغلی شما فوراً توجهم را جلب کرد.
 Die Aufgaben passen gut zu meinem Profil. | The tasks are a good match for my profile. | وظایف این شغل با توانایی‌هایم جور است.
@@ -56,8 +54,6 @@ die Bewerbungsunterlagen | the application documents | مدارک درخواست
 der Werdegang | the career history | سابقه‌ی تحصیلی و شغلی
 die Berufserfahrung | the work experience | سابقه‌ی کار
 die Gehaltsvorstellung | the salary expectation | حقوق مورد انتظار
-die Kündigungsfrist | the notice period | مهلت اعلام استعفا
-die Probezeit | the probation period | دوره‌ی آزمایشی
 die Einarbeitung | the onboarding | آموزش بدو ورود
 die Weiterbildung | the further training | آموزش تکمیلی
 der Arbeitgeber | the employer | کارفرما
@@ -66,22 +62,18 @@ die Personalabteilung | the HR department | بخش منابع انسانی
 die Führungskraft | the manager | مدیر
 die Anforderung | the requirement | الزام، شرط لازم
 die Verantwortung | the responsibility | مسئولیت
-die Herausforderung | the challenge | چالش
 die Aufstiegschance | the chance of promotion | فرصت ارتقا
 einen guten Eindruck machen | to make a good impression | تأثیر خوبی گذاشتن
 sich um eine Stelle bewerben | to apply for a position | برای شغلی درخواست دادن
 zu einem Gespräch eingeladen werden | to be invited for an interview | به مصاحبه دعوت شدن
 Erfahrung sammeln | to gain experience | تجربه کسب کردن
-Verantwortung übernehmen | to take on responsibility | مسئولیت پذیرفتن
 ein Team leiten | to lead a team | تیمی را رهبری کردن
 Ziele erreichen | to achieve goals | به هدف‌ها رسیدن
 Fristen einhalten | to meet deadlines | مهلت‌ها را رعایت کردن
 sich weiterbilden | to continue your training | دانش خود را ارتقا دادن
 die Stelle antreten | to take up the post | کار را شروع کردن
-ein Angebot annehmen | to accept an offer | پیشنهادی را پذیرفتن
 ein Angebot ablehnen | to turn down an offer | پیشنهادی را رد کردن
 die Probezeit bestehen | to pass the probation period | دوره‌ی آزمایشی را با موفقیت گذراندن
-in die engere Wahl kommen | to make the shortlist | جزو گزینه‌های نهایی شدن
 Ich bin ganz offen. | I'll be completely honest. | رک بگویم.
 Das ist eine gute Frage. | That's a good question. | سؤال خوبی است.
 Darf ich kurz überlegen? | May I think about that for a moment? | اجازه می‌دهید کمی فکر کنم؟

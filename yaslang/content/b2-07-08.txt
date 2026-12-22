@@ -1,0 +1,103 @@
+# Reisen & Verkehr | Travel & Transport
+## Urlaub & Sehenswürdigkeiten | Holidays & Sightseeing
+die Sehenswürdigkeit | the sight | دیدنی گردشگری
+das Wahrzeichen | the landmark | نماد شهر
+die Stadtführung | the guided city tour | تور شهرگردی با راهنما
+der Reiseleiter | the tour guide | راهنمای تور
+die Pauschalreise | the package holiday | تور با همه‌ی خدمات
+das Reiseziel | the destination | مقصد سفر
+der Kurztrip | the short break | سفر کوتاه
+die Städtereise | the city break | سفر شهرگردی
+das Weltkulturerbe | the World Heritage Site | میراث جهانی
+die Ausgrabungsstätte | the archaeological site | محوطه‌ی باستانی
+die Burgruine | the castle ruins | خرابه‌های قلعه
+der Aussichtsturm | the observation tower | برج دیدبانی
+die Gedenkstätte | the memorial site | یادمان
+der Andenkenladen | the souvenir shop | فروشگاه سوغاتی
+der Geheimtipp | the hidden gem | جای بکر کمترشناخته
+die Touristenfalle | the tourist trap | تله‌ی توریستی
+der Sonnenbrand | the sunburn | آفتاب‌سوختگی
+die Reiseversicherung | travel insurance | بیمه‌ی مسافرتی
+der Brückentag | the bridge day | روز بین دو تعطیلی
+Urlaub beantragen | to request time off | مرخصی خواستن
+eine Reise buchen | to book a trip | سفر رزرو کردن
+den Koffer packen | to pack your suitcase | چمدان بستن
+ins Ausland verreisen | to travel abroad | به خارج سفر کردن
+an einer Führung teilnehmen | to join a guided tour | در تور راهنما شرکت کردن
+eine Kirche besichtigen | to visit a church | از کلیسا بازدید کردن
+Sehenswürdigkeiten abklappern | to tick off the sights | یکی‌یکی همه‌ی دیدنی‌ها را رفتن
+in der Sonne faulenzen | to laze in the sun | زیر آفتاب لم دادن
+im Meer baden | to bathe in the sea | در دریا آب‌تنی کردن
+sich eincremen | to put on sun cream | کرم ضدآفتاب زدن
+Geld umtauschen | to exchange money | پول تبدیل کردن
+Fotos knipsen | to snap pictures | عکس گرفتن
+ein Andenken mitnehmen | to take home a keepsake | یادگاری بردن
+sich die Stadt ansehen | to have a look round the city | شهر را گشتن
+Eintritt verlangen | to charge admission | ورودی گرفتن
+den Sonnenuntergang genießen | to enjoy the sunset | از غروب آفتاب لذت بردن
+Land und Leute kennenlernen | to get to know the country and its people | با مردم و فرهنگ آنجا آشنا شدن
+in den Tag hineinleben | to take each day as it comes | بی‌برنامه روز را گذراندن
+Tapetenwechsel brauchen | to need a change of scene | به تغییر حال‌وهوا نیاز داشتن
+Fernweh haben | to long to travel | دلتنگ سفر بودن
+urlaubsreif sein | to be in need of a holiday | محتاج مرخصی بودن
+Das hat mich vom Hocker gehauen. | It completely blew me away. | حسابی شگفت‌زده‌ام کرد.
+Da kommt man aus dem Staunen nicht heraus. | You can't stop marvelling. | آدم مدام انگشت‌به‌دهان می‌ماند.
+Das muss man gesehen haben. | It's a must-see. | این را باید حتماً دید.
+Der Urlaub ging wie im Flug vorbei. | The holiday flew by. | تعطیلات مثل برق گذشت.
+Uns zieht es immer wieder ans Meer. | The sea keeps drawing us back. | دلمان همیشه ما را به دریا می‌کشد.
+Wohin soll die Reise gehen? | Where are you heading? | قرار است کجا بروید؟
+Fahrt ihr dieses Jahr weg? | Are you going away this year? | امسال مسافرت می‌روید؟
+Wie war euer Urlaub? | How was your holiday? | تعطیلاتتان چطور بود؟
+Was gibt es hier Sehenswertes? | What is worth seeing here? | اینجا چه چیزهای دیدنی‌ای هست؟
+Wann öffnet das Museum? | What time does the museum open? | موزه کی باز می‌شود؟
+Was kostet der Eintritt für zwei Erwachsene? | How much is admission for two adults? | ورودی دو بزرگ‌سال چقدر است؟
+Gibt es Führungen auf Englisch? | Are there tours in English? | تور انگلیسی‌زبان دارید؟
+Darf man hier fotografieren? | Is photography allowed here? | اینجا عکس گرفتن مجاز است؟
+Könnten Sie ein Foto von uns machen? | Could you take a picture of us? | می‌شود یک عکس از ما بگیرید؟
+Wo kann man hier gut und günstig essen? | Where can you eat well and cheaply round here? | کجا می‌شود اینجا غذای خوب و ارزان خورد؟
+Lohnt sich die Turmbesteigung? | Is it worth climbing the tower? | بالا رفتن از برج می‌ارزد؟
+Ab wie vielen Personen gibt es Gruppenrabatt? | How many people do you need for a group discount? | تخفیف گروهی از چند نفر شروع می‌شود؟
+Wir bleiben vierzehn Tage. | We're staying a fortnight. | دو هفته می‌مانیم.
+Wir haben die Altstadt zu Fuß erkundet. | We explored the old town on foot. | بافت قدیمی شهر را پیاده گشتیم.
+Die Warteschlange reichte bis auf die Straße. | The queue stretched out into the street. | صف تا وسط خیابان کشیده بود.
+Online sind die Karten schnell ausverkauft. | Tickets sell out quickly online. | بلیت‌های اینترنتی زود تمام می‌شوند.
+Am ersten Sonntag im Monat ist der Eintritt frei. | Admission is free on the first Sunday of the month. | اولین یکشنبه‌ی هر ماه ورود رایگان است.
+Das Schloss wird gerade restauriert. | The palace is currently being restored. | کاخ الان در دست مرمت است.
+Vom Gipfel hat man eine herrliche Fernsicht. | There's a glorious view from the summit. | از قله چشم‌انداز فوق‌العاده‌ای دیده می‌شود.
+Die Kathedrale stammt aus dem Mittelalter. | The cathedral dates from the Middle Ages. | کلیسای جامع مال قرون وسطاست.
+Unser Führer hatte zu allem eine Anekdote parat. | Our guide had an anecdote for everything. | راهنما برای هر چیزی یک خاطره‌ی بامزه داشت.
+Der Ort ist vom Massentourismus überlaufen. | The place is overrun by mass tourism. | آنجا زیر هجوم گردشگران خفه شده.
+Abseits der Touristenpfade ist es traumhaft. | Off the beaten track it's gorgeous. | دور از مسیرهای شلوغ واقعاً رؤیایی است.
+Wir haben uns treiben lassen. | We just wandered wherever we felt like. | همین‌طور بی‌هدف پرسه زدیم.
+Ich habe gar nicht an die Arbeit gedacht. | I didn't think about work at all. | اصلاً یاد کار نیفتادم.
+Nächstes Jahr verreisen wir in die Berge. | Next year we're off to the mountains. | سال بعد می‌رویم کوهستان.
+Heute machen wir einen Ausflug an den See. | We're taking a trip to the lake today. | امروز می‌رویم لب دریاچه.
+Die Kinder wollen unbedingt in den Freizeitpark. | The kids are set on going to the theme park. | بچه‌ها پایشان را توی یک کفش کرده‌اند که برویم شهربازی.
+Schick uns eine Karte! | Send us a postcard! | یک کارت‌پستال برایمان بفرست!
+Schöne Ferien und erholt euch gut! | Have a great holiday and get a good rest! | تعطیلات خوش بگذرد و خوب استراحت کنید!
+Leider hat es fast durchgehend geregnet. | Unfortunately it rained almost the whole time. | متأسفانه تقریباً تمام مدت باران آمد.
+Die Hitze war kaum auszuhalten. | The heat was almost unbearable. | گرما تقریباً غیرقابل‌تحمل بود.
+Am letzten Tag wollte keiner heimfahren. | Nobody wanted to go home on the last day. | روز آخر هیچ‌کس دلش نمی‌خواست برگردد.
+Der Alltag hat mich wieder. | I'm back to the daily grind. | دوباره افتادم توی روزمرگی.
+Vom Urlaubsgeld ist nichts mehr übrig. | There's nothing left of the holiday money. | از پول سفر چیزی نمانده.
+Wir haben ein Häuschen mit Garten gemietet. | We've rented a little house with a garden. | یک خانه‌ی کوچک حیاط‌دار اجاره کرده‌ایم.
+Ich habe mir den Reiseführer genau durchgelesen. | I've read the guidebook carefully. | کتاب راهنمای سفر را دقیق خوانده‌ام.
+Plant für die Galerie mindestens drei Stunden ein. | Allow at least three hours for the gallery. | برای گالری دست‌کم سه ساعت وقت بگذارید.
+Der Basar ist ein Fest für die Sinne. | The bazaar is a feast for the senses. | بازار سنتی ضیافتی برای حواس است.
+Beim Handeln sollte man freundlich bleiben. | You should stay friendly while haggling. | موقع چانه‌زنی باید خوش‌برخورد ماند.
+Für den Besuch der Moschee braucht man bedeckte Schultern. | You need covered shoulders to visit the mosque. | برای بازدید از مسجد باید شانه‌ها پوشیده باشد.
+Hier sollte man auf Taschendiebe achten. | Watch out for pickpockets here. | اینجا باید حواستان به جیب‌برها باشد.
+die Ansichtskarte | the picture postcard | کارت‌پستال منظره‌دار
+der Liegestuhl | the deckchair | صندلی ساحلی تاشو
+die Badesachen | the swimming things | وسایل شنا
+die Nebensaison | the off-season | فصل خلوت
+der Audioguide | the audio guide | راهنمای صوتی
+eine Rundreise machen | to do a tour of a region | تور دوره‌ای رفتن
+die Aussicht bewundern | to admire the view | چشم‌انداز را تماشا کردن
+im Reisefieber sein | to have pre-travel excitement | هیجان سفر داشتن
+sich die Füße vertreten | to stretch your legs | قدمی زدن تا پاها باز شود
+braun werden | to get a tan | برنزه شدن
+Ich habe mich krummgelacht. | I laughed my head off. | از خنده روده‌بر شدم.
+Habt ihr schon Pläne für den Sommer? | Have you made plans for the summer yet? | برای تابستان برنامه‌ای دارید؟
+Von dem Ausflug werde ich noch lange erzählen. | I'll be talking about that trip for a long time. | خاطره‌ی آن گردش را تا مدت‌ها تعریف می‌کنم.
+Heute lassen wir es ruhig angehen. | We're taking it easy today. | امروز سخت نمی‌گیریم و آرام پیش می‌رویم.

@@ -1,0 +1,99 @@
+# Gesundheit | Health
+## Apotheke & Medikamente | Pharmacy & Medicine
+das Schmerzmittel | the painkiller | مسکن
+das Antibiotikum | the antibiotic | آنتی‌بیوتیک
+das Nasenspray | the nasal spray | اسپری بینی
+der Hustensaft | the cough syrup | شربت سرفه
+die Salbe | the ointment | پماد
+das Zäpfchen | the suppository | شیاف
+die Tropfen | the drops | قطره
+die Kapsel | the capsule | کپسول
+die Brausetablette | the effervescent tablet | قرص جوشان
+der Beipackzettel | the package leaflet | برگه‌ی راهنمای دارو
+die Nebenwirkung | the side effect | عارضه‌ی جانبی
+die Wechselwirkung | the drug interaction | تداخل دارویی
+die Dosierung | the dosage | مقدار مصرف
+der Wirkstoff | the active ingredient | ماده‌ی مؤثره
+die Zuzahlung | the co-payment | سهم پرداختی بیمار
+die Packungsgröße | the pack size | اندازه‌ی بسته
+der Notdienst der Apotheke | the pharmacy emergency service | داروخانه‌ی شبانه‌روزی کشیک
+das Pflaster | the sticking plaster | چسب زخم
+das Fieberthermometer | the clinical thermometer | دماسنج طبی
+die Wärmflasche | the hot water bottle | کیسه‌ی آب گرم
+das Desinfektionsmittel | the disinfectant | ماده‌ی ضدعفونی‌کننده
+das Verhütungsmittel | the contraceptive | وسیله‌ی پیشگیری از بارداری
+das Beruhigungsmittel | the sedative | داروی آرام‌بخش
+ein Rezept einlösen | to have a prescription filled | نسخه را از داروخانه گرفتن
+ein Medikament verschreiben | to prescribe a medicine | دارو تجویز کردن
+eine Tablette einnehmen | to take a tablet | قرص خوردن
+eine Salbe auftragen | to apply an ointment | پماد مالیدن
+ein Mittel absetzen | to stop taking a medication | دارو را قطع کردن
+die Dosis erhöhen | to increase the dose | مقدار دارو را بالا بردن
+die Dosis überschreiten | to exceed the dose | بیش از مقدار مجاز مصرف کردن
+eine Spritze verabreichen | to give an injection | آمپول تزریق کردن
+gegen Schmerzen helfen | to help against pain | درد را تسکین دادن
+schnell wirken | to work quickly | زود اثر کردن
+die Wirkung lässt nach | the effect is wearing off | اثر دارو کم می‌شود
+Nebenwirkungen auslösen | to cause side effects | عارضه ایجاد کردن
+vom Arzt verschreiben lassen | to get it prescribed by a doctor | با نسخه‌ی پزشک گرفتن
+rezeptfrei erhältlich sein | to be available over the counter | بدون نسخه فروخته شدن
+kühl und trocken lagern | to store in a cool, dry place | در جای خشک و خنک نگه داشتن
+außer Reichweite von Kindern aufbewahren | to keep out of reach of children | دور از دسترس کودکان نگه داشتن
+vor Gebrauch schütteln | to shake before use | قبل از مصرف تکان دادن
+auf nüchternen Magen nehmen | to take on an empty stomach | ناشتا خوردن
+unzerkaut schlucken | to swallow whole | بدون جویدن قورت دادن
+in Wasser auflösen | to dissolve in water | در آب حل کردن
+die Kur zu Ende führen | to finish the course | دوره‌ی دارو را کامل کردن
+abgelaufene Medikamente entsorgen | to dispose of expired medicines | داروهای تاریخ‌گذشته را دور انداختن
+ein Hausmittel ausprobieren | to try a home remedy | درمان خانگی را امتحان کردن
+einen Wickel machen | to apply a compress | کمپرس گذاشتن
+die Wunde verbinden | to bandage the wound | زخم را پانسمان کردن
+ein Wundermittel | a miracle cure | داروی معجزه‌آسا
+Da ist kein Kraut gewachsen. | There's no cure for that. | دوا و درمانی ندارد.
+eine bittere Pille schlucken müssen | to have to swallow a bitter pill | ناچار به پذیرفتن چیز تلخی شدن
+Pillen einwerfen | to pop pills | مشت‌مشت قرص خوردن
+Die Tablette haut ganz schön rein. | That tablet really packs a punch. | این قرص خیلی قوی است.
+Das Zeug schmeckt scheußlich. | This stuff tastes vile. | این دارو مزه‌ی افتضاحی دارد.
+Ich bin ein wandelnder Medizinschrank. | I'm a walking medicine cabinet. | خودم یک داروخانه‌ی سیارم.
+Die Dosis macht das Gift. | The dose makes the poison. | زیادی هر چیزی سم است.
+Das wirkt bei mir Wunder. | That works wonders for me. | برای من معجزه می‌کند.
+Das ist reine Geldmacherei. | It's just a money-making racket. | این فقط کاسبی است.
+Lieber nicht auf eigene Faust herumdoktern. | Better not treat yourself on your own. | بهتر است سرخود خوددرمانی نکنی.
+Haben Sie etwas gegen Halsschmerzen? | Do you have something for a sore throat? | چیزی برای گلودرد دارید؟
+Gibt es das auch ohne Rezept? | Can I get that without a prescription? | بدون نسخه هم می‌دهید؟
+Leider ist das verschreibungspflichtig. | I'm afraid that's prescription only. | متأسفانه این فقط با نسخه است.
+Gibt es ein günstigeres Generikum? | Is there a cheaper generic? | مشابه ارزان‌تر ژنریکش را دارید؟
+Wie oft am Tag soll ich das nehmen? | How many times a day should I take this? | روزی چند بار باید بخورم؟
+Vor oder nach dem Essen? | Before or after meals? | قبل از غذا یا بعد از غذا؟
+Dreimal täglich eine Tablette nach den Mahlzeiten. | One tablet three times a day after meals. | روزی سه بار، هر بار یک قرص بعد از غذا.
+Macht dieses Mittel müde? | Will this make me drowsy? | این دارو خواب‌آور است؟
+Darf man danach noch Auto fahren? | Is it all right to drive after taking it? | بعد از مصرفش می‌شود رانندگی کرد؟
+Verträgt sich das mit meinen Blutdrucktabletten? | Is this safe with my blood pressure tablets? | با قرص فشارم تداخل ندارد؟
+Ich vertrage kein Penicillin. | I can't take penicillin. | به پنی‌سیلین حساسیت دارم.
+Ist das auch für Kinder geeignet? | Is it suitable for children too? | برای بچه‌ها هم مناسب است؟
+Kann ich das in der Stillzeit nehmen? | Can I take this while breastfeeding? | در دوران شیردهی می‌توانم مصرفش کنم؟
+Das Medikament müssen wir erst bestellen. | We'll have to order that medicine in. | این دارو را باید سفارش بدهیم.
+Sie können es heute Nachmittag abholen. | You can pick it up this afternoon. | امروز بعدازظهر می‌توانید تحویل بگیرید.
+Ist das im Moment lieferbar? | Is it in stock at the moment? | الان موجود است؟
+Es gibt derzeit einen Lieferengpass. | There's currently a supply shortage. | فعلاً در تأمینش کمبود هست.
+Lesen Sie bitte vorher die Packungsbeilage. | Please read the leaflet first. | لطفاً اول برگه‌ی راهنما را بخوانید.
+Nehmen Sie das Antibiotikum bis zum Ende. | Take the antibiotic until the course is finished. | آنتی‌بیوتیک را تا آخر دوره مصرف کنید.
+Nicht zusammen mit Milchprodukten einnehmen. | Do not take with dairy products. | همراه لبنیات مصرف نشود.
+Ich habe vergessen, meine Tablette zu nehmen. | I forgot to take my tablet. | یادم رفت قرصم را بخورم.
+Nimm nicht gleich die doppelte Menge! | Don't go taking a double dose! | دو برابر نخور!
+Seit der neuen Salbe juckt es weniger. | It's been itching less since I started the new ointment. | از وقتی پماد جدید می‌زنم خارشش کمتر شده.
+Die Kopfschmerztablette hat nichts gebracht. | The headache tablet didn't do a thing. | قرص سردرد هیچ اثری نکرد.
+Wo ist die nächste Notdienstapotheke? | Where's the nearest all-night pharmacy? | نزدیک‌ترین داروخانه‌ی کشیک کجاست؟
+Könnten Sie mir das bitte auf die Schachtel schreiben? | Could you write that on the box for me? | می‌شود لطفاً روی جعبه بنویسید؟
+Ich hätte gern eine kleine Packung. | I'd like a small pack. | یک بسته‌ی کوچک می‌خواستم.
+die Augentropfen | eye drops | قطره‌ی چشم
+das Abführmittel | the laxative | ملین
+der Fiebersaft | the fever syrup for children | شربت تب‌بر
+der Blutverdünner | the blood thinner | داروی رقیق‌کننده‌ی خون
+die Hausapotheke | the home medicine cabinet | جعبه‌ی داروی خانگی
+die Impfung auffrischen | to get a booster shot | دُز یادآور واکسن زدن
+die Lutschtablette | the lozenge | قرص مکیدنی
+der Inhalator | the inhaler | اسپری تنفسی
+die Mullbinde | the gauze bandage | باند گاز
+die pflanzliche Arznei | the herbal remedy | داروی گیاهی
+auf ein Medikament ansprechen | to respond to a medication | به دارو جواب دادن

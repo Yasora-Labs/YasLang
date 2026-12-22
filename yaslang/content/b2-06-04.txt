@@ -1,0 +1,100 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Bezahlen & Preise | Paying & Prices
+das Bargeld | the cash | پول نقد
+die Girokarte | the German debit card | کارت بانکی بدهی
+das Wechselgeld | the change | باقی‌مانده‌ی پول
+die Quittung | the receipt | رسید
+die Mehrwertsteuer | the value added tax | مالیات بر ارزش افزوده
+der Endpreis | the final price | قیمت نهایی
+der Rabatt | the discount | تخفیف
+der Gutschein | the voucher | کوپن هدیه
+die Ratenzahlung | the payment by instalments | پرداخت قسطی
+die Anzahlung | the deposit paid in advance | بیعانه
+die Überweisung | the bank transfer | حواله‌ی بانکی
+der Dauerauftrag | the standing order | دستور پرداخت دوره‌ای
+die Lastschrift | the direct debit | برداشت مستقیم از حساب
+der Selbstkostenpreis | the cost price | قیمت تمام‌شده
+die Preiserhöhung | the price increase | افزایش قیمت
+die Gebühr | the fee | کارمزد
+die Zahlungsfrist | the payment deadline | مهلت پرداخت
+kontaktlos bezahlen | to pay contactless | بدون تماس کارت کشیدن
+die Geheimzahl eingeben | to enter your PIN | رمز کارت را وارد کردن
+Geld abheben | to withdraw money | از حساب پول برداشتن
+eine Rechnung begleichen | to settle a bill | صورت‌حساب را تسویه کردن
+die Kosten teilen | to share the costs | هزینه‌ها را تقسیم کردن
+auf Rechnung kaufen | to buy on account | خرید با پرداخت بعدی طبق فاکتور
+einen Rabatt gewähren | to grant a discount | تخفیف دادن
+den Preis herunterhandeln | to haggle the price down | چانه زدن و قیمت را پایین آوردن
+einen Gutschein einlösen | to redeem a voucher | کوپن هدیه را خرج کردن
+Schulden machen | to run into debt | قرض بالا آوردن
+in Verzug geraten | to fall behind with payments | در پرداخت عقب افتادن
+das Konto überziehen | to overdraw your account | بیش از موجودی برداشت کردن
+Geld zurückerstatten | to refund money | پول را پس دادن
+etwas aus eigener Tasche bezahlen | to pay for something out of your own pocket | از جیب خود هزینه کردن
+über die Runden kommen | to make ends meet | دخل و خرج را سر هم آوردن
+jemandem Geld vorstrecken | to advance someone some money | موقتاً به کسی پول قرض دادن
+passend bezahlen | to pay the exact amount | پول دقیق و بدون باقی دادن
+einen Betrag aufrunden | to round up an amount | مبلغ را رو به بالا گرد کردن
+die Ausgaben im Blick behalten | to keep an eye on spending | حساب خرج‌ها را داشتن
+tief in die Tasche greifen | to dig deep into your pocket | حسابی دست به جیب شدن
+auf Pump leben | to live on credit | با قرض زندگی کردن
+auf der hohen Kante haben | to have put by | پس‌انداز کنار گذاشته داشتن
+Die Runde geht auf mich. | This round is on me. | این دور مهمان من.
+Das ist ja geschenkt! | That's practically free! | این که مفت است!
+Das kostet ein Heidengeld. | It costs a bomb. | خرجش سر به آسمان می‌زند.
+Ich bin gerade total blank. | I'm completely skint right now. | الان آه در بساط ندارم.
+Am Monatsende bin ich immer knapp bei Kasse. | I'm always short of cash at the end of the month. | آخر ماه همیشه دستم تنگ است.
+Er ist ein richtiger Pfennigfuchser. | He's a real penny-pincher. | خیلی گداصفت است.
+Sie wirft das Geld zum Fenster raus. | She throws money down the drain. | پول را دور می‌ریزد.
+Wir haben draufgezahlt. | We ended up out of pocket. | آخرش ضرر هم دادیم.
+Das Geld rinnt mir durch die Finger. | Money just slips through my fingers. | پول در دستم بند نمی‌شود.
+Unterm Strich kommt es aufs Gleiche raus. | In the end it comes to the same thing. | آخر سر فرقی نمی‌کند.
+Lass stecken, ich mach das schon. | Put that away, I've got it. | دست نزن، من حساب می‌کنم.
+Dafür muss eine alte Frau lange stricken. | That's an awful lot of money. | پول کمی نیست ها!
+Ich muss jeden Cent zweimal umdrehen. | I have to watch every penny. | باید حساب هر قِران را داشته باشم.
+Über Geld spricht man nicht. | One doesn't talk about money. | از پول حرف نمی‌زنند.
+Das zahlt sich am Ende aus. | It pays off in the end. | آخرش می‌صرفد.
+Umsonst ist nur der Tod. | Nothing in life is free. | هیچ چیزی مفت و مجانی نیست.
+Da ist noch Luft nach unten. | There's still room to bring the price down. | هنوز جای تخفیف دارد.
+Kann ich mit Karte zahlen? | Can I pay by card? | می‌توانم با کارت پرداخت کنم؟
+Zahlen Sie bar oder mit Karte? | Cash or card? | نقد می‌دهید یا با کارت؟
+Stimmt so, danke. | Keep the change, thanks. | بقیه‌اش مال شما، ممنون.
+Machen Sie bitte zwanzig Euro. | Make it twenty euros, please. | لطفاً بیست یورو حساب کنید.
+Haben Sie es vielleicht kleiner? | Do you have anything smaller? | پول خردتر ندارید؟
+Auf einen Fünfziger kann ich nicht rausgeben. | I can't give change for a fifty. | باقیِ پنجاه یورویی را ندارم.
+Sie haben mir zu wenig zurückgegeben. | You've given me too little change. | باقی پولم را کم دادید.
+Meine Karte wird nicht angenommen. | My card is being declined. | کارتم قبول نمی‌شود.
+Bitte halten Sie die Karte ans Gerät. | Please hold your card to the reader. | لطفاً کارت را به دستگاه نزدیک کنید.
+Kartenzahlung erst ab zehn Euro. | Card payments only from ten euros. | پرداخت با کارت فقط از ده یورو به بالا.
+Was macht das insgesamt? | What does that come to altogether? | روی هم چقدر می‌شود؟
+Ist die Lieferung im Preis inbegriffen? | Is delivery included in the price? | هزینه‌ی ارسال در قیمت حساب شده؟
+Fallen dabei versteckte Kosten an? | Are there any hidden costs? | هزینه‌ی پنهانی هم دارد؟
+Geht da preislich noch etwas? | Can you do anything on the price? | از نظر قیمت راه می‌آیید؟
+Wir bitten um Zahlung innerhalb von 14 Tagen. | Please pay within 14 days. | لطفاً ظرف ۱۴ روز پرداخت کنید.
+Der Betrag wird von Ihrem Konto abgebucht. | The amount will be debited from your account. | مبلغ از حساب شما برداشت می‌شود.
+Die Überweisung ist noch nicht eingegangen. | The transfer hasn't arrived yet. | حواله هنوز به حساب ننشسته.
+Ich überweise dir das Geld heute Abend. | I'll transfer you the money this evening. | امشب پول را برایت واریز می‌کنم.
+Was schulde ich dir noch? | What do I still owe you? | هنوز چقدر بهت بدهکارم؟
+Du kriegst noch fünf Euro von mir. | I still owe you five euros. | هنوز پنج یورو از من طلب داری.
+Der Geldautomat hat meine Karte eingezogen. | The cash machine has swallowed my card. | خودپرداز کارتم را خورد.
+Ab nächstem Monat wird alles teurer. | Everything gets more expensive from next month. | از ماه بعد همه‌چیز گران‌تر می‌شود.
+Der Preis versteht sich zuzüglich Steuer. | The price is exclusive of tax. | قیمت بدون احتساب مالیات است.
+Diesen Betrag können Sie von der Steuer absetzen. | You can deduct this amount from your taxes. | این مبلغ را می‌توانید از مالیات کم کنید.
+Für die Buchung ist eine Kaution fällig. | A security deposit is due for the booking. | برای رزرو باید ودیعه بدهید.
+Das ist mir schlicht zu teuer. | That's simply too expensive for me. | راستش برای من زیادی گران است.
+die Kontonummer | the account number | شماره‌ی حساب
+der Kontoauszug | the bank statement | صورت‌حساب بانکی
+die Inflation | the inflation | تورم
+die Ersparnisse | the savings | پس‌اندازها
+der Schnäppchenjäger | the bargain hunter | آدمی که همیشه دنبال حراج است
+erschwinglich | affordable | در حد توان خرید
+kostenpflichtig | subject to a charge | مشمول هزینه
+unverschämt teuer | outrageously expensive | بی‌رحمانه گران
+spottbillig | dirt cheap | مفتِ مفت
+die Zeche prellen | to leave without paying | پول را ندادن و در رفتن
+seinen Anteil beisteuern | to chip in your share | سهم خود را گذاشتن
+die Haushaltskasse | the household budget | صندوق خرج خانه
+jemandem etwas in Rechnung stellen | to charge someone for something | هزینه‌ای را به حساب کسی نوشتن
+Das zahle ich aus der Portokasse. | That's small change to me. | این برای من پول خرد است.
+Hast du mal eben zehn Euro? | Have you got ten euros for a sec? | یک ده یورویی دم دستت هست؟
+Der Betrag wurde doppelt abgebucht. | The amount was debited twice. | مبلغ دو بار از حساب کم شده.

@@ -1,0 +1,111 @@
+# Essen & Kochen | Food & Cooking
+## Gewürze & Zutaten | Spices & Ingredients
+der Safran | the saffron | زعفران
+die Kurkuma | the turmeric | زردچوبه
+der Kreuzkümmel | the cumin | زیرهٔ سبز
+der Kümmel | the caraway | زیرهٔ سیاه
+der Zimt | the cinnamon | دارچین
+der Kardamom | the cardamom | هل
+die Nelke | the clove | میخک
+die Muskatnuss | the nutmeg | جوز هندی
+der Koriander | the coriander | گشنیز
+der Dill | the dill | شوید
+die Minze | the mint | نعناع
+der Bockshornklee | the fenugreek | شنبلیله
+der Estragon | the tarragon | ترخون
+das Basilikum | the basil | ریحان
+der Thymian | the thyme | آویشن
+der Rosmarin | the rosemary | رزماری
+das Lorbeerblatt | the bay leaf | برگ بو
+der Sumach | the sumac | سماق
+das Paprikapulver | the paprika | پودر پاپریکا
+die Vanilleschote | the vanilla pod | غلاف وانیل
+der Sesam | the sesame | کنجد
+das Rosenwasser | the rose water | گلاب
+das Kochsalz | the table salt | نمک خوراکی
+die Pfeffermühle | the pepper mill | آسیاب فلفل
+das Olivenöl | the olive oil | روغن زیتون
+das Butterschmalz | the clarified butter | روغن حیوانی
+der Balsamico | the balsamic vinegar | سرکهٔ بالزامیک
+das Senfkorn | the mustard seed | دانهٔ خردل
+die Gewürzmischung | the spice blend | ادویهٔ مخلوط
+das Aroma | the flavouring | طعم‌دهنده
+das Bindemittel | the thickening agent | مادهٔ قوام‌دهنده
+die Gelatine | the gelatine | ژلاتین
+die Mandelblättchen | the flaked almonds | خلال بادام
+die Pistazie | the pistachio | پسته
+die Walnuss | the walnut | گردو
+die Rosine | the raisin | کشمش
+großzügig würzen | to season generously | حسابی ادویه زدن
+mit Salz und Pfeffer würzen | to season with salt and pepper | با نمک و فلفل مزه‌دار کردن
+eine Prise Zucker dazugeben | to add a pinch of sugar | یک نوک قاشق شکر اضافه کردن
+Safran in heißem Wasser auflösen | to steep saffron in hot water | زعفران را در آب داغ دم کردن
+Gewürze im Öl anrösten | to toast spices in oil | ادویه را در روغن تفت دادن
+Pfeffer frisch mahlen | to grind pepper fresh | فلفل تازه آسیاب کردن
+Muskat fein reiben | to grate nutmeg finely | جوز هندی را ریز رنده کردن
+Kräuter trocknen | to dry herbs | سبزی خشک کردن
+Kräuter auf der Fensterbank ziehen | to grow herbs on the windowsill | سبزی معطر لب پنجره کاشتن
+das Aroma entfalten | to release its aroma | عطرش را پس دادن
+den Geschmack abrunden | to round off the flavour | مزه را کامل کردن
+etwas sparsam dosieren | to use something sparingly | چیزی را با احتیاط ریختن
+die Suppe versalzen | to oversalt the soup | سوپ را شور کردن
+luftdicht verschließen | to seal airtight | دربسته و بدون هوا نگه داشتن
+das Gewürz verliert sein Aroma | the spice loses its flavour | ادویه عطرش را از دست می‌دهد
+Essig und Öl anrühren | to whisk up oil and vinegar | روغن و سرکه را هم زدن
+eine Zutat weglassen | to leave out an ingredient | یک ماده را حذف کردن
+Da fehlt noch das gewisse Etwas. | It lacks that certain something. | یک چیزی کم دارد که به آن جان بدهد.
+Da hat sich der Koch verliebt. | The cook must be in love, it's oversalted. | آشپز عاشق شده که این‌قدر شور کرده.
+Er gibt immer seinen Senf dazu. | He always has to have his say. | همیشه باید نظرش را بپراند.
+Die Sache ist gepfeffert. | It's a hefty business. | قضیه حسابی تند و سنگین است.
+Sie hat Pfeffer im Hintern. | She's got ants in her pants. | یک جا بند نمی‌شود.
+Geh doch hin, wo der Pfeffer wächst! | Go and jump in a lake! | برو گمشو آن‌جا که عرب نی انداخت!
+jemandem Honig um den Mund schmieren | to butter someone up | برای کسی چرب‌زبانی کردن
+Das ist das A und O. | That's the be-all and end-all. | اصل کار همین است.
+das Salz in der Suppe sein | to be what makes it special | نمک کار بودن
+Kein Salz in die Wunde streuen. | Don't rub salt into the wound. | نمک روی زخم نپاش.
+in Teufels Küche kommen | to get into big trouble | تو دردسر بزرگی افتادن
+Mit Zimt und Zucker bin ich sofort dabei. | With cinnamon sugar, count me in. | پای دارچین و شکر که وسط باشد، پایه‌ام.
+Ohne Kurkuma schmeckt mein Eintopf nach nichts. | Without turmeric my stew tastes of nothing. | خورشم بدون زردچوبه مزه ندارد.
+Safran ist eines der teuersten Gewürze der Welt. | Saffron is one of the most expensive spices in the world. | زعفران از گران‌ترین ادویه‌های دنیاست.
+Ein kleiner Schuss Zitronensaft genügt. | A small dash of lemon juice is enough. | یک ذره آبلیمو کافی است.
+Hast du getrockneten Dill da? | Have you got any dried dill? | شوید خشک داری؟
+Frische Kräuter gehören erst am Ende hinein. | Fresh herbs only go in at the end. | سبزی تازه را فقط آخر کار می‌ریزند.
+Die Nelke liegt noch ganz im Reis. | There's still a whole clove in the rice. | یک میخک درسته هنوز توی برنج است.
+Vorsicht mit dem Chili, der hat es in sich. | Careful with the chilli, it packs a punch. | با این فلفل احتیاط کن، خیلی آتشین است.
+Womit kann ich die Sahne ersetzen? | What can I use instead of cream? | به جای خامه چه بریزم؟
+Die Zutaten sollten möglichst frisch sein. | The ingredients should be as fresh as possible. | مواد تا حد امکان باید تازه باشند.
+Ich mache meine Gewürzmischung selbst. | I make my own spice blend. | ادویه‌ام را خودم قاطی می‌کنم.
+Knoblauch darf bei mir nie fehlen. | I can never do without garlic. | سیر نباید هیچ‌وقت از آشپزی‌ام کم باشد.
+Wir haben keinen Zimt mehr. | We're out of cinnamon. | دارچینمان تمام شده.
+Riecht es nicht herrlich nach Kardamom? | Doesn't it smell wonderful of cardamom? | بوی هل محشر نیست؟
+Steht Glutamat auf der Zutatenliste? | Is MSG on the ingredients list? | گلوتامات در فهرست مواد هست؟
+Jodiertes Salz beugt Kropfbildung vor. | Iodised salt helps prevent goitre. | نمک یددار از گواتر پیشگیری می‌کند.
+Eine gute Brühe braucht Zeit und Wurzelgemüse. | A good stock needs time and root vegetables. | آب گوشت خوب وقت و سبزی ریشه‌ای می‌خواهد.
+der Granatapfelsirup | the pomegranate molasses | رب انار
+die getrocknete Limette | the dried lime | لیمو عمانی
+der Verjus | the verjuice | آبغوره
+die Tamarinde | the tamarind | تمر هندی
+der Honigersatz | the honey substitute | جایگزین عسل
+der Rohrzucker | the cane sugar | شکر قهوه‌ای نیشکر
+der Ahornsirup | the maple syrup | شیرهٔ افرا
+der Dattelsirup | the date syrup | شیرهٔ خرما
+die Sesampaste | the sesame paste | ارده
+die Kakaobutter | the cocoa butter | کرهٔ کاکائو
+die Kapern | the capers | کبر
+die Sardellenpaste | the anchovy paste | خمیر ماهی آنچوی
+der Meerrettich | the horseradish | ترب کوهی
+das Ingwerpulver | the ground ginger | پودر زنجبیل
+die Chiliflocken | the chilli flakes | پرک فلفل قرمز
+das Liebstöckel | the lovage | انجدان رومی
+die Petersilienwurzel | the parsley root | ریشهٔ جعفری
+das Gewürzregal | the spice rack | قفسهٔ ادویه
+das Streugefäß | the shaker | ادویه‌پاش
+der Geschmacksverstärker | the flavour enhancer | تقویت‌کنندهٔ طعم
+die Mengenangabe | the quantity stated | مقدار ذکرشده
+die Hefeflocken | the yeast flakes | پرک مخمر
+die Berberitzen kurz in Butter schwenken | to toss the barberries briefly in butter | زرشک را کوتاه در کره تفت دادن
+die Prise Zimt obendrauf | the pinch of cinnamon on top | یک ذره دارچین رویش
+ein Schuss Essig | a dash of vinegar | یک ذره سرکه
+Wie heißt dieses Gewürz eigentlich? | What is this spice actually called? | اسم این ادویه چیست؟
+Lieber nachwürzen als gleich zu viel. | Better to add more later than too much at once. | بهتر است بعداً اضافه کنی تا از اول زیاد بریزی.
+Ich reagiere empfindlich auf scharfe Gewürze. | I'm sensitive to hot spices. | به ادویهٔ تند حساسم.

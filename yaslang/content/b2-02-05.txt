@@ -1,0 +1,110 @@
+# Umgangssprache | Colloquial Language
+## Chat & Kurznachrichten | Chat & Texting
+die Sprachnachricht | the voice message | پیام صوتی
+der Gruppenchat | the group chat | گروه گفتگو
+die Lesebestätigung | the read receipt | تأیید خوانده شدن
+das blaue Häkchen | the blue tick | تیک آبی
+die Benachrichtigung | the notification | اعلان
+die Stummschaltung | muting | بی‌صدا کردن
+der Daumen nach oben | the thumbs-up | علامت لایک
+das Emoji | the emoji | ایموجی
+der Sticker | the sticker | استیکر
+die Autokorrektur | autocorrect | تصحیح خودکار
+der Tippfehler | the typo | غلط تایپی
+der Verlauf | the chat history | تاریخچه‌ی گفتگو
+der Anhang | the attachment | پیوست
+die Weiterleitung | the forwarded message | پیام فوروارد‌شده
+der Status | the status | وضعیت
+die Erreichbarkeit | availability | در دسترس بودن
+der Kettenbrief | the chain message | پیام زنجیره‌ای
+das Profilbild | the profile picture | عکس پروفایل
+die Antwortfunktion | the reply function | امکان پاسخ دادن به پیام
+der Akkustand | the battery level | میزان شارژ باتری
+eine Nachricht tippen | to type a message | پیام تایپ کردن
+jemandem kurz schreiben | to drop someone a line | یک پیام کوتاه به کسی دادن
+eine Nachricht löschen | to delete a message | پیامی را پاک کردن
+jemanden in eine Gruppe hinzufügen | to add someone to a group | کسی را به گروه اضافه کردن
+die Gruppe verlassen | to leave the group | از گروه خارج شدن
+einen Chat stummschalten | to mute a chat | گفتگویی را بی‌صدا کردن
+eine Nummer blockieren | to block a number | شماره‌ای را مسدود کردن
+jemandem den Standort schicken | to send someone your location | موقعیت مکانی را برای کسی فرستادن
+ein Foto weiterleiten | to forward a photo | عکسی را فوروارد کردن
+auf eine Nachricht antworten | to reply to a message | به پیامی جواب دادن
+eine Sprachnachricht abhören | to listen to a voice message | پیام صوتی را گوش دادن
+jemanden in einer Nachricht markieren | to tag someone in a message | کسی را در پیام منشن کردن
+die Lesebestätigung ausschalten | to turn off read receipts | تأیید خوانده شدن را خاموش کردن
+etwas in die Gruppe stellen | to post something in the group | چیزی را در گروه گذاشتن
+sich kurz melden | to get in touch briefly | یک خبر کوتاه دادن
+eine Nachricht übersehen | to miss a message | پیامی را ندیدن
+eine Antwort schuldig bleiben | to leave someone without a reply | جواب کسی را ندادن
+jemanden mit Nachrichten bombardieren | to bombard someone with messages | کسی را پیام‌باران کردن
+einen Termin im Chat abstimmen | to arrange a date in the chat | قرار را در گروه هماهنگ کردن
+die Autokorrektur austricksen | to outsmart autocorrect | از دست تصحیح خودکار در رفتن
+einen Link anklicken | to click on a link | روی لینک زدن
+etwas versehentlich abschicken | to send something by accident | چیزی را اشتباهی فرستادن
+Meld dich, wenn du da bist. | Text me when you get there. | رسیدی خبر بده.
+Bin gleich da. | Be there in a sec. | الان می‌رسم.
+Sorry, hab's erst jetzt gesehen. | Sorry, only just saw this. | ببخشید، تازه دیدم.
+Kann gerade nicht reden. | Can't talk right now. | الان نمی‌تونم صحبت کنم.
+Ruf dich später zurück. | I'll call you back later. | بعداً بهت زنگ می‌زنم.
+Alles klar bei dir? | You OK? | خوبی؟ همه‌چی روبه‌راهه؟
+Schick mal die Adresse. | Send me the address. | آدرس رو بفرست.
+Bist du noch wach? | You still up? | هنوز بیداری؟
+Hab dich lieb! | Love you! | دوستت دارم!
+Ich komm zehn Minuten später. | I'll be ten minutes late. | ده دقیقه دیرتر می‌رسم.
+Hast du meine Nachricht bekommen? | Did you get my message? | پیامم رسید؟
+Lass uns morgen drüber reden. | Let's talk about it tomorrow. | فردا درباره‌ش حرف بزنیم.
+Danke dir, du bist ein Schatz! | Thanks, you're a gem! | مرسی، خیلی گلی!
+Sag Bescheid, ob das passt. | Let me know if that works. | خبر بده که اوکیه یا نه.
+Ups, falscher Chat! | Oops, wrong chat! | اوه، اشتباهی اینجا فرستادم!
+Ich hab keinen Empfang. | I've got no signal. | آنتن ندارم.
+Mein Akku ist fast leer. | My battery's nearly dead. | شارژم داره تموم می‌شه.
+Schreib mir privat. | Message me privately. | خصوصی پیام بده.
+Kannst du das nochmal schicken? | Can you send that again? | می‌شه دوباره بفرستیش؟
+Die Datei ist zu groß. | The file is too big. | حجم فایل زیاده.
+Warum antwortest du nicht? | Why aren't you replying? | چرا جواب نمی‌دی؟
+Er lässt mich auf gelesen. | He leaves me on read. | پیامم رو می‌بینه و جواب نمی‌ده.
+Die Gruppe nervt, ich schalte sie stumm. | The group's annoying, I'm muting it. | این گروه رو مخه، بی‌صداش می‌کنم.
+Keine Sprachnachrichten, bitte. | No voice messages, please. | لطفاً ویس نفرست.
+Hör dir das an, wenn du Zeit hast. | Listen to this when you have time. | وقت کردی این رو گوش کن.
+Das war die Autokorrektur! | That was autocorrect! | تقصیر تصحیح خودکار بود!
+LG und bis später! | Cheers, see you later! | قربانت، تا بعد!
+Gute Fahrt, schreib kurz, wenn du gelandet bist. | Safe trip, drop me a line when you land. | سفر به خیر، فرود اومدی یه خبر بده.
+Wer bringt am Samstag was mit? | Who's bringing what on Saturday? | شنبه کی چی می‌آره؟
+Ich bin raus aus der Gruppe. | I've left the group. | من از گروه لفت دادم.
+Bitte nicht weiterleiten. | Please don't forward. | لطفاً برای کسی نفرست.
+Hab grad viel um die Ohren, melde mich. | Swamped right now, I'll be in touch. | الان سرم خیلی شلوغه، خبر می‌دم.
+Passt 18 Uhr bei euch? | Does 6 p.m. work for you all? | ساعت ۶ عصر برای همه خوبه؟
+Daumen hoch, wenn ihr dabei seid. | Thumbs up if you're in. | هر کی هست لایک بزنه.
+Ich hab dir drei Mal geschrieben. | I've texted you three times. | سه بار بهت پیام دادم.
+Sorry für die späte Antwort. | Sorry for the late reply. | ببخشید دیر جواب دادم.
+Bin unterwegs, tippe mit einer Hand. | On the go, typing one-handed. | تو راهم، با یه دست تایپ می‌کنم.
+Was heißt das Emoji? | What does that emoji mean? | این ایموجی یعنی چی؟
+Die Nachricht wurde gelöscht. | This message was deleted. | این پیام پاک شده است.
+Ich komme nicht mehr mit, hundert neue Nachrichten! | I can't keep up, a hundred new messages! | دیگه نمی‌رسم، صد تا پیام جدید!
+Könnt ihr das bitte privat klären? | Can you two sort that out privately? | می‌شه این رو خصوصی بین خودتون حل کنید؟
+Schick mir ein Beweisfoto! | Send photo proof! | عکسش رو بفرست باور کنم!
+Nur kurz: Der Termin fällt aus. | Quick note: the appointment's off. | خیلی کوتاه: قرار کنسل شد.
+Hdgdl, bis morgen! | Love ya loads, see you tomorrow! | خیلی دوستت دارم، تا فردا!
+Ist bei mir angekommen. | It's come through. | رسید.
+Ich schau nachher rein. | I'll take a look later. | بعداً نگاه می‌کنم.
+Lösch das bitte wieder. | Please delete that again. | لطفاً پاکش کن.
+Du klingst sauer, ist alles okay? | You sound cross, is everything OK? | انگار دلخوری، چیزی شده؟
+So war das nicht gemeint. | That's not how I meant it. | منظورم اون نبود.
+Schriftlich kommt Ironie schlecht rüber. | Irony doesn't come across well in writing. | کنایه در نوشته خوب منتقل نمی‌شود.
+Ich rufe lieber kurz an, das ist einfacher. | I'd rather give you a quick call, it's easier. | ترجیح می‌دم یه زنگ بزنم، راحت‌تره.
+Das Netz war weg, deshalb kam nichts an. | The network was down, so nothing got through. | شبکه قطع بود، برای همین چیزی نرسید.
+Mach mal einen Screenshot davon. | Take a screenshot of it. | یه اسکرین‌شات ازش بگیر.
+Nachts schreibe ich niemandem mehr. | I don't text anyone at night any more. | دیگه شب‌ها به کسی پیام نمی‌دم.
+Er schreibt immer alles in Kleinbuchstaben. | He always writes everything in lower case. | همیشه همه‌چیز را با حروف کوچک می‌نویسد.
+die Videonachricht | the video message | پیام ویدیویی
+die Umfrage in der Gruppe | the group poll | نظرسنجی گروهی
+eine Nachricht anpinnen | to pin a message | پیامی را سنجاق کردن
+eine Nachricht nachträglich bearbeiten | to edit a message afterwards | پیامی را بعداً ویرایش کردن
+jemanden aus der Gruppe werfen | to kick someone out of the group | کسی را از گروه انداختن بیرون
+die Nummer einspeichern | to save the number | شماره را ذخیره کردن
+Wer ist das? Ich hab deine Nummer nicht. | Who's this? I haven't got your number. | شما؟ شماره‌تان را ندارم.
+Stimm bitte in der Umfrage ab. | Please vote in the poll. | لطفاً در نظرسنجی رأی بده.
+Ich scroll mal kurz hoch. | Let me just scroll up. | بذار یه لحظه برم بالا ببینم.
+Hast du kurz Zeit zum Telefonieren? | Got a minute for a call? | یه لحظه وقت داری تلفنی حرف بزنیم؟
+Meine Nummer hat sich geändert. | My number's changed. | شماره‌م عوض شده.

@@ -1,0 +1,86 @@
+# Gesundheit | Health
+## Körper | Body
+das Gelenk | the joint | مفصل
+die Wirbelsäule | the spine | ستون فقرات
+der Brustkorb | the rib cage | قفسه‌ی سینه
+das Zwerchfell | the diaphragm | دیافراگم
+das Band | the ligament | رباط
+der Knorpel | the cartilage | غضروف
+die Bandscheibe | the spinal disc | دیسک کمر
+die Milz | the spleen | طحال
+die Bauchspeicheldrüse | the pancreas | لوزالمعده
+die Schilddrüse | the thyroid gland | غده‌ی تیروئید
+die Schläfe | the temple | شقیقه
+das Schlüsselbein | the collarbone | استخوان ترقوه
+das Schulterblatt | the shoulder blade | استخوان کتف
+der Unterarm | the forearm | ساعد
+die Wade | the calf | ماهیچه‌ی ساق پا
+das Schienbein | the shin | قلم پا
+der Knöchel | the ankle | قوزک پا
+der Kiefer | the jaw | فک
+der Blutkreislauf | the circulatory system | گردش خون
+das Immunsystem | the immune system | سیستم ایمنی
+die Verdauung anregen | to stimulate digestion | به هضم غذا کمک کردن
+die Muskeln anspannen | to tense your muscles | عضلات را منقبض کردن
+die Muskeln lockern | to loosen your muscles | عضلات را شل کردن
+das Bein ausstrecken | to stretch out your leg | پا را دراز کردن
+mit den Achseln zucken | to shrug your shoulders | شانه بالا انداختن
+mit dem Kopf nicken | to nod your head | سر تکان دادن به نشانه‌ی تأیید
+die Arme verschränken | to fold your arms | دست به سینه شدن
+die Beine übereinanderschlagen | to cross your legs | پا روی پا انداختن
+auf den Zehenspitzen stehen | to stand on tiptoe | روی نوک پا ایستادن
+in die Hocke gehen | to squat down | چمباتمه زدن
+sich auf die Lippe beißen | to bite your lip | لب خود را گاز گرفتن
+die Augen zusammenkneifen | to squint | چشم‌ها را تنگ کردن
+den Rücken durchstrecken | to straighten your back | کمر را صاف کردن
+eine aufrechte Haltung haben | to have good posture | قامت صاف داشتن
+die Körpertemperatur regulieren | to regulate body temperature | دمای بدن را تنظیم کردن
+Sauerstoff aufnehmen | to take in oxygen | اکسیژن جذب کردن
+ins Schwitzen kommen | to start sweating | به عرق افتادن
+Muskeln aufbauen | to build muscle | عضله ساختن
+den Körper entgiften | to detoxify the body | سم‌زدایی بدن
+ein offenes Ohr haben | to be willing to listen | گوش شنوا داشتن
+sich kein Bein ausreißen | not to strain yourself | به خودت زحمت زیادی ندادن
+jemandem auf den Fersen sein | to be hot on someone's heels | پاشنه‌به‌پاشنه‌ی کسی بودن
+sich die Beine in den Bauch stehen | to be on your feet waiting for ages | زیر پای کسی علف سبز شدن
+Hals über Kopf | head over heels | با عجله و دستپاچگی
+die Zähne zusammenbeißen | to grit your teeth | دندان روی جگر گذاشتن
+Das geht mir an die Nieren. | That really gets to me. | خیلی روی من اثر می‌گذارد.
+Ich habe das im Gefühl, das sagt mir mein Bauch. | I can feel it in my gut. | دلم این‌طور می‌گوید.
+Schwein gehabt, mit heiler Haut davongekommen! | What luck, you got off without a scratch! | شانس آوردی که سالم در رفتی!
+jemandem Löcher in den Bauch fragen | to pester someone with questions | با سؤال‌پیچ کردن کلافه کردن
+Mir ist der Fuß eingeschlafen. | My foot has gone to sleep. | پایم خواب رفته.
+Mir tränen die Augen. | My eyes are watering. | از چشم‌هایم اشک می‌آید.
+Ich habe Muskelkater in den Oberschenkeln. | My thighs ache from exercise. | ران‌هایم گرفتگی ورزشی دارد.
+Mir knacken die Knie beim Treppensteigen. | My knees crack when I climb stairs. | موقع بالا رفتن از پله زانوهایم صدا می‌دهد.
+Meine Hände sind ständig eiskalt. | My hands are always freezing. | دست‌هایم همیشه یخ است.
+Ich bekomme schnell Gänsehaut. | I get goose bumps easily. | زود مو به تنم سیخ می‌شود.
+Mein Gleichgewichtssinn ist nicht der beste. | My sense of balance isn't the best. | حس تعادلم چندان خوب نیست.
+Ich bin Linkshänder. | I'm left-handed. | من چپ‌دستم.
+Auf dem rechten Ohr höre ich schlechter. | My hearing is worse in my right ear. | با گوش راستم ضعیف‌تر می‌شنوم.
+Beim Bücken zieht es im Kreuz. | I feel a pull in my lower back when I bend down. | وقتی خم می‌شوم کمرم تیر می‌کشد.
+Das Herz pumpt das Blut durch den Körper. | The heart pumps blood around the body. | قلب خون را در بدن پمپ می‌کند.
+Die Haut ist unser größtes Organ. | The skin is our largest organ. | پوست بزرگ‌ترین اندام بدن ماست.
+Die Nieren filtern das Blut. | The kidneys filter the blood. | کلیه‌ها خون را تصفیه می‌کنند.
+Ein Erwachsener hat gut zweihundert Knochen. | An adult has just over two hundred bones. | آدم بزرگسال کمی بیش از دویست استخوان دارد.
+Der Körper braucht ausreichend Flüssigkeit. | The body needs enough fluids. | بدن به مایعات کافی نیاز دارد.
+Im Schlaf regenerieren sich die Zellen. | Cells regenerate while we sleep. | سلول‌ها در خواب ترمیم می‌شوند.
+Hör auf deinen Körper! | Listen to your body! | به بدنت گوش بده!
+Kannst du die Zehen noch bewegen? | Can you still move your toes? | هنوز می‌توانی انگشت‌های پایت را تکان بدهی؟
+Wo genau tut es weh, eher oben oder unten? | Where exactly does it hurt, higher up or lower down? | دقیقاً کجا درد می‌کند، بالاتر یا پایین‌تر؟
+Kannst du mir mal den Rücken massieren? | Could you give my back a massage? | می‌شود کمرم را ماساژ بدهی؟
+Sitz gerade, sonst bekommst du Rückenschmerzen! | Sit up straight or you'll get backache! | صاف بنشین وگرنه کمردرد می‌گیری!
+Ich habe mir auf die Zunge gebissen. | I've bitten my tongue. | زبانم را گاز گرفتم.
+Sie hat Sommersprossen auf der Nase. | She has freckles on her nose. | روی بینی‌اش کک‌ومک دارد.
+Er hat seit einiger Zeit graue Schläfen. | He's been grey at the temples for a while. | مدتی است شقیقه‌هایش جوگندمی شده.
+Meine Fingernägel brechen dauernd ab. | My fingernails keep breaking. | ناخن‌هایم مدام می‌شکنند.
+Ich habe eine Narbe am Ellbogen. | I have a scar on my elbow. | روی آرنجم جای زخم دارم.
+die Pupille | the pupil of the eye | مردمک چشم
+das Zahnfleisch | the gums | لثه
+die Achselhöhle | the armpit | زیر بغل
+der Adamsapfel | the Adam's apple | سیب آدم
+der Bauchnabel | the belly button | ناف
+die Handfläche | the palm of the hand | کف دست
+die Kniekehle | the back of the knee | گودی پشت زانو
+das Steißbein | the tailbone | استخوان دنبالچه
+das Becken | the pelvis | لگن

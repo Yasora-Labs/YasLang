@@ -1,0 +1,110 @@
+# Gefühle & Persönlichkeit | Feelings & Personality
+## Aussehen | Appearance
+die Statur | build | هیکل
+die Körperhaltung | posture | طرز ایستادن و نشستن
+die Gesichtszüge | facial features | اجزای صورت
+der Teint | complexion | رنگ‌ورخ
+die Sommersprosse | freckle | کک‌ومک
+das Grübchen | dimple | چال گونه
+die Falte | wrinkle | چروک
+die Narbe | scar | جای زخم
+das Muttermal | birthmark | خال مادرزادی
+die Augenbraue | eyebrow | ابرو
+die Wimper | eyelash | مژه
+das Kinn | chin | چانه
+der Wangenknochen | cheekbone | استخوان گونه
+der Scheitel | parting | فرق سر
+der Pony | fringe | چتری
+der Pferdeschwanz | ponytail | موی دم‌اسبی
+der Dutt | bun | موی گوجه‌ای
+die Glatze | bald head | سر طاس
+die Geheimratsecken | receding hairline | عقب‌رفتگی خط مو
+der Dreitagebart | stubble | ته‌ریش
+der Schnurrbart | moustache | سبیل
+die Augenringe | dark circles under the eyes | گودی زیر چشم
+die Ausstrahlung | presence and charisma | جذبه
+das Erscheinungsbild | outward appearance | ظاهر کلی
+von kräftiger Statur sein | to be heavily built | هیکل درشتی داشتن
+eine schlanke Figur haben | to have a slim figure | اندام باریک داشتن
+graue Schläfen bekommen | to go grey at the temples | شقیقه‌ها سفید شدن
+sich die Haare färben | to dye your hair | موها را رنگ کردن
+sich die Spitzen schneiden lassen | to get a trim | نوک موها را کوتاه کردن
+sich schick machen | to get dressed up | شیک کردن
+Wert auf sein Äußeres legen | to care about your appearance | به سر و وضع خود اهمیت دادن
+einen gepflegten Eindruck machen | to look well groomed | مرتب و آراسته به نظر رسیدن
+jemandem wie aus dem Gesicht geschnitten sein | to be the spitting image of someone | مثل سیبی که از وسط نصف کرده باشند بودن
+nach jemandem kommen | to take after someone | به کسی رفتن
+in die Höhe schießen | to shoot up | قد کشیدن
+an Gewicht zulegen | to put on weight | وزن اضافه کردن
+sichtlich abnehmen | to lose weight visibly | به‌وضوح لاغر شدن
+blass um die Nase werden | to turn pale | رنگ از رو پریدن
+bis über beide Ohren erröten | to blush to the roots of your hair | تا بناگوش سرخ شدن
+die Stirn runzeln | to frown | اخم کردن
+ein markantes Kinn haben | to have a strong chin | چانه‌ی مشخصی داشتن
+eine Brille mit dünnem Gestell tragen | to wear thin-framed glasses | عینک قاب‌نازک زدن
+lässig gekleidet sein | to be casually dressed | لباس راحت و خودمانی پوشیدن
+aus der Masse herausstechen | to stand out from the crowd | میان جمع به چشم آمدن
+jünger wirken, als man ist | to look younger than you are | جوان‌تر از سن خود به نظر آمدن
+etwas aus sich machen | to make the most of your looks | به خود رسیدن
+Sie sieht blendend aus. | She looks fantastic. | فوق‌العاده سرحال و زیبا به نظر می‌رسد.
+Er ist nur noch Haut und Knochen. | He's nothing but skin and bones. | فقط پوست و استخوان شده.
+Du siehst aus wie das blühende Leben. | You look the picture of health. | ماشاءالله چقدر سرحالی.
+Er sieht aus, als hätte er in den Klamotten geschlafen. | He looks as if he's slept in his clothes. | انگار با همین لباس‌ها خوابیده.
+Sie ist aufgebrezelt. | She's dolled up to the nines. | حسابی بزک‌دوزک کرده.
+Er hat sich in Schale geworfen. | He's put on his glad rags. | حسابی تیپ زده.
+Du siehst ganz schön mitgenommen aus. | You look rather worn out. | خیلی درب‌وداغان به نظر می‌رسی.
+Der ist ein richtiger Schrank. | He's built like a tank. | هیکلش مثل کمد است.
+Sie ist eine Bohnenstange. | She's a beanpole. | مثل نردبان دراز و لاغر است.
+Er hat einen Waschbrettbauch. | He's got a six-pack. | شکمش شش‌تکه است.
+Er schiebt einen ordentlichen Bierbauch vor sich her. | He's carrying quite a beer belly. | شکم آبجویی حسابی‌ای دارد.
+Mit dem Schnitt siehst du zehn Jahre jünger aus. | That cut makes you look ten years younger. | با این مدل مو ده سال جوان‌تر شده‌ای.
+Ich habe dich kaum wiedererkannt. | I hardly recognised you. | به‌سختی شناختمت.
+Wie sieht die Person aus, die du suchst? | What does the person you're looking for look like? | کسی که دنبالش می‌گردی چه شکلی است؟
+Er ist mittelgroß und hat kurze, dunkle Locken. | He's of medium height with short dark curls. | قدش متوسط است و موهای تیره‌ی فرِ کوتاه دارد.
+Sie trug eine auffällige gelbe Jacke. | She was wearing a striking yellow jacket. | کاپشن زرد چشمگیری پوشیده بود.
+Sein linker Unterarm ist tätowiert. | His left forearm is tattooed. | ساعد چپش خالکوبی دارد.
+Wenn sie lacht, bekommt sie Grübchen. | She gets dimples when she laughs. | وقتی می‌خندد، گونه‌هایش چال می‌افتد.
+Die Ähnlichkeit zwischen den Brüdern ist verblüffend. | The likeness between the brothers is astonishing. | شباهت دو برادر حیرت‌آور است.
+Von ihrer Mutter hat sie die grünen Augen. | She gets her green eyes from her mother. | چشم‌های سبزش را از مادرش به ارث برده.
+Er sieht älter aus, als er auf den Fotos wirkte. | He looks older than he did in the photos. | از آنچه در عکس‌ها بود مسن‌تر به نظر می‌آید.
+Die Farbe steht dir ausgezeichnet. | That colour really suits you. | این رنگ خیلی بهت می‌آید.
+Lass dir bloß nicht einreden, du müsstest dich verändern. | Don't let anyone tell you that you have to change. | نگذار کسی به تو بقبولاند که باید عوض شوی.
+Auf das Äußere allein kommt es nicht an. | Looks aren't everything. | همه‌چیز به ظاهر نیست.
+Er achtet penibel auf saubere Schuhe. | He's fussy about having clean shoes. | روی تمیزی کفش‌هایش وسواس دارد.
+Du hast dir einen Bart wachsen lassen! | You've grown a beard! | ریش گذاشته‌ای!
+Meine Haare stehen heute in alle Richtungen ab. | My hair is sticking out all over the place today. | موهایم امروز هر کدام به یک طرف سیخ شده.
+Sie hat eine sehr gerade Haltung, fast wie eine Tänzerin. | She holds herself very straight, almost like a dancer. | خیلی صاف می‌ایستد، تقریباً مثل رقصنده‌ها.
+Er humpelt leicht seit dem Unfall. | He's had a slight limp since the accident. | از وقتی تصادف کرده کمی می‌لنگد.
+Die Polizei sucht einen Mann mit auffälliger Narbe an der Wange. | The police are looking for a man with a distinctive scar on his cheek. | پلیس دنبال مردی است که جای زخم مشخصی روی گونه دارد.
+Auf dem Ausweisfoto erkennt man mich kaum. | You can hardly recognise me in my ID photo. | در عکس کارت شناسایی‌ام به‌سختی می‌شود مرا شناخت.
+Sie ist ungeschminkt genauso hübsch. | She's just as pretty without make-up. | بدون آرایش هم همین‌قدر زیباست.
+Du hast Farbe bekommen. Warst du in der Sonne? | You've caught some colour. Have you been in the sun? | برنزه شده‌ای. توی آفتاب بوده‌ای؟
+Zieh etwas an, in dem du dich wohlfühlst. | Wear something you feel comfortable in. | چیزی بپوش که تویش راحت باشی.
+Sein Gesicht kommt mir irgendwie bekannt vor. | His face looks somehow familiar. | قیافه‌اش یک‌جورهایی برایم آشناست.
+hochgewachsen | tall and upright | قدبلند و رشید
+untersetzt | stocky | کوتاه و چهارشانه
+drahtig | wiry | لاغر و ورزیده
+zierlich | petite | ریزنقش
+rundlich | plump | تپل
+breitschultrig | broad-shouldered | چهارشانه
+kahlgeschoren | shaven-headed | سرتراشیده
+rothaarig | red-haired | موقرمز
+struppig | shaggy | ژولیده و زبر
+gelockt | curly | فرفری
+schulterlang | shoulder-length | تا سرِ شانه
+braungebrannt | deeply tanned | آفتاب‌سوخته
+fahl | sallow | رنگ‌پریده و زردنبو
+ungepflegt | unkempt | نامرتب و ژولیده
+unscheinbar | nondescript | معمولی و به‌چشم‌نیا
+elegant | elegant | شیک و برازنده
+die Kurzhaarfrisur | short haircut | مدل موی کوتاه
+die Brille mit Hornrand | horn-rimmed glasses | عینک قاب‌شاخی
+die Lachfalten | laugh lines | خط خنده
+die Haare offen tragen | to wear your hair down | موها را باز گذاشتن
+sich die Nägel lackieren | to paint your nails | ناخن‌ها را لاک زدن
+ein Auge auf sein Gewicht haben | to watch your weight | مراقب وزن خود بودن
+Er hat sich ganz schön verändert. | He's changed quite a bit. | خیلی عوض شده است.
+Sie ist einen Kopf größer als ich. | She's a head taller than me. | یک سر و گردن از من بلندتر است.
+Welche Haarfarbe hatte er? | What colour was his hair? | موهایش چه رنگی بود؟
+Trägst du neuerdings Kontaktlinsen? | Have you started wearing contact lenses? | تازگی‌ها لنز می‌گذاری؟
+Man sieht dir die lange Nacht an. | You can tell you've had a long night. | از قیافه‌ات معلوم است شب درازی داشته‌ای.

@@ -1,0 +1,95 @@
+# Gesundheit | Health
+## Zahnarzt | Dentist
+der Backenzahn | the molar | دندان آسیاب
+der Schneidezahn | the incisor | دندان پیشین
+der Eckzahn | the canine tooth | دندان نیش
+der Weisheitszahn | the wisdom tooth | دندان عقل
+der Milchzahn | the milk tooth | دندان شیری
+der Zahnschmelz | the tooth enamel | مینای دندان
+die Zahnwurzel | the tooth root | ریشه‌ی دندان
+der Zahnnerv | the dental nerve | عصب دندان
+die Karies | tooth decay | پوسیدگی دندان
+der Zahnstein | tartar | جرم دندان
+der Zahnbelag | dental plaque | پلاک دندان
+die Krone | the crown | روکش دندان
+die Brücke | the dental bridge | بریج دندان
+das Implantat | the implant | ایمپلنت
+die Prothese | the denture | دندان مصنوعی
+die Zahnspange | the braces | سیم‌کشی دندان
+die Zahnseide | dental floss | نخ دندان
+die Mundspülung | the mouthwash | دهان‌شویه
+die Betäubungsspritze | the anaesthetic injection | آمپول بی‌حسی
+die Zahnfleischentzündung | gum inflammation | التهاب لثه
+die Parodontose | periodontal disease | بیماری تحلیل لثه
+die Wurzelbehandlung | root canal treatment | عصب‌کشی
+die Zahnreinigung | teeth cleaning | جرم‌گیری دندان
+einen Zahn ziehen | to pull a tooth | دندان کشیدن
+ein Loch bohren | to drill a cavity | دندان را تراشیدن
+eine Plombe verlieren | to lose a filling | پرکردگی دندان افتادن
+sich die Zähne putzen | to brush your teeth | مسواک زدن
+die Zahnzwischenräume reinigen | to clean between your teeth | لای دندان‌ها را تمیز کردن
+den Mund ausspülen | to rinse out your mouth | دهان را شستن
+den Mund weit aufmachen | to open your mouth wide | دهان را کاملاً باز کردن
+örtlich betäuben | to give a local anaesthetic | موضعی بی‌حس کردن
+einen Abdruck nehmen | to take an impression | قالب گرفتن از دندان
+die Zähne bleichen | to whiten your teeth | دندان‌ها را سفید کردن
+auf etwas Hartes beißen | to bite on something hard | روی چیز سفتی گاز زدن
+eine Ecke abbrechen | to chip off a corner | لب‌پر شدن دندان
+empfindlich auf Kälte reagieren | to be sensitive to cold | به سرما حساس بودن
+eine Schiene tragen | to wear a mouth guard | محافظ دندان گذاشتن
+die Fäden ziehen | to remove the stitches | بخیه کشیدن
+den Zahn provisorisch versorgen | to treat a tooth temporarily | دندان را موقت درست کردن
+zur halbjährlichen Kontrolle gehen | to go for a six-monthly check-up | هر شش ماه برای معاینه رفتن
+das Bonusheft abstempeln lassen | to have your dental bonus booklet stamped | دفترچه‌ی امتیاز دندان‌پزشکی را مهر زدن
+Zucker vermeiden | to avoid sugar | از قند پرهیز کردن
+der Zahn der Zeit | the ravages of time | گذر زمان و فرسودگی
+bis an die Zähne bewaffnet | armed to the teeth | تا دندان مسلح
+Den Zahn kannst du dir ziehen lassen. | You can forget that idea. | این فکر را از سرت بیرون کن.
+Lücke im Lebenslauf und im Gebiss | a gap both in the CV and in the teeth | هم در رزومه جای خالی، هم در دندان‌ها
+Haare spalten beim Zahnarzt bringt nichts. | Splitting hairs with the dentist gets you nowhere. | مته به خشخاش گذاشتن با دندان‌پزشک فایده‌ای ندارد.
+sich durchbeißen | to fight your way through | از پس سختی برآمدن
+Er zeigt endlich Zähne. | He's finally showing his teeth. | بالاخره زهر چشم نشان می‌دهد.
+Das ist nur ein Tropfen auf den hohlen Zahn. | That's barely a mouthful. | این که لای دندان هم نمی‌ماند.
+Mir graut vor dem Zahnarzt. | I dread the dentist. | از دندان‌پزشک وحشت دارم.
+Ich habe tierische Zahnschmerzen. | I've got a terrible toothache. | دندان‌دردِ وحشتناکی دارم.
+Meine Backe ist ganz dick. | My cheek is all swollen. | لپم حسابی باد کرده.
+Hinten links tut es beim Kauen weh. | It hurts at the back on the left when I chew. | عقب، سمت چپ، موقع جویدن درد می‌گیرد.
+Mir ist ein Stück vom Zahn abgebrochen. | A bit of my tooth has broken off. | یک تکه از دندانم شکسته.
+Beim Zähneputzen blutet mein Zahnfleisch. | My gums bleed when I brush. | موقع مسواک زدن لثه‌ام خون می‌آید.
+Bei Heißem zieht es richtig. | Hot things really make it twinge. | با چیز داغ حسابی تیر می‌کشد.
+Die Krone wackelt. | The crown is loose. | روکشم لق شده.
+Ich habe furchtbare Angst vor dem Bohren. | I'm terribly scared of the drill. | از تراشیدن دندان خیلی می‌ترسم.
+Können Sie mir bitte eine Spritze geben? | Could you give me an injection, please? | می‌شود لطفاً بی‌حسی بزنید؟
+Heben Sie die Hand, wenn es wehtut. | Raise your hand if it hurts. | اگر درد داشت دستتان را بالا بیاورید.
+Spülen Sie bitte einmal aus. | Please have a rinse. | لطفاً یک بار دهانتان را بشویید.
+Jetzt bitte fest zubeißen. | Now bite down firmly, please. | حالا لطفاً دندان‌ها را محکم روی هم فشار دهید.
+Da hat sich ein kleines Loch gebildet. | A small cavity has formed there. | آنجا یک پوسیدگی کوچک ایجاد شده.
+Der Zahn ist leider nicht mehr zu retten. | I'm afraid the tooth can't be saved. | متأسفانه این دندان دیگر قابل نگه‌داشتن نیست.
+Wir müssen eine Wurzelbehandlung machen. | We'll have to do a root canal. | باید عصب‌کشی کنیم.
+Sie sollten zwei Stunden nichts essen. | You shouldn't eat anything for two hours. | تا دو ساعت چیزی نخورید.
+Meine Lippe ist noch ganz taub. | My lip is still completely numb. | لبم هنوز کاملاً بی‌حس است.
+Die neue Füllung fühlt sich zu hoch an. | The new filling feels too high. | پرکردگی جدید بلند به نظر می‌رسد.
+Was kostet mich das als Eigenanteil? | What's my share of the cost going to be? | سهمی که خودم باید بدهم چقدر می‌شود؟
+Zahlt die Kasse auch eine Keramikfüllung? | Does the insurer pay for a ceramic filling too? | بیمه هزینه‌ی پرکردگی سرامیکی را هم می‌دهد؟
+Wie lange hält so ein Implantat? | How long does an implant like that last? | ایمپلنت معمولاً چند سال دوام دارد؟
+Mit welcher Bürste soll ich putzen? | What kind of brush should I use? | با چه مسواکی مسواک بزنم؟
+Putz dir die Zähne, bevor du ins Bett gehst! | Brush your teeth before you go to bed! | قبل از خواب دندان‌هایت را مسواک بزن!
+Mein Sohn bekommt gerade seine ersten Zähne. | My son is teething at the moment. | پسرم تازه دارد دندان درمی‌آورد.
+Ich brauche einen Schmerztermin noch heute. | I need an emergency appointment today. | به‌خاطر درد همین امروز وقت لازم دارم.
+Wann darf ich wieder Kaffee trinken? | When can I drink coffee again? | کی می‌توانم دوباره قهوه بخورم؟
+Die Wunde heilt gut. | The wound is healing well. | زخم خوب دارد جوش می‌خورد.
+Nach dem Ziehen hat es stark nachgeblutet. | It bled a lot after the extraction. | بعد از کشیدن دندان خیلی خونریزی کرد.
+Am besten kühlen Sie die Stelle. | It's best to cool the area. | بهتر است رویش چیز سرد بگذارید.
+Die Spange muss nachgestellt werden. | The braces need adjusting. | سیم دندان باید تنظیم شود.
+die Kieferorthopädie | orthodontics | ارتودنسی
+der Mundgeruch | bad breath | بوی بد دهان
+die elektrische Zahnbürste | the electric toothbrush | مسواک برقی
+die Zahnlücke | the gap between teeth | فاصله‌ی خالی بین دندان‌ها
+der Zahnersatz | replacement teeth | دندان جایگزین
+die Vollnarkose | general anaesthetic | بیهوشی کامل
+das Fluorid | fluoride | فلوراید
+der Behandlungsstuhl | the dentist's chair | یونیت دندان‌پزشکی
+der Zahntechniker | the dental technician | تکنسین دندان‌سازی
+die Zahnzusatzversicherung | supplementary dental insurance | بیمه‌ی تکمیلی دندان‌پزشکی
+das Loch im Zahn füllen | to fill a cavity | دندان را پر کردن
+die Aufbissschiene | the night guard | نایت‌گارد

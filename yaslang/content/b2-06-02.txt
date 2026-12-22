@@ -1,0 +1,105 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Kleidung & Mode | Clothes & Fashion
+die Umkleidekabine | the fitting room | اتاق پرو
+die Konfektionsgröße | the clothing size | سایز لباس
+der Schnitt | the cut | برش لباس
+die Passform | the fit | خوش‌فرمیِ لباس روی تن
+das Schaufenster | the shop window | ویترین
+die Kleiderstange | the clothes rail | رگال لباس
+der Kleiderbügel | the hanger | چوب‌لباسی
+die Naht | the seam | درز
+der Saum | the hem | لبه‌ی دوخته‌شده‌ی لباس
+der Reißverschluss | the zip | زیپ
+das Futter | the lining | آستر
+der Ausschnitt | the neckline | یقه‌ی باز
+die Baumwolle | the cotton | پنبه
+das Leinen | the linen | کتان
+die Seide | the silk | ابریشم
+der Schlussverkauf | the end-of-season sale | حراج آخر فصل
+die Modeerscheinung | the passing fashion | مُد زودگذر
+das Muster | the pattern | طرح
+der Absatz | the heel | پاشنه
+etwas anprobieren | to try something on | چیزی را پرو کردن
+in eine Hose hineinpassen | to fit into a pair of trousers | در شلوار جا شدن
+eine Nummer größer nehmen | to go up a size | یک سایز بزرگ‌تر برداشتن
+die Hose kürzen lassen | to have the trousers shortened | دادن شلوار برای کوتاه کردن
+sich warm einpacken | to wrap up warm | خود را خوب پوشاندن
+einen Knopf annähen | to sew on a button | دکمه دوختن
+mit der Mode gehen | to keep up with fashion | با مُد پیش رفتن
+aus der Mode kommen | to go out of fashion | از مُد افتادن
+farblich zueinander passen | to match in colour | از نظر رنگ به هم آمدن
+den Kleiderschrank ausmisten | to clear out your wardrobe | کمد لباس را خلوت کردن
+Kleidung aus zweiter Hand kaufen | to buy second-hand clothes | لباس دست‌دوم خریدن
+in der Wäsche abfärben | to run in the wash | در شست‌وشو رنگ پس دادن
+sich für etwas entscheiden | to decide on something | چیزی را انتخاب کردن
+einen Fleck entfernen | to remove a stain | لکه را پاک کردن
+in Schale geworfen sein | to be all dressed up | حسابی تیپ زده بودن
+wie angegossen sitzen | to fit like a glove | انگار برای تن آدم دوخته شده باشد
+eine gute Figur machen | to look good | خوش‌تیپ به نظر آمدن
+die Jacke überziehen | to slip your jacket on | کت را روی لباس پوشیدن
+die Schuhe einlaufen | to break in your shoes | کفش نو را جا انداختن
+sich umziehen | to get changed | لباس عوض کردن
+etwas zurücklegen lassen | to have something put aside | گفتن که جنسی را برایت کنار بگذارند
+Das steht dir ausgezeichnet. | That really suits you. | خیلی بهت می‌آید.
+Das ist überhaupt nicht mein Stil. | That's not my style at all. | این اصلاً سبک من نیست.
+Damit kannst du dich sehen lassen. | You can be proud to be seen in that. | با این می‌توانی سرت را بالا بگیری.
+Die Farbe macht dich blass. | That colour washes you out. | این رنگ صورتت را بی‌روح نشان می‌دهد.
+Er läuft immer wie aus dem Ei gepellt herum. | He always looks immaculate. | همیشه اتوکشیده و مرتب است.
+Sie ist immer top gestylt. | She's always immaculately styled. | همیشه خوش‌تیپِ تمام‌عیار است.
+Das Kleid ist ein echter Hingucker. | That dress is a real eye-catcher. | این لباس حسابی چشم‌گیر است.
+Die Hose zwickt ein bisschen. | The trousers are a bit tight. | شلوار یک کم تنگ است.
+Ich habe nichts anzuziehen! | I've got nothing to wear! | هیچ چیزی برای پوشیدن ندارم!
+Das Teil ist mein absolutes Lieblingsstück. | That piece is my absolute favourite. | این تکه عزیزترین لباس من است.
+Der Pullover ist total ausgeleiert. | The jumper has gone completely baggy. | پلیور کاملاً از ریخت افتاده.
+Das sieht aus wie aus Omas Zeiten. | That looks like something from granny's day. | انگار مال عهد بوق است.
+In dem Outfit fühle ich mich verkleidet. | I feel like I'm in fancy dress in this. | با این لباس حس می‌کنم لباس مبدل پوشیده‌ام.
+Das ist mir eine Spur zu gewagt. | That's a touch too daring for me. | این برای من کمی زیادی جسورانه است.
+Schwarz geht immer. | You can't go wrong with black. | مشکی همیشه جواب می‌دهد.
+Das Hemd spannt an den Schultern. | The shirt is tight across the shoulders. | پیراهن روی شانه‌ها می‌کشد.
+Darin siehst du zehn Jahre jünger aus. | You look ten years younger in that. | با این ده سال جوان‌تر به نظر می‌آیی.
+Die Schuhe drücken wie verrückt. | These shoes pinch like mad. | این کفش‌ها بدجور پا را می‌زنند.
+Haben Sie das auch in einer anderen Farbe? | Do you have this in another colour? | رنگ دیگرش را هم دارید؟
+Wo sind die Umkleiden? | Where are the changing rooms? | اتاق‌های پرو کجاست؟
+Könnten Sie mir die nächstkleinere Größe bringen? | Could you bring me the next size down? | می‌شود یک سایز کوچک‌ترش را بیاورید؟
+Ich schaue mich nur um, danke. | I'm just looking, thanks. | فقط دارم نگاه می‌کنم، ممنون.
+Die Ärmel sind mir viel zu lang. | The sleeves are far too long for me. | آستین‌ها برایم خیلی بلند است.
+Um die Taille ist es etwas weit. | It's a bit loose around the waist. | دور کمرش کمی گشاد است.
+Kann man das in der Maschine waschen? | Is this machine washable? | این را می‌شود با ماشین شست؟
+Aus welchem Material ist der Mantel? | What is the coat made of? | این پالتو از چه جنسی است؟
+Ist die Jacke wirklich wasserdicht? | Is the jacket really waterproof? | این کاپشن واقعاً ضدآب است؟
+Gibt es das Modell noch in Größe 38? | Is this style still available in size 38? | این مدل سایز ۳۸ هم مانده؟
+Ich suche etwas Festliches für eine Hochzeit. | I'm looking for something formal for a wedding. | دنبال یک لباس مجلسی برای عروسی هستم.
+Es sollte bequem, aber nicht zu lässig sein. | It should be comfortable but not too casual. | باید راحت باشد ولی نه خیلی خودمانی.
+Welcher Gürtel passt dazu? | Which belt goes with it? | کدام کمربند به آن می‌آید؟
+Zieh dir bloß einen Schal an! | Do put a scarf on! | حتماً شال‌گردن ببند!
+Dein Etikett guckt raus. | Your label is sticking out. | برچسب لباست بیرون زده.
+Du hast deinen Pulli falsch herum an. | You've got your jumper on inside out. | پلیورت را پشت‌ورو پوشیده‌ای.
+An der Bluse fehlt ein Knopf. | The blouse is missing a button. | بلوز یک دکمه ندارد.
+Der Stoff fühlt sich angenehm an. | The fabric feels nice. | پارچه‌اش لمس خوشایندی دارد.
+Diese Größe fällt eher klein aus. | This size tends to run small. | سایز این معمولاً کوچک درمی‌آید.
+Sie können bis zu drei Teile mit in die Kabine nehmen. | You can take up to three items into the fitting room. | می‌توانید تا سه تکه با خود به اتاق پرو ببرید.
+Reduzierte Ware ist vom Umtausch ausgeschlossen. | Sale items cannot be exchanged. | جنس حراجی تعویض نمی‌شود.
+Alles muss raus! | Everything must go! | همه‌چیز باید فروش برود!
+Die neue Kollektion ist eingetroffen. | The new collection has arrived. | کلکسیون جدید رسیده است.
+Soll ich Ihnen das als Geschenk einpacken? | Shall I gift-wrap that for you? | برایتان کادوپیچش کنم؟
+Dresscode: festlich, aber kein Anzugzwang. | Dress code: smart, but no suit required. | پوشش: مجلسی، اما کت‌وشلوار اجباری نیست.
+Mit Jeans kann man nichts falsch machen. | You can't go wrong with jeans. | با شلوار جین هیچ‌وقت اشتباه نمی‌کنی.
+Meine Sneaker haben den Geist aufgegeben. | My trainers have given up the ghost. | کتانی‌هایم دیگر به رحمت خدا رفتند.
+der Rollkragenpullover | the polo neck jumper | پلیور یقه‌اسکی
+die Strumpfhose | the tights | جوراب‌شلواری
+die Weste | the waistcoat | جلیقه
+das Kostüm | the woman's suit | کت‌ودامن
+die Latzhose | the dungarees | شلوار پیش‌بنددار
+gestreift oder kariert | striped or checked | راه‌راه یا چهارخانه
+eng anliegend | close-fitting | چسبان
+knitterfrei | crease-resistant | ضدچروک
+nachhaltig produziert | sustainably produced | تولیدشده به روش پایدار
+auf links waschen | to wash inside out | پشت‌ورو شستن
+maßgeschneidert | made to measure | دوخته‌شده به اندازه‌ی تن
+die Schuhgröße angeben | to give your shoe size | سایز کفش را گفتن
+ein Loch stopfen | to darn a hole | سوراخ را رفو کردن
+das Schnäppchen vom Wühltisch | the bargain from the sale bin | خرید ارزان از سبد حراجی
+der Hosenanzug | the trouser suit | کت‌وشلوار زنانه
+den Kragen hochschlagen | to turn up your collar | یقه را بالا دادن
+Ich kann mich einfach nicht entscheiden. | I just can't make up my mind. | اصلاً نمی‌توانم تصمیم بگیرم.
+Haben Sie einen größeren Spiegel? | Do you have a bigger mirror? | آینه‌ی بزرگ‌تری دارید؟

@@ -1,0 +1,99 @@
+# Gesundheit | Health
+## Schwangerschaft & Baby | Pregnancy & Baby
+die Frauenärztin | the gynaecologist | متخصص زنان
+die Hebamme | the midwife | ماما
+der Schwangerschaftstest | the pregnancy test | تست بارداری
+der Mutterpass | the maternity record booklet | دفترچه‌ی مراقبت بارداری
+der Geburtstermin | the due date | تاریخ تقریبی زایمان
+das Ungeborene | the unborn child | جنین
+die Fruchtblase | the amniotic sac | کیسه‌ی آب
+die Nabelschnur | the umbilical cord | بند ناف
+die Plazenta | the placenta | جفت
+die Wehen | labour contractions | درد زایمان
+der Kreißsaal | the delivery room | اتاق زایمان
+der Kaiserschnitt | the caesarean section | سزارین
+die Frühgeburt | the premature birth | زایمان زودرس
+die Fehlgeburt | the miscarriage | سقط خودبه‌خودی
+der Mutterschutz | statutory maternity protection | مرخصی و حمایت قانونی زایمان
+die Elternzeit | parental leave | مرخصی والدین
+das Elterngeld | parental allowance | کمک‌هزینه‌ی والدین
+das Kindergeld | child benefit | کمک‌هزینه‌ی فرزند
+das Wochenbett | the postnatal period | دوران نقاهت پس از زایمان
+der Säugling | the infant | نوزاد شیرخوار
+die Windel | the nappy | پوشک
+der Schnuller | the dummy | پستانک
+das Fläschchen | the baby bottle | شیشه‌ی شیر
+der Strampler | the romper suit | سرهمی نوزاد
+das Lätzchen | the bib | پیش‌بند بچه
+der Kinderwagen | the pram | کالسکه
+die Babyschale | the infant car seat | صندلی ماشین نوزاد
+der Wickeltisch | the changing table | میز تعویض پوشک
+das Babyphone | the baby monitor | دستگاه پایش صدای نوزاد
+ein Kind erwarten | to be expecting a child | منتظر بچه بودن
+schwanger werden | to get pregnant | باردار شدن
+das Baby stillen | to breastfeed the baby | به بچه شیر دادن
+das Fläschchen geben | to bottle-feed | با شیشه شیر دادن
+die Windel wechseln | to change the nappy | پوشک عوض کردن
+das Kind in den Schlaf wiegen | to rock the child to sleep | بچه را تکان دادن تا بخوابد
+ein Bäuerchen machen | to burp | آروغ زدن نوزاد
+die ersten Zähne bekommen | to get the first teeth | اولین دندان‌ها را درآوردن
+zur Vorsorge gehen | to go for antenatal check-ups | برای مراقبت دوران بارداری رفتن
+einen Geburtsvorbereitungskurs besuchen | to attend antenatal classes | در کلاس آمادگی زایمان شرکت کردن
+die Geburt einleiten | to induce labour | زایمان را القا کردن
+auf Alkohol verzichten | to give up alcohol | الکل را کنار گذاشتن
+Folsäure einnehmen | to take folic acid | فولیک اسید مصرف کردن
+die Fruchtblase platzt | the waters break | کیسه‌ی آب پاره می‌شود
+eine Kliniktasche packen | to pack a hospital bag | ساک زایمان را بستن
+das Baby abstillen | to wean the baby | بچه را از شیر گرفتن
+die Geburt anmelden | to register the birth | تولد را ثبت کردن
+einen Namen aussuchen | to choose a name | اسم انتخاب کردن
+künstliche Befruchtung | artificial insemination | لقاح مصنوعی
+das Kind adoptieren | to adopt the child | بچه را به فرزندی گرفتن
+die Entwicklung im Auge behalten | to keep an eye on development | رشد را زیر نظر داشتن
+guter Hoffnung sein | to be expecting | پا به ماه و چشم‌انتظار بودن
+Nachwuchs bekommen | to have a little addition to the family | صاحب فرزند شدن
+in anderen Umständen sein | to be in the family way | حامله بودن
+das Licht der Welt erblicken | to see the light of day | چشم به جهان گشودن
+Sie ist im sechsten Monat. | She's six months gone. | شش‌ماهه باردار است.
+Der Kleine ist ein richtiger Wonneproppen. | The little one is a real bundle of joy. | کوچولو تپل‌مپل و دوست‌داشتنی است.
+Sie ist ganz die Mama. | She's the spitting image of her mum. | کپی مامانش است.
+Die Nächte sind gerade die Hölle. | The nights are hell at the moment. | این روزها شب‌ها جهنم است.
+Er schläft wie ein Murmeltier. | He sleeps like a log. | مثل خرس خوابیده.
+Wir sind aus dem Häuschen! | We're over the moon! | از خوشحالی در پوست خود نمی‌گنجیم!
+Unser Schreihals hält uns auf Trab. | Our little screamer keeps us on the go. | نق‌نقوی ما یک لحظه آرام‌مان نمی‌گذارد.
+Ich bin schwanger! | I'm pregnant! | من باردارم!
+In der wievielten Woche bist du? | How many weeks are you? | هفته‌ی چندم هستی؟
+Wisst ihr schon, was es wird? | Do you know what you're having yet? | فهمیده‌اید دختر است یا پسر؟
+Wir lassen uns überraschen. | We want it to be a surprise. | می‌خواهیم غافلگیر شویم.
+Morgens ist mir ständig schlecht. | I keep feeling sick in the mornings. | صبح‌ها مدام حالت تهوع دارم.
+Ich habe Heißhunger auf saure Gurken. | I'm craving pickles. | ویار خیارشور کرده‌ام.
+Heute hat sich das Baby zum ersten Mal bewegt. | The baby moved for the first time today. | امروز بچه برای اولین بار تکان خورد.
+Auf dem Ultraschall sieht man schon die Händchen. | You can already see the little hands on the scan. | در سونوگرافی دست‌های کوچکش دیده می‌شود.
+Die Herztöne sind völlig normal. | The heartbeat is completely normal. | ضربان قلب جنین کاملاً طبیعی است.
+Die Wehen kommen alle fünf Minuten. | The contractions are coming every five minutes. | دردها هر پنج دقیقه یک بار می‌آید.
+Ich glaube, es geht los! | I think it's starting! | فکر کنم وقتش رسیده!
+Pressen Sie jetzt! | Push now! | حالا زور بزنید!
+Mutter und Kind sind wohlauf. | Mother and baby are doing well. | حال مادر و بچه خوب است.
+Wie viel hat er bei der Geburt gewogen? | How much did he weigh at birth? | موقع تولد چند کیلو بود؟
+Sie bekommt nur Muttermilch. | She's exclusively breastfed. | فقط شیر مادر می‌خورد.
+Hat das Kind schon gegessen? | Has the baby been fed yet? | بچه غذا خورده؟
+Er zahnt und ist furchtbar quengelig. | He's teething and terribly grizzly. | دارد دندان درمی‌آورد و خیلی بی‌قرار است.
+Sie fängt schon an zu krabbeln. | She's already starting to crawl. | تازه دارد چهاردست‌وپا راه می‌رود.
+Wann steht die nächste U-Untersuchung an? | When is the next child health check due? | معاینه‌ی دوره‌ای بعدی کودک کی است؟
+Er schläft noch nicht durch. | He isn't sleeping through the night yet. | هنوز شب را یکسره نمی‌خوابد.
+Pst, ich habe sie gerade erst hingelegt. | Shh, I've only just put her down. | هیس، تازه خواباندمش.
+Riechst du das auch? Da ist Wickeln angesagt. | Can you smell that too? Time for a nappy change. | تو هم بو را حس می‌کنی؟ وقت عوض کردن پوشک است.
+Wir suchen händeringend einen Kitaplatz. | We're desperately looking for a nursery place. | دربه‌در دنبال جا در مهدکودک هستیم.
+Ich beantrage zwölf Monate Elternzeit. | I'm applying for twelve months' parental leave. | برای دوازده ماه مرخصی والدین درخواست می‌دهم.
+Die Hebamme kommt nach der Geburt nach Hause. | The midwife makes home visits after the birth. | ماما بعد از زایمان به خانه سر می‌زند.
+die Schwangerschaftsstreifen | stretch marks | ترک‌های پوستی بارداری
+die Übelkeit am Morgen | morning sickness | تهوع صبحگاهی
+der Eisprung | ovulation | تخمک‌گذاری
+die Zwillinge | the twins | دوقلوها
+die Wochenbettdepression | postnatal depression | افسردگی پس از زایمان
+das Neugeborene | the newborn baby | نوزاد تازه‌متولدشده
+der Brei | the baby porridge | حریره و پوره‌ی بچه
+die Beikost einführen | to introduce solid foods | غذای کمکی را شروع کردن
+die Rassel | the rattle | جغجغه
+die Wiege | the cradle | گهواره
+die Geburtsurkunde | the birth certificate | گواهی تولد

@@ -1,0 +1,101 @@
+# Gesundheit | Health
+## Symptome & Krankheiten | Symptoms & Illnesses
+der Schüttelfrost | the shivers | لرز
+der Schwindel | dizziness | سرگیجه
+die Übelkeit | nausea | حالت تهوع
+der Brechreiz | the urge to vomit | عق زدن
+der Durchfall | diarrhoea | اسهال
+das Sodbrennen | heartburn | ترش کردن معده
+der Ausschlag | the rash | جوش و دانه‌ی پوستی
+der Juckreiz | the itching | خارش
+die Schwellung | the swelling | ورم
+die Entzündung | the inflammation | التهاب
+die Mandelentzündung | tonsillitis | التهاب لوزه
+die Lungenentzündung | pneumonia | ذات‌الریه
+der Heuschnupfen | hay fever | حساسیت فصلی
+die Grippe | the flu | آنفلوانزا
+die Zuckerkrankheit | diabetes | مرض قند
+der Bluthochdruck | high blood pressure | فشار خون بالا
+der Bandscheibenvorfall | the slipped disc | بیرون‌زدگی دیسک
+der Hexenschuss | the sudden lower back pain | رگ‌به‌رگ شدن ناگهانی کمر
+der Infekt | the infection | عفونت
+der Erreger | the pathogen | عامل بیماری‌زا
+die Ansteckungsgefahr | the risk of infection | خطر سرایت
+die Gürtelrose | shingles | زونا
+die Windpocken | chickenpox | آبله‌مرغان
+die Masern | measles | سرخک
+sich anstecken | to catch an infection | مبتلا شدن از دیگری
+jemanden anstecken | to pass an illness on to someone | دیگری را مبتلا کردن
+eine Erkältung ausbrüten | to be coming down with a cold | در حال سرما خوردن بودن
+an Migräne leiden | to suffer from migraines | میگرن داشتن
+Fieber bekommen | to develop a fever | تب کردن
+sich übergeben | to throw up | بالا آوردن
+in Ohnmacht fallen | to faint | غش کردن
+über Kopfschmerzen klagen | to complain of headaches | از سردرد نالیدن
+die Nase läuft | to have a runny nose | آب‌ریزش بینی داشتن
+sich den Magen verderben | to get an upset stomach | رودل کردن
+sich einen Virus einfangen | to pick up a virus | ویروس گرفتن
+das Bett hüten | to stay in bed | در بستر ماندن
+die Symptome abklingen lassen | to let the symptoms subside | گذاشتن تا علائم فروکش کند
+eine Krankheit überstehen | to get through an illness | بیماری را پشت سر گذاشتن
+einen Rückfall erleiden | to suffer a relapse | دوباره دچار بیماری شدن
+chronisch krank sein | to be chronically ill | بیماری مزمن داشتن
+sich im Anfangsstadium befinden | to be at an early stage | در مراحل اولیه بودن
+auf etwas allergisch reagieren | to have an allergic reaction to something | به چیزی واکنش حساسیتی نشان دادن
+starke Schmerzen haben | to be in severe pain | درد شدید داشتن
+schlapp und müde sein | to feel weak and tired | بی‌حال و خسته بودن
+eine heisere Stimme haben | to have a hoarse voice | صدای گرفته داشتن
+keinen Appetit haben | to have no appetite | اشتها نداشتن
+an Gewicht verlieren | to lose weight | وزن کم کردن
+schlecht Luft bekommen | to have trouble breathing | به‌سختی نفس کشیدن
+sich wund kratzen | to scratch yourself raw | آن‌قدر خاراندن که زخم شود
+eine Blase am Fuß bekommen | to get a blister on your foot | پا تاول زدن
+das Immunsystem schwächen | to weaken the immune system | سیستم ایمنی را ضعیف کردن
+ansteckend sein | to be contagious | واگیر داشتن
+Ich bin total erkältet. | I've got a really bad cold. | بدجوری سرما خورده‌ام.
+Mich hat es ganz schön erwischt. | I've really come down with something. | بدجور افتاده‌ام.
+Mir brummt der Schädel. | My head is pounding. | سرم دارد می‌ترکد.
+Ich bin wieder auf dem Damm. | I'm back on my feet. | دوباره سر پا شده‌ام.
+Du siehst aber blass um die Nase aus. | You look a bit pale around the gills. | رنگ و رویت پریده.
+Ich liege komplett flach. | I'm completely laid up. | کاملاً زمین‌گیر شده‌ام.
+Bei mir geht gerade etwas um. | There's a bug going round where I am. | یک ویروسی دوروبر ما افتاده.
+Mir ist speiübel. | I feel sick as a dog. | دارم از تهوع می‌میرم.
+Ich habe die Seuche, komm mir nicht zu nah. | I've got the lurgy, don't come too close. | مریضم، نزدیکم نیا.
+Ich bin nicht ganz auf der Höhe. | I'm not quite up to par. | زیاد روبه‌راه نیستم.
+Mir ist ganz flau im Magen. | My stomach feels queasy. | دلم مالش می‌رود.
+Er ist dem Tod von der Schippe gesprungen. | He cheated death. | از دم مرگ برگشت.
+Sie hustet sich die Seele aus dem Leib. | She's coughing her lungs out. | آن‌قدر سرفه می‌کند که دل و روده‌اش بالا می‌آید.
+Das schlägt mir auf den Magen. | That upsets my stomach. | این معده‌ام را به هم می‌ریزد.
+Ich bin kerngesund. | I'm as fit as a fiddle. | سالم و سرحالم.
+Mir ist schwarz vor Augen geworden. | Everything went black. | چشمم سیاهی رفت.
+Ich habe seit gestern Abend Halsschmerzen. | I've had a sore throat since last night. | از دیشب گلودرد دارم.
+Der Schmerz strahlt bis in den Arm aus. | The pain spreads down into the arm. | درد تا دستم می‌کشد.
+Es ist ein stechender Schmerz. | It's a stabbing pain. | دردش تیز و تیرکشنده است.
+Es drückt eher dumpf, als dass es sticht. | It's more of a dull ache than a sharp pain. | بیشتر دردِ گنگ است تا تیز.
+Nachts wird der Husten schlimmer. | The cough gets worse at night. | شب‌ها سرفه‌ام بدتر می‌شود.
+Die Beschwerden kommen und gehen. | The symptoms come and go. | ناراحتی می‌آید و می‌رود.
+Ich habe 39 Grad Fieber gemessen. | I took my temperature and it was 39 degrees. | تبم را گرفتم، سی‌ونه درجه بود.
+Meine Nase ist völlig zu. | My nose is completely blocked. | بینی‌ام کاملاً کیپ شده.
+Beim Schlucken tut es höllisch weh. | It hurts like hell to swallow. | موقع قورت دادن بدجوری درد می‌گیرد.
+Seit Tagen kann ich kaum schlafen. | I've hardly been able to sleep for days. | چند روز است درست نخوابیده‌ام.
+Nach dem Essen habe ich Bauchkrämpfe. | I get stomach cramps after eating. | بعد از غذا دل‌پیچه می‌گیرم.
+Ist das ansteckend? | Is it catching? | واگیر دارد؟
+Hast du dir schon Fieber gemessen? | Have you taken your temperature yet? | تبت را گرفته‌ای؟
+Seit wann geht das schon so? | How long has this been going on? | از کی این‌طور شده‌ای؟
+Geht es dir inzwischen besser? | Are you feeling any better now? | حالا بهتر شده‌ای؟
+Gute Besserung und kurier dich aus! | Get well soon and make sure you recover properly! | زود خوب شوی، تا کامل خوب نشده‌ای استراحت کن!
+Bleib lieber zu Hause, bevor du alle ansteckst. | You'd better stay home before you infect everyone. | بهتر است خانه بمانی تا همه را مریض نکنی.
+Die Grippewelle hat dieses Jahr früh begonnen. | The flu season started early this year. | موج آنفلوانزا امسال زود شروع شده.
+Rauchen erhöht das Risiko für Herzkrankheiten. | Smoking increases the risk of heart disease. | سیگار خطر بیماری قلبی را بالا می‌برد.
+Die Krankheit ist heute gut behandelbar. | The disease is very treatable these days. | این بیماری امروزه به‌خوبی قابل درمان است.
+Er hat sich von der Operation noch nicht ganz erholt. | He hasn't quite recovered from the operation yet. | هنوز کاملاً از عمل بهبود نیافته.
+die Nebenhöhlenentzündung | sinusitis | سینوزیت
+die Blasenentzündung | cystitis | عفونت مثانه
+die Magen-Darm-Grippe | stomach flu | ویروس گوارشی
+die Blutarmut | anaemia | کم‌خونی
+der Krampf | the cramp | گرفتگی عضله
+das Herzrasen | a racing heart | تپش قلب
+die Atemnot | shortness of breath | تنگی نفس
+der Nesselausschlag | hives | کهیر
+das Nasenbluten | a nosebleed | خون‌دماغ
+die Vorerkrankung | the pre-existing condition | بیماری زمینه‌ای

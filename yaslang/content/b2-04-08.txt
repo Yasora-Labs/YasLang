@@ -1,0 +1,105 @@
+# Wohnen & Haushalt | Home & Household
+## Haustiere | Pets
+der Welpe | the puppy | توله‌سگ
+das Kätzchen | the kitten | بچه‌گربه
+der Mischling | the crossbreed | سگ دورگه
+der Stubentiger | the house cat | ببرِ خانگی
+das Meerschweinchen | the guinea pig | خوکچه‌ی هندی
+der Hamster | the hamster | همستر
+das Kaninchen | the rabbit | خرگوش
+der Wellensittich | the budgie | مرغ عشق
+die Schildkröte | the tortoise | لاک‌پشت
+das Aquarium | the aquarium | آکواریوم
+der Tierarzt | the vet | دام‌پزشک
+das Tierheim | the animal shelter | پناهگاه حیوانات
+die Leine | the lead | بند قلاده
+das Halsband | the collar | قلاده
+der Maulkorb | the muzzle | پوزه‌بند
+das Körbchen | the pet basket | سبد خواب حیوان
+der Kratzbaum | the scratching post | درختچه‌ی خراش گربه
+das Katzenklo | the litter tray | ظرف خاک گربه
+das Trockenfutter | the dry food | غذای خشک
+das Leckerli | the treat | تشویقی
+die Schutzimpfung | the vaccination | واکسیناسیون
+die Kastration | the neutering | عقیم‌سازی
+der Zeckenschutz | the tick protection | ضد کنه
+die Hundesteuer | the dog tax | مالیات سگ
+die artgerechte Haltung | the species-appropriate care | نگهداری متناسب با طبیعت حیوان
+Gassi gehen | to take the dog for a walk | سگ را برای قدم زدن بیرون بردن
+den Napf auffüllen | to fill up the bowl | ظرف غذا را پر کردن
+das Fell bürsten | to brush the coat | موی حیوان را برس کشیدن
+die Krallen schneiden | to clip the claws | ناخن حیوان را کوتاه کردن
+den Käfig ausmisten | to muck out the cage | قفس را تمیز کردن
+den Hund anleinen | to put the dog on a lead | قلاده‌ی سگ را بستن
+einem Hund Kommandos beibringen | to teach a dog commands | به سگ فرمان یاد دادن
+ein Tier aus dem Tierheim adoptieren | to adopt an animal from a shelter | حیوانی را از پناهگاه به سرپرستی گرفتن
+ein Tier einschläfern lassen | to have an animal put down | حیوان را با تزریق خلاص کردن
+den Hund chippen lassen | to have the dog microchipped | به سگ ریزتراشه زدن
+das Tier in Pflege geben | to leave the pet with a sitter | حیوان را برای نگهداری سپردن
+mit dem Schwanz wedeln | to wag its tail | دم تکان دادن
+die Zähne fletschen | to bare its teeth | دندان نشان دادن
+auf Schritt und Tritt folgen | to follow everywhere | قدم‌به‌قدم دنبال آدم رفتن
+sich zusammenrollen | to curl up | گلوله شدن و خوابیدن
+sein Revier markieren | to mark its territory | قلمروش را علامت گذاشتن
+stubenrein werden | to become house-trained | یاد گرفتن که خانه را کثیف نکند
+Haare verlieren | to shed hair | موریزی داشتن
+Männchen machen | to sit up and beg | روی دو پا نشستن و التماس کردن
+sich das Vertrauen eines Tiers erarbeiten | to earn an animal's trust | اعتماد حیوان را به دست آوردن
+der innere Schweinehund | your weaker self | تنبلی درون آدم
+ein dicker Hund | a bit much | دیگر خیلی زیادی است
+wie Hund und Katze leben | to fight like cat and dog | مثل سگ و گربه به جان هم افتادن
+die Katze aus dem Sack lassen | to let the cat out of the bag | بند را آب دادن
+bekannt wie ein bunter Hund | known to everyone | گاو پیشانی‌سفید
+Ich habe einen Frosch im Hals. | I've got a frog in my throat. | صدایم گرفته.
+Du hast wohl einen Vogel. | You must be out of your mind. | مخت تاب برداشته.
+Mein Name ist Hase, ich weiß von nichts. | Don't ask me, I know nothing about it. | من که از هیچ‌چیز خبر ندارم.
+Der tut nichts, der will nur spielen. | He won't hurt you, he only wants to play. | کاری ندارد، فقط می‌خواهد بازی کند.
+Darf ich ihn streicheln? | May I stroke him? | می‌شود نازش کنم؟
+Welche Rasse ist das? | What breed is that? | چه نژادی است؟
+Wie alt ist Ihre Katze? | How old is your cat? | گربه‌تان چند سالش است؟
+Ist er verträglich mit Kindern? | Is he good with children? | با بچه‌ها سازگار است؟
+Haben Sie meine Katze gesehen? | Have you seen my cat? | گربه‌ی من را ندیده‌اید؟
+Unser Kater ist seit gestern verschwunden. | Our tomcat has been missing since yesterday. | گربه‌ی نرمان از دیروز گم شده.
+Wer kümmert sich um den Hund, wenn wir weg sind? | Who'll look after the dog while we're away? | وقتی نیستیم کی از سگ نگهداری می‌کند؟
+Er frisst seit zwei Tagen nichts. | He hasn't eaten for two days. | دو روز است چیزی نخورده.
+Sie hat sich die Pfote verletzt. | She's hurt her paw. | پنجه‌اش زخمی شده.
+Er hat sich mehrmals übergeben. | He's been sick several times. | چند بار بالا آورده.
+Sie kratzt sich ständig hinter dem Ohr. | She keeps scratching behind her ear. | مدام پشت گوشش را می‌خاراند.
+Wann ist die nächste Impfung fällig? | When is the next jab due? | واکسن بعدی کی است؟
+Schokolade ist für Hunde giftig. | Chocolate is poisonous to dogs. | شکلات برای سگ سمی است.
+Lass den Hund nie im heißen Auto. | Never leave a dog in a hot car. | هیچ‌وقت سگ را در ماشین داغ نگذار.
+Die Katze schnurrt auf meinem Schoß. | The cat is purring on my lap. | گربه روی پایم خرخر می‌کند.
+Er bellt jeden an, der klingelt. | He barks at anyone who rings the bell. | به هر کس زنگ بزند پارس می‌کند.
+Sie hat das Sofa zerkratzt. | She's scratched the sofa to bits. | کاناپه را چنگ انداخته و خراب کرده.
+Sitz! Und jetzt bleib! | Sit! Now stay! | بشین! حالا همان‌جا بمان!
+Pfui, lass das liegen! | No, leave it! | نکن، ولش کن!
+Komm bei Fuß! | Heel! | بیا کنار پام!
+Er gehört einfach zur Familie. | He's simply one of the family. | دیگر عضو خانواده است.
+Ein Haustier ist keine Anschaffung auf Zeit. | A pet is a lifelong commitment. | حیوان خانگی تعهدی تا آخر عمر اوست.
+Ich habe eine Tierhaarallergie. | I'm allergic to animal hair. | به موی حیوانات حساسیت دارم.
+Er ist ein richtiger Angsthase. | He's a real scaredy-cat. | خیلی ترسوست.
+Mein Hund ist lammfromm. | My dog is as gentle as a lamb. | سگم مثل بره رام است.
+die Hundeschule | the dog training school | مدرسه‌ی تربیت سگ
+der Tiersitter | the pet sitter | پرستار حیوان خانگی
+die Wurmkur | the worming treatment | داروی ضد انگل
+die Transportbox | the pet carrier | باکس حمل حیوان
+der Heimtierausweis | the pet passport | شناسنامه‌ی حیوان خانگی
+die Tierhalterhaftpflicht | the pet owner's liability insurance | بیمه‌ی مسئولیت صاحب حیوان
+der Tierschutzverein | the animal welfare society | انجمن حمایت از حیوانات
+die Eingewöhnungszeit | the settling-in period | دوره‌ی عادت کردن
+die Fellnase | the furry friend | رفیق پشمالو
+der Zoofachhandel | the pet shop | فروشگاه لوازم حیوانات
+die Tierquälerei | the animal cruelty | حیوان‌آزاری
+ein herrenloses Tier melden | to report a stray animal | حیوان بی‌صاحب را گزارش دادن
+die Hinterlassenschaft aufsammeln | to pick up the dog's mess | مدفوع سگ را جمع کردن
+der Goldfisch | the goldfish | ماهی قرمز
+der Papagei | the parrot | طوطی
+das Frettchen | the ferret | راسوی خانگی
+das Hundehäufchen | the dog poo | مدفوع سگ
+das Aquarium reinigen | to clean the fish tank | آکواریوم را تمیز کردن
+mit der Katze schmusen | to cuddle the cat | گربه را ناز و نوازش کردن
+Stöckchen holen | to fetch sticks | چوب آوردن
+Beißt der? | Does he bite? | گاز می‌گیرد؟
+Bitte nicht füttern, er ist auf Diät. | Please don't feed him, he's on a diet. | لطفاً چیزی بهش ندهید، رژیم دارد.
+Die Katze hat uns als Personal eingestellt. | The cat has hired us as its staff. | گربه ما را خدمتکار خودش کرده.
+An Silvester verkriecht er sich unterm Bett. | On New Year's Eve he hides under the bed. | شب سال نو می‌خزد زیر تخت.

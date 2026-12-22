@@ -1,0 +1,106 @@
+# Umgangssprache | Colloquial Language
+## Sprichwörter | Proverbs
+das Sprichwort | the proverb | ضرب‌المثل
+die Volksweisheit | folk wisdom | حکمت عامیانه
+die Lebensweisheit | the piece of life wisdom | پند زندگی
+die Moral der Geschichte | the moral of the story | نتیجه‌ی اخلاقی داستان
+die Überlieferung | the tradition handed down | سنت سینه‌به‌سینه
+die Binsenweisheit | the truism | حرف بدیهی
+das Zitat | the quotation | نقل‌قول
+der Leitspruch | the motto | شعار زندگی
+die Bauernregel | the country weather saying | قاعده‌ی هواشناسی روستایی
+die Weisheit | wisdom | خرد
+der Volksmund | popular parlance | زبان مردم
+die Sprichwörtersammlung | the collection of proverbs | مجموعه‌ی امثال
+der Spruch | the saying | گفته‌ی قصار
+die Kernaussage | the core message | پیام اصلی
+die Redeweise | the manner of speaking | طرز حرف زدن
+der Ratschlag | the piece of advice | توصیه
+die Erfahrung | the experience | تجربه
+die Geduldsprobe | the test of patience | آزمون صبر
+der Fleiß | diligence | پشتکار
+die Bescheidenheit | modesty | فروتنی
+ein Sprichwort zitieren | to quote a proverb | ضرب‌المثلی نقل کردن
+eine Lehre aus etwas ziehen | to learn a lesson from something | از چیزی درس گرفتن
+sich etwas zu Herzen nehmen | to take something to heart | چیزی را آویزه‌ی گوش کردن
+aus Erfahrung klug werden | to learn from experience | با تجربه پخته شدن
+einen guten Rat befolgen | to follow good advice | به نصیحت خوب عمل کردن
+einen Rat in den Wind schlagen | to ignore advice | نصیحتی را پشت گوش انداختن
+sich bewahrheiten | to prove true | درست از آب درآمدن
+ins Blaue hinein raten | to guess blindly | تیر در تاریکی انداختن
+etwas nach gründlicher Überlegung tun | to do something after careful thought | سنجیده عمل کردن
+die Folgen tragen | to bear the consequences | پیه عواقب را به تن مالیدن
+seinen eigenen Weg gehen | to go your own way | راه خود را رفتن
+Geduld aufbringen | to muster patience | صبر به خرج دادن
+den ersten Schritt wagen | to dare the first step | قدم اول را برداشتن
+sich nicht unterkriegen lassen | not to let things get you down | کم نیاوردن
+aus Fehlern lernen | to learn from mistakes | از اشتباه درس گرفتن
+auf den Schein hereinfallen | to be fooled by appearances | گول ظاهر را خوردن
+im richtigen Augenblick handeln | to act at the right moment | به‌موقع دست به کار شدن
+den Mund halten können | to know when to keep quiet | دهان‌قرص بودن
+das Beste aus etwas machen | to make the best of something | از فرصت بهترین استفاده را کردن
+sich an die eigene Nase fassen | to look at your own faults first | اول به خود نگاه کردن
+ein Vorbild sein | to set an example | الگو بودن
+andere nach dem Äußeren beurteilen | to judge others by appearance | از روی ظاهر قضاوت کردن
+jemandem etwas mit auf den Weg geben | to give someone advice to take along | پندی بدرقه‌ی راه کسی کردن
+sich Zeit lassen | to take your time | عجله نکردن
+Morgenstund hat Gold im Mund. | The early bird catches the worm. | سحرخیز باش تا کامروا باشی.
+Übung macht den Meister. | Practice makes perfect. | کار نیکو کردن از پر کردن است.
+Ohne Fleiß kein Preis. | No pain, no gain. | نابرده رنج گنج میسر نمی‌شود.
+Wer zuletzt lacht, lacht am besten. | He who laughs last laughs longest. | جوجه را آخر پاییز می‌شمارند.
+Lügen haben kurze Beine. | Lies don't travel far. | دروغگو زود رسوا می‌شود.
+Aller Anfang ist schwer. | Every beginning is hard. | هر کاری اولش سخت است.
+Reden ist Silber, Schweigen ist Gold. | Speech is silver, silence is golden. | سکوت طلاست.
+Es ist nicht alles Gold, was glänzt. | All that glitters is not gold. | هر گردی گردو نیست.
+Kleinvieh macht auch Mist. | Every little helps. | قطره قطره جمع گردد وانگهی دریا شود.
+Wer nicht wagt, der nicht gewinnt. | Nothing ventured, nothing gained. | تا خطر نکنی چیزی به دست نمی‌آوری.
+Was du heute kannst besorgen, das verschiebe nicht auf morgen. | Never put off till tomorrow what you can do today. | کار امروز را به فردا مینداز.
+Viele Köche verderben den Brei. | Too many cooks spoil the broth. | آشپز که دو تا شد، آش یا شور می‌شود یا بی‌نمک.
+Wer anderen eine Grube gräbt, fällt selbst hinein. | He who digs a pit for others falls into it. | چاه‌کن همیشه ته چاه است.
+Hunde, die bellen, beißen nicht. | Barking dogs seldom bite. | طبل توخالی صدای بلند دارد.
+In der Not frisst der Teufel Fliegen. | Beggars can't be choosers. | در بیابان لنگه‌کفش نعمت است.
+Ende gut, alles gut. | All's well that ends well. | پایان خوش همه‌چیز را جبران می‌کند.
+Eile mit Weile. | More haste, less speed. | عجله کار شیطان است.
+Gut Ding will Weile haben. | Good things take time. | هر چیز خوب زمان می‌خواهد.
+Man soll das Eisen schmieden, solange es heiß ist. | Strike while the iron is hot. | تا تنور داغ است باید نان را چسباند.
+Was Hänschen nicht lernt, lernt Hans nimmermehr. | You can't teach an old dog new tricks. | چوب تر را چنان که خواهی پیچ.
+Geteiltes Leid ist halbes Leid. | A trouble shared is a trouble halved. | غم که تقسیم شود نصف می‌شود.
+Wo ein Wille ist, ist auch ein Weg. | Where there's a will there's a way. | خواستن توانستن است.
+Einem geschenkten Gaul schaut man nicht ins Maul. | Don't look a gift horse in the mouth. | دندان اسب پیشکشی را نمی‌شمارند.
+Wer im Glashaus sitzt, sollte nicht mit Steinen werfen. | People in glass houses shouldn't throw stones. | کسی که خانه‌اش شیشه‌ای است نباید سنگ پرت کند.
+Stille Wasser sind tief. | Still waters run deep. | از آن نترس که های‌وهو دارد، از آن بترس که سر به تو دارد.
+Der Klügere gibt nach. | The wiser one gives in. | آدم عاقل کوتاه می‌آید.
+Unrecht Gut gedeiht nicht. | Ill-gotten gains never prosper. | مال حرام وفا ندارد.
+Ein Unglück kommt selten allein. | Misfortunes never come singly. | بدبختی که می‌آید تنها نمی‌آید.
+Not macht erfinderisch. | Necessity is the mother of invention. | احتیاج مادر اختراع است.
+Jeder ist seines Glückes Schmied. | Everyone is the architect of their own fortune. | هر کس سازنده‌ی سرنوشت خودش است.
+Wer rastet, der rostet. | If you rest, you rust. | آبی که بماند می‌گندد.
+Wer zuerst kommt, mahlt zuerst. | First come, first served. | هر که زودتر آمد، زودتر کارش راه می‌افتد.
+Vorsicht ist die Mutter der Porzellankiste. | Better safe than sorry. | احتیاط شرط عقل است.
+Andere Länder, andere Sitten. | When in Rome, do as the Romans do. | هر کشوری رسم خودش را دارد.
+Lieber den Spatz in der Hand als die Taube auf dem Dach. | A bird in the hand is worth two in the bush. | سیلی نقد به از حلوای نسیه.
+Man lernt nie aus. | You never stop learning. | ز گهواره تا گور دانش بجوی.
+Der Krug geht so lange zum Brunnen, bis er bricht. | The pitcher goes to the well once too often. | یک بار جستی ملخک، دو بار جستی ملخک، آخر به دستی ملخک.
+Wie man in den Wald hineinruft, so schallt es heraus. | What goes around comes around. | از هر دست بدهی از همان دست می‌گیری.
+Der Ton macht die Musik. | It's not what you say but how you say it. | مهم این است که حرف را چطور بزنی.
+Aus Schaden wird man klug. | Once bitten, twice shy. | مارگزیده از ریسمان سیاه و سفید می‌ترسد.
+Besser spät als nie. | Better late than never. | دیر رسیدن بهتر از هرگز نرسیدن است.
+Kleider machen Leute. | Clothes make the man. | لباس آدم را آدم نشان می‌دهد.
+Hochmut kommt vor dem Fall. | Pride comes before a fall. | غرور آدم را زمین می‌زند.
+Ohne Moos nichts los. | No money, no fun. | بی مایه فطیر است.
+Probieren geht über Studieren. | The proof of the pudding is in the eating. | تجربه بالاتر از علم است.
+Irren ist menschlich. | To err is human. | انسان جایزالخطاست.
+Allzu viel ist ungesund. | Too much of a good thing is bad for you. | زیاده‌روی در هر کاری بد است.
+Den Letzten beißen die Hunde. | The devil take the hindmost. | آخرین نفر چوبش را می‌خورد.
+Es ist noch kein Meister vom Himmel gefallen. | Nobody is born a master. | هیچ‌کس از شکم مادر استاد به دنیا نیامده.
+Die Katze lässt das Mausen nicht. | A leopard can't change its spots. | توبه‌ی گرگ مرگ است.
+Ehrlich währt am längsten. | Honesty is the best policy. | راستی مایه‌ی رستگاری است.
+Meine Oma hatte für alles ein Sprichwort. | My grandma had a proverb for everything. | مادربزرگم برای هر چیزی یک ضرب‌المثل داشت.
+Gibt es dieses Sprichwort auch auf Persisch? | Is there a Persian version of this proverb? | این ضرب‌المثل در فارسی هم هست؟
+Wie sagt man so schön? Erst die Arbeit, dann das Vergnügen. | How does the saying go? Business before pleasure. | به قول معروف: اول کار، بعد تفریح.
+Wer die Wahl hat, hat die Qual. | Spoilt for choice is no easy thing. | هر که حق انتخاب دارد، عذاب انتخاب هم دارد.
+Jedem das Seine. | To each their own. | هر کسی را بهر کاری ساختند.
+Scherben bringen Glück. | Broken crockery brings good luck. | شکستن ظرف شگون دارد.
+Lieber ein Ende mit Schrecken als ein Schrecken ohne Ende. | Better a painful end than endless pain. | مرگ یک بار، شیون یک بار.
+Wer schön sein will, muss leiden. | No beauty without pain. | بکش و خوشگلم کن.
+Vertrauen ist gut, Kontrolle ist besser. | Trust is good, but checking is better. | اعتماد خوب است، ولی نظارت بهتر است.
