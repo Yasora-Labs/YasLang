@@ -1,0 +1,52 @@
+# IT, KI & SAP | IT, AI & SAP
+## IT-Support | IT Support
+die Störung | the fault | اختلال
+das Ticket | the ticket | تیکت
+der Fernzugriff | the remote access | دسترسی از راه دور
+die Anmeldedaten (Plural) | the login credentials | اطلاعات ورود
+die Lizenz | the licence | مجوز
+die Priorität | the priority | اولویت
+die Rückfrage | the follow-up question | پرسش تکمیلی
+die Arbeitsanleitung | the how-to guide | دستورالعمل کار
+der Anwender | the end user | کاربر
+das Austauschgerät | the replacement device | دستگاه جایگزین
+die Ausfallzeit | the downtime | زمان از کار افتادگی
+der Neustart | the restart | راه‌اندازی دوباره
+ein Ticket schließen | to close a ticket | تیکت را بستن
+eine Störung melden | to report a fault | اختلال را گزارش دادن
+sich per Fernwartung aufschalten | to connect remotely | از راه دور به سیستم وصل شدن
+ein Konto entsperren | to unlock an account | قفل حساب را باز کردن
+Zugriffsrechte vergeben | to grant access rights | سطح دسترسی دادن
+Software verteilen | to deploy software | نرم‌افزار را روی سیستم‌ها نصب کردن
+ein Problem weiterleiten | to escalate a problem | مشکل را به سطح بالاتر ارجاع دادن
+die Ursache eingrenzen | to isolate the cause | علت را پیدا و محدود کردن
+eine Lösung dokumentieren | to document a solution | راه‌حل را ثبت کردن
+ein Wartungsfenster ankündigen | to announce a maintenance window | زمان تعمیرات را اعلام کردن
+ein neues Gerät einrichten | to set up a new device | دستگاه تازه را راه انداختن
+Schritt für Schritt anleiten | to talk someone through step by step | کسی را قدم‌به‌قدم راهنمایی کردن
+Feuer löschen | to firefight | مدام مشغول رفع بحران بودن
+auf dem Schlips getreten sein | to feel put out | دلخور شدن
+kurz angebunden sein | to be curt | سرد و کوتاه جواب دادن
+Das haben wir gleich. | We'll have that sorted in a jiffy. | الان درستش می‌کنیم.
+Da muss ich passen. | I'll have to pass on that one. | این یکی از دستم برنمی‌آید.
+Dauerbrenner | a perennial issue | مشکل همیشگی
+jemanden vertrösten | to put someone off | کسی را سر دواندن
+Wobei kann ich Ihnen behilflich sein? | How may I assist you? | چه کمکی از دستم برمی‌آید؟
+Seit wann tritt die Störung auf? | When did the fault first occur? | اختلال از کی شروع شده است؟
+Welche Meldung wird genau angezeigt? | What exactly does the message say? | دقیقاً چه پیامی نمایش داده می‌شود؟
+Darf ich kurz auf Ihren Rechner zugreifen? | May I access your computer for a moment? | اجازه هست یک لحظه به سیستم‌تان وصل شوم؟
+Bitte speichern Sie Ihre Arbeit, ich starte gleich neu. | Please save your work, I'm about to restart. | لطفاً کارتان را ذخیره کنید، الان ری‌استارت می‌کنم.
+Ich melde mich, sobald ich mehr weiß. | I'll get back to you as soon as I know more. | به محض این‌که اطلاعات بیشتری داشتم خبر می‌دهم.
+Sind die Kollegen auch davon betroffen? | Are your colleagues affected too? | همکاران هم همین مشکل را دارند؟
+Ich leite das an den zweiten Support weiter. | I'll pass this on to second-line support. | این را به پشتیبانی سطح دو ارجاع می‌دهم.
+Die VPN-Verbindung lässt sich nicht aufbauen. | The VPN connection can't be established. | اتصال VPN برقرار نمی‌شود.
+Dafür brauche ich Administratorrechte. | I need administrator rights for that. | برای این کار دسترسی مدیر لازم دارم.
+Outlook synchronisiert seit heute Morgen nicht mehr. | Outlook hasn't been syncing since this morning. | از امروز صبح Outlook همگام نمی‌شود.
+Die Arbeit steht komplett still, es ist dringend. | Work has ground to a halt, it's urgent. | کار کاملاً خوابیده، فوری است.
+Lässt sich das Problem nachstellen? | Can the problem be reproduced? | می‌شود مشکل را دوباره ایجاد کرد؟
+Das Problem sollte jetzt behoben sein. | The problem should be fixed now. | مشکل الان باید برطرف شده باشد.
+Probieren Sie es bitte noch einmal. | Please try again. | لطفاً یک بار دیگر امتحان کنید.
+Heute Abend werden die Server gewartet. | The servers are being serviced this evening. | امشب سرورها سرویس می‌شوند.
+Geben Sie mir bitte niemals Ihr Passwort am Telefon. | Please never give me your password over the phone. | لطفاً هیچ‌وقت رمزتان را پشت تلفن به من نگویید.
+die Warteschlange der offenen Tickets | the backlog of open tickets | صف تیکت‌های باز
+Haben Sie zwischenzeitlich etwas installiert? | Have you installed anything in the meantime? | در این فاصله چیزی نصب کرده‌اید؟

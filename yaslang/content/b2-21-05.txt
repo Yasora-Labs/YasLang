@@ -1,0 +1,47 @@
+# Grammatik & Wortschatz-Basics | Grammar & Core Words
+## Zeitformen | Tenses
+die Zeitform | the tense | زمان فعل
+das Präsens | the present tense | زمان حال
+das Perfekt | the present perfect | ماضی نقلی
+das Präteritum | the simple past | گذشته‌ی ساده
+das Plusquamperfekt | the past perfect | ماضی بعید
+das Futur | the future tense | زمان آینده
+die Vergangenheit | the past | گذشته
+die Zukunft | the future | آینده
+die Vorzeitigkeit | the earlier action | تقدم زمانی
+die Gleichzeitigkeit | the simultaneity | هم‌زمانی
+der Ablauf | the sequence of events | روند
+ein Verb in die Vergangenheit setzen | to put a verb into the past tense | فعل را به گذشته بردن
+die Zeiten verwechseln | to mix up the tenses | زمان‌ها را قاطی کردن
+eine Vermutung ausdrücken | to express an assumption | حدس و گمان را بیان کردن
+von früher erzählen | to talk about the old days | از قدیم‌ها تعریف کردن
+auf die Vergangenheit zurückblicken | to look back on the past | به گذشته نگاه کردن
+Zukunftspläne schmieden | to make plans for the future | برای آینده نقشه کشیدن
+eine Gewohnheit beschreiben | to describe a habit | یک عادت را توصیف کردن
+sich an früher erinnern | to remember the old days | گذشته‌ها را به یاد آوردن
+der Zeit voraus sein | to be ahead of your time | از زمانه‌ی خود جلوتر بودن
+etwas nachholen | to catch up on something | چیز عقب‌مانده را جبران کردن
+etwas vorwegnehmen | to anticipate something | چیزی را پیشاپیش گفتن
+die Frist einhalten | to meet the deadline | مهلت را رعایت کردن
+im Voraus planen | to plan in advance | از قبل برنامه‌ریزی کردن
+seit eh und je | since time immemorial | از دیرباز
+Zukunftsmusik sein | to be a long way off | هنوز در حد رؤیا بودن
+lange her sein | to be ages ago | خیلی وقت پیش بودن
+Früher habe ich in einer Bäckerei gearbeitet. | I used to work in a bakery. | قبلاً در نانوایی کار می‌کردم.
+Als wir ankamen, hatte das Konzert schon begonnen. | When we arrived, the concert had already started. | وقتی رسیدیم، کنسرت شروع شده بود.
+Bis Freitag werde ich alles erledigt haben. | I'll have done everything by Friday. | تا جمعه همه‌چیز را تمام کرده‌ام.
+Er wird wohl im Stau stehen. | He's probably stuck in traffic. | احتمالاً در ترافیک گیر کرده.
+Ich war noch nie in Österreich. | I've never been to Austria. | تا حالا اتریش نرفته‌ام.
+Während ich kochte, klingelte das Telefon. | The phone rang while I was cooking. | داشتم آشپزی می‌کردم که تلفن زنگ زد.
+Nachdem sie gegessen hatten, gingen sie spazieren. | After they had eaten, they went for a walk. | بعد از غذا خوردن رفتند قدم بزنند.
+Wir wohnen seit 2019 in diesem Viertel. | We've been living in this neighbourhood since 2019. | از ۲۰۱۹ در این محله زندگی می‌کنیم.
+Morgen fliege ich nach Istanbul. | I'm flying to Istanbul tomorrow. | فردا می‌روم استانبول.
+Ich bin gerade dabei, die Unterlagen zu sortieren. | I'm just sorting the documents. | همین الان دارم مدارک را مرتب می‌کنم.
+Sie hatte gerade das Haus verlassen, als es zu regnen begann. | She had just left the house when it started to rain. | تازه از خانه بیرون رفته بود که باران گرفت.
+Wann hast du zuletzt Sport gemacht? | When did you last do any sport? | آخرین بار کی ورزش کردی؟
+Was wirst du nach dem Studium machen? | What will you do after your degree? | بعد از درست چه‌کار می‌کنی؟
+Damals gab es noch keine Smartphones. | There were no smartphones back then. | آن موقع هنوز گوشی هوشمند نبود.
+Ich habe eben erst davon erfahren. | I've only just found out about it. | همین الان خبردار شدم.
+In zehn Jahren wird sich vieles verändert haben. | A lot will have changed in ten years. | تا ده سال دیگر خیلی چیزها عوض شده است.
+Vorhin hat jemand für dich angerufen. | Someone rang for you earlier. | کمی پیش یک نفر برایت زنگ زد.
+Das werde ich dir nie vergessen. | I'll never forget what you've done. | این لطفت را هیچ‌وقت فراموش نمی‌کنم.

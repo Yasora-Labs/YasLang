@@ -1,0 +1,49 @@
+# Berufe & Branchen | Professions & Industries
+## Logistik & Lager | Logistics & Warehouse
+das Lager | the warehouse | انبار
+der Gabelstapler | the forklift truck | لیفتراک
+die Palette | the pallet | پالت
+der Lieferschein | the delivery note | حواله‌ی تحویل
+der Wareneingang | incoming goods | بخش دریافت کالا
+die Inventur | the stocktaking | انبارگردانی
+der Lagerbestand | the stock level | موجودی انبار
+die Verladerampe | the loading ramp | سکوی بارگیری
+die Spedition | the freight forwarder | شرکت حمل‌ونقل
+der Frachtbrief | the consignment note | بارنامه
+die Ware einlagern | to put goods into storage | کالا را انبار کردن
+Pakete kommissionieren | to pick orders | اقلام سفارش را جمع‌آوری کردن
+einen Lkw entladen | to unload a lorry | کامیون را خالی کردن
+die Lieferung quittieren | to sign for the delivery | رسید تحویل را امضا کردن
+die Sendung verpacken | to pack the shipment | مرسوله را بسته‌بندی کردن
+Barcodes scannen | to scan barcodes | بارکدها را اسکن کردن
+den Bestand auffüllen | to restock | موجودی را تکمیل کردن
+die Fracht versichern | to insure the freight | بار را بیمه کردن
+eine Route planen | to plan a route | مسیر را برنامه‌ریزی کردن
+beim Zoll abfertigen | to clear through customs | از گمرک ترخیص کردن
+die Ladung sichern | to secure the load | بار را محکم بستن
+Kartons stapeln | to stack boxes | کارتن‌ها را روی هم چیدن
+die Lieferfrist einhalten | to keep to the delivery deadline | مهلت تحویل را رعایت کردن
+Wir schieben Überstunden. | We're doing overtime. | داریم اضافه‌کاری می‌کنیم.
+Pack mal mit an! | Give us a hand! | بیا یک دستی برسان!
+Die Kiste ist sauschwer. | That crate is damn heavy. | این صندوق بدجوری سنگین است.
+Das Paket ist irgendwo versackt. | The parcel has got stuck somewhere. | بسته یک جایی گم‌وگور شده.
+Jetzt ist Land in Sicht. | We can see light at the end of the tunnel. | دیگر آخرهای کار است.
+Wir ersticken in Retouren. | We're drowning in returns. | زیر مرجوعی‌ها دفن شده‌ایم.
+Wohin soll ich die Paletten stellen? | Where should I put the pallets? | پالت‌ها را کجا بگذارم؟
+Die Lieferung ist unvollständig. | The delivery is incomplete. | محموله ناقص است.
+Der Artikel ist zurzeit nicht vorrätig. | The item is currently out of stock. | این کالا فعلاً موجود نیست.
+Der Fahrer steht schon an der Rampe. | The driver is already waiting at the ramp. | راننده کنار سکو منتظر است.
+Die Sendung wird morgen zugestellt. | The shipment will be delivered tomorrow. | مرسوله فردا تحویل می‌شود.
+Bitte prüfen Sie die Ware auf Schäden. | Please check the goods for damage. | لطفاً کالا را از نظر آسیب بررسی کنید.
+Die Stückzahl stimmt nicht mit dem Schein überein. | The quantity doesn't match the note. | تعداد با حواله نمی‌خواند.
+Vorsicht, zerbrechlich! | Careful, fragile! | احتیاط، شکستنی!
+Die Container hängen im Hafen fest. | The containers are stuck at the port. | کانتینرها در بندر گیر کرده‌اند.
+Wann trifft die nächste Lieferung ein? | When does the next delivery arrive? | محموله‌ی بعدی کی می‌رسد؟
+Bitte hier nicht durchgehen. | Please don't walk through here. | لطفاً از اینجا رد نشوید.
+Die Ware muss gekühlt transportiert werden. | The goods must be transported chilled. | کالا باید در حالت سرد حمل شود.
+Bitte füllen Sie die Zollerklärung aus. | Please fill in the customs declaration. | لطفاً اظهارنامه‌ی گمرکی را پر کنید.
+Die Regale sind bis oben hin voll. | The shelves are full to the top. | قفسه‌ها تا بالا پر است.
+Wir nehmen die Sendung nicht an. | We won't accept the shipment. | مرسوله را قبول نمی‌کنیم.
+Der Versand erfolgt per Luftfracht. | It's being shipped by air freight. | ارسال با حمل هوایی انجام می‌شود.
+Seit dem Streik läuft nichts mehr. | Nothing has been moving since the strike. | از وقتی اعتصاب شده همه‌چیز خوابیده.
+Die Frühschicht beginnt um sechs. | The early shift starts at six. | شیفت صبح ساعت شش شروع می‌شود.

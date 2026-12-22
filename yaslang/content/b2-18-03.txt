@@ -1,0 +1,46 @@
+# Diskutieren & Vortragen | Discussing & Presenting
+## Vortrag halten | Giving a Talk
+die Einleitung | the introduction | مقدمه
+der Hauptteil | the main part | بخش اصلی
+der Schluss | the ending | بخش پایانی
+das Publikum | the audience | مخاطبان
+der Beamer | the projector | ویدئو پروژکتور
+das Handout | the handout | جزوهٔ توزیعی
+die Zusammenfassung | the summary | خلاصه
+die Fragerunde | the question and answer session | بخش پرسش و پاسخ
+das Lampenfieber | stage fright | استرس روی صحنه
+einen Vortrag halten | to give a talk | سخنرانی کردن
+eine Präsentation vorbereiten | to prepare a presentation | ارائه آماده کردن
+das Thema vorstellen | to introduce the topic | موضوع را معرفی کردن
+einen Überblick geben | to give an overview | یک نمای کلی دادن
+auf einen Punkt näher eingehen | to go into a point in more detail | به نکته‌ای بیشتر پرداختن
+zur nächsten Folie übergehen | to move on to the next slide | به اسلاید بعدی رفتن
+frei sprechen | to speak without notes | بدون متن صحبت کردن
+Blickkontakt halten | to maintain eye contact | تماس چشمی را حفظ کردن
+die Zeit einhalten | to stick to the time limit | زمان‌بندی را رعایت کردن
+Fragen beantworten | to answer questions | به سؤال‌ها جواب دادن
+das Wort an jemanden übergeben | to hand over to someone | صحبت را به کسی سپردن
+das Publikum einbeziehen | to involve the audience | مخاطبان را مشارکت دادن
+jemanden vom Hocker reißen | to blow someone away | کسی را حسابی به وجد آوردن
+Das ist gut angekommen. | That went down well. | خیلی خوب ازش استقبال شد.
+den roten Faden behalten | to keep a clear thread | انسجام کلام را حفظ کردن
+Die Zeit rennt mir davon. | I'm running out of time. | دارم وقت کم می‌آورم.
+alle in seinen Bann ziehen | to captivate everyone | همه را مجذوب خود کردن
+Ich begrüße Sie herzlich zu meiner Präsentation. | A warm welcome to my presentation. | به ارائهٔ من خیلی خوش آمدید.
+In den nächsten zwanzig Minuten spreche ich über Datenschutz. | For the next twenty minutes I'll be talking about data protection. | در بیست دقیقهٔ آینده دربارهٔ حفاظت از داده‌ها صحبت می‌کنم.
+Mein Vortrag gliedert sich in drei Teile. | My talk is divided into three parts. | سخنرانی من سه بخش دارد.
+Zunächst möchte ich kurz den Hintergrund erklären. | First, I'd like to briefly explain the background. | اول می‌خواهم کوتاه پیش‌زمینه را توضیح بدهم.
+Damit komme ich zum zweiten Punkt. | That brings me to my second point. | با این به نکتهٔ دوم می‌رسم.
+Wie Sie auf dieser Grafik sehen, steigen die Zahlen. | As you can see in this graph, the numbers are rising. | همان‌طور که در این نمودار می‌بینید، آمار رو به افزایش است.
+Ich fasse die wichtigsten Punkte noch einmal zusammen. | Let me sum up the main points once more. | مهم‌ترین نکته‌ها را یک بار دیگر جمع‌بندی می‌کنم.
+Gibt es noch Fragen? | Are there any more questions? | سؤال دیگری هست؟
+Das ist eine berechtigte Frage. | That's a fair question. | سؤال به‌جایی است.
+Darauf komme ich später noch zurück. | I'll come back to that later. | بعداً دوباره به این برمی‌گردم.
+Können mich alle gut verstehen? | Can everyone hear me clearly? | همه صدایم را واضح می‌شنوند؟
+Entschuldigung, die Technik spielt gerade nicht mit. | Sorry, the equipment isn't cooperating. | ببخشید، دستگاه‌ها الان همکاری نمی‌کنند.
+Unterbrechen Sie mich ruhig, wenn etwas unklar ist. | Do feel free to interrupt if anything's unclear. | اگر چیزی مبهم بود، راحت حرفم را قطع کنید.
+Ich möchte mit einer kurzen Anekdote beginnen. | I'd like to start with a short anecdote. | می‌خواهم با یک خاطرهٔ کوتاه شروع کنم.
+Die Folien schicke ich Ihnen im Anschluss zu. | I'll send you the slides afterwards. | اسلایدها را بعداً برایتان می‌فرستم.
+Leider kann ich diesen Aspekt nur anschneiden. | Unfortunately, I can only touch on this aspect. | متأسفانه فقط می‌توانم اشاره‌ای به این جنبه بکنم.
+Womit wir beim Ausblick wären. | Which brings us to the outlook. | و می‌رسیم به چشم‌انداز آینده.
+die Kernaussage | the key message | پیام اصلی

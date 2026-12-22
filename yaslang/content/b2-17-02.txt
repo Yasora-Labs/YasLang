@@ -1,0 +1,53 @@
+# Lernen & Wissenschaft | Study & Science
+## Universität | University
+die Vorlesung | the lecture | کلاس نظری دانشگاه
+das Seminar | the seminar | سمینار
+der Hörsaal | the lecture theatre | تالار درس
+die Mensa | the university canteen | سلف دانشگاه
+das Semester | the semester | ترم
+die Immatrikulation | the enrolment | ثبت‌نام دانشجو
+der Studiengang | the degree programme | رشته‌ی تحصیلی
+der Dozent | the lecturer | مدرس دانشگاه
+die Hausarbeit | the term paper | تحقیق پایان‌ترم
+das Studierendenwerk | the student services organisation | سازمان رفاه دانشجویی
+das Stipendium | the scholarship | بورسیه
+sich an der Uni einschreiben | to enrol at university | در دانشگاه ثبت‌نام کردن
+Informatik studieren | to study computer science | رشته‌ی کامپیوتر خواندن
+eine Vorlesung besuchen | to attend a lecture | در کلاس استاد حاضر شدن
+ein Modul belegen | to take a module | یک واحد درسی برداشتن
+Leistungspunkte sammeln | to earn credits | واحد پاس کردن
+eine Abschlussarbeit schreiben | to write a final thesis | پایان‌نامه نوشتن
+das Studium abbrechen | to drop out of university | ترک تحصیل کردن
+den Studiengang wechseln | to switch degree programmes | تغییر رشته دادن
+ein Urlaubssemester nehmen | to take a semester off | ترم مرخصی گرفتن
+nebenbei jobben | to work part-time on the side | در کنار درس کار کردن
+die Regelstudienzeit überschreiten | to exceed the standard study period | بیشتر از سنوات مجاز طول دادن
+in einer Wohngemeinschaft leben | to live in a shared flat | در خانه‌ی اشتراکی زندگی کردن
+einen Abschluss machen | to get a degree | مدرک گرفتن
+der Kommilitone | the fellow student | هم‌دانشگاهی
+die Vorlesung sausen lassen | to skip the lecture | کلاس را پیچاندن
+Nächte durchmachen | to pull all-nighters | شب تا صبح بیدار ماندن
+büffeln | to cram | خرخوانی کردن
+Ich bin total im Stress. | I'm totally stressed out. | حسابی تحت فشارم.
+Der Prof zieht sein Programm durch. | The prof just ploughs on through the material. | استاد بی‌توقف درسش را جلو می‌برد.
+Die Arbeit schreibt sich nicht von allein. | The paper won't write itself. | پایان‌نامه که خودبه‌خود نوشته نمی‌شود.
+Ich habe den Faden verloren. | I've lost the thread. | رشته‌ی کلام از دستم رفت.
+Was studierst du eigentlich? | So what are you studying? | راستی رشته‌ات چیست؟
+In welchem Semester bist du? | Which semester are you in? | ترم چندی؟
+Die Bewerbungsfrist endet bald. | The application deadline is coming up soon. | مهلت درخواست به‌زودی تمام می‌شود.
+Dafür gilt eine Zulassungsbeschränkung. | Admission to that is restricted. | پذیرش این رشته محدودیت دارد.
+Wird mein Abschluss hier anerkannt? | Is my degree recognised here? | مدرکم اینجا معتبر است؟
+Wie hoch sind die Semesterbeiträge? | How much are the semester fees? | هزینه‌ی هر ترم چقدر است؟
+Könnten Sie meine Arbeit betreuen? | Could you supervise my thesis? | می‌توانید استاد راهنمای من باشید؟
+Kannst du mir deine Mitschrift schicken? | Can you send me your notes? | جزوه‌ات را برایم می‌فرستی؟
+Die Folien stehen online. | The slides are online. | اسلایدها روی سایت است.
+Ich muss das Thema noch eingrenzen. | I still need to narrow down the topic. | هنوز باید موضوع را محدودتر کنم.
+Die Abgabe wurde um eine Woche verlängert. | The submission date was extended by a week. | مهلت تحویل یک هفته تمدید شد.
+Anwesenheit ist Pflicht. | Attendance is compulsory. | حضور الزامی است.
+Ich finde keinen Platz im Wohnheim. | I can't get a room in the halls. | در خوابگاه جا گیرم نمی‌آید.
+Wir gründen eine Lerngruppe. | We're forming a study group. | داریم یک گروه درسی تشکیل می‌دهیم.
+Die Bibliothek hat rund um die Uhr offen. | The library is open round the clock. | کتابخانه شبانه‌روزی باز است.
+Nach dem Bachelor will ich den Master machen. | After my bachelor's I want to do a master's. | بعد از لیسانس می‌خواهم ارشد بخوانم.
+Der Numerus clausus ist sehr hoch. | The grade threshold for admission is very high. | حد نصاب معدل برای پذیرش خیلی بالاست.
+Er promoviert in Physik. | He's doing a doctorate in physics. | دارد دکترای فیزیک می‌گیرد.
+Das Studium ist sehr praxisnah. | The course is very practice-oriented. | این رشته خیلی کاربردی است.

@@ -1,0 +1,50 @@
+# Tiere | Animals
+## Fische & Meerestiere | Fish & Sea Life
+das Meerestier | the sea creature | جانور دریایی
+der Hai | the shark | کوسه
+der Wal | the whale | نهنگ
+der Delfin | the dolphin | دلفین
+der Lachs | the salmon | ماهی سالمون
+der Tintenfisch | the squid | ماهی مرکب
+die Qualle | the jellyfish | عروس دریایی
+die Krabbe | the crab | خرچنگ
+die Muschel | the mussel | صدف
+die Flosse | the fin | باله
+die Gräte | the fish bone | تیغ ماهی
+angeln gehen | to go fishing | ماهیگیری با قلاب رفتن
+die Angel auswerfen | to cast your line | قلاب انداختن
+ein Netz einholen | to haul in a net | تور را بالا کشیدن
+Fische ausnehmen | to gut fish | شکم ماهی را خالی کردن
+die Schuppen entfernen | to remove the scales | فلس ماهی را گرفتن
+das Aquarium reinigen | to clean the aquarium | آکواریوم را تمیز کردن
+den Laich ablegen | to lay spawn | تخم‌ریزی کردن
+flussaufwärts wandern | to migrate upstream | خلاف جریان رود کوچ کردن
+nach Luft schnappen | to gasp for air | برای هوا له‌له زدن
+die Meere überfischen | to overfish the seas | دریاها را بیش از حد صید کردن
+im Plastikmüll verenden | to perish in plastic waste | در زباله‌ی پلاستیکی تلف شدن
+in der Tiefsee leben | to live in the deep sea | در اعماق دریا زندگی کردن
+ein Korallenriff schützen | to protect a coral reef | از صخره‌ی مرجانی محافظت کردن
+von einer Qualle gestochen werden | to be stung by a jellyfish | نیش عروس دریایی خوردن
+stumm wie ein Fisch sein | to be as silent as the grave | لال شدن
+sich wie ein Fisch im Wasser fühlen | to feel like a fish in water | مثل ماهی در آب بودن
+ein großer Fisch | a big fish | آدم کله‌گنده
+kleine Fische | small fry | چیزهای پیش‌پاافتاده
+ein toller Hecht | quite a guy | عجب آدم خفنی
+Ich bin beim Essen fast an einer Gräte erstickt. | I almost choked on a fish bone while eating. | موقع غذا نزدیک بود تیغ ماهی خفه‌ام کند.
+Ist der Fisch wirklich frisch? | Is the fish really fresh? | ماهی واقعاً تازه است؟
+Woran erkennt man frischen Fisch? | How can you tell if fish is fresh? | ماهی تازه را از کجا تشخیص می‌دهند؟
+Wale sind keine Fische, sondern Säugetiere. | Whales aren't fish but mammals. | نهنگ ماهی نیست، پستاندار است.
+Delfine verständigen sich durch Laute. | Dolphins communicate through sounds. | دلفین‌ها با صدا با هم ارتباط برقرار می‌کنند.
+Ein Krake hat drei Herzen. | An octopus has three hearts. | هشت‌پا سه قلب دارد.
+Der Hai wird oft zu Unrecht gefürchtet. | Sharks are often feared unfairly. | ترس از کوسه اغلب بی‌جاست.
+Zum Angeln braucht man hier einen Schein. | You need a licence to fish here. | برای ماهیگیری اینجا مجوز لازم است.
+Am Strand habe ich einen Seestern gefunden. | I found a starfish on the beach. | در ساحل یک ستاره‌ی دریایی پیدا کردم.
+Die Robben sonnen sich auf der Sandbank. | The seals are sunbathing on the sandbank. | فُک‌ها روی تپه‌ی شنی آفتاب می‌گیرند.
+Meeresschildkröten legen ihre Eier im Sand ab. | Sea turtles lay their eggs in the sand. | لاک‌پشت‌های دریایی در شن تخم می‌گذارند.
+Der Stör liefert den berühmten Kaviar. | The sturgeon provides the famous caviar. | خاویار معروف از ماهی خاویار به دست می‌آید.
+Garnelen kommen oft aus Zuchtbetrieben. | Prawns often come from farms. | میگو اغلب از مزرعه‌ی پرورشی می‌آید.
+Das Seepferdchen ist ein winziger Fisch. | The seahorse is a tiny fish. | اسب دریایی ماهی بسیار کوچکی است.
+Bei den Seepferdchen trägt das Männchen den Nachwuchs aus. | Among seahorses the male carries the young. | در اسب دریایی، نر بچه‌ها را حمل می‌کند.
+Die Goldfische im Teich vermehren sich rasant. | The goldfish in the pond are multiplying fast. | ماهی‌قرمزهای برکه به‌سرعت زیاد می‌شوند.
+Ein Hummer kann sehr alt werden. | A lobster can live to a great age. | شاه‌میگو می‌تواند عمر خیلی درازی داشته باشد.
+Hast du beim Tauchen bunte Fische gesehen? | Did you see colourful fish while diving? | موقع غواصی ماهی‌های رنگارنگ دیدی؟

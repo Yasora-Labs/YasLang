@@ -1,0 +1,47 @@
+# Programmieren | Programming
+## Testen & Qualität | Testing & Quality
+der Modultest | the unit test | تست واحد
+der Integrationstest | the integration test | تست یکپارچه‌سازی
+die Testabdeckung | the test coverage | پوشش تست
+die Attrappe | the mock | ماک
+die Testumgebung | the test environment | محیط آزمایشی
+der Abnahmetest | the acceptance test | تست پذیرش
+die Regression | the regression | پسرفت
+die Testdaten (Plural) | the test data | داده‌ی آزمایشی
+der Belastungstest | the load test | تست بار
+die Fehlerquote | the error rate | نرخ خطا
+Tests schreiben | to write tests | تست نوشتن
+die Testsuite durchlaufen lassen | to run the test suite | مجموعه‌ی تست‌ها را اجرا کردن
+einen Test bestehen | to pass a test | یک تست را پاس کردن
+bei einem Test durchfallen | to fail a test | در تست رد شدن
+Randfälle abdecken | to cover edge cases | حالت‌های مرزی را پوشش دادن
+das erwartete Ergebnis vergleichen | to compare the expected result | نتیجه‌ی مورد انتظار را مقایسه کردن
+eine Funktion manuell prüfen | to check a feature manually | یک قابلیت را دستی بررسی کردن
+den Test isolieren | to isolate the test | تست را مستقل کردن
+testgetrieben entwickeln | to practise test-driven development | تست‌محور توسعه دادن
+die Qualität sicherstellen | to ensure quality | کیفیت را تضمین کردن
+eine Schnittstelle simulieren | to stub an interface | یک رابط را شبیه‌سازی کردن
+die Anforderungen überprüfen | to verify the requirements | نیازمندی‌ها را بررسی کردن
+technische Schulden abbauen | to pay off technical debt | بدهی فنی را کم کردن
+Vertrauen ist gut, Kontrolle ist besser. | Trust is good, but checking is better. | اعتماد خوب است، ولی بازبینی بهتر.
+durch die Lappen gehen | to slip through the net | از دست در رفتن
+auf Biegen und Brechen | by hook or by crook | به هر قیمتی
+Alle Tests sind grün. | All the tests are green. | همه‌ی تست‌ها سبز شده‌اند.
+Der Test schlägt nur in der Pipeline fehl. | The test only fails in the pipeline. | تست فقط در پایپ‌لاین رد می‌شود.
+Dieser Test ist wackelig und muss repariert werden. | This test is flaky and needs fixing. | این تست ناپایدار است و باید درستش کرد.
+Hohe Abdeckung bedeutet nicht automatisch gute Tests. | High coverage doesn't automatically mean good tests. | پوشش بالا لزوماً به معنی تست خوب نیست.
+Schreib zuerst einen Test, der den Fehler nachstellt. | First write a test that reproduces the bug. | اول تستی بنویس که همان خطا را نشان بدهد.
+Wer hat die Funktion vor dem Release getestet? | Who tested the feature before the release? | چه کسی این قابلیت را قبل از انتشار تست کرده؟
+Dafür fehlt uns leider die Zeit, ist aber keine Ausrede. | We don't have time for it, unfortunately, but that's no excuse. | متأسفانه وقتش را نداریم، ولی این بهانه نمی‌شود.
+Die Testdaten dürfen keine echten Kundendaten enthalten. | The test data mustn't contain real customer data. | داده‌ی آزمایشی نباید اطلاعات واقعی مشتری‌ها را داشته باشد.
+Was passiert, wenn jemand eine negative Zahl eingibt? | What happens if someone enters a negative number? | اگر کسی عدد منفی وارد کند چه می‌شود؟
+Ein guter Test ist unabhängig von den anderen. | A good test is independent of the others. | تست خوب به تست‌های دیگر وابسته نیست.
+Vor jedem Test wird die Datenbank zurückgesetzt. | The database is reset before every test. | قبل از هر تست پایگاه داده بازنشانی می‌شود.
+Das Ticket geht zurück, die Abnahme ist gescheitert. | The ticket's going back, it failed acceptance. | تیکت برمی‌گردد، چون در پذیرش رد شد.
+Nach der Änderung sollten wir alles noch einmal prüfen. | We should check everything again after the change. | بعد از این تغییر باید همه‌چیز را دوباره بررسی کنیم.
+Die Tests dauern mir viel zu lange. | The tests take far too long for my liking. | تست‌ها برای من زیادی طول می‌کشند.
+Wir wollen Fehler finden, bevor die Kunden sie finden. | We want to find bugs before the customers do. | می‌خواهیم خطاها را قبل از مشتری‌ها پیدا کنیم.
+Die Freigabe erfolgt erst, wenn alle Kriterien erfüllt sind. | Sign-off only happens once all criteria are met. | تأیید نهایی فقط وقتی داده می‌شود که همه‌ی معیارها برآورده شده باشند.
+der Rauchtest | the smoke test | تست دود (بررسی اولیه)
+die Testergebnisse auswerten | to evaluate the test results | نتایج تست را بررسی کردن
+Hast du das auch in einem anderen Browser ausprobiert? | Did you try it in another browser as well? | در یک مرورگر دیگر هم امتحانش کردی؟

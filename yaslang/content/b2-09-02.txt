@@ -1,0 +1,52 @@
+# Sport & Fitness | Sport & Fitness
+## Ballsportarten | Ball Sports
+der Schläger | the racket | راکت
+das Netz | the net | تور
+der Aufschlag | the serve | سرویس
+die Halle | the sports hall | سالن ورزشی
+das Doppel | the doubles match | بازی دونفره
+der Satz | the set | ست
+die Mannschaftsaufstellung | the team line-up | ترکیب تیم
+der Spielstand | the score | نتیجه‌ی لحظه‌ای بازی
+das Turnier | the tournament | تورنمنت
+der Tischtennisball | the table tennis ball | توپ پینگ‌پنگ
+den Aufschlag haben | to be serving | سرویس زدن در دست کسی بودن
+einen Korb werfen | to shoot a basket | توپ را در سبد انداختن
+den Ball ins Aus schlagen | to hit the ball out | توپ را به بیرون زدن
+den Ball übers Netz spielen | to play the ball over the net | توپ را از روی تور فرستادن
+einen Satz verlieren | to lose a set | یک ست را باختن
+den Schläger bespannen lassen | to have a racket restrung | دادن راکت برای زه‌کشی
+eine Auszeit nehmen | to call a time-out | تقاضای وقت استراحت کردن
+die Regeln einhalten | to stick to the rules | قوانین را رعایت کردن
+einen Platz reservieren | to book a court | زمین رزرو کردن
+in einer Liga spielen | to play in a league | در لیگ بازی کردن
+den Gegner unter Druck setzen | to put pressure on the opponent | به حریف فشار آوردن
+die Seiten wechseln | to change ends | زمین عوض کردن
+einen Rückstand aufholen | to close the gap | اختلاف امتیاز را جبران کردن
+Punkte sammeln | to rack up points | امتیاز جمع کردن
+Der war knapp! | That was close! | نزدیک بود!
+Der sitzt! | Nailed it! | خوب نشست!
+jemandem den Ball zuspielen | to give someone an opening | میدان را به دست کسی دادن
+Jetzt liegt der Ball bei dir. | The ball's in your court now. | حالا توپ در زمین توست.
+Ich bin total aus der Puste. | I'm completely out of breath. | نفسم کاملاً بریده.
+Den hast du verpennt! | You totally missed that one! | آن یکی را خواب بودی!
+ein Heimspiel haben | to be on home ground | در زمین خود بودن
+Die spielen in einer ganz anderen Liga. | They're in a completely different league. | آن‌ها اصلاً در سطح دیگری هستند.
+Spielst du Tennis oder eher Squash? | Do you play tennis or more squash? | تنیس بازی می‌کنی یا بیشتر اسکواش؟
+Wollen wir ein Einzel spielen? | Shall we play singles? | یک بازی تک‌نفره بزنیم؟
+Du hast Aufschlag. | It's your serve. | سرویس با توست.
+War der Ball noch drin? | Was the ball still in? | توپ داخل بود؟
+Ich habe seit Jahren nicht mehr Volleyball gespielt. | I haven't played volleyball in years. | سال‌هاست والیبال بازی نکرده‌ام.
+Kannst du mir die Vorhand zeigen? | Can you show me the forehand? | می‌توانی فورهند را نشانم بدهی؟
+Meine Rückhand ist noch ziemlich schwach. | My backhand is still pretty weak. | بک‌هندم هنوز خیلی ضعیف است.
+Basketball verlangt viel Ausdauer. | Basketball takes a lot of stamina. | بسکتبال استقامت زیادی می‌خواهد.
+Die Partie ging in den fünften Satz. | The match went to a fifth set. | بازی به ست پنجم کشید.
+Beim Handball darf man nur drei Schritte mit dem Ball machen. | In handball you may only take three steps with the ball. | در هندبال فقط می‌شود سه قدم با توپ برداشت.
+Wir treffen uns jeden Dienstag zum Badminton. | We meet for badminton every Tuesday. | هر سه‌شنبه برای بدمینتون دور هم جمع می‌شویم.
+Hast du einen Ersatzschläger dabei? | Have you got a spare racket with you? | راکت اضافه همراهت هست؟
+der Volleyball | the volleyball | توپ والیبال
+das Unentschieden | the draw | تساوی
+einen Punkt machen | to win a point | امتیاز گرفتن
+den Ball fangen | to catch the ball | توپ را گرفتن
+mit dem Ball dribbeln | to dribble the ball | دریبل کردن توپ
+Zählt ihr eigentlich noch mit? | Are you actually still keeping score? | اصلاً هنوز امتیازها را می‌شمارید؟

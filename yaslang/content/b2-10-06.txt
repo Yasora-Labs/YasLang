@@ -1,0 +1,53 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Brett- & Kartenspiele | Board & Card Games
+das Brettspiel | the board game | بازی رومیزی
+der Würfel | the die | تاس
+die Spielanleitung | the game instructions | دستورالعمل بازی
+das Kartendeck | the pack of cards | دسته‌ی ورق
+der Trumpf | the trump card | برگ حکم
+das Schachbrett | the chessboard | صفحه‌ی شطرنج
+der Springer | the knight | اسب شطرنج
+der Bauer | the pawn | سرباز شطرنج
+der Spielstein | the game piece | مهره
+das Puzzle | the jigsaw puzzle | پازل
+der Spieleabend | the games night | شب‌نشینی بازی
+der Kreuzbube | the jack of clubs | سرباز گشنیز
+die Karten mischen | to shuffle the cards | ورق‌ها را بُر زدن
+die Karten austeilen | to deal the cards | ورق پخش کردن
+eine Karte ziehen | to draw a card | یک کارت برداشتن
+eine Karte ablegen | to discard a card | کارتی را زمین گذاشتن
+eine Runde aussetzen | to miss a turn | یک دور بازی نکردن
+eine Sechs würfeln | to roll a six | شش آوردن
+einen Zug machen | to make a move | حرکت کردن
+den König matt setzen | to checkmate the king | شاه را مات کردن
+die Regeln erklären | to explain the rules | قوانین را توضیح دادن
+beim Spielen schummeln | to cheat in a game | در بازی جر زدن
+an der Reihe sein | to have your turn | نوبت کسی بودن
+das Spiel aufbauen | to set up the game | بازی را چیدن
+ins Gefängnis wandern | to go to jail in the game | در بازی به زندان افتادن
+die Punkte aufschreiben | to write down the scores | امتیازها را یادداشت کردن
+ein Ass im Ärmel haben | to have an ace up your sleeve | برگ برنده در آستین داشتن
+mit offenen Karten spielen | to put your cards on the table | روراست بودن
+die Karten neu mischen | to start over with a clean slate | دوباره همه‌چیز را از نو چیدن
+Du hast schlechte Karten. | The odds are against you. | وضعت تعریفی ندارد.
+jemandem in die Karten schauen | to peek at someone's cards | توی دست کسی سرک کشیدن
+Pech im Spiel, Glück in der Liebe. | Unlucky at cards, lucky in love. | هرکه در بازی بدشانس است، در عشق خوش‌شانس است.
+ein abgekartetes Spiel | a put-up job | بازیِ از پیش ساخته‌وپرداخته
+Wer ist als Nächstes dran? | Who's next? | نوبت کیست؟
+Du gibst. | It's your deal. | تو ورق می‌دهی.
+Wer fängt an? | Who starts? | کی شروع می‌کند؟
+Wie viele Karten kriegt jeder? | How many cards does everyone get? | به هر نفر چند کارت می‌رسد؟
+Das gilt nicht, du hast schon losgelassen! | That doesn't count, you've already let go! | قبول نیست، مهره را ول کرده بودی!
+Ich passe. | I pass. | من پاس می‌دهم.
+Schach! | Check! | کیش!
+Sei kein schlechter Verlierer. | Don't be a sore loser. | بازنده‌ی بداخلاق نباش.
+Lust auf eine Revanche? | Fancy a rematch? | دلت می‌خواهد تلافی کنی؟
+Das Spiel dauert ungefähr eine Stunde. | The game takes about an hour. | بازی حدود یک ساعت طول می‌کشد.
+Backgammon habe ich von meinem Opa gelernt. | I learnt backgammon from my grandad. | تخته‌نرد را از پدربزرگم یاد گرفتم.
+Ein Teil vom Puzzle fehlt. | One piece of the jigsaw is missing. | یک تکه از پازل کم است.
+das Kreuzworträtsel | the crossword puzzle | جدول کلمات متقاطع
+die Spielfigur vorrücken | to move your piece forward | مهره را جلو بردن
+die Dame im Schach | the queen in chess | وزیر در شطرنج
+das Gesellschaftsspiel | the party game | بازی دورهمی
+die Spielkasse | the game bank | بانک بازی
+Lass uns die Sonderregel diesmal weglassen. | Let's leave out the special rule this time. | بیا این دفعه قانون ویژه را کنار بگذاریم.

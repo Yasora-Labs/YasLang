@@ -1,0 +1,51 @@
+# Natur, Zeit & Zahlen | Nature, Time & Numbers
+## Wetter | Weather
+das Wetter | the weather | آب‌وهوا
+der Niederschlag | precipitation | بارندگی
+der Schauer | the shower | رگبار
+der Nieselregen | drizzle | نم‌نم باران
+das Gewitter | the thunderstorm | رعدوبرق و طوفان
+der Donner | the thunder | غرش رعد
+der Nebel | the fog | مه
+der Frost | the frost | یخبندان
+die Hitzewelle | the heatwave | موج گرما
+das Glatteis | black ice | یخ روی زمین
+es gießt | it's pouring | باران شدیدی می‌بارد
+sich aufklären | to clear up | صاف شدن هوا
+sich zuziehen | to cloud over | ابری شدن
+nass werden | to get wet | خیس شدن
+sich erkälten | to catch a cold | سرما خوردن
+den Schirm aufspannen | to put up an umbrella | چتر را باز کردن
+vor Kälte zittern | to shiver with cold | از سرما لرزیدن
+im Schatten bleiben | to stay in the shade | در سایه ماندن
+die Sonne scheint | the sun is shining | آفتاب می‌تابد
+der Wind frischt auf | the wind is picking up | باد دارد شدت می‌گیرد
+unter null fallen | to drop below zero | به زیر صفر رسیدن
+dem Regen trotzen | to brave the rain | به باران اعتنا نکردن
+Sauwetter | filthy weather | هوای گند
+Es schüttet wie aus Eimern. | It's coming down in buckets. | مثل دم اسب باران می‌آید.
+eine Affenhitze | a scorching heat | گرمای جهنمی
+eine Hundekälte | bitter cold | سوز سگ‌کش
+nass bis auf die Knochen | soaked to the skin | مثل موش آب‌کشیده
+vom Regen in die Traufe kommen | to go from the frying pan into the fire | از چاله درآمدن و به چاه افتادن
+Petrus meint es gut mit uns. | The weather gods are being kind to us. | امروز هوا با ما یار است.
+Bei dem Wetter jagt man keinen Hund vor die Tür. | I wouldn't turn a dog out in weather like this. | در این هوا سگ را هم بیرون نمی‌کنند.
+Wie wird das Wetter am Wochenende? | What's the weather going to be like at the weekend? | آخر هفته هوا چطور است؟
+Draußen ist es ganz schön frisch. | It's pretty chilly outside. | بیرون حسابی خنک است.
+Die Luft ist heute unerträglich schwül. | It's unbearably muggy today. | امروز هوا به‌طرز تحمل‌ناپذیری شرجی است.
+Es sieht nach Regen aus. | It looks like rain. | به نظر می‌آید باران بگیرد.
+Für morgen ist eine Unwetterwarnung ausgegeben worden. | A severe weather warning has been issued for tomorrow. | برای فردا هشدار هوای شدید صادر شده.
+Nimm sicherheitshalber eine Jacke mit. | Take a jacket just in case. | محض احتیاط یک کاپشن ببر.
+Heute Nacht soll es Bodenfrost geben. | There's supposed to be a ground frost tonight. | می‌گویند امشب زمین یخ می‌زند.
+Der Himmel ist wolkenlos. | There isn't a cloud in the sky. | آسمان صافِ صاف است.
+Endlich ist der Frühling da. | Spring is finally here. | بالاخره بهار آمد.
+Im Herbst ist es hier oft wochenlang grau. | In autumn it's often grey here for weeks. | پاییزها اینجا اغلب هفته‌ها هوا گرفته است.
+Die Straßen sind spiegelglatt. | The roads are like glass. | خیابان‌ها مثل آینه لیز شده‌اند.
+Über Nacht ist ein halber Meter Schnee gefallen. | Half a metre of snow fell overnight. | دیشب نیم متر برف باریده.
+Gefühlt sind es minus zehn Grad. | It feels like minus ten. | سرمایش مثل ده درجه زیر صفر حس می‌شود.
+Die Sonne brennt ganz schön. | The sun's really burning. | آفتاب بدجوری می‌سوزاند.
+Siehst du den Regenbogen da drüben? | Can you see the rainbow over there? | آن رنگین‌کمان را می‌بینی؟
+Bei diesem Sturm fallen sicher Züge aus. | Trains are bound to be cancelled in this gale. | با این طوفان حتماً بعضی قطارها لغو می‌شوند.
+Wir haben wirklich Glück mit dem Wetter. | We're really lucky with the weather. | واقعاً از نظر هوا شانس آوردیم.
+Mir ist das feuchte Klima zu anstrengend. | I find the humid climate too draining. | آب‌وهوای مرطوب برایم خیلی طاقت‌فرساست.
+die Luftfeuchtigkeit | the humidity | رطوبت هوا

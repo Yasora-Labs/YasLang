@@ -1,0 +1,54 @@
+# Programmieren | Programming
+## HTML, CSS & Frontend | HTML, CSS & Frontend
+das Element | the element | عنصر
+das Attribut | the attribute | صفت
+der Selektor | the selector | انتخاب‌گر
+der Außenabstand | the margin | فاصله‌ی بیرونی
+der Innenabstand | the padding | فاصله‌ی داخلی
+der Rahmen | the border | کادر دور
+das Stylesheet | the stylesheet | فایل استایل
+die Überschrift | the heading | عنوان
+das Raster | the grid | شبکه‌بندی
+die Barrierefreiheit | the accessibility | دسترس‌پذیری
+das Formularfeld | the form field | فیلد فرم
+die Schaltfläche | the button | دکمه
+eine Seite gestalten | to style a page | ظاهر یک صفحه را طراحی کردن
+Elemente nebeneinander anordnen | to arrange elements side by side | عناصر را کنار هم چیدن
+etwas mittig ausrichten | to centre something | چیزی را وسط‌چین کردن
+die Schriftart einbinden | to embed the font | فونت را به صفحه اضافه کردن
+das Layout an kleine Bildschirme anpassen | to adapt the layout to small screens | چیدمان را با صفحه‌های کوچک سازگار کردن
+eine Regel überschreiben | to override a rule | یک قاعده را بازنویسی کردن
+ein Bild mit Alternativtext versehen | to give an image alt text | برای تصویر متن جایگزین گذاشتن
+die Seite semantisch strukturieren | to structure the page semantically | صفحه را معنایی ساختاربندی کردن
+den Cache leeren | to clear the cache | حافظه‌ی نهان را پاک کردن
+Elemente ein- und ausblenden | to show and hide elements | عناصر را نمایان و پنهان کردن
+eine Animation einfügen | to add an animation | انیمیشن اضافه کردن
+die Ladezeit optimieren | to optimise loading time | زمان بارگذاری را بهینه کردن
+mit der Tastatur bedienbar machen | to make keyboard-accessible | قابل استفاده با صفحه‌کلید کردن
+das Design pixelgenau umsetzen | to implement the design pixel-perfectly | طرح را مو‌به‌مو پیاده کردن
+Haare spalten | to split hairs | مته به خشخاش گذاشتن
+ein Augenschmaus | a feast for the eyes | چشم‌نواز
+Das springt ins Auge. | That catches your eye. | توی چشم می‌زند.
+Das passt hinten und vorne nicht. | That doesn't fit at all. | هیچ‌جایش با هم جور نیست.
+den letzten Schliff geben | to add the finishing touches | دستی به سر و روی کار کشیدن
+aus der Reihe tanzen | to be out of line | ساز خود را زدن
+völlig daneben | way off | کاملاً پرت
+Der Button rutscht auf dem Handy aus dem Bild. | The button slides off the screen on mobile. | روی گوشی دکمه از صفحه بیرون می‌زند.
+Warum greift diese CSS-Regel nicht? | Why isn't this CSS rule being applied? | چرا این قاعده‌ی CSS اعمال نمی‌شود؟
+Die ID hat eine höhere Spezifität als die Klasse. | An ID has higher specificity than a class. | اولویت انتخاب‌گرِ ID از کلاس بیشتر است.
+Mit Flexbox ist das in zwei Zeilen erledigt. | With flexbox it's done in two lines. | با Flexbox در دو خط حل می‌شود.
+Der Text ist auf dem hellen Hintergrund kaum lesbar. | The text is barely readable on the light background. | متن روی زمینه‌ی روشن به‌سختی خوانده می‌شود.
+Der Kontrast sollte deutlich höher sein. | The contrast should be considerably higher. | کنتراست باید خیلی بیشتر باشد.
+Screenreader können mit diesem Menü nichts anfangen. | Screen readers can't make sense of this menu. | صفحه‌خوان‌ها از این منو سر در نمی‌آورند.
+Drück mal F12 und untersuche das Element. | Press F12 and inspect the element. | ‏F12 را بزن و آن عنصر را بررسی کن.
+In älteren Browsern wird das nicht unterstützt. | That isn't supported in older browsers. | مرورگرهای قدیمی از این پشتیبانی نمی‌کنند.
+Verwende lieber relative Einheiten wie rem. | Better use relative units such as rem. | بهتر است از واحدهای نسبی مثل rem استفاده کنی.
+Die Bilder sind unnötig groß. | The images are unnecessarily large. | حجم تصویرها بی‌دلیل زیاد است.
+Der Kunde wünscht sich ein schlichteres Design. | The client wants a plainer design. | مشتری طرح ساده‌تری می‌خواهد.
+Beim Überfahren mit der Maus soll sich die Farbe ändern. | The colour should change on hover. | با بردن موس رویش باید رنگ عوض شود.
+Die Änderung ist noch nicht sichtbar, lade die Seite hart neu. | The change isn't showing yet, do a hard reload. | تغییر هنوز دیده نمی‌شود، صفحه را کامل از نو بارگذاری کن.
+Kannst du mir die Maße aus dem Entwurf schicken? | Can you send me the measurements from the mock-up? | می‌توانی اندازه‌ها را از روی طرح برایم بفرستی؟
+Ein Label gehört zu jedem Eingabefeld. | Every input field needs a label. | هر فیلد ورودی باید برچسب داشته باشد.
+die Fußzeile | the footer | پاورقی صفحه
+die Kopfzeile fixieren | to make the header sticky | سربرگ را ثابت نگه داشتن
+Die Seite sieht in jedem Browser etwas anders aus. | The page looks slightly different in every browser. | صفحه در هر مرورگر کمی متفاوت دیده می‌شود.

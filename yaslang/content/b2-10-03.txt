@@ -1,0 +1,55 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Musik & Konzerte | Music & Concerts
+das Konzert | the concert | کنسرت
+die Band | the band | گروه موسیقی
+der Sänger | the singer | خواننده
+der Liedtext | the lyrics | متن ترانه
+der Refrain | the chorus | ترجیع‌بند
+die Melodie | the melody | ملودی
+das Instrument | the instrument | ساز
+das Schlagzeug | the drum kit | درامز
+die Zugabe | the encore | اجرای اضافه به درخواست حضار
+die Bühnenshow | the stage show | نمایش روی صحنه
+der Ohrwurm | the catchy tune stuck in your head | آهنگی که از سر آدم بیرون نمی‌رود
+der Konzertsaal | the concert hall | تالار کنسرت
+ein Instrument spielen | to play an instrument | ساز زدن
+Klavier üben | to practise the piano | پیانو تمرین کردن
+die Gitarre stimmen | to tune the guitar | گیتار را کوک کردن
+Noten lesen | to read music | نت خواندن
+im Chor singen | to sing in a choir | در گروه کر خواندن
+ein Album veröffentlichen | to release an album | آلبوم منتشر کردن
+auf Tournee gehen | to go on tour | به تور کنسرت رفتن
+den Ton treffen | to hit the right note | درست خواندنِ نت
+im Takt klatschen | to clap in time | به ریتم دست زدن
+leise mitsummen | to hum along quietly | زیر لب همراهی کردن
+die Lautstärke aufdrehen | to turn up the volume | صدا را زیاد کردن
+in den Charts stehen | to be in the charts | جزو پرفروش‌ترین‌ها بودن
+ein Lied komponieren | to compose a song | آهنگ ساختن
+vor Publikum auftreten | to perform in front of an audience | جلوی جمعیت اجرا کردن
+Das geht ins Ohr. | It's really catchy. | زود در گوش می‌نشیند.
+die erste Geige spielen | to call the tune | حرف اول را زدن
+immer die alte Leier sein | to be the same old story | همان حرف‌های تکراری بودن
+Das ist Musik in meinen Ohren. | That's music to my ears. | گوشم از شنیدنش حال می‌آید.
+nach jemandes Pfeife tanzen | to dance to someone's tune | به ساز کسی رقصیدن
+andere Saiten aufziehen | to get tough | روش سخت‌گیرانه‌تری در پیش گرفتن
+Der Typ singt total schief. | That guy is totally out of tune. | یارو کاملاً خارج می‌خواند.
+Den Song feiere ich total. | I'm totally loving that song. | با این آهنگ خیلی حال می‌کنم.
+Was für Musik hörst du gern? | What kind of music do you like? | چه جور موسیقی‌ای دوست داری؟
+Ich höre quer durch alle Richtungen. | I listen to a bit of everything. | همه‌جور سبکی گوش می‌دهم.
+Spielst du schon lange Geige? | Have you been playing the violin for long? | خیلی وقت است ویولن می‌زنی؟
+Die Karten waren in zehn Minuten weg. | The tickets were gone in ten minutes. | بلیت‌ها ده‌دقیقه‌ای تمام شد.
+Der Einlass beginnt um sieben. | Doors open at seven. | ورود تماشاگران از ساعت هفت است.
+Die Vorband war erstaunlich gut. | The support act was surprisingly good. | گروه پیش‌برنامه به‌طرز عجیبی خوب بود.
+Von hier hinten sieht man die Bühne kaum. | You can barely see the stage from back here. | از این عقب صحنه تقریباً دیده نمی‌شود.
+Der Bass dröhnt mir in den Ohren. | The bass is booming in my ears. | صدای بم توی گوشم می‌کوبد.
+Kannst du das bitte etwas leiser stellen? | Could you turn that down a bit, please? | می‌شود لطفاً صدایش را کمی کم کنی؟
+Bei diesem Lied werde ich immer nostalgisch. | This song always makes me nostalgic. | با این آهنگ همیشه دلم هوای گذشته می‌کند.
+Ich kriege bei ihrer Stimme Gänsehaut. | Her voice gives me goosebumps. | صدایش موهای تنم را سیخ می‌کند.
+der Dirigent | the conductor | رهبر ارکستر
+die Blockflöte | the recorder | فلوت ریکوردر
+das Streichorchester | the string orchestra | ارکستر زهی
+die Kopfhörer | the headphones | هدفون
+das Mikrofon | the microphone | میکروفن
+die Playlist zusammenstellen | to put a playlist together | فهرست آهنگ درست کردن
+ein Stück vom Blatt spielen | to sight-read a piece | قطعه‌ای را در نگاه اول از روی نت نواختن
+Würdest du uns etwas vorspielen? | Would you play something for us? | یک چیزی برایمان می‌زنی؟

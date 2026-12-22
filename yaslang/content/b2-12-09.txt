@@ -1,0 +1,48 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Pflege & Medizin | Interview: Nursing & Medicine
+die Pflegefachkraft | the qualified nurse | پرستار دارای مدرک
+das Pflegeheim | the nursing home | خانهٔ سالمندان با خدمات پرستاری
+die Grundpflege | basic care | مراقبت‌های پایهٔ پرستاری
+die Behandlungspflege | medical nursing care | مراقبت‌های درمانی پرستاری
+die Pflegedokumentation | the nursing records | ثبت گزارش پرستاری
+die Dienstübergabe | the shift handover | تحویل شیفت
+die Hygienevorschrift | the hygiene regulation | مقررات بهداشتی
+die Approbation | the licence to practise medicine | پروانهٔ رسمی طبابت
+die Berufsanerkennung | professional recognition | ارزشیابی و تأیید مدرک حرفه‌ای
+der Nachtdienst | the night shift | شیفت شب
+Vitalzeichen messen | to take vital signs | علائم حیاتی را اندازه گرفتن
+Medikamente verabreichen | to administer medication | دارو دادن به بیمار
+einen Verband wechseln | to change a dressing | پانسمان را عوض کردن
+Patienten umlagern | to reposition patients | وضعیت بدن بیمار را تغییر دادن
+bei der Körperpflege helfen | to help with personal hygiene | در بهداشت فردی کمک کردن
+die Schweigepflicht wahren | to maintain confidentiality | رازداری حرفه‌ای را رعایت کردن
+die Werte eintragen | to enter the readings | مقادیر را ثبت کردن
+Angehörige informieren | to inform relatives | به خانوادهٔ بیمار اطلاع دادن
+einen Notfall melden | to report an emergency | وضعیت اورژانسی را خبر دادن
+die Visite begleiten | to accompany the ward round | همراهی پزشک در ویزیت بخش
+die Anpassungsqualifizierung durchlaufen | to complete the adaptation programme | دورهٔ تکمیلی انطباق مدرک را گذراندن
+die Kenntnisprüfung ablegen | to sit the knowledge exam | آزمون دانش تخصصی دادن
+Sturzgefahr erkennen | to recognise the risk of a fall | خطر زمین خوردن را تشخیص دادن
+auf den Beinen sein | to be on your feet | سرپا بودن
+mit Leib und Seele dabei sein | to put your heart and soul into it | با جان و دل کار کردن
+Hand in Hand arbeiten | to work hand in glove | دست در دست هم کار کردن
+Warum haben Sie sich für die Pflege entschieden? | Why did you choose nursing? | چرا پرستاری را انتخاب کردید؟
+Der Umgang mit Menschen liegt mir am Herzen. | Working with people is close to my heart. | سروکار داشتن با آدم‌ها برایم از ته دل مهم است.
+Ich habe drei Jahre auf einer chirurgischen Station gearbeitet. | I worked on a surgical ward for three years. | سه سال در بخش جراحی کار کرده‌ام.
+Wie gehen Sie mit aggressiven Patienten um? | How do you deal with aggressive patients? | با بیمار پرخاشگر چطور رفتار می‌کنید؟
+Ich spreche ruhig und halte etwas Abstand. | I speak calmly and keep some distance. | آرام صحبت می‌کنم و کمی فاصله نگه می‌دارم.
+Sind Sie bereit, im Schichtdienst zu arbeiten? | Are you willing to work shifts? | حاضرید شیفتی کار کنید؟
+Wie belastend ist für Sie der Tod eines Patienten? | How much does a patient's death affect you? | مرگ بیمار چقدر روی شما سنگینی می‌کند؟
+Darüber spreche ich offen mit dem Team. | I talk openly with the team about it. | در این باره رک با همکاران حرف می‌زنم.
+Wie viele Patienten betreut eine Kraft pro Schicht? | How many patients does each nurse look after per shift? | هر پرستار در یک شیفت مسئول چند بیمار است؟
+Meine Berufserlaubnis ist beantragt. | I've applied for my permit to practise. | برای مجوز کار حرفه‌ای درخواست داده‌ام.
+Ich habe die B2-Prüfung in Deutsch bestanden. | I've passed the B2 German exam. | آزمون آلمانی سطح B2 را قبول شده‌ام.
+Gibt es eine strukturierte Einarbeitung? | Is there a structured induction? | دورهٔ منظم آشنایی با کار دارید؟
+Bei Unklarheiten frage ich lieber einmal zu viel. | If something's unclear, I'd rather ask once too often. | اگر چیزی روشن نباشد، ترجیح می‌دهم زیادی بپرسم.
+Rückenschonendes Arbeiten habe ich gelernt. | I've learned how to work without straining my back. | شیوهٔ کار بدون آسیب به کمر را یاد گرفته‌ام.
+Der Personalmangel ist überall spürbar. | Staff shortages can be felt everywhere. | کمبود نیرو همه‌جا محسوس است.
+Die Würde des Patienten steht an erster Stelle. | The patient's dignity comes first. | کرامت بیمار در درجهٔ اول قرار دارد.
+Unterstützen Sie mich beim Anerkennungsverfahren? | Will you support me with the recognition process? | در روند ارزشیابی مدرکم کمک می‌کنید؟
+Ich könnte zunächst als Pflegehelferin anfangen. | I could start off as a nursing assistant. | می‌توانم اول به‌عنوان کمک‌پرستار شروع کنم.
+der Pflegeplan | the care plan | برنامهٔ مراقبت پرستاری
+Haben Sie Schmerzen beim Aufstehen? | Does it hurt when you get up? | موقع بلند شدن درد دارید؟

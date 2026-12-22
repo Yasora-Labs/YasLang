@@ -1,0 +1,50 @@
+# Kinder & Erziehung | Children & Parenting
+## Baby & Kleinkind | Baby & Toddler
+der Schnuller | the dummy | پستانک
+die Windel | the nappy | پوشک
+das Fläschchen | the baby bottle | شیشه‌ی شیر
+der Kinderwagen | the pram | کالسکه
+der Strampler | the romper suit | سرهمی نوزاد
+das Lätzchen | the bib | پیش‌بند بچه
+das Babyphone | the baby monitor | دستگاه مراقبت صوتی نوزاد
+der Hochstuhl | the high chair | صندلی غذای کودک
+das Gitterbett | the cot | تخت نرده‌دار
+der Brei | the purée | فرنی و پوره‌ی بچه
+das Baby stillen | to breastfeed the baby | به بچه شیر مادر دادن
+die Windel wechseln | to change the nappy | پوشک عوض کردن
+das Kind wickeln | to put a clean nappy on the child | بچه را پوشک کردن
+das Baby in den Schlaf wiegen | to rock the baby to sleep | بچه را با تکان دادن خواباندن
+durchschlafen | to sleep through the night | تمام شب خوابیدن
+Zähne bekommen | to be teething | دندان درآوردن
+krabbeln lernen | to learn to crawl | چهاردست‌وپا رفتن یاد گرفتن
+die ersten Schritte machen | to take your first steps | اولین قدم‌ها را برداشتن
+das Kind abstillen | to wean the child | بچه را از شیر گرفتن
+aufs Töpfchen gehen | to use the potty | روی لگن نشستن
+einen Trotzanfall haben | to throw a tantrum | قشقرق به پا کردن
+das Baby impfen lassen | to have the baby vaccinated | بچه را واکسن زدن
+ein Schreihals | a little bawler | بچه‌ی ونگ‌ونگو
+ein Wonneproppen | a bonny baby | بچه‌ی تپل و سرحال
+die Kinderschuhe ablegen | to leave childhood behind | از دوران بچگی درآمدن
+noch in den Kinderschuhen stecken | to be still in its infancy | هنوز در ابتدای راه بودن
+Kindermund tut Wahrheit kund. | Out of the mouths of babes. | حرف راست را از بچه بشنو.
+der ganze Stolz der Eltern | the apple of their parents' eye | نور چشم پدر و مادر
+etwas mit der Muttermilch aufsaugen | to learn something from the cradle | چیزی را با شیر مادر گرفتن
+Die Kleine hat die ganze Nacht geschrien. | The little one cried all night. | کوچولو تمام شب جیغ زد.
+Er fremdelt gerade sehr. | He's very shy of strangers at the moment. | این روزها خیلی غریبی می‌کند.
+Wie alt ist Ihr Kleines denn? | How old is your little one? | کوچولوی شما چند وقتش است؟
+Sie fängt schon an zu brabbeln. | She's already starting to babble. | دیگر دارد شروع می‌کند به غان‌وغون.
+Hat er Fieber oder zahnt er nur? | Has he got a temperature or is he just teething? | تب دارد یا فقط دارد دندان درمی‌آورد؟
+Die Milch darf nicht zu heiß sein. | The milk mustn't be too hot. | شیر نباید خیلی داغ باشد.
+Lass das Baby nie unbeaufsichtigt auf dem Wickeltisch. | Never leave the baby unattended on the changing table. | هیچ‌وقت نوزاد را روی میز تعویض تنها نگذار.
+Seit der Geburt schlafen wir kaum noch. | We've hardly slept since the birth. | از وقتی به دنیا آمده تقریباً نخوابیده‌ایم.
+Mittags macht sie noch ein Schläfchen. | She still has a nap at lunchtime. | ظهرها هنوز یک چرت می‌زند.
+Er nimmt alles in den Mund. | He puts everything in his mouth. | هر چیزی را می‌گذارد دهنش.
+Wir bauen gerade eine Treppensicherung ein. | We're putting in a stair gate. | داریم برای پله‌ها حفاظ می‌گذاریم.
+Der Kleine ist quengelig, weil er müde ist. | The little one is grizzly because he's tired. | بچه نق می‌زند چون خسته است.
+Könnt ihr abends kurz aufs Baby aufpassen? | Could you mind the baby for a while this evening? | می‌شود امشب کمی مواظب بچه باشید؟
+die Babyschale | the infant car seat | کریر خودرویی نوزاد
+das Mutterschaftsgeld | the maternity pay | حقوق ایام زایمان
+die Wundschutzcreme | the nappy rash cream | کرم سوختگی پوشک
+der Nabel | the belly button | ناف
+die Rückbildung | the postnatal exercise course | ورزش‌های بعد از زایمان
+Unser Sohn ist pünktlich zum Termin gekommen. | Our son arrived right on his due date. | پسرمان درست سر موعد به دنیا آمد.

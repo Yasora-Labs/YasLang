@@ -1,0 +1,43 @@
+# Diskutieren & Vortragen | Discussing & Presenting
+## Argumentieren | Arguing a Point
+das Argument | the argument | استدلال
+die Begründung | the justification | دلیل‌آوری
+der Beweis | the proof | اثبات
+die Behauptung | the claim | ادعا
+die Schlussfolgerung | the conclusion | نتیجه‌گیری
+die Voraussetzung | the precondition | پیش‌شرط
+die Abwägung | the weighing up | سبک‌سنگین کردن
+der Trugschluss | the fallacy | مغالطه
+ein Argument anführen | to put forward an argument | دلیلی آوردن
+eine These aufstellen | to put forward a thesis | فرضیه‌ای مطرح کردن
+etwas mit Zahlen belegen | to back something up with figures | چیزی را با آمار ثابت کردن
+auf etwas hinauslaufen | to boil down to something | به چیزی ختم شدن
+von etwas ausgehen | to assume something | چیزی را فرض گرفتن
+ins Gewicht fallen | to carry weight | تأثیر مهمی داشتن
+den Kern der Sache treffen | to get to the heart of the matter | به اصل مطلب زدن
+jemanden vom Gegenteil überzeugen | to convince someone of the opposite | کسی را از خلافش قانع کردن
+sich auf eine Studie berufen | to cite a study | به یک پژوهش استناد کردن
+einen Zusammenhang herstellen | to draw a connection | بین دو چیز ارتباط برقرار کردن
+etwas in Betracht ziehen | to take something into consideration | چیزی را در نظر گرفتن
+Das hat weder Hand noch Fuß. | That makes no sense at all. | این حرف سر و ته ندارد.
+Das ist ein schlagendes Argument. | That's a compelling argument. | این استدلالِ دندان‌شکنی است.
+Komm endlich auf den Punkt! | Get to the point! | برو سر اصل مطلب!
+Das eine schließt das andere nicht aus. | One doesn't rule out the other. | این دو همدیگر را نقض نمی‌کنند.
+Dagegen spricht vor allem der hohe Preis. | The main argument against it is the high price. | مهم‌ترین دلیل مخالف، قیمت بالاست.
+Dafür spricht, dass es Zeit spart. | In its favour is the fact that it saves time. | حسنش این است که در وقت صرفه‌جویی می‌کند.
+Hinzu kommt, dass uns das Personal fehlt. | On top of that, we're short of staff. | تازه، نیرو هم کم داریم.
+Das mag zwar stimmen, aber es löst das Problem nicht. | That may be true, but it doesn't solve the problem. | شاید درست باشد، ولی مشکل را حل نمی‌کند.
+Womit begründen Sie das? | What do you base that on? | دلیلتان برای این حرف چیست؟
+Haben Sie dafür konkrete Belege? | Do you have concrete evidence for that? | برای این ادعا سند مشخصی دارید؟
+Daraus folgt nicht automatisch, dass er schuld ist. | It doesn't automatically follow that he's to blame. | این لزوماً به این معنی نیست که تقصیر اوست.
+Man muss zwischen Ursache und Wirkung unterscheiden. | One has to distinguish between cause and effect. | باید بین علت و معلول فرق گذاشت.
+Selbst wenn das so wäre, bliebe die Frage der Kosten. | Even if that were so, there'd still be the question of cost. | حتی اگر این‌طور باشد، مسئلهٔ هزینه باقی است.
+Sie widersprechen sich gerade selbst. | You're contradicting yourself. | دارید حرف خودتان را نقض می‌کنید.
+Das lässt sich so nicht verallgemeinern. | You can't generalise like that. | نمی‌شود این‌طور تعمیمش داد.
+Ein Einzelfall beweist noch gar nichts. | A single case proves nothing. | یک مورد تکی هیچ چیزی را ثابت نمی‌کند.
+Im Grunde geht es um etwas ganz anderes. | Basically, it's about something completely different. | در اصل موضوع چیز دیگری است.
+Unterm Strich überwiegen die Vorteile. | On balance, the advantages outweigh the rest. | در مجموع مزایایش بیشتر است.
+Lassen Sie mich das an einem Beispiel erläutern. | Let me explain that with an example. | اجازه بدهید با یک مثال توضیحش بدهم.
+Dieses Argument greift zu kurz. | This argument doesn't go far enough. | این استدلال کافی نیست.
+Gerade deshalb sollten wir vorsichtig sein. | That's precisely why we should be careful. | دقیقاً به همین دلیل باید احتیاط کنیم.
+Wer das behauptet, kennt die Fakten nicht. | Anyone who claims that doesn't know the facts. | هر کس این ادعا را می‌کند، از واقعیت‌ها خبر ندارد.

@@ -1,0 +1,52 @@
+# Programmieren | Programming
+## Go & Rust | Go & Rust
+die Goroutine | the goroutine | گوروتین
+die Nebenläufigkeit | the concurrency | هم‌روندی
+der Besitz | the ownership | مالکیت
+die Ausleihe | the borrowing | امانت‌گیری
+die Lebensdauer | the lifetime | طول عمر
+die Kiste (Crate) | the crate | کریت
+das Merkmal (Trait) | the trait | تِرِیت
+die ausführbare Datei | the executable | فایل اجرایی
+die Speichersicherheit | the memory safety | ایمنی حافظه
+der Wettlaufzustand | the race condition | وضعیت مسابقه
+die Fehlerbehandlung | the error handling | مدیریت خطا
+eine Goroutine starten | to spawn a goroutine | یک گوروتین راه انداختن
+Nachrichten über einen Kanal senden | to send messages over a channel | از طریق کانال پیام فرستادن
+auf alle Goroutinen warten | to wait for all goroutines | منتظر تمام شدن همه‌ی گوروتین‌ها ماندن
+den Besitz übertragen | to transfer ownership | مالکیت را منتقل کردن
+einen Wert veränderlich ausleihen | to borrow a value mutably | یک مقدار را به‌صورت تغییرپذیر امانت گرفتن
+den Fehler weiterreichen | to propagate the error | خطا را به بالا پاس دادن
+ein Modul initialisieren | to initialise a module | یک ماژول را راه‌اندازی اولیه کردن
+den Code formatieren | to format the code | کد را قالب‌بندی کردن
+für Linux crosskompilieren | to cross-compile for Linux | برای لینوکس کامپایل متقاطع کردن
+die Kerne auslasten | to make full use of the cores | از همه‌ی هسته‌ها استفاده کردن
+einen Mutex sperren | to lock a mutex | یک میوتکس را قفل کردن
+ein Werkzeug für die Kommandozeile bauen | to build a command-line tool | یک ابزار خط فرمان ساختن
+einen Dienst neu schreiben | to rewrite a service | یک سرویس را از نو نوشتن
+die Muster vollständig abdecken | to cover all the patterns | همه‌ی حالت‌های تطبیق را پوشش دادن
+den Dreh raushaben | to have got the knack | قلق کار دست آدم آمدن
+eine steile Lernkurve | a steep learning curve | مسیر یادگیری سخت
+Da lässt er nicht mit sich reden. | It's not open to negotiation with him. | در این مورد اصلاً کوتاه نمی‌آید.
+Hauptsache, es läuft. | As long as it runs. | مهم این است که کار کند.
+in trockenen Tüchern sein | to be in the bag | قطعی و تمام‌شده بودن
+Schlank und schnell, mehr brauch ich nicht. | Lean and fast, that's all I need. | سبک و سریع، همین برایم بس است.
+Der Borrow Checker lässt das nicht durchgehen. | The borrow checker won't let that through. | بررسی‌کننده‌ی امانت‌گیری اجازه‌ی این را نمی‌دهد.
+Rust verhindert viele Fehler schon zur Übersetzungszeit. | Rust prevents many bugs at compile time. | راست جلوی خیلی از خطاها را همان زمان کامپایل می‌گیرد.
+Go hat bewusst einen kleinen Sprachumfang. | Go is deliberately a small language. | زبان Go عمداً کوچک و کم‌امکانات طراحی شده است.
+Die Fehlerprüfung in Go wiederholt sich ständig. | Error checking in Go is very repetitive. | بررسی خطا در Go مدام تکرار می‌شود.
+Unser Dienst startet in wenigen Millisekunden. | Our service starts up in a few milliseconds. | سرویس ما در چند میلی‌ثانیه بالا می‌آید.
+Mit dem Schlüsselwort defer wird am Ende aufgeräumt. | The defer keyword cleans up at the end. | با defer کار پاک‌سازی در پایان انجام می‌شود.
+Der Wert wurde bereits verschoben. | The value has already been moved. | این مقدار قبلاً منتقل شده است.
+Ein Data Race ist in sicherem Rust nicht möglich. | A data race isn't possible in safe Rust. | در کدِ امنِ راست رقابت داده‌ای ممکن نیست.
+Der unsafe-Block sollte so klein wie möglich sein. | The unsafe block should be as small as possible. | بلوک unsafe باید تا حد ممکن کوچک باشد.
+Cargo kümmert sich um Abhängigkeiten und Build. | Cargo takes care of dependencies and the build. | ‏Cargo وابستگی‌ها و بیلد را مدیریت می‌کند.
+Die Goroutinen blockieren sich gegenseitig. | The goroutines are deadlocking each other. | گوروتین‌ها همدیگر را مسدود کرده‌اند.
+Lohnt sich der Umstieg für unser Team wirklich? | Is switching really worth it for our team? | واقعاً برای تیم ما می‌ارزد که عوضش کنیم؟
+Der Compiler erklärt einem sogar, wie man es behebt. | The compiler even tells you how to fix it. | کامپایلر حتی می‌گوید چطور درستش کنی.
+Go wird häufig für Cloud-Werkzeuge eingesetzt. | Go is often used for cloud tooling. | ‏Go معمولاً برای ابزارهای ابری استفاده می‌شود.
+Schließ den Kanal nur auf der Senderseite. | Only close the channel on the sending side. | کانال را فقط از سمت فرستنده ببند.
+Ohne Garbage Collector gibt es keine unerwarteten Pausen. | Without a garbage collector there are no unexpected pauses. | بدون زباله‌روب مکث‌های ناگهانی هم پیش نمی‌آید.
+Du klonst hier viel öfter als nötig. | You're cloning far more often than necessary here. | این‌جا خیلی بیشتر از لازم کپی می‌گیری.
+das Binärprogramm ausliefern | to ship the binary | فایل باینری را تحویل دادن
+Die Variable ist standardmäßig unveränderlich. | The variable is immutable by default. | متغیر به‌طور پیش‌فرض تغییرناپذیر است.

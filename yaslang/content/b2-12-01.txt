@@ -1,0 +1,54 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Stellenanzeigen | Job Ads
+die Stellenanzeige | the job advert | آگهی استخدام
+die Stellenbeschreibung | the job description | شرح شغل
+das Anforderungsprofil | the person specification | شرایط مورد نیاز متقاضی
+die Jobbörse | the job portal | سایت کاریابی
+die Vollzeitstelle | the full-time post | شغل تمام‌وقت
+der Minijob | the low-paid part-time job | کار پاره‌وقت کم‌درآمد
+die Berufserfahrung | professional experience | سابقهٔ کار
+die Vergütung | the remuneration | دستمزد
+der Standort | the location | محل شرکت
+die Aufstiegschance | the chance of promotion | فرصت پیشرفت
+die Bewerbungsfrist | the closing date for applications | مهلت ارسال درخواست
+eine Stelle ausschreiben | to advertise a post | موقعیت شغلی آگهی کردن
+die Stellenangebote durchsuchen | to search the job listings | آگهی‌های کار را زیرورو کردن
+auf eine Anzeige stoßen | to come across an advert | به آگهی‌ای برخوردن
+die Anforderungen erfüllen | to meet the requirements | شرایط لازم را داشتن
+sich angesprochen fühlen | to feel the advert speaks to you | خود را مخاطب آگهی دیدن
+Kenntnisse voraussetzen | to require knowledge | دانشی را پیش‌شرط دانستن
+Berufserfahrung mitbringen | to bring work experience | سابقهٔ کار داشتن
+eine abgeschlossene Ausbildung vorweisen | to have completed vocational training | مدرک دورهٔ آموزش حرفه‌ای داشتن
+zum nächstmöglichen Zeitpunkt beginnen | to start as soon as possible | در اولین فرصت شروع به کار کردن
+eine Stelle besetzen | to fill a position | پستی را پر کردن
+sich initiativ bewerben | to send a speculative application | بدون آگهی درخواست کار فرستادن
+sich im Netzwerk umhören | to ask around in your network | از آشنایان پرس‌وجو کردن
+ein attraktives Gesamtpaket bieten | to offer an attractive package | مجموعهٔ مزایای جذابی ارائه دادن
+auf Teamfähigkeit Wert legen | to value teamwork | به کار تیمی اهمیت دادن
+die eierlegende Wollmilchsau suchen | to be looking for a jack of all trades who can do everything | دنبال آدم همه‌فن‌حریف و بی‌نقص بودن
+wie die Faust aufs Auge passen | to be a perfect match | دقیقاً جور بودن
+genau mein Ding sein | to be right up my street | دقیقاً باب میل من بودن
+die Finger von etwas lassen | to steer clear of something | دور چیزی را خط کشیدن
+das klingt nach einem Haken | it sounds as if there's a catch | به نظر می‌آید کاسه‌ای زیر نیم‌کاسه است
+Vitamin B haben | to have connections | پارتی داشتن
+auf Jobsuche sein | to be job-hunting | دنبال کار گشتن
+Wir suchen ab sofort Verstärkung für unser Team. | We're looking for someone to join our team immediately. | از همین حالا برای تیممان نیرو می‌خواهیم.
+Ihre Aufgaben umfassen die Kundenbetreuung. | Your duties include looking after customers. | وظایف شما شامل رسیدگی به مشتریان است.
+Gute Deutschkenntnisse sind von Vorteil. | A good command of German is an advantage. | تسلط خوب به آلمانی امتیاز محسوب می‌شود.
+Ein Führerschein ist zwingend erforderlich. | A driving licence is essential. | داشتن گواهینامه الزامی است.
+Wir bieten flexible Arbeitszeiten. | We offer flexible working hours. | ساعت کاری منعطف ارائه می‌کنیم.
+Bitte geben Sie Ihre Gehaltsvorstellung an. | Please state your salary expectations. | لطفاً حقوق مورد نظرتان را ذکر کنید.
+Ist die Stelle noch frei? | Is the position still open? | این موقعیت هنوز خالی است؟
+An wen kann ich mich bei Fragen wenden? | Who can I contact with questions? | برای پرسش‌ها به چه کسی مراجعه کنم؟
+Kann man die Stelle auch in Teilzeit ausüben? | Can the job also be done part-time? | این کار به‌صورت پاره‌وقت هم ممکن است؟
+Die Anzeige ist ziemlich vage formuliert. | The advert is rather vaguely worded. | آگهی خیلی مبهم نوشته شده است.
+Ich erfülle nicht alle Kriterien. | I don't meet all the criteria. | همهٔ معیارها را ندارم.
+Versuch es trotzdem! | Give it a try anyway! | با این حال امتحانش کن!
+Die Stelle ist wie für dich gemacht. | The job is tailor-made for you. | این کار انگار برای تو ساخته شده.
+Auf die Anzeige haben sich Hunderte gemeldet. | Hundreds of people responded to the advert. | صدها نفر به آگهی پاسخ داده‌اند.
+Berufseinsteiger sind ausdrücklich willkommen. | Applications from first-time job seekers are expressly welcome. | از تازه‌کارها صریحاً استقبال می‌شود.
+Die Stelle ist vorerst auf zwei Jahre angelegt. | The post is initially for two years. | این شغل فعلاً برای دو سال در نظر گرفته شده.
+Schick mir doch den Link zur Ausschreibung. | Do send me the link to the vacancy. | لینک آگهی را برایم بفرست.
+Wird Schichtarbeit verlangt? | Is shift work required? | کار شیفتی هم لازم است؟
+Die Firma ist mir noch kein Begriff. | I haven't heard of the company yet. | اسم این شرکت تا حالا به گوشم نخورده.
+Reisebereitschaft wird erwartet. | Willingness to travel is expected. | آمادگی برای سفر کاری انتظار می‌رود.

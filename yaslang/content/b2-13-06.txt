@@ -1,0 +1,42 @@
+# Berufe & Branchen | Professions & Industries
+## Kundenservice | Customer Service
+die Beschwerde | the complaint | شکایت
+die Kundennummer | the customer number | شماره‌ی مشتری
+der Ansprechpartner | the contact person | فرد رابط
+das Anliegen | the matter, request | درخواست مشتری
+die Bearbeitungszeit | the processing time | مدت رسیدگی
+die Störungsmeldung | the fault report | گزارش خرابی
+eine Beschwerde entgegennehmen | to take a complaint | شکایتی را دریافت کردن
+einen Fall weiterleiten | to forward a case | پرونده را ارجاع دادن
+den Kunden beruhigen | to calm the customer down | مشتری را آرام کردن
+ein Ticket anlegen | to open a ticket | تیکت ثبت کردن
+einen Umtausch veranlassen | to arrange an exchange | ترتیب تعویض کالا را دادن
+die Angaben abgleichen | to check the details against the records | اطلاعات را تطبیق دادن
+Abhilfe schaffen | to remedy a problem | چاره‌ای پیدا کردن
+einen Rückruf vereinbaren | to arrange a callback | قرار تماس مجدد گذاشتن
+die Leitung ist belegt | the line is busy | خط اشغال است
+sich um ein Problem kümmern | to take care of a problem | پیگیر مشکلی شدن
+den Vorgang abschließen | to close the case | کار را مختومه کردن
+Da ist bei uns etwas schiefgelaufen. | Something went wrong on our end. | از طرف ما یک اشتباهی شده.
+Der Kunde ist auf hundertachtzig. | The customer is fuming. | مشتری از کوره در رفته.
+Ich häng mich sofort dran. | I'll get right on it. | همین الان پیگیرش می‌شوم.
+Das lässt sich nicht übers Knie brechen. | That can't be rushed. | این کار را نمی‌شود هول‌هولکی انجام داد.
+Mir platzt gleich der Kragen. | I'm about to lose my temper. | دیگر دارم جوش می‌آورم.
+Ich werde ständig vertröstet. | I keep being fobbed off. | مدام من را سر می‌دوانند.
+Schwamm drüber. | Let's forget about it. | بی‌خیال، گذشته‌ها گذشته.
+Womit kann ich Ihnen weiterhelfen? | How can I help you? | چه کمکی از دستم برمی‌آید؟
+Könnten Sie mir Ihre Bestellnummer nennen? | Could you give me your order number? | می‌شود شماره‌ی سفارشتان را بفرمایید؟
+Einen Augenblick, ich schaue kurz nach. | One moment, I'll just check. | یک لحظه، الان نگاه می‌کنم.
+Das tut mir aufrichtig leid. | I'm truly sorry about that. | واقعاً متأسفم.
+Ich kann Ihren Ärger gut nachvollziehen. | I can quite understand your annoyance. | کاملاً درک می‌کنم که ناراحت شده‌اید.
+Die Lieferung ist beschädigt angekommen. | The delivery arrived damaged. | بسته آسیب‌دیده به دستم رسید.
+Ich warte seit zwei Wochen auf eine Antwort. | I've been waiting two weeks for a reply. | دو هفته است منتظر جواب هستم.
+Haben Sie den Kaufbeleg noch? | Do you still have the receipt? | رسید خرید را هنوز دارید؟
+Wir erstatten Ihnen den vollen Betrag. | We'll refund you the full amount. | کل مبلغ را به شما برمی‌گردانیم.
+Die Gutschrift erfolgt innerhalb von fünf Werktagen. | The credit will be made within five working days. | مبلغ ظرف پنج روز کاری به حسابتان برمی‌گردد.
+Ich möchte mit Ihrem Vorgesetzten sprechen. | I'd like to speak to your supervisor. | می‌خواهم با مسئولتان صحبت کنم.
+Als Entschädigung erhalten Sie einen Gutschein. | As compensation, you'll receive a voucher. | برای جبران، یک کارت هدیه می‌گیرید.
+Haben Sie schon versucht, das Gerät neu zu starten? | Have you tried restarting the device? | دستگاه را یک بار خاموش و روشن کرده‌اید؟
+Wir melden uns schriftlich bei Ihnen. | We'll get back to you in writing. | کتباً به شما اطلاع می‌دهیم.
+Ihre Zufriedenheit liegt uns am Herzen. | Your satisfaction matters to us. | رضایت شما برای ما مهم است.
+Vielen Dank für Ihre Geduld. | Thank you very much for your patience. | از صبوری شما بسیار ممنونیم.

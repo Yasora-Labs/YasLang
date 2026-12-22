@@ -1,0 +1,54 @@
+# Natur, Zeit & Zahlen | Nature, Time & Numbers
+## Weltall & Astronomie | Space & Astronomy
+das Weltall | outer space | فضا
+die Galaxie | the galaxy | کهکشان
+die Milchstraße | the Milky Way | راه شیری
+der Stern | the star | ستاره
+der Planet | the planet | سیاره
+der Mond | the moon | ماه
+die Umlaufbahn | the orbit | مدار
+die Sonnenfinsternis | the solar eclipse | خورشیدگرفتگی
+der Meteorit | the meteorite | شهاب‌سنگ
+die Sternschnuppe | the shooting star | شهاب
+die Raumstation | the space station | ایستگاه فضایی
+das Teleskop | the telescope | تلسکوپ
+das Sternbild | the constellation | صورت فلکی
+die Sterne beobachten | to observe the stars | ستاره‌ها را رصد کردن
+ins All fliegen | to fly into space | به فضا رفتن
+eine Rakete starten | to launch a rocket | موشک پرتاب کردن
+um die Sonne kreisen | to orbit the sun | دور خورشید گشتن
+sich um die eigene Achse drehen | to rotate on its axis | دور محور خود چرخیدن
+auf dem Mond landen | to land on the moon | روی ماه فرود آمدن
+einen Satelliten ins All schießen | to put a satellite into space | ماهواره به فضا فرستادن
+schwerelos schweben | to float weightlessly | بی‌وزن شناور بودن
+sich ausdehnen | to expand | منبسط شدن
+Licht aussenden | to emit light | نور تابیدن
+in die Atmosphäre eintreten | to enter the atmosphere | وارد جو شدن
+Leben nachweisen | to detect life | وجود حیات را اثبات کردن
+nach den Sternen greifen | to reach for the stars | بلندپروازی کردن
+Das steht in den Sternen. | That's anyone's guess. | خدا می‌داند چه پیش بیاید.
+hinter dem Mond leben | to be completely out of touch | از دنیا بی‌خبر بودن
+Sterne sehen | to see stars | برق از چشم پریدن
+jemanden auf den Mond schießen wollen | to wish someone would get lost | آرزوی گم‌وگور شدن کسی را داشتن
+unter einem guten Stern stehen | to be blessed from the start | با اقبال خوب همراه بودن
+Ich könnte stundenlang in den Sternenhimmel schauen. | I could gaze at the starry sky for hours. | می‌توانم ساعت‌ها به آسمان پرستاره نگاه کنم.
+in anderen Sphären schweben | to have one's head in the clouds | توی ابرها سیر کردن
+Die Erde braucht ein Jahr für eine Runde um die Sonne. | The Earth takes a year to go round the sun. | زمین یک سال طول می‌کشد تا دور خورشید بچرخد.
+Jupiter ist der größte Planet unseres Sonnensystems. | Jupiter is the largest planet in our solar system. | مشتری بزرگ‌ترین سیارهٔ منظومهٔ شمسی ماست.
+Heute Nacht ist Vollmond. | There's a full moon tonight. | امشب ماه کامل است.
+Das Licht der Sonne erreicht uns nach etwa acht Minuten. | Sunlight takes about eight minutes to reach us. | نور خورشید حدود هشت دقیقه بعد به ما می‌رسد.
+Glaubst du, dass es Außerirdische gibt? | Do you believe aliens exist? | به نظرت موجودات فضایی وجود دارند؟
+Schnell, wünsch dir was! | Quick, make a wish! | زود آرزو کن!
+Ohne Teleskop sieht man die Ringe des Saturn nicht. | You can't see Saturn's rings without a telescope. | حلقه‌های زحل را بدون تلسکوپ نمی‌شود دید.
+Ein Schwarzes Loch lässt nicht einmal Licht entkommen. | A black hole doesn't even let light escape. | از سیاه‌چاله حتی نور هم نمی‌تواند فرار کند.
+Die Sonde ist seit Jahren zum Rand des Sonnensystems unterwegs. | The probe has been heading for the edge of the solar system for years. | کاوشگر سال‌هاست به سمت لبهٔ منظومهٔ شمسی در راه است.
+Die Astronautin hat sechs Monate auf der Station verbracht. | The astronaut spent six months on the station. | فضانورد شش ماه در ایستگاه گذراند.
+In der Stadt sieht man wegen des Lichts kaum Sterne. | You hardly see any stars in the city because of the lights. | در شهر به خاطر نور چراغ‌ها ستاره‌ها تقریباً دیده نمی‌شوند.
+Die Venus ist oft als Abendstern zu sehen. | Venus can often be seen as the evening star. | زهره را اغلب می‌شود به‌عنوان ستارهٔ شامگاهی دید.
+Das Universum entstand vor knapp vierzehn Milliarden Jahren. | The universe came into being nearly fourteen billion years ago. | جهان حدود چهارده میلیارد سال پیش پدید آمد.
+Auf dem Mars wurde Wassereis entdeckt. | Water ice has been discovered on Mars. | روی مریخ یخِ آب کشف شده.
+Am Polarstern kann man sich orientieren. | You can navigate by the Pole Star. | می‌شود با ستارهٔ قطبی جهت را پیدا کرد.
+Die Gezeiten werden vor allem vom Mond verursacht. | The tides are caused mainly by the moon. | جزرومد عمدتاً ناشی از ماه است.
+Schau nie ohne Schutz direkt in die Sonne. | Never look straight at the sun without protection. | هیچ‌وقت بدون محافظ مستقیم به خورشید نگاه نکن.
+Der Countdown läuft. | The countdown is on. | شمارش معکوس شروع شده.
+die Sternwarte | the observatory | رصدخانه

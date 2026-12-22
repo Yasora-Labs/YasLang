@@ -1,0 +1,51 @@
+# IT, KI & SAP | IT, AI & SAP
+## IT-Sicherheit | IT Security
+die Sicherheitslücke | the security vulnerability | آسیب‌پذیری امنیتی
+die Schadsoftware | the malware | بدافزار
+der Virenscanner | the antivirus software | آنتی‌ویروس
+die Brandmauer | the firewall | دیوار آتش
+die Verschlüsselung | the encryption | رمزنگاری
+der Angreifer | the attacker | مهاجم
+die Phishing-Mail | the phishing email | ایمیل فیشینگ
+die Erpressungssoftware | the ransomware | باج‌افزار
+das Datenleck | the data leak | نشت داده
+die Zwei-Faktor-Authentisierung | two-factor authentication | احراز هویت دومرحله‌ای
+der Passwortmanager | the password manager | مدیر رمز عبور
+die Sicherheitsrichtlinie | the security policy | سیاست امنیتی
+eine Lücke schließen | to patch a vulnerability | یک آسیب‌پذیری را برطرف کردن
+Daten verschlüsseln | to encrypt data | داده‌ها را رمزنگاری کردن
+in ein System eindringen | to break into a system | به یک سیستم نفوذ کردن
+Passwörter abgreifen | to harvest passwords | رمزها را دزدیدن
+einen Angriff abwehren | to fend off an attack | یک حمله را دفع کردن
+Sicherheitsupdates einspielen | to install security updates | به‌روزرسانی‌های امنیتی را نصب کردن
+die Rechte auf das Nötigste beschränken | to restrict privileges to the minimum | دسترسی‌ها را به حداقل لازم محدود کردن
+die Identität überprüfen | to verify identity | هویت را بررسی کردن
+den Rechner vom Netz nehmen | to take the computer off the network | کامپیوتر را از شبکه جدا کردن
+die Belegschaft schulen | to train the staff | کارکنان را آموزش دادن
+Zugriffe protokollieren | to log access | دسترسی‌ها را ثبت کردن
+personenbezogene Daten schützen | to protect personal data | از داده‌های شخصی محافظت کردن
+einen Penetrationstest durchführen | to carry out a penetration test | تست نفوذ انجام دادن
+Tür und Tor öffnen | to open the floodgates | راه را کاملاً باز گذاشتن
+auf der Hut sein | to be on your guard | حواس‌جمع بودن
+das schwächste Glied | the weakest link | ضعیف‌ترین حلقه
+die Hintertür | the back door | راه مخفی ورود
+sich in falscher Sicherheit wiegen | to be lulled into a false sense of security | دل خوش کردن به امنیتِ خیالی
+Öffnen Sie keine Anhänge von unbekannten Absendern. | Don't open attachments from unknown senders. | پیوستِ فرستنده‌های ناشناس را باز نکنید.
+Ich glaube, mein Konto wurde gehackt. | I think my account has been hacked. | فکر کنم حسابم هک شده.
+Die Mail sah täuschend echt aus. | The email looked deceptively genuine. | ایمیل به‌طرز فریبنده‌ای واقعی به نظر می‌رسید.
+Verwende für jeden Dienst ein anderes Passwort. | Use a different password for each service. | برای هر سرویس یک رمز جدا استفاده کن.
+Sperr den Bildschirm, wenn du den Platz verlässt. | Lock your screen when you leave your desk. | وقتی از پشت میز بلند می‌شوی صفحه را قفل کن.
+Die Hacker fordern Lösegeld in Kryptowährung. | The hackers are demanding a ransom in cryptocurrency. | هکرها باج به رمزارز می‌خواهند.
+Ohne aktuelle Sicherung wäre alles verloren gewesen. | Without a recent backup everything would have been lost. | بدون نسخه‌ی پشتیبان تازه همه‌چیز از دست رفته بود.
+Hast du auf den Link geklickt? | Did you click on the link? | روی آن لینک کلیک کردی؟
+Niemand aus der IT fragt Sie nach Ihrem Passwort. | Nobody from IT will ask you for your password. | هیچ‌کس از واحد IT رمزتان را نمی‌پرسد.
+Die Verbindung ist mit HTTPS verschlüsselt. | The connection is encrypted with HTTPS. | اتصال با HTTPS رمزنگاری شده است.
+Passwörter dürfen nie im Klartext gespeichert werden. | Passwords must never be stored in plain text. | رمزها هرگز نباید به‌صورت متن ساده ذخیره شوند.
+Absolute Sicherheit gibt es nicht. | There's no such thing as absolute security. | امنیت صددرصدی وجود ندارد.
+Ein gefundener USB-Stick gehört nicht in den Rechner. | A USB stick you've found doesn't belong in your computer. | فلشی را که پیدا کرده‌ای نباید به کامپیوتر بزنی.
+Die Schwachstelle war seit Monaten bekannt. | The weakness had been known for months. | این نقطه‌ضعف ماه‌ها بود که شناخته شده بود.
+Der Fingerabdruck ersetzt hier die PIN. | The fingerprint replaces the PIN here. | این‌جا اثر انگشت جای رمز عددی را می‌گیرد.
+Melden Sie verdächtige Nachrichten sofort. | Report suspicious messages immediately. | پیام‌های مشکوک را فوراً گزارش کنید.
+der Sicherheitsvorfall | the security incident | رخداد امنیتی
+eine Datei in Quarantäne verschieben | to quarantine a file | فایل را قرنطینه کردن
+Ändern Sie sofort Ihr Passwort. | Change your password immediately. | فوراً رمزتان را عوض کنید.

@@ -1,0 +1,54 @@
+# Programmieren | Programming
+## Python | Python
+die Einrückung | the indentation | تورفتگی
+die Liste | the list | لیست
+das Tupel | the tuple | تاپل
+das Dictionary | the dictionary | دیکشنری
+das Modul | the module | ماژول
+das Paket | the package | پکیج
+die virtuelle Umgebung | the virtual environment | محیط مجازی
+der Dekorator | the decorator | دکوراتور
+der Generator | the generator | ژنراتور
+die Ausnahme | the exception | استثنا
+das Jupyter-Notebook | the Jupyter notebook | نوت‌بوک ژوپیتر
+ein Paket mit pip installieren | to install a package with pip | با pip یک پکیج نصب کردن
+ein Modul importieren | to import a module | یک ماژول را ایمپورت کردن
+die virtuelle Umgebung aktivieren | to activate the virtual environment | محیط مجازی را فعال کردن
+eine Ausnahme abfangen | to catch an exception | یک استثنا را گرفتن
+ein Element an die Liste anhängen | to append an item to the list | یک عنصر به آخر لیست اضافه کردن
+eine Liste sortieren | to sort a list | یک لیست را مرتب کردن
+auf einen Schlüssel zugreifen | to access a key | به یک کلید دسترسی پیدا کردن
+eine Datei zeilenweise einlesen | to read a file line by line | فایل را خط‌به‌خط خواندن
+ein Skript schreiben | to write a script | اسکریپت نوشتن
+eine Aufgabe automatisieren | to automate a task | یک کار را خودکار کردن
+die Abhängigkeiten festhalten | to pin down the dependencies | وابستگی‌ها را ثبت کردن
+eine Klasse definieren | to define a class | یک کلاس تعریف کردن
+von einer Basisklasse erben | to inherit from a base class | از کلاس پایه ارث‌بری کردن
+Typannotationen ergänzen | to add type hints | نوع‌نویسی اضافه کردن
+etwas aus dem Ärmel schütteln | to do something off the cuff | چیزی را مثل آب خوردن انجام دادن
+kurz und bündig | short and sweet | مختصر و مفید
+Das ist ein Klacks. | That's a piece of cake. | مثل آب خوردن است.
+Da bin ich überfragt. | You've got me there. | جوابش را بلد نیستم.
+Nicht lange fackeln, einfach ausprobieren! | Don't dither, just try it! | معطل نکن، امتحانش کن!
+Das spart einem eine Menge Arbeit. | That saves you loads of work. | کلی در کار آدم صرفه‌جویی می‌کند.
+mal eben schnell ein Skript zusammenhacken | to knock up a quick script | سریع یک اسکریپت سرهم کردن
+Das geht auch eleganter. | There's a neater way to do that. | تمیزتر هم می‌شود این را نوشت.
+Python rückt Blöcke ein, statt Klammern zu verwenden. | Python uses indentation instead of braces for blocks. | پایتون برای بلوک‌ها به‌جای آکولاد از تورفتگی استفاده می‌کند.
+Du hast Tabs und Leerzeichen gemischt. | You've mixed tabs and spaces. | تب و فاصله را قاطی کرده‌ای.
+Welche Python-Version läuft auf dem Server? | Which Python version is running on the server? | روی سرور کدام نسخه‌ی پایتون اجرا می‌شود؟
+Tupel kann man nachträglich nicht verändern. | Tuples can't be changed after they're created. | تاپل را بعد از ساختن نمی‌شود تغییر داد.
+Mit einer List Comprehension geht das in einer Zeile. | With a list comprehension you can do that in one line. | با لیست‌سازی فشرده این کار در یک خط انجام می‌شود.
+Die Bibliothek ist noch nicht installiert. | The library isn't installed yet. | این کتابخانه هنوز نصب نشده است.
+Pass auf veränderliche Standardargumente auf. | Watch out for mutable default arguments. | مراقب آرگومان‌های پیش‌فرضِ قابل‌تغییر باش.
+Für die Datenauswertung nutzen wir Pandas. | We use pandas for data analysis. | برای تحلیل داده از پانداس استفاده می‌کنیم.
+Der Traceback zeigt dir, wo es geknallt hat. | The traceback shows you where it blew up. | ردِ خطا نشانت می‌دهد کجا ترکیده است.
+Kann ich das Skript auch von der Kommandozeile starten? | Can I run the script from the command line too? | می‌توانم اسکریپت را از خط فرمان هم اجرا کنم؟
+Python eignet sich hervorragend für Prototypen. | Python is great for prototypes. | پایتون برای ساختن نمونه‌ی اولیه عالی است.
+Bei rechenintensiven Aufgaben ist reines Python ziemlich langsam. | Pure Python is rather slow for compute-heavy tasks. | پایتونِ خالص برای کارهای محاسباتی سنگین نسبتاً کند است.
+Dynamisch typisiert heißt, dass Typen erst zur Laufzeit geprüft werden. | Dynamically typed means types are only checked at runtime. | نوع‌دهی پویا یعنی نوع‌ها تازه هنگام اجرا بررسی می‌شوند.
+Leg für jedes Projekt eine eigene Umgebung an. | Create a separate environment for each project. | برای هر پروژه یک محیط جداگانه بساز.
+Das Schlüsselwort self darfst du in der Methode nicht vergessen. | You mustn't forget self in the method. | در متد نباید self را فراموش کنی.
+Wie iteriere ich gleichzeitig über zwei Listen? | How do I loop over two lists at once? | چطور هم‌زمان روی دو لیست پیمایش کنم؟
+Der f-String macht die Ausgabe viel lesbarer. | The f-string makes the output much more readable. | با f-string خروجی خیلی خواناتر می‌شود.
+Die Datei wird mit with automatisch wieder geschlossen. | Using with closes the file again automatically. | با with فایل خودش دوباره بسته می‌شود.
+die Standardbibliothek von Python | the Python standard library | کتابخانه‌ی استاندارد پایتون

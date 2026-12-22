@@ -1,0 +1,51 @@
+# Arbeit & Büro | Work & Office
+## Vertrag, Gehalt, Urlaub | Contract, Salary, Leave
+der Arbeitsvertrag | the employment contract | قرارداد کار
+das Bruttogehalt | the gross salary | حقوق ناخالص
+das Nettogehalt | the net salary | حقوق خالص
+die Gehaltsabrechnung | the payslip | فیش حقوقی
+das Weihnachtsgeld | the Christmas bonus | عیدی کریسمس
+die Sozialabgaben | social security contributions | کسورات بیمهٔ اجتماعی
+der Urlaubsanspruch | the holiday entitlement | حق مرخصی سالانه
+der Urlaubsantrag | the leave request | درخواست مرخصی
+die Elternzeit | parental leave | مرخصی فرزندپروری
+die Befristung | the fixed term | مدت‌دار بودن قرارداد
+einen Vertrag unterschreiben | to sign a contract | قرارداد امضا کردن
+Urlaub genehmigen | to approve leave | با مرخصی موافقت کردن
+sich krankmelden | to call in sick | بیماری خود را خبر دادن
+das Gehalt überweisen | to transfer the salary | حقوق را واریز کردن
+Steuern abziehen | to deduct tax | مالیات کسر کردن
+die Probezeit bestehen | to pass probation | دورهٔ آزمایشی را گذراندن
+in Teilzeit arbeiten | to work part-time | پاره‌وقت کار کردن
+unbezahlten Urlaub nehmen | to take unpaid leave | مرخصی بدون حقوق گرفتن
+eine Gehaltserhöhung bekommen | to get a pay rise | افزایش حقوق گرفتن
+einen Vertrag verlängern | to extend a contract | قرارداد را تمدید کردن
+nach Tarif bezahlt werden | to be paid at the collectively agreed rate | طبق تعرفهٔ توافق جمعی حقوق گرفتن
+Überstunden auszahlen | to pay out overtime | پول اضافه‌کاری را پرداختن
+Resturlaub verfällt | unused leave expires | مرخصی باقی‌مانده می‌سوزد
+Anspruch auf etwas haben | to be entitled to something | حق برخورداری از چیزی داشتن
+einen Brückentag nehmen | to take a day off between a holiday and the weekend | روز بین‌التعطیلین را مرخصی گرفتن
+ein Hungerlohn | a pittance | حقوق بخورونمیر
+sich eine goldene Nase verdienen | to make a fortune | پول پارو کردن
+krankfeiern | to pull a sickie | خود را به مریضی زدن و سر کار نرفتن
+urlaubsreif sein | to be badly in need of a holiday | حسابی محتاج مرخصی بودن
+Ist der Vertrag befristet oder unbefristet? | Is the contract temporary or permanent? | قرارداد موقت است یا دائم؟
+Wie lange dauert die Probezeit? | How long is the probationary period? | دورهٔ آزمایشی چقدر است؟
+Wie viele Urlaubstage stehen mir zu? | How many days' holiday am I entitled to? | چند روز مرخصی به من تعلق می‌گیرد؟
+Wann wird das Gehalt ausgezahlt? | When is the salary paid? | حقوق کی پرداخت می‌شود؟
+Ich würde gern im August zwei Wochen freinehmen. | I'd like to take two weeks off in August. | می‌خواهم در ماه اوت دو هفته مرخصی بگیرم.
+Wer vertritt mich während meines Urlaubs? | Who's covering for me while I'm on holiday? | در مدت مرخصی‌ام چه کسی جای من است؟
+Ab dem dritten Tag brauche ich ein Attest. | From the third day on I need a doctor's note. | از روز سوم به بعد گواهی پزشک لازم دارم.
+Die Überstunden sind mit dem Gehalt abgegolten. | Overtime is covered by the salary. | اضافه‌کاری در همان حقوق لحاظ شده است.
+Vom Brutto bleibt nicht viel übrig. | There's not much left of the gross pay. | از حقوق ناخالص چیز زیادی نمی‌ماند.
+Ich möchte meine Arbeitszeit reduzieren. | I'd like to reduce my working hours. | می‌خواهم ساعت کاری‌ام را کم کنم.
+Gibt es eine betriebliche Altersvorsorge? | Is there a company pension scheme? | طرح بازنشستگی شرکتی وجود دارد؟
+Das steht im Kleingedruckten. | It's in the small print. | در بندهای ریز قرارداد آمده است.
+Lesen Sie den Vertrag in Ruhe durch. | Read through the contract at your leisure. | قرارداد را سر فرصت بخوانید.
+Mein Urlaub wurde kurzfristig gestrichen. | My leave was cancelled at short notice. | مرخصی‌ام یک‌دفعه لغو شد.
+Fahrtkosten werden erstattet. | Travel expenses are reimbursed. | هزینهٔ رفت‌وآمد بازپرداخت می‌شود.
+Ich habe noch fünf Tage Resturlaub. | I've still got five days' leave left. | هنوز پنج روز مرخصی مانده دارم.
+Die Stelle ist auf ein Jahr befristet. | The post is limited to one year. | این شغل یک‌ساله است.
+Sonntagsarbeit wird mit Zuschlag bezahlt. | Sunday work is paid at a higher rate. | کار روز یکشنبه با فوق‌العاده پرداخت می‌شود.
+Auf meiner Abrechnung fehlt etwas. | Something's missing from my payslip. | چیزی در فیش حقوقی‌ام جا افتاده است.
+In welcher Steuerklasse bin ich? | Which tax class am I in? | در کدام طبقهٔ مالیاتی هستم؟

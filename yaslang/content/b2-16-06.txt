@@ -1,0 +1,49 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Sparen & Geldanlage | Saving & Investing
+die Anleihe | the bond | اوراق قرضه
+der Fonds | the investment fund | صندوق سرمایه‌گذاری
+der Indexfonds | the index fund | صندوق شاخصی
+das Depot | the securities account | حساب اوراق بهادار
+die Inflation | the inflation | تورم
+das Tagesgeldkonto | the instant-access savings account | حساب پس‌انداز روزشمار
+die Altersvorsorge | the retirement provision | پس‌انداز بازنشستگی
+der Zinseszins | the compound interest | سود مرکب
+die Dividende | the dividend | سود سهام
+Geld anlegen | to invest money | پول سرمایه‌گذاری کردن
+monatlich Geld zurücklegen | to put money aside every month | هر ماه پول کنار گذاشتن
+das Vermögen streuen | to diversify your assets | دارایی را متنوع کردن
+Aktien kaufen und halten | to buy and hold shares | سهام خریدن و نگه داشتن
+Verluste erleiden | to suffer losses | ضرر دیدن
+Gewinne erzielen | to make profits | سود به دست آوردن
+an Wert verlieren | to lose value | ارزش از دست دادن
+im Kurs steigen | to rise in price | قیمتش بالا رفتن
+einen Sparplan einrichten | to set up a savings plan | طرح پس‌انداز راه انداختن
+auf etwas sparen | to save up for something | برای چیزی پول جمع کردن
+über seine Verhältnisse leben | to live beyond your means | بیشتر از درآمد خرج کردن
+mit dem Geld auskommen | to manage on the money | با همان پول سر کردن
+ein Haushaltsbuch führen | to keep a budget book | دخل و خرج را یادداشت کردن
+den Gürtel enger schnallen | to tighten your belt | کمربندها را سفت کردن
+jeden Cent zweimal umdrehen | to count every penny | برای هر ریال حساب‌کتاب کردن
+das Geld zum Fenster hinauswerfen | to throw money out of the window | پول دور ریختن
+Geld wächst nicht auf Bäumen. | Money doesn't grow on trees. | پول که علف خرس نیست.
+Da hast du dir die Finger verbrannt. | You've burnt your fingers there. | آنجا دستت سوخت.
+Er schwimmt im Geld. | He's rolling in money. | پولش از پارو بالا می‌رود.
+Ich will mein Geld sinnvoll anlegen. | I want to invest my money sensibly. | می‌خواهم پولم را عاقلانه سرمایه‌گذاری کنم.
+Wie riskant ist diese Anlage? | How risky is this investment? | این سرمایه‌گذاری چقدر پرخطر است؟
+Die Kurse sind gestern eingebrochen. | Prices crashed yesterday. | دیروز قیمت‌ها سقوط کرد.
+Die Inflation frisst die Ersparnisse auf. | Inflation is eating up savings. | تورم پس‌اندازها را می‌خورد.
+Ich spare für eine Eigentumswohnung. | I'm saving for a flat of my own. | دارم برای خرید آپارتمان پول جمع می‌کنم.
+Ein Notgroschen sollte immer da sein. | You should always have a rainy-day fund. | همیشه باید یک پول روز مبادا داشت.
+Langfristig gleicht sich das meist aus. | In the long run it usually evens out. | در بلندمدت معمولاً جبران می‌شود.
+Hohe Renditen bedeuten meist hohes Risiko. | High returns usually mean high risk. | سود زیاد معمولاً یعنی ریسک زیاد.
+Wie hoch sind die Verwaltungskosten? | How high are the management fees? | هزینه‌ی مدیریت چقدر است؟
+Kann ich jederzeit über das Geld verfügen? | Can I access the money at any time? | هر وقت بخواهم به پول دسترسی دارم؟
+Lass dir nichts aufschwatzen. | Don't let them talk you into anything. | نگذار چیزی به تو قالب کنند.
+Ich habe etwas Geld geerbt. | I've inherited some money. | مقداری پول ارث برده‌ام.
+Vergleiche die Zinsen verschiedener Banken. | Compare the interest rates of different banks. | سود بانک‌های مختلف را مقایسه کن.
+Gold gilt als sichere Anlage. | Gold is considered a safe investment. | طلا سرمایه‌گذاری امنی به حساب می‌آید.
+Ich bleibe lieber auf dem sicheren Weg. | I'd rather stick to the safe option. | ترجیح می‌دهم راه مطمئن را بروم.
+Die Immobilienpreise sind stark gestiegen. | Property prices have risen sharply. | قیمت ملک خیلی بالا رفته.
+Niemand kann den Markt vorhersagen. | Nobody can predict the market. | هیچ‌کس نمی‌تواند بازار را پیش‌بینی کند.
+Am Ende des Monats bleibt nichts übrig. | There's nothing left at the end of the month. | آخر ماه چیزی نمی‌ماند.
+Wann möchtest du in Rente gehen? | When would you like to retire? | می‌خواهی کی بازنشسته شوی؟

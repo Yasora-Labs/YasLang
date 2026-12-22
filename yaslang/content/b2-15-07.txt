@@ -1,0 +1,54 @@
+# IT, KI & SAP | IT, AI & SAP
+## Künstliche Intelligenz | Artificial Intelligence
+die künstliche Intelligenz | artificial intelligence | هوش مصنوعی
+das maschinelle Lernen | machine learning | یادگیری ماشین
+das neuronale Netz | the neural network | شبکه‌ی عصبی
+das Sprachmodell | the language model | مدل زبانی
+die Trainingsdaten (Plural) | the training data | داده‌ی آموزشی
+die Eingabeaufforderung | the prompt | پرامپت
+die Vorhersage | the prediction | پیش‌بینی
+die Verzerrung | the bias | سوگیری
+der Chatbot | the chatbot | چت‌بات
+die Bilderkennung | image recognition | تشخیص تصویر
+die Halluzination | the hallucination | توهم مدل
+die Automatisierung | the automation | خودکارسازی
+ein Modell trainieren | to train a model | مدل را آموزش دادن
+eine Frage an die KI stellen | to ask the AI a question | از هوش مصنوعی سؤال پرسیدن
+Muster erkennen | to recognise patterns | الگوها را تشخیص دادن
+die Antwort gegenprüfen | to cross-check the answer | پاسخ را دوباره راستی‌آزمایی کردن
+Texte automatisch zusammenfassen | to summarise texts automatically | متن‌ها را خودکار خلاصه کردن
+Bilder generieren | to generate images | تصویر تولید کردن
+ein Modell nachtrainieren | to fine-tune a model | مدل را تنظیم دقیق کردن
+die Ergebnisse bewerten | to evaluate the results | نتایج را ارزیابی کردن
+Daten annotieren | to annotate data | داده‌ها را برچسب زدن
+eine Aufgabe an einen Assistenten auslagern | to delegate a task to an assistant | کاری را به دستیار هوشمند سپردن
+den Kontext mitgeben | to provide context | زمینه و اطلاعات لازم را دادن
+Sprache in Text umwandeln | to convert speech to text | گفتار را به متن تبدیل کردن
+menschliche Aufsicht gewährleisten | to ensure human oversight | نظارت انسانی را تضمین کردن
+die Grenzen der Technik kennen | to know the technology's limits | محدودیت‌های فناوری را شناختن
+mit Vorsicht zu genießen sein | to be taken with a pinch of salt | نباید چشم‌بسته به آن اعتماد کرد
+Die Kirche sollte man im Dorf lassen. | Let's not get carried away. | نباید شلوغش کنیم.
+aus der Luft gegriffen sein | to be completely made up | از خود درآوردی بودن
+Zukunftsmusik | pie in the sky for now | فعلاً در حد رؤیا
+das Blaue vom Himmel versprechen | to promise the earth | وعده‌ی سرخرمن دادن
+Fluch und Segen zugleich | a blessing and a curse | هم نعمت است هم بلا
+jemandem über den Kopf wachsen | to get beyond someone's control | از عهده‌ی کسی خارج شدن
+Wird die KI unseren Job übernehmen? | Is AI going to take our jobs? | هوش مصنوعی کار ما را می‌گیرد؟
+Das Modell erfindet manchmal Quellen, die es nicht gibt. | The model sometimes makes up sources that don't exist. | مدل گاهی منابعی از خودش درمی‌آورد که وجود ندارند.
+Je genauer du fragst, desto besser ist die Antwort. | The more precisely you ask, the better the answer. | هرچه دقیق‌تر بپرسی، جواب بهتری می‌گیری.
+Gib keine vertraulichen Daten in den Chatbot ein. | Don't enter confidential data into the chatbot. | اطلاعات محرمانه را وارد چت‌بات نکن.
+Ich lasse mir den Entwurf von der KI überarbeiten. | I get the AI to revise my draft. | پیش‌نویسم را می‌دهم هوش مصنوعی بازنویسی کند.
+Das klingt überzeugend, ist aber schlicht falsch. | It sounds convincing but it's simply wrong. | قانع‌کننده به نظر می‌رسد، ولی کاملاً غلط است.
+Ein Modell ist nur so gut wie seine Daten. | A model is only as good as its data. | مدل فقط به اندازه‌ی داده‌هایش خوب است.
+Wie ist das System zu dieser Entscheidung gekommen? | How did the system arrive at that decision? | سیستم چطور به این تصمیم رسیده است؟
+Das Training hat enorme Rechenleistung verschlungen. | The training consumed enormous computing power. | آموزش مدل توان محاسباتی عظیمی مصرف کرد.
+Die Verantwortung bleibt beim Menschen. | Responsibility stays with the human. | مسئولیت همچنان با انسان است.
+Autonome Agenten erledigen mehrstufige Aufgaben. | Autonomous agents carry out multi-step tasks. | عامل‌های خودکار کارهای چندمرحله‌ای انجام می‌دهند.
+Ist dieses Foto echt oder künstlich erzeugt? | Is this photo real or artificially generated? | این عکس واقعی است یا ساختگی؟
+Das Programm übersetzt inzwischen erstaunlich gut. | The program translates surprisingly well these days. | این برنامه حالا به‌طرز عجیبی خوب ترجمه می‌کند.
+Benutzt du KI auch beim Programmieren? | Do you use AI for coding as well? | برای برنامه‌نویسی هم از هوش مصنوعی استفاده می‌کنی؟
+Für Europa gibt es inzwischen eine eigene KI-Verordnung. | Europe now has its own AI regulation. | اروپا حالا قانون مخصوص خودش را برای هوش مصنوعی دارد.
+Trainiert wurde das Modell mit riesigen Textmengen. | The model was trained on vast amounts of text. | مدل با حجم عظیمی از متن آموزش دیده است.
+Ohne nachzuprüfen würde ich das nicht übernehmen. | I wouldn't use that without checking it. | بدون بررسی آن را استفاده نمی‌کردم.
+der Sprachassistent | the voice assistant | دستیار صوتی
+einen Prompt verfeinern | to refine a prompt | پرامپت را دقیق‌تر کردن

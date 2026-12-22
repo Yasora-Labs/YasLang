@@ -1,0 +1,53 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Software & IT | Interview: Software & IT
+der Softwareentwickler | the software developer | توسعه‌دهندهٔ نرم‌افزار
+die Programmiersprache | the programming language | زبان برنامه‌نویسی
+die Datenbank | the database | پایگاه داده
+die Schnittstelle | the interface | رابط (API)
+die Versionsverwaltung | version control | مدیریت نسخه
+die Systemarchitektur | the system architecture | معماری سیستم
+das Code-Review | the code review | بازبینی کد
+der Testfall | the test case | مورد آزمون
+die Fehlerbehebung | bug fixing | رفع اشکال
+die Bereitschaft | on-call duty | آماده‌باش
+die technische Schuld | technical debt | بدهی فنی
+die agile Methode | the agile method | روش چابک
+Code schreiben | to write code | کد نوشتن
+einen Fehler beheben | to fix a bug | باگ را رفع کردن
+eine Anwendung bereitstellen | to deploy an application | برنامه را مستقر کردن
+Anforderungen analysieren | to analyse requirements | نیازمندی‌ها را تحلیل کردن
+Tests automatisieren | to automate tests | آزمون‌ها را خودکار کردن
+den Code refaktorieren | to refactor the code | کد را بازآرایی کردن
+die Leistung verbessern | to improve performance | کارایی را بهتر کردن
+einen Server einrichten | to set up a server | سرور راه‌اندازی کردن
+die Dokumentation pflegen | to maintain the documentation | مستندات را به‌روز نگه داشتن
+Daten migrieren | to migrate data | داده‌ها را منتقل کردن
+in Sprints arbeiten | to work in sprints | به‌صورت اسپرینت کار کردن
+eine Sicherheitslücke schließen | to close a security hole | حفرهٔ امنیتی را بستن
+Änderungen zusammenführen | to merge changes | تغییرات را ادغام کردن
+den Aufwand schätzen | to estimate the effort | حجم کار را برآورد کردن
+sich durch fremden Code wühlen | to dig through someone else's code | در کد دیگران کندوکاو کردن
+mit heißer Nadel gestrickt | hastily cobbled together | سرهم‌بندی‌شده
+das Rad neu erfinden | to reinvent the wheel | چرخ را از نو اختراع کردن
+Da ist der Wurm drin. | Something's wrong with it. | یک جای کار می‌لنگد.
+ein Tüftler sein | to be someone who loves tinkering | اهل ور رفتن و حل معما بودن
+Mit welchen Technologien arbeiten Sie am liebsten? | Which technologies do you most like working with? | دوست دارید با چه فناوری‌هایی کار کنید؟
+Ich habe hauptsächlich Backends in Java entwickelt. | I've mainly developed back ends in Java. | بیشتر سمت سرور را با جاوا توسعه داده‌ام.
+Wie gehen Sie bei der Fehlersuche vor? | How do you go about debugging? | برای پیدا کردن باگ چطور پیش می‌روید؟
+Zuerst versuche ich, den Fehler zu reproduzieren. | First I try to reproduce the bug. | اول سعی می‌کنم خطا را بازتولید کنم.
+Dann schaue ich mir die Protokolldateien an. | Then I look at the log files. | بعد فایل‌های لاگ را بررسی می‌کنم.
+Haben Sie Erfahrung mit Cloud-Diensten? | Do you have experience with cloud services? | با سرویس‌های ابری تجربه دارید؟
+Ich habe ein eigenes Projekt auf GitHub. | I have a project of my own on GitHub. | یک پروژهٔ شخصی در گیت‌هاب دارم.
+Wie ist Ihr Entwicklerteam aufgebaut? | How is your development team structured? | تیم توسعه‌تان چه ساختاری دارد؟
+Wie oft wird bei Ihnen ausgeliefert? | How often do you release? | هر چند وقت یک بار نسخه منتشر می‌کنید؟
+Gibt es Rufbereitschaft am Wochenende? | Is there on-call duty at weekends? | آخر هفته آماده‌باش دارید؟
+Mir sind sauberer Code und Tests wichtig. | Clean code and tests matter to me. | کد تمیز و آزمون برایم مهم است.
+Auf meinem Rechner funktioniert es. | It works on my machine. | روی کامپیوتر من که کار می‌کند.
+Könnten Sie uns Ihre Lösung erklären? | Could you talk us through your solution? | می‌شود راه‌حلتان را توضیح دهید؟
+Der Algorithmus hat eine quadratische Laufzeit. | The algorithm has quadratic running time. | این الگوریتم زمان اجرای مربعی دارد.
+Mit einem Index wäre die Abfrage viel schneller. | With an index the query would be much faster. | با یک ایندکس کوئری خیلی سریع‌تر می‌شود.
+Diese Sprache habe ich mir selbst beigebracht. | I taught myself this language. | این زبان را خودم یاد گرفته‌ام.
+Ich habe ein altes System schrittweise abgelöst. | I replaced a legacy system step by step. | یک سیستم قدیمی را مرحله‌به‌مرحله جایگزین کردم.
+Wie viel Zeit bleibt für Weiterbildung? | How much time is there for training? | چقدر وقت برای آموزش در نظر گرفته می‌شود؟
+In Java bin ich fit, in Python weniger. | I'm strong in Java, less so in Python. | در جاوا واردم، در پایتون کمتر.
+Wie gehen Sie mit unklaren Anforderungen um? | How do you deal with unclear requirements? | با نیازمندی‌های مبهم چطور برخورد می‌کنید؟

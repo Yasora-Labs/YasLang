@@ -1,0 +1,52 @@
+# Tiere | Animals
+## Reptilien & Amphibien | Reptiles & Amphibians
+das Reptil | the reptile | خزنده
+die Amphibie | the amphibian | دوزیست
+die Schlange | the snake | مار
+die Eidechse | the lizard | مارمولک
+das Krokodil | the crocodile | کروکودیل
+der Frosch | the frog | قورباغه
+die Kröte | the toad | وزغ
+der Salamander | the salamander | سمندر
+die Kaulquappe | the tadpole | بچه‌قورباغه
+der Panzer | the shell | لاک
+das Terrarium | the terrarium | تراریوم
+sich häuten | to shed its skin | پوست انداختن
+in der Sonne liegen | to lie in the sun | در آفتاب لم دادن
+den Schwanz abwerfen | to shed its tail | دم خود را انداختن
+die Farbe wechseln | to change colour | تغییر رنگ دادن
+Gift verspritzen | to spray venom | زهر پاشیدن
+seine Beute verschlingen | to swallow its prey whole | طعمه را بلعیدن
+sich unter Steinen verstecken | to hide under stones | زیر سنگ‌ها پنهان شدن
+sich im Schlamm eingraben | to burrow into the mud | خود را در گل فرو کردن
+in Kältestarre verfallen | to become torpid from cold | از سرما کرخت و بی‌حرکت شدن
+von einer Schlange gebissen werden | to be bitten by a snake | مار کسی را گزیدن
+ein Gegengift verabreichen | to administer antivenom | پادزهر تزریق کردن
+Kröten über die Straße tragen | to carry toads across the road | وزغ‌ها را از جاده رد کردن
+die Körpertemperatur regulieren | to regulate body temperature | دمای بدن را تنظیم کردن
+im Wasser und an Land leben | to live in water and on land | هم در آب و هم در خشکی زندگی کردن
+Krokodilstränen weinen | to shed crocodile tears | اشک تمساح ریختن
+eine Kröte schlucken | to swallow a bitter pill | ناچار چیز ناخوشایندی را پذیرفتن
+Sei kein Frosch! | Don't be a chicken! | ترسو نباش!
+einen Frosch im Hals haben | to have a frog in your throat | صدای کسی گرفتن
+eine falsche Schlange | a snake in the grass | مار خوش‌خط‌وخال
+die paar Kröten | those few quid | همان چندرغاز
+Vorsicht, die Schlange ist giftig! | Careful, that snake is venomous! | مواظب باش، مار سمی است!
+Ich habe panische Angst vor Schlangen. | I'm terrified of snakes. | از مار وحشت دارم.
+Die meisten Schlangen greifen nur an, wenn sie sich bedroht fühlen. | Most snakes attack only when they feel threatened. | بیشتر مارها فقط وقتی احساس خطر کنند حمله می‌کنند.
+Am Abend quaken die Frösche am See. | In the evening the frogs croak by the lake. | غروب قورباغه‌ها کنار دریاچه قورقور می‌کنند.
+Aus Kaulquappen werden Frösche. | Tadpoles turn into frogs. | بچه‌قورباغه‌ها تبدیل به قورباغه می‌شوند.
+An der Wand klebt ein Gecko. | There's a gecko clinging to the wall. | یک مارمولک گکو به دیوار چسبیده.
+Ein Chamäleon passt sich seiner Stimmung farblich an. | A chameleon changes colour with its mood. | آفتاب‌پرست با حال‌وهوایش رنگ عوض می‌کند.
+Manche Schildkröten werden über hundert Jahre alt. | Some tortoises live for more than a hundred years. | بعضی لاک‌پشت‌ها بیش از صد سال عمر می‌کنند.
+Die Kobra richtet sich auf. | The cobra rears up. | کبرا سرش را بالا می‌آورد.
+Eine Python erwürgt ihre Opfer. | A python strangles its victims. | مار پیتون طعمه‌اش را خفه می‌کند.
+Krokodile gab es schon zur Zeit der Dinosaurier. | Crocodiles existed back in the age of the dinosaurs. | کروکودیل‌ها از زمان دایناسورها وجود داشته‌اند.
+Braucht man für dieses Tier eine Genehmigung? | Do you need a permit for this animal? | برای نگهداری این حیوان مجوز لازم است؟
+Im Frühling wandern die Kröten zum Laichen. | In spring the toads migrate to spawn. | بهار وزغ‌ها برای تخم‌ریزی کوچ می‌کنند.
+Rühr den Salamander lieber nicht an. | Better not touch the salamander. | بهتر است به سمندر دست نزنی.
+Die Blindschleiche ist eigentlich eine Echse. | The slow worm is actually a lizard. | کرم‌مار در واقع نوعی مارمولک است.
+Ruf sofort den Notarzt, sie wurde gebissen! | Call an emergency doctor now, she's been bitten! | فوراً اورژانس خبر کن، نیشش زده!
+Der Waran ist eine besonders große Echse. | The monitor lizard is a particularly large lizard. | بزمجه مارمولک بسیار بزرگی است.
+Ein Leguan frisst vor allem Pflanzen. | An iguana mainly eats plants. | ایگوانا بیشتر گیاه می‌خورد.
+Die Haut eines Frosches muss feucht bleiben. | A frog's skin has to stay moist. | پوست قورباغه باید مرطوب بماند.

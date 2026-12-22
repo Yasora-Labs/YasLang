@@ -1,0 +1,52 @@
+# Berufe & Branchen | Professions & Industries
+## Automobilindustrie | Automotive
+der Automobilhersteller | the car manufacturer | خودروساز
+der Zulieferer | the supplier | قطعه‌ساز
+das Fließband | the assembly line | خط مونتاژ
+die Karosserie | the bodywork | بدنه‌ی خودرو
+das Fahrgestell | the chassis | شاسی
+der Antriebsstrang | the powertrain | سیستم انتقال قدرت
+der Verbrennungsmotor | the combustion engine | موتور درون‌سوز
+das Elektroauto | the electric car | خودروی برقی
+die Reichweitenangst | range anxiety | نگرانی از تمام‌شدن شارژ
+die Rückrufaktion | the recall | فراخوان خودرو
+der Aufprallschutz | impact protection | محافظت در برابر ضربه
+der Bordcomputer | the on-board computer | رایانه‌ی خودرو
+ein neues Modell entwickeln | to develop a new model | مدل جدیدی را توسعه دادن
+Fahrzeuge zurückrufen | to recall vehicles | خودروها را فراخواندن
+Karosserieteile lackieren | to paint body parts | قطعات بدنه را رنگ کردن
+den Motor drosseln | to limit the engine's power | توان موتور را محدود کردن
+die Abgaswerte senken | to reduce emissions | میزان آلایندگی را پایین آوردن
+einen Crashtest bestehen | to pass a crash test | در آزمون تصادف قبول شدن
+die Produktion drosseln | to scale back production | تولید را کم کردن
+Kurzarbeit anmelden | to apply for short-time working | درخواست کاهش ساعت کاری دادن
+ein Werk schließen | to close a plant | کارخانه‌ای را تعطیل کردن
+den Absatz ankurbeln | to boost sales | فروش را رونق دادن
+in die Elektromobilität investieren | to invest in electric mobility | روی حمل‌ونقل برقی سرمایه‌گذاری کردن
+die Lieferkette absichern | to secure the supply chain | زنجیره‌ی تأمین را تضمین کردن
+ein Fahrzeug zulassen | to register a vehicle | خودرو را شماره‌گذاری کردن
+Der Wagen hat ordentlich was unter der Haube. | That car's got plenty under the bonnet. | موتور این ماشین حسابی قوی است.
+Die Branche steht unter Strom. | The industry is under great pressure. | این صنعت زیر فشار شدیدی است.
+Er ist ein richtiger Autonarr. | He's a real car nut. | عشقِ ماشین است.
+Die Karre ist schrottreif. | The car is fit for the scrap heap. | این ابوقراضه به درد اسقاط می‌خورد.
+Wir geben Gas. | We're stepping on it. | گازش را گرفته‌ایم.
+Jetzt müssen wir einen Gang zulegen. | We need to step up a gear now. | حالا باید دنده عوض کنیم و تندتر برویم.
+Das war ein Schuss in den Ofen. | That was a complete flop. | تیرمان به سنگ خورد.
+Die Konkurrenz hängt uns ab. | The competition is leaving us behind. | رقبا دارند از ما جلو می‌زنند.
+Wie hoch ist die Reichweite bei Kälte? | What's the range in cold weather? | در هوای سرد برد خودرو چقدر است؟
+Die Lieferung der Halbleiter stockt. | Semiconductor deliveries are stalling. | تحویل تراشه‌ها به مشکل خورده.
+Das Modell läuft nächstes Jahr aus. | The model is being discontinued next year. | تولید این مدل سال بعد متوقف می‌شود.
+Die Werke produzieren rund um die Uhr. | The plants are producing around the clock. | کارخانه‌ها شبانه‌روزی تولید می‌کنند.
+Wegen eines Softwarefehlers müssen Fahrzeuge in die Werkstatt. | Vehicles have to go to the garage because of a software fault. | خودروها به‌خاطر ایراد نرم‌افزاری باید به تعمیرگاه بروند.
+Der Verbrauch liegt über den Herstellerangaben. | Fuel consumption is above the manufacturer's figures. | مصرف سوخت بیشتر از رقم اعلامی سازنده است.
+Die Nachfrage nach Geländewagen wächst. | Demand for SUVs is growing. | تقاضا برای شاسی‌بلند رو به افزایش است.
+Autonomes Fahren ist noch nicht serienreif. | Autonomous driving isn't ready for series production yet. | رانندگی خودران هنوز به مرحله‌ی تولید انبوه نرسیده.
+Die Arbeiter drohen mit Streik. | The workers are threatening to strike. | کارگران تهدید به اعتصاب کرده‌اند.
+Das Fahrzeug hat die Hauptuntersuchung nicht bestanden. | The vehicle failed its roadworthiness test. | خودرو در معاینه‌ی فنی رد شد.
+Roboter schweißen die Karosserien zusammen. | Robots weld the car bodies together. | ربات‌ها بدنه‌ها را جوش می‌دهند.
+Die Ladeinfrastruktur muss ausgebaut werden. | The charging infrastructure needs to be expanded. | زیرساخت شارژ باید توسعه پیدا کند.
+Ich arbeite in der Endmontage. | I work in final assembly. | در مونتاژ نهایی کار می‌کنم.
+Der Konzern plant Entlassungen. | The group is planning redundancies. | هلدینگ قصد تعدیل نیرو دارد.
+Die Bremsen wurden nochmals getestet. | The brakes were tested again. | ترمزها دوباره آزمایش شدند.
+Wer haftet bei einem Konstruktionsfehler? | Who is liable for a design fault? | اگر ایراد طراحی باشد چه کسی مسئول است؟
+Das Leasing ist für Firmenwagen beliebt. | Leasing is popular for company cars. | اجاره‌به‌شرط‌تملیک برای خودروی شرکتی پرطرفدار است.

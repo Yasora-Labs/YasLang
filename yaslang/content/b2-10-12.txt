@@ -1,0 +1,52 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Social Media & Content | Social Media & Content
+die Reichweite | the reach | میزان دیده شدن
+der Kanal | the channel | کانال
+der Abonnent | the subscriber | دنبال‌کننده‌ی مشترک
+der Kommentar | the comment | نظر
+die Privatsphäre | privacy | حریم خصوصی
+der Algorithmus | the algorithm | الگوریتم
+die Schleichwerbung | covert advertising | تبلیغ پنهان
+das Vorschaubild | the thumbnail | تصویر پیش‌نمایش
+die Falschmeldung | the fake news story | خبر جعلی
+der Hasskommentar | the hate comment | کامنت نفرت‌پراکن
+ein Video hochladen | to upload a video | ویدیو آپلود کردن
+einen Beitrag teilen | to share a post | پست را هم‌رسانی کردن
+jemandem folgen | to follow someone | کسی را دنبال کردن
+einen Account blockieren | to block an account | حسابی را مسدود کردن
+einen Kommentar löschen | to delete a comment | کامنت را پاک کردن
+live gehen | to go live | لایو گذاشتن
+viral gehen | to go viral | وایرال شدن
+Inhalte erstellen | to create content | محتوا تولید کردن
+durch den Feed scrollen | to scroll through the feed | صفحه‌ی اصلی را بالا و پایین کردن
+die Einstellungen ändern | to change the settings | تنظیمات را عوض کردن
+einen Verstoß melden | to report a violation | تخلف را گزارش دادن
+die Quelle überprüfen | to check the source | منبع را راستی‌آزمایی کردن
+seine Daten preisgeben | to disclose your data | اطلاعات خود را در اختیار گذاشتن
+mit Werbung Geld verdienen | to make money from advertising | از تبلیغات پول درآوردن
+am Handy kleben | to be glued to your phone | یک‌سره سرِ گوشی بودن
+einen Shitstorm ernten | to face a storm of online abuse | آماج سیل حمله‌های مجازی شدن
+Das Netz vergisst nichts. | The internet never forgets. | اینترنت چیزی را فراموش نمی‌کند.
+jemandem entfolgen | to unfollow someone | کسی را آنفالو کردن
+in aller Munde sein | to be on everyone's lips | ورد زبان‌ها بودن
+auf etwas anspringen | to rise to the bait | طعمه را گرفتن و واکنش نشان دادن
+Likes abstauben | to rake in likes | لایک درو کردن
+Das geht gar nicht. | That's totally unacceptable. | این دیگر اصلاً قابل قبول نیست.
+Hast du meine Story gesehen? | Have you seen my story? | استوری‌ام را دیدی؟
+Lass uns ein Selfie machen. | Let's take a selfie. | بیا سلفی بگیریم.
+Markier mich bitte nicht auf dem Foto. | Please don't tag me in the photo. | لطفاً مرا روی عکس تگ نکن.
+Ich habe mein Profil auf privat gestellt. | I've set my profile to private. | پروفایلم را خصوصی کرده‌ام.
+Schreib mir lieber eine Direktnachricht. | Send me a direct message instead. | بهتر است در دایرکت برایم بنویسی.
+Er verbringt jeden Abend Stunden auf diesen Plattformen. | He spends hours on these platforms every evening. | هر شب ساعت‌ها در این شبکه‌ها می‌گذراند.
+Glaub nicht alles, was im Internet steht. | Don't believe everything you read online. | هر چه در اینترنت نوشته‌اند باور نکن.
+Mein Konto wurde gehackt. | My account has been hacked. | حسابم هک شده.
+Der Beitrag enthält bezahlte Werbung. | This post contains paid advertising. | این پست تبلیغ پولی دارد.
+Ich lege am Wochenende eine digitale Pause ein. | I'm taking a digital detox at the weekend. | آخر هفته از فضای مجازی فاصله می‌گیرم.
+Vergleich dich nicht mit den perfekten Bildern dort. | Don't compare yourself to the perfect pictures on there. | خودت را با عکس‌های بی‌نقص آنجا مقایسه نکن.
+der Influencer | the influencer | اینفلوئنسر
+der Datenschutz | data protection | حفاظت از داده‌ها
+die Kurznachricht | the short message | پیام کوتاه
+der Videoschnitt | video editing | تدوین ویدیو
+ein Gewinnspiel veranstalten | to run a giveaway | قرعه‌کشی برگزار کردن
+den Kanal abonnieren | to subscribe to the channel | عضو کانال شدن
+Die Zahl der Aufrufe ist über Nacht explodiert. | The number of views exploded overnight. | تعداد بازدیدها یک‌شبه سر به فلک کشید.

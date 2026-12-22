@@ -1,0 +1,37 @@
+# Berufe & Branchen | Professions & Industries
+## Handwerk | Skilled Trades
+der Handwerker | the tradesperson | استادکار
+der Schraubenschlüssel | the spanner | آچار
+die Anfahrt | the call-out journey | هزینه و مسیر ایاب‌وذهاب
+ein Rohr abdichten | to seal a pipe | درز لوله را گرفتن
+Holz abschleifen | to sand wood | چوب را سمباده زدن
+die Wand streichen | to paint the wall | دیوار را رنگ زدن
+Teile zusammenschweißen | to weld parts together | قطعات را به هم جوش دادن
+Möbel nach Maß anfertigen | to make furniture to measure | مبلمان سفارشی ساختن
+die Heizung entlüften | to bleed the radiators | هوای رادیاتور را گرفتن
+eine Reparatur veranschlagen | to quote for a repair | قیمت تعمیر را برآورد کردن
+Das hält bombenfest. | That'll hold rock solid. | محکمِ محکم است.
+Zwei linke Hände haben. | To be all thumbs. | دست‌وپاچلفتی بودن.
+Das ist Handarbeit vom Feinsten. | That's craftsmanship at its finest. | کار دستِ درجه‌یک است.
+Der pfuscht nur herum. | He just botches things. | فقط سرهم‌بندی می‌کند.
+Ich habe den Dreh raus. | I've got the hang of it. | قلقش دستم آمده.
+Das kriegen wir schon hin. | We'll sort it out. | یک جوری درستش می‌کنیم.
+Er hat goldene Hände. | He's brilliant with his hands. | از هر انگشتش هنر می‌بارد.
+Das ist nach Schema F gemacht. | It's been done by rote. | قالبی و بی‌فکر انجام شده.
+Der Wasserhahn tropft seit Tagen. | The tap has been dripping for days. | شیر آب چند روز است چکه می‌کند.
+Die Toilette ist verstopft. | The toilet is blocked. | توالت گرفته است.
+Wann können Sie vorbeikommen? | When can you come round? | کی می‌توانید سر بزنید؟
+Was wird die Reparatur ungefähr kosten? | Roughly what will the repair cost? | تعمیرش تقریباً چقدر درمی‌آید؟
+Dafür muss ich ein Ersatzteil besorgen. | I'll need to get a replacement part for that. | برای این باید قطعه تهیه کنم.
+Der Schalter hat einen Wackelkontakt. | The switch has a loose connection. | کلید اتصالی دارد.
+Reich mir bitte den Hammer. | Pass me the hammer, please. | لطفاً چکش را بده.
+Die Tür klemmt beim Schließen. | The door sticks when you close it. | در موقع بسته شدن گیر می‌کند.
+Die Farbe muss über Nacht trocknen. | The paint has to dry overnight. | رنگ باید شب تا صبح خشک شود.
+Ich habe das Regal selbst gebaut. | I built the shelf myself. | قفسه را خودم ساخته‌ام.
+Gute Handwerker sind schwer zu bekommen. | Good tradespeople are hard to get hold of. | استادکار خوب سخت پیدا می‌شود.
+Die Arbeit ist fachgerecht ausgeführt. | The work has been done professionally. | کار اصولی انجام شده.
+Vorsicht, die Klinge ist scharf. | Careful, the blade is sharp. | مواظب باش، تیغه تیز است.
+Die Steckdose funktioniert nicht mehr. | The socket doesn't work any more. | پریز دیگر کار نمی‌کند.
+Er will sich nach der Lehre selbstständig machen. | He wants to set up on his own after the apprenticeship. | می‌خواهد بعد از شاگردی مغازه‌ی خودش را بزند.
+Haben Sie das Werkzeug im Wagen? | Do you have the tools in the van? | ابزار توی ماشین هست؟
+Rechnen Sie die Arbeitszeit nach Stunden ab? | Do you charge labour by the hour? | دستمزد را ساعتی حساب می‌کنید؟

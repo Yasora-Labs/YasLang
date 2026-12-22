@@ -1,0 +1,43 @@
+# Grammatik & Wortschatz-Basics | Grammar & Core Words
+## Konnektoren & Satzbau | Connectors & Word Order
+der Konnektor | the connector | کلمه‌ی ربط
+der Hauptsatz | the main clause | جمله‌ی پایه
+der Nebensatz | the subordinate clause | جمله‌ی پیرو
+die Satzstellung | the word order | ترتیب کلمات
+das Satzglied | the sentence element | جزء جمله
+die Konjunktion | the conjunction | حرف ربط
+das Verb ans Ende stellen | to put the verb at the end | فعل را آخر جمله آوردن
+zwei Sätze verknüpfen | to link two sentences | دو جمله را به هم وصل کردن
+einen Gedanken weiterführen | to develop a thought | رشته‌ی فکر را ادامه دادن
+einen Grund anführen | to give a reason | دلیلی آوردن
+Schachtelsätze bilden | to build convoluted sentences | جمله‌های تودرتو ساختن
+sowohl … als auch | both … and | هم … هم
+weder … noch | neither … nor | نه … نه
+entweder … oder | either … or | یا … یا
+zwar … aber | admittedly … but | درست است که … اما
+nicht nur … sondern auch | not only … but also | نه‌تنها … بلکه
+einerseits … andererseits | on the one hand … on the other | از یک طرف … از طرف دیگر
+je nachdem, ob | depending on whether | بسته به این‌که آیا
+Wenn schon, denn schon. | If you're going to do it, do it properly. | حالا که قرار است، درست و حسابی.
+Und damit basta! | And that's that! | همین که گفتم!
+Ach, übrigens … | Oh, by the way … | راستی …
+Nichtsdestotrotz. | Nevertheless. | با همه‌ی این‌ها.
+Ganz zu schweigen davon. | Not to mention that. | حالا بماند آن.
+Obwohl er müde war, hat er weitergearbeitet. | Although he was tired, he carried on working. | با این‌که خسته بود، به کار ادامه داد.
+Er war müde; trotzdem blieb er bis zum Schluss. | He was tired; even so, he stayed to the end. | خسته بود؛ با این حال تا آخر ماند.
+Da der Zug ausfiel, nahmen wir ein Taxi. | As the train was cancelled, we took a taxi. | چون قطار لغو شد، تاکسی گرفتیم.
+Ich komme mit, sofern ich frei bekomme. | I'll come along provided I can get time off. | به شرطی که مرخصی بگیرم، می‌آیم.
+Sie spart, damit ihre Kinder studieren können. | She's saving so that her children can go to university. | پس‌انداز می‌کند تا بچه‌هایش بتوانند دانشگاه بروند.
+Anstatt zu jammern, solltest du etwas tun. | Instead of moaning, you should do something. | به‌جای غر زدن، کاری بکن.
+Er ging, ohne sich zu verabschieden. | He left without saying goodbye. | بدون خداحافظی رفت.
+Solange du hier wohnst, hilfst du mit. | As long as you live here, you help out. | تا وقتی اینجا زندگی می‌کنی، باید کمک کنی.
+Sobald ich Näheres weiß, melde ich mich. | As soon as I know more, I'll get in touch. | همین‌که بیشتر بدانم، خبرت می‌کنم.
+Falls etwas dazwischenkommt, sag Bescheid. | If something comes up, let me know. | اگر کاری پیش آمد، خبر بده.
+Indem man täglich übt, macht man Fortschritte. | You make progress by practising every day. | با تمرین هر روزه پیشرفت می‌کنی.
+Je länger ich warte, desto nervöser werde ich. | The longer I wait, the more nervous I get. | هرچه بیشتر منتظر می‌مانم، عصبی‌تر می‌شوم.
+Es regnete, sodass das Fest drinnen stattfand. | It was raining, so the party was held indoors. | باران می‌آمد، طوری که جشن داخل برگزار شد.
+Außerdem fehlt uns das nötige Geld. | Besides, we don't have the money needed. | علاوه بر این، پول لازم را هم نداریم.
+Deshalb habe ich abgesagt. | That's why I cancelled. | برای همین کنسل کردم.
+Allerdings hat die Sache einen Haken. | There's a catch, though. | البته قضیه یک گیر دارد.
+Stattdessen bleiben wir lieber zu Hause. | We'd rather stay at home instead. | به‌جایش ترجیح می‌دهیم خانه بمانیم.
+Während sie Kaffee mag, trinkt er nur Tee. | Whereas she likes coffee, he only drinks tea. | او قهوه دوست دارد، در حالی که آن یکی فقط چای می‌خورد.

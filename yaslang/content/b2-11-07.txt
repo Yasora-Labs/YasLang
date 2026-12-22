@@ -1,0 +1,52 @@
+# Arbeit & Büro | Work & Office
+## Präsentationen & Diagramme | Presentations & Charts
+der Vortrag | the talk | سخنرانی
+die Folie | the slide | اسلاید
+die Gliederung | the outline | طرح کلی مطالب
+das Säulendiagramm | the column chart | نمودار ستونی
+das Balkendiagramm | the bar chart | نمودار میله‌ای افقی
+das Kreisdiagramm | the pie chart | نمودار دایره‌ای
+die Kurve | the curve | منحنی
+die Achse | the axis | محور
+der Anteil | the share | سهم
+der Anstieg | the rise | افزایش
+der Rückgang | the decline | کاهش
+die Kennzahl | the key figure | شاخص کلیدی
+eine Präsentation halten | to give a presentation | ارائه دادن
+auf die nächste Folie klicken | to click to the next slide | به اسلاید بعدی رفتن
+ein Diagramm erläutern | to explain a chart | نمودار را توضیح دادن
+etwas grafisch darstellen | to show something graphically | چیزی را با نمودار نشان دادن
+stark ansteigen | to rise sharply | به‌شدت بالا رفتن
+leicht zurückgehen | to fall slightly | کمی کاهش یافتن
+sich verdoppeln | to double | دو برابر شدن
+sich halbieren | to halve | نصف شدن
+stagnieren | to stagnate | درجا زدن
+schwanken | to fluctuate | نوسان داشتن
+den Höchststand erreichen | to reach a peak | به اوج رسیدن
+den Tiefpunkt erreichen | to bottom out | به پایین‌ترین حد رسیدن
+um fünf Prozent wachsen | to grow by five per cent | پنج درصد رشد کردن
+im Vergleich zum Vorjahr | compared with the previous year | در مقایسه با سال قبل
+einen Blackout haben | to draw a blank | ذهن کسی خالی شدن
+Tod durch PowerPoint | death by PowerPoint | خفه کردن مخاطب با اسلایدهای بی‌پایان
+die Zahlen schönreden | to put a positive spin on the figures | آمار را خوش‌آب‌ورنگ جلوه دادن
+durch die Decke gehen | to go through the roof | سر به فلک کشیدن
+in den Keller rutschen | to plummet | به ته دره سقوط کردن
+Ich möchte Ihnen heute unser neues Konzept vorstellen. | Today I'd like to introduce our new concept to you. | امروز می‌خواهم طرح تازه‌مان را معرفی کنم.
+Mein Vortrag besteht aus drei Teilen. | My talk is in three parts. | ارائه‌ام سه بخش دارد.
+Fragen beantworte ich gern am Ende. | I'll be happy to take questions at the end. | پرسش‌ها را در پایان با کمال میل پاسخ می‌دهم.
+Wie Sie auf dieser Folie sehen, steigt der Umsatz. | As you can see on this slide, sales are rising. | همان‌طور که در این اسلاید می‌بینید، فروش در حال افزایش است.
+Die Grafik zeigt die Entwicklung der letzten fünf Jahre. | The graph shows the trend over the last five years. | این نمودار روند پنج سال اخیر را نشان می‌دهد.
+Auf der x-Achse sehen Sie die Monate. | On the x-axis you can see the months. | روی محور افقی ماه‌ها را می‌بینید.
+Fast die Hälfte entfällt auf Europa. | Europe accounts for almost half. | تقریباً نیمی از آن مربوط به اروپاست.
+Der Wert liegt bei rund zwanzig Prozent. | The figure is around twenty per cent. | مقدار حدود بیست درصد است.
+Woran liegt dieser Einbruch? | What is behind this slump? | علت این افت ناگهانی چیست؟
+Das lässt sich leicht erklären. | That is easy to explain. | توضیحش ساده است.
+Besonders auffällig ist der Sprung im März. | The jump in March is particularly striking. | جهش ماه مارس به‌ویژه چشمگیر است.
+Kommen wir nun zum Fazit. | Let's now come to the conclusion. | حالا برسیم به نتیجه‌گیری.
+Vielen Dank für Ihre Aufmerksamkeit. | Thank you for your attention. | از توجهتان سپاسگزارم.
+Kann man die Schrift hinten lesen? | Can you read the text at the back? | ته سالن هم نوشته‌ها خوانا هستند؟
+Der Beamer erkennt meinen Laptop nicht. | The projector isn't picking up my laptop. | پروژکتور لپ‌تاپم را نمی‌شناسد.
+Die Quelle steht unten auf der Folie. | The source is at the bottom of the slide. | منبع پایین اسلاید آمده است.
+Ich überspringe diese Folie. | I'll skip this slide. | از این اسلاید رد می‌شوم.
+Die Tendenz ist eindeutig steigend. | The trend is clearly upward. | روند آشکارا صعودی است.
+Die Unterlagen verteile ich im Anschluss. | I'll hand out the material afterwards. | جزوه‌ها را بعد از ارائه پخش می‌کنم.

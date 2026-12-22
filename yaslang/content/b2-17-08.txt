@@ -1,0 +1,43 @@
+# Lernen & Wissenschaft | Study & Science
+## Forschung & Fachtexte | Research & Academic Writing
+die Forschungsfrage | the research question | پرسش پژوهش
+die Hypothese | the hypothesis | فرضیه
+die Studie | the study | مطالعهٔ پژوهشی
+die Quelle | the source | منبع
+das Literaturverzeichnis | the bibliography | فهرست منابع
+der Forschungsstand | the current state of research | پیشینهٔ پژوهش
+das Peer-Review-Verfahren | the peer review process | فرایند داوری همتا
+die Fußnote | the footnote | پانوشت
+der Fachartikel | the journal article | مقالهٔ تخصصی
+die Erhebung | the survey | گردآوری داده
+die Kurzfassung | the abstract | چکیده
+Ergebnisse auswerten | to analyse results | نتایج را تحلیل کردن
+eine Studie durchführen | to carry out a study | پژوهشی انجام دادن
+eine Quelle angeben | to cite a source | منبع را ذکر کردن
+wörtlich zitieren | to quote verbatim | نقل‌قول مستقیم کردن
+einen Beitrag leisten | to make a contribution | سهمی در کاری داشتن
+Rückschlüsse ziehen | to draw inferences | استنباط کردن
+eine Forschungslücke schließen | to fill a research gap | خلأ پژوهشی را پر کردن
+im Widerspruch stehen zu | to contradict | در تناقض بودن با
+zur Diskussion stellen | to put up for discussion | به بحث گذاشتن
+einen Artikel veröffentlichen | to publish an article | مقاله‌ای منتشر کردن
+Fördermittel beantragen | to apply for funding | درخواست بودجهٔ پژوهشی دادن
+einen Zusammenhang nachweisen | to demonstrate a correlation | وجود ارتباطی را اثبات کردن
+etwas unter die Lupe nehmen | to scrutinise something | چیزی را زیر ذره‌بین بردن
+Die vorliegende Arbeit untersucht diesen Zusammenhang. | This paper examines this relationship. | پژوهش حاضر این ارتباط را بررسی می‌کند.
+Die Ergebnisse sind statistisch signifikant. | The results are statistically significant. | نتایج از نظر آماری معنادارند.
+Daraus lässt sich Folgendes ableiten. | The following can be deduced from this. | از این می‌توان چنین نتیجه گرفت.
+Zu diesem Thema gibt es kaum belastbare Daten. | There is hardly any reliable data on this topic. | دربارهٔ این موضوع دادهٔ قابل‌اتکای چندانی نیست.
+Die Stichprobe ist nicht repräsentativ. | The sample is not representative. | نمونه معرف جامعه نیست.
+Hierzu besteht weiterer Forschungsbedarf. | Further research is needed here. | در این زمینه به پژوهش بیشتری نیاز است.
+Im Folgenden wird die Methode erläutert. | The method is explained below. | در ادامه روش پژوهش توضیح داده می‌شود.
+Wie lässt sich dieses Ergebnis erklären? | How can this result be explained? | این نتیجه را چطور می‌شود توضیح داد؟
+Auf welche Quellen stützt du dich? | Which sources are you relying on? | به چه منابعی تکیه می‌کنی؟
+Ich sitze seit Wochen an der Literaturrecherche. | I've been doing the literature search for weeks. | هفته‌هاست درگیر مرور منابعم.
+Könnten Sie mein Manuskript gegenlesen? | Could you proofread my manuscript? | می‌شود دست‌نوشته‌ام را بازخوانی کنید؟
+Die Gutachter haben größere Überarbeitungen verlangt. | The reviewers have asked for major revisions. | داوران اصلاحات اساسی خواسته‌اند.
+Zusammenfassend lässt sich die Annahme bestätigen. | In summary, the assumption can be confirmed. | در مجموع، این فرض تأیید می‌شود.
+Dieser Aspekt wurde bisher vernachlässigt. | This aspect has been neglected so far. | تاکنون به این جنبه توجه نشده است.
+Die Aussage ist zu pauschal formuliert. | The statement is too sweeping. | این گزاره بیش از حد کلی بیان شده است.
+das Plagiat | the plagiarism | سرقت علمی
+die Versuchsreihe | the series of experiments | مجموعهٔ آزمایش‌ها

@@ -1,0 +1,52 @@
+# Programmieren | Programming
+## C# & .NET | C# & .NET
+der Namensraum | the namespace | فضای نام
+die Eigenschaft | the property | ویژگی
+der Delegat | the delegate | دلیگیت
+das NuGet-Paket | the NuGet package | پکیج NuGet
+die Struktur | the struct | ساختار
+der Werttyp | the value type | نوع مقداری
+der Referenztyp | the reference type | نوع ارجاعی
+die Aufzählung | the enumeration | نوع شمارشی
+die Erweiterungsmethode | the extension method | متد الحاقی
+die Konsolenanwendung | the console application | برنامه‌ی کنسولی
+ein neues Projekt anlegen | to create a new project | یک پروژه‌ی تازه ساختن
+einen Verweis hinzufügen | to add a reference | یک ارجاع اضافه کردن
+eine LINQ-Abfrage formulieren | to write a LINQ query | یک کوئری LINQ نوشتن
+ein Ereignis abonnieren | to subscribe to an event | در یک رویداد مشترک شدن
+ein Ereignis auslösen | to raise an event | یک رویداد را فعال کردن
+Ressourcen ordnungsgemäß entsorgen | to dispose of resources properly | منابع را درست آزاد کردن
+die Anwendung veröffentlichen | to publish the application | برنامه را منتشر کردن
+eine Migration erstellen | to create a migration | یک مایگریشن ساختن
+die Konfiguration auslesen | to read the configuration | تنظیمات را خواندن
+auf eine neue .NET-Version aktualisieren | to upgrade to a new .NET version | به نسخه‌ی تازه‌ی .NET ارتقا دادن
+einen Dienst registrieren | to register a service | یک سرویس را ثبت کردن
+asynchrone Methoden verwenden | to use asynchronous methods | از متدهای ناهم‌زمان استفاده کردن
+eine Eigenschaft schreibschützen | to make a property read-only | یک ویژگی را فقط‌خواندنی کردن
+die Projektmappe neu erstellen | to rebuild the solution | سولوشن را دوباره بیلد کردن
+das A und O | the be-all and end-all | اصلِ کار
+aus einem Guss sein | to be all of a piece | یک‌دست و هماهنگ بودن
+Ordnung ist das halbe Leben. | Tidiness is half the battle. | نظم نصف کار است.
+im Handumdrehen | in no time | در یک چشم‌به‌هم‌زدن
+Das ist doch Jacke wie Hose. | It's six of one and half a dozen of the other. | چه فرقی می‌کند، هر دو یکی است.
+alles unter einem Dach haben | to have everything under one roof | همه‌چیز را یک‌جا داشتن
+Finger weg davon! | Hands off that! | به آن دست نزن!
+C# gehört zum .NET-Ökosystem von Microsoft. | C# is part of Microsoft's .NET ecosystem. | سی‌شارپ بخشی از اکوسیستم .NET مایکروسافت است.
+Modernes .NET läuft auch unter Linux und macOS. | Modern .NET also runs on Linux and macOS. | نسخه‌های جدید .NET روی لینوکس و مک هم اجرا می‌شوند.
+Visual Studio schlägt mir die Korrektur gleich vor. | Visual Studio suggests the fix straight away. | ویژوال استودیو همان‌جا اصلاحش را پیشنهاد می‌دهد.
+Warum blockiert die Oberfläche beim Speichern? | Why does the interface freeze when saving? | چرا موقع ذخیره رابط کاربری قفل می‌کند؟
+Ruf nicht .Result auf, sonst riskierst du einen Deadlock. | Don't call .Result or you risk a deadlock. | ‏.Result را صدا نزن، وگرنه ممکن است بن‌بست پیش بیاید.
+Die using-Anweisung schließt die Verbindung für uns. | The using statement closes the connection for us. | دستور using خودش اتصال را برایمان می‌بندد.
+Die Web-API basiert auf ASP.NET Core. | The web API is built on ASP.NET Core. | این Web API بر پایه‌ی ASP.NET Core است.
+Als Datenzugriffsschicht setzen wir Entity Framework ein. | We use Entity Framework as our data access layer. | برای لایه‌ی دسترسی به داده از Entity Framework استفاده می‌کنیم.
+Die Variable könnte hier null sein. | The variable could be null here. | این‌جا ممکن است متغیر تهی باشد.
+Records eignen sich gut für unveränderliche Daten. | Records are well suited to immutable data. | ‏record برای داده‌های تغییرناپذیر مناسب است.
+Stimmt die Zielplattform in den Projekteinstellungen? | Is the target framework right in the project settings? | پلتفرم هدف در تنظیمات پروژه درست است؟
+Der Build bricht wegen eines fehlenden Verweises ab. | The build fails because of a missing reference. | بیلد به خاطر یک ارجاعِ گم‌شده متوقف می‌شود.
+Unity-Spiele werden meist in C# programmiert. | Unity games are mostly written in C#. | بازی‌های Unity معمولاً با سی‌شارپ نوشته می‌شوند.
+Ich komme aus der Java-Welt, aber die Syntax ist mir vertraut. | I come from the Java world, but the syntax feels familiar. | من از دنیای جاوا آمده‌ام، ولی این نحو برایم آشناست.
+Setz hier besser eine Schnittstelle dazwischen. | You'd better put an interface in between here. | بهتر است این‌جا یک اینترفیس واسطه بگذاری.
+Ohne Lizenz darfst du die Komponente nicht ausliefern. | You can't ship the component without a licence. | بدون مجوز اجازه نداری این کامپوننت را همراه محصول عرضه کنی.
+Das Hot Reload zeigt Änderungen ohne Neustart an. | Hot reload shows changes without a restart. | با Hot Reload تغییرات بدون راه‌اندازی دوباره دیده می‌شوند.
+die Laufzeitbibliothek | the runtime library | کتابخانه‌ی زمان اجرا
+Die NuGet-Pakete müssen erst wiederhergestellt werden. | The NuGet packages need restoring first. | اول باید پکیج‌های NuGet بازیابی شوند.

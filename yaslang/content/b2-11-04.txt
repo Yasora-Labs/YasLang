@@ -1,0 +1,51 @@
+# Arbeit & Büro | Work & Office
+## Telefonieren | Phone Calls
+der Anrufbeantworter | the answering machine | منشی تلفنی
+die Durchwahl | the direct line | شمارهٔ مستقیم
+die Vorwahl | the dialling code | پیش‌شماره
+die Zentrale | the switchboard | مرکز تلفن
+die Warteschleife | the hold queue | صف انتظار تلفنی
+die Verbindung | the connection | ارتباط تلفنی
+der Rückruf | the return call | تماس برگشتی
+das Freizeichen | the dialling tone | بوق آزاد
+das Besetztzeichen | the engaged tone | بوق اشغال
+der Empfang | the signal | آنتن‌دهی
+der verpasste Anruf | the missed call | تماس بی‌پاسخ
+ans Telefon gehen | to answer the phone | تلفن را جواب دادن
+jemanden durchstellen | to put someone through | کسی را وصل کردن
+den Hörer auflegen | to hang up the receiver | گوشی را گذاشتن
+eine Nachricht hinterlassen | to leave a message | پیغام گذاشتن
+jemandem etwas ausrichten | to pass a message on to someone | پیغامی را به کسی رساندن
+sich verwählen | to dial the wrong number | شماره را اشتباه گرفتن
+jemanden zurückrufen | to call someone back | به کسی زنگ برگشتی زدن
+jemanden erreichen | to get hold of someone | با کسی تماس گرفتن و پیدایش کردن
+das Gespräch beenden | to end the call | مکالمه را تمام کردن
+in der Leitung bleiben | to hold the line | پشت خط ماندن
+auf Lautsprecher stellen | to put on speaker | روی بلندگو گذاشتن
+die Nummer wählen | to dial the number | شماره گرفتن
+jemanden wegdrücken | to reject someone's call | تماس کسی را رد کردن
+einen Anruf entgegennehmen | to take a call | تماسی را پاسخ دادن
+jemanden an der Strippe haben | to have someone on the line | کسی را پشت خط داشتن
+sich kurzschließen | to touch base | با هم هماهنگ شدن
+Ich klingel mal kurz durch. | I'll give them a quick ring. | یک زنگ کوتاه می‌زنم.
+ins Leere reden | to talk to dead air | بی‌فایده پشت خط حرف زدن
+ewig in der Leitung hängen | to be stuck on hold for ages | یک عمر پشت خط ماندن
+Funkstille | radio silence | بی‌خبری کامل
+Mit wem spreche ich bitte? | Who am I speaking to, please? | ببخشید، با چه کسی صحبت می‌کنم؟
+Guten Tag, Sie sprechen mit Frau Weber. | Good afternoon, this is Ms Weber speaking. | روز بخیر، وبر هستم.
+Könnte ich bitte Herrn Braun sprechen? | Could I speak to Mr Braun, please? | ممکن است با آقای براون صحبت کنم؟
+Einen Moment, ich verbinde Sie. | One moment, I'll connect you. | یک لحظه، وصلتان می‌کنم.
+Er ist gerade in einem anderen Gespräch. | He's on another call at the moment. | الان مشغول مکالمهٔ دیگری است.
+Kann ich ihm etwas ausrichten? | Can I take a message for him? | پیغامی برایش دارید؟
+Ich höre Sie sehr schlecht. | I can barely hear you. | صدایتان خیلی بد می‌آید.
+Die Verbindung ist plötzlich abgebrochen. | We suddenly got cut off. | تماس یک‌دفعه قطع شد.
+Könnten Sie das bitte buchstabieren? | Could you spell that, please? | ممکن است هجی‌اش کنید؟
+Ich wiederhole kurz Ihre Nummer. | Let me just repeat your number. | شماره‌تان را یک بار تکرار می‌کنم.
+Da haben Sie sich wohl verwählt. | I think you've got the wrong number. | فکر کنم اشتباه گرفته‌اید.
+Störe ich gerade? | Am I calling at a bad time? | بدموقع مزاحم شدم؟
+Ich rufe wegen der Rechnung an. | I'm calling about the invoice. | دربارهٔ صورت‌حساب تماس گرفته‌ام.
+Wann ist sie am besten erreichbar? | When is the best time to reach her? | چه وقتی راحت‌تر می‌شود پیدایش کرد؟
+Ich versuche es später noch einmal. | I'll try again later. | بعداً دوباره زنگ می‌زنم.
+Sind Sie noch dran? | Are you still there? | هنوز پشت خط هستید؟
+Sprechen Sie bitte etwas langsamer. | Please speak a little more slowly. | لطفاً کمی آهسته‌تر صحبت کنید.
+Danke für Ihren Anruf, auf Wiederhören. | Thank you for calling, goodbye. | ممنون از تماستان، خدانگهدار.

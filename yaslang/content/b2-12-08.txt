@@ -1,0 +1,54 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Ingenieurwesen | Interview: Engineering
+der Maschinenbauingenieur | the mechanical engineer | مهندس مکانیک
+die Bauingenieurin | the female civil engineer | مهندس عمران (خانم)
+die Konstruktion | the design work | طراحی فنی
+die Fertigung | manufacturing | تولید
+die Bauleitung | site management | سرپرستی کارگاه ساختمانی
+die technische Zeichnung | the technical drawing | نقشهٔ فنی
+der Prototyp | the prototype | نمونهٔ اولیه
+die Toleranz | the tolerance | رواداری
+das Lastenheft | the customer requirements specification | سند خواسته‌های کارفرما
+die Qualitätssicherung | quality assurance | تضمین کیفیت
+die Norm | the standard | استاندارد
+die Instandhaltung | maintenance | نگهداری و تعمیرات
+ein Bauteil konstruieren | to design a component | قطعه‌ای طراحی کردن
+Berechnungen durchführen | to carry out calculations | محاسبات انجام دادن
+eine Simulation auswerten | to evaluate a simulation | نتایج شبیه‌سازی را تحلیل کردن
+Versuche durchführen | to run tests | آزمایش انجام دادن
+eine Anlage in Betrieb nehmen | to commission a plant | تأسیساتی را راه‌اندازی کردن
+Sicherheitsvorschriften einhalten | to comply with safety regulations | مقررات ایمنی را رعایت کردن
+die Ausfallursache analysieren | to analyse the cause of failure | علت خرابی را تحلیل کردن
+Lieferanten auswählen | to select suppliers | تأمین‌کننده انتخاب کردن
+das Projektbudget überwachen | to monitor the project budget | بودجهٔ پروژه را زیر نظر داشتن
+eine Schwachstelle aufdecken | to uncover a weak point | نقطه‌ضعفی را کشف کردن
+die Serienfertigung anlaufen lassen | to start series production | تولید انبوه را آغاز کردن
+ein Gutachten erstellen | to prepare an expert report | گزارش کارشناسی تهیه کردن
+die Statik prüfen | to check the structural calculations | محاسبات ایستایی سازه را بررسی کردن
+mit CAD arbeiten | to work with CAD | با نرم‌افزار کد کار کردن
+Stillstandzeiten verringern | to reduce downtime | زمان توقف دستگاه را کم کردن
+ein Praktiker sein | to be a hands-on person | آدم اهل عمل بودن
+auf Herz und Nieren prüfen | to put through its paces | موبه‌مو آزمودن
+Hand und Fuß haben | to make solid sense | اساس و منطق درست داشتن
+Pi mal Daumen | at a rough guess | تقریبی و سرانگشتی
+in den Kinderschuhen stecken | to be in its infancy | هنوز در ابتدای راه بودن
+Schwerpunkt meines Studiums war die Thermodynamik. | My studies focused on thermodynamics. | گرایش اصلی تحصیلم ترمودینامیک بود.
+An welchen Projekten haben Sie mitgewirkt? | Which projects have you been involved in? | در چه پروژه‌هایی همکاری داشته‌اید؟
+Ich war an der Entwicklung einer Pumpe beteiligt. | I was involved in developing a pump. | در توسعهٔ یک پمپ مشارکت داشتم.
+Mit welcher Software konstruieren Sie? | Which design software do you use? | با چه نرم‌افزاری طراحی می‌کنید؟
+Die einschlägigen Normen sind mir vertraut. | I'm familiar with the relevant standards. | با استانداردهای مربوط آشنایی دارم.
+Ich habe die Montage vor Ort begleitet. | I supervised the assembly on site. | در محل بر مونتاژ نظارت داشتم.
+Wie stellen Sie die Qualität sicher? | How do you ensure quality? | کیفیت را چطور تضمین می‌کنید؟
+Wir haben jedes Teil stichprobenartig gemessen. | We measured spot samples of the parts. | از قطعات نمونه‌برداری می‌کردیم و اندازه می‌گرفتیم.
+Durch die Änderung sank der Materialverbrauch. | The change reduced material consumption. | با این تغییر مصرف مواد کم شد.
+Die Sicherheit geht immer vor. | Safety always comes first. | ایمنی همیشه در اولویت است.
+Gibt es bei Ihnen Einsätze auf Baustellen? | Do you have assignments on building sites? | مأموریت کارگاهی هم دارید؟
+Mein Abschluss wurde als gleichwertig anerkannt. | My degree has been recognised as equivalent. | مدرکم معادل شناخته شده است.
+Die Berufsbezeichnung ist in Deutschland geschützt. | The professional title is protected in Germany. | عنوان مهندس در آلمان حمایت قانونی دارد.
+Ich habe die Fertigungskosten um zehn Prozent gesenkt. | I cut production costs by ten per cent. | هزینهٔ تولید را ده درصد پایین آوردم.
+Theorie und Praxis klaffen da oft auseinander. | Theory and practice often diverge there. | در این زمینه تئوری و عمل اغلب فاصله دارند.
+Wie eng arbeiten Sie mit der Produktion zusammen? | How closely do you work with production? | چقدر از نزدیک با خط تولید همکاری می‌کنید؟
+Der Prototyp ist im Belastungstest gebrochen. | The prototype broke in the load test. | نمونهٔ اولیه در آزمون بارگذاری شکست.
+Daraufhin haben wir den Werkstoff gewechselt. | We then changed the material. | بعدش جنس ماده را عوض کردیم.
+Auf Englisch kann ich Fachgespräche führen. | I can hold technical discussions in English. | می‌توانم به انگلیسی گفت‌وگوی تخصصی داشته باشم.
+die Machbarkeitsstudie | the feasibility study | مطالعهٔ امکان‌سنجی

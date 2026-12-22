@@ -1,0 +1,52 @@
+# IT, KI & SAP | IT, AI & SAP
+## UX & Design | UX & Design
+die Nutzerfreundlichkeit | user-friendliness | کاربرپسندی
+das Nutzererlebnis | the user experience | تجربه‌ی کاربری
+das Drahtgittermodell | the wireframe | وایرفریم
+die Persona | the persona | پرسونا
+die Farbpalette | the colour palette | پالت رنگ
+die Typografie | the typography | تایپوگرافی
+das Symbol | the icon | آیکون
+die Menüführung | the menu navigation | ساختار و مسیر منوها
+die Nutzerbefragung | the user survey | نظرسنجی از کاربران
+ein Konzept entwickeln | to develop a concept | ایده‌ی طراحی را پرورش دادن
+Nutzer interviewen | to interview users | با کاربران مصاحبه کردن
+einen Usability-Test durchführen | to run a usability test | تست کاربردپذیری برگزار کردن
+die Bedürfnisse ermitteln | to identify needs | نیازها را شناسایی کردن
+einen Ablauf vereinfachen | to simplify a flow | یک مسیر کاربری را ساده کردن
+den Blick lenken | to guide the eye | نگاه کاربر را هدایت کردن
+Hierarchie durch Größe schaffen | to create hierarchy through size | با اندازه سلسله‌مراتب ایجاد کردن
+ein Designsystem pflegen | to maintain a design system | دیزاین‌سیستم را نگه‌داری کردن
+Ideen an die Wand pinnen | to pin ideas to the wall | ایده‌ها را روی دیوار چسباندن
+eine Variante verwerfen | to discard a variant | یک نسخه‌ی طرح را کنار گذاشتن
+Weißraum lassen | to leave white space | فضای خالی باقی گذاشتن
+den Entwurf an die Entwicklung übergeben | to hand the design over to development | طرح را به تیم برنامه‌نویسی تحویل دادن
+sich in die Lage der Nutzer versetzen | to put yourself in the users' shoes | خود را جای کاربر گذاشتن
+Gestaltungsregeln befolgen | to follow design guidelines | اصول طراحی را رعایت کردن
+auf den ersten Blick | at first glance | در نگاه اول
+ins Auge fallen | to stand out | جلب توجه کردن
+Schnickschnack | bells and whistles | زلم‌زیمبو
+überladen wirken | to look cluttered | شلوغ و درهم به نظر رسیدن
+selbsterklärend sein | to be self-explanatory | گویا و بی‌نیاز از توضیح بودن
+das gewisse Etwas | that certain something | آن چیزِ خاص
+aus dem Rahmen fallen | to be out of the ordinary | متفاوت و غیرعادی بودن
+Form folgt Funktion. | Form follows function. | شکل تابع کارکرد است.
+Die Nutzer finden den Bestellknopf nicht. | Users can't find the order button. | کاربرها دکمه‌ی سفارش را پیدا نمی‌کنند.
+Was soll man auf diesem Bildschirm zuerst sehen? | What should you see first on this screen? | در این صفحه اول از همه چه چیزی باید دیده شود؟
+Der Ablauf hat einfach zu viele Schritte. | The process simply has too many steps. | این مسیر زیادی مرحله دارد.
+Das Design gefällt mir, ist aber nicht praktisch. | I like the design, but it isn't practical. | طرح را دوست دارم، ولی کاربردی نیست.
+Wir sind nicht die Zielgruppe. | We aren't the target audience. | مخاطب هدف ما نیستیم.
+Die Abstände sind uneinheitlich. | The spacing is inconsistent. | فاصله‌ها یک‌دست نیستند.
+Fünf Testpersonen decken schon die meisten Probleme auf. | Five test users already uncover most of the problems. | پنج نفر آزمایش‌کننده بیشتر مشکلات را نشان می‌دهند.
+Gute Gestaltung fällt kaum auf. | Good design is hardly noticeable. | طراحی خوب تقریباً به چشم نمی‌آید.
+Wo bleiben die Leute im Formular hängen? | Where do people get stuck in the form? | کاربرها کجای فرم گیر می‌کنند؟
+Ein Symbol ohne Beschriftung versteht nicht jeder. | Not everyone understands an icon without a label. | آیکونِ بدون نوشته را همه نمی‌فهمند.
+Bitte den Entwurf erst einmal auf Papier. | Sketch it on paper first, please. | لطفاً اول روی کاغذ طرحش را بکش.
+Farbe allein darf keine Information tragen. | Colour alone mustn't convey information. | اطلاعات را نباید فقط با رنگ منتقل کرد.
+Die Rückmeldung nach dem Speichern fehlt völlig. | There's no feedback at all after saving. | بعد از ذخیره هیچ بازخوردی داده نمی‌شود.
+Orientier dich an dem, was die Leute schon kennen. | Stick to what people already know. | به چیزهایی که مردم از قبل می‌شناسند تکیه کن.
+Kannst du das im Prototyp klickbar machen? | Can you make that clickable in the prototype? | می‌توانی در نمونه‌ی اولیه قابل‌کلیکش کنی؟
+Die Seite soll auch auf kleinen Displays funktionieren. | The page should work on small screens too. | صفحه باید روی نمایشگرهای کوچک هم درست کار کند.
+Unser Bauchgefühl ersetzt keine Tests mit echten Menschen. | Our gut feeling is no substitute for testing with real people. | حسِ خودمان جای آزمایش با آدم‌های واقعی را نمی‌گیرد.
+der Gestaltungsspielraum | the creative leeway | آزادی عمل در طراحی
+Feedback zum Entwurf einsammeln | to collect feedback on the draft | درباره‌ی طرح نظر جمع کردن

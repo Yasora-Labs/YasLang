@@ -1,0 +1,53 @@
+# Programmieren | Programming
+## Android & Mobile | Android & Mobile
+das Endgerät | the end device | دستگاه کاربر
+das Manifest | the manifest | فایل مانیفست
+die Aktivität (Activity) | the activity | اکتیویتی
+das Layout | the layout | چیدمان
+der Akkuverbrauch | the battery drain | مصرف باتری
+die Installationsdatei | the installation package | فایل نصب
+der Lebenszyklus | the lifecycle | چرخه‌ی حیات
+die Push-Benachrichtigung | the push notification | اعلان پوش
+die Bildschirmausrichtung | the screen orientation | جهت صفحه
+der Offlinemodus | the offline mode | حالت آفلاین
+die Fragmentierung | the fragmentation | پراکندگی دستگاه‌ها و نسخه‌ها
+den USB-Debugging-Modus einschalten | to enable USB debugging | حالت اشکال‌زدایی USB را روشن کردن
+die App auf dem Handy installieren | to install the app on the phone | اپ را روی گوشی نصب کردن
+eine Release-Version signieren | to sign a release build | نسخه‌ی انتشار را امضا کردن
+im Play Store veröffentlichen | to publish on the Play Store | در Play Store منتشر کردن
+Berechtigungen zur Laufzeit abfragen | to request permissions at runtime | مجوزها را هنگام اجرا درخواست کردن
+den Zustand beim Drehen erhalten | to preserve state on rotation | وضعیت را هنگام چرخاندن گوشی حفظ کردن
+mit dem Server synchronisieren | to sync with the server | با سرور همگام شدن
+die App in den Hintergrund schicken | to send the app to the background | اپ را به پس‌زمینه بردن
+Daten im Hintergrund abrufen | to fetch data in the background | داده را در پس‌زمینه گرفتن
+eine Wischgeste erkennen | to detect a swipe gesture | حرکت کشیدن انگشت را تشخیص دادن
+die App plattformübergreifend entwickeln | to develop the app cross-platform | اپ را چندسکویی توسعه دادن
+den Speicherbedarf verringern | to reduce the storage footprint | حجم مورد نیاز را کم کردن
+die Absturzberichte auswerten | to analyse the crash reports | گزارش‌های کرش را بررسی کردن
+ein Update schrittweise ausrollen | to roll out an update gradually | آپدیت را مرحله‌به‌مرحله پخش کردن
+in der Hosentasche | in your pocket | توی جیب
+rund um die Uhr | round the clock | شبانه‌روزی
+Der Akku ist im Nu leer. | The battery's flat in no time. | باتری زود خالی می‌شود.
+sich die Finger wund tippen | to type your fingers to the bone | آن‌قدر تایپ کردن که انگشت‌ها درد بگیرد
+ein Fass ohne Boden | a bottomless pit | چاه ویل
+Das läuft butterweich. | It runs as smooth as butter. | روان و بدون لگ کار می‌کند.
+kein Netz haben | to have no signal | آنتن نداشتن
+Die App stürzt direkt nach dem Start ab. | The app crashes right after launch. | اپ درست بعد از باز شدن کرش می‌کند.
+Auf manchen Geräten ist die Schrift abgeschnitten. | On some devices the text is cut off. | روی بعضی دستگاه‌ها متن بریده می‌شود.
+Entwickelst du nativ oder mit Flutter? | Do you develop natively or with Flutter? | بومی کار می‌کنی یا با Flutter؟
+Der Emulator frisst meinen ganzen Arbeitsspeicher. | The emulator eats up all my RAM. | شبیه‌ساز کل رم من را می‌خورد.
+Die Schaltflächen sind zu klein für die Daumenbedienung. | The buttons are too small to tap with a thumb. | دکمه‌ها برای زدن با شست زیادی کوچک‌اند.
+Das System beendet die App, wenn der Speicher knapp wird. | The system kills the app when memory runs low. | وقتی حافظه کم شود، سیستم اپ را می‌بندد.
+Ältere Android-Versionen kennen diese Funktion noch nicht. | Older Android versions don't have this feature yet. | نسخه‌های قدیمی اندروید این قابلیت را ندارند.
+Kann man die App auch ohne Internet nutzen? | Can you use the app without an internet connection too? | بدون اینترنت هم می‌شود از اپ استفاده کرد؟
+Die Nutzer beschweren sich über zu viele Benachrichtigungen. | Users are complaining about too many notifications. | کاربرها از زیاد بودن اعلان‌ها شکایت دارند.
+Kotlin ist inzwischen die bevorzugte Sprache für Android. | Kotlin is now the preferred language for Android. | الان کاتلین زبان ترجیحی برای اندروید است.
+Bewahr den Signaturschlüssel unbedingt sicher auf. | Be sure to keep the signing key safe. | کلید امضا را حتماً جای امنی نگه دار.
+Die Bewertungen im Store sind seit dem Update eingebrochen. | Store ratings have plummeted since the update. | از وقتی آپدیت آمده، امتیاز اپ در فروشگاه افت کرده است.
+Der Gradle-Build dauert eine halbe Ewigkeit. | The Gradle build takes an eternity. | بیلد Gradle یک عمر طول می‌کشد.
+Teste die App auch auf einem günstigen Gerät. | Test the app on a budget device too. | اپ را روی یک گوشی ارزان هم امتحان کن.
+Ein Deeplink öffnet direkt die passende Ansicht. | A deep link opens the right screen directly. | با دیپ‌لینک مستقیم همان صفحه‌ی مورد نظر باز می‌شود.
+Bitte aktualisiere die App auf die neueste Version. | Please update the app to the latest version. | لطفاً اپ را به آخرین نسخه به‌روز کن.
+das Widget | the widget | ویجت
+den Bildschirm sperren | to lock the screen | صفحه‌ی گوشی را قفل کردن
+Mein Handy ist für diese App zu alt. | My phone is too old for this app. | گوشی من برای این اپ زیادی قدیمی است.

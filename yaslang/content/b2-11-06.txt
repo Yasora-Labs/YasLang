@@ -1,0 +1,51 @@
+# Arbeit & Büro | Work & Office
+## Videokonferenzen & Homeoffice | Video Calls & Remote Work
+das Homeoffice | working from home | دورکاری
+die Videokonferenz | the video conference | ویدیوکنفرانس
+die Bildschirmfreigabe | screen sharing | اشتراک‌گذاری صفحه
+die Webcam | the webcam | وبکم
+der Einladungslink | the invitation link | لینک دعوت
+die Internetverbindung | the internet connection | اتصال اینترنت
+der virtuelle Hintergrund | the virtual background | پس‌زمینهٔ مجازی
+die Rückkopplung | the audio feedback | سوت کشیدن صدا
+der Präsenztag | the office day | روز حضور در شرکت
+die Erreichbarkeit | availability | در دسترس بودن
+von zu Hause aus arbeiten | to work from home | از خانه کار کردن
+sich in ein Meeting einwählen | to dial into a meeting | وارد جلسهٔ آنلاین شدن
+den Bildschirm teilen | to share your screen | صفحهٔ خود را به اشتراک گذاشتن
+das Mikrofon stummschalten | to mute the microphone | میکروفون را بی‌صدا کردن
+die Kamera einschalten | to turn the camera on | دوربین را روشن کردن
+eine Einladung verschicken | to send out an invitation | دعوت‌نامه فرستادن
+die Sitzung aufzeichnen | to record the session | جلسه را ضبط کردن
+sich per Chat melden | to speak up via the chat | در چت پیام دادن
+die Hand heben | to raise your hand | دست بلند کردن
+aus dem Meeting fliegen | to get kicked out of the meeting | از جلسه بیرون افتادن
+auf den VPN zugreifen | to access the VPN | به وی‌پی‌ان وصل شدن
+Arbeit und Privatleben trennen | to keep work and private life separate | کار و زندگی خصوصی را جدا نگه داشتن
+sich zu Hause einen Arbeitsplatz einrichten | to set up a workspace at home | در خانه میز کار درست کردن
+den Status auf „abwesend“ stellen | to set your status to "away" | وضعیت خود را «غایب» گذاشتن
+in Jogginghose arbeiten | to work in tracksuit bottoms | با شلوار راحتی کار کردن
+Du bist noch stumm. | You're still on mute. | هنوز صدایت بسته است.
+Bei mir ruckelt das Bild. | The picture keeps stuttering for me. | تصویرم هی گیر می‌کند.
+Du bist gerade eingefroren. | You've just frozen. | تصویرت یخ زد.
+ein Zoom-Marathon | a marathon of video calls | جلسه‌های آنلاین پشت‌سرهم
+sich im Hintergrund zuschalten | to listen in quietly | بی‌سروصدا به جلسه پیوستن
+Seht ihr meinen Bildschirm? | Can you see my screen? | صفحهٔ من را می‌بینید؟
+Ich habe gerade ein Echo. | I'm getting an echo. | صدایم دارد اکو می‌شود.
+Mein WLAN ist heute miserabel. | My Wi-Fi is terrible today. | وای‌فای من امروز افتضاح است.
+Ich schalte die Kamera kurz aus. | I'll turn my camera off for a moment. | دوربین را چند لحظه خاموش می‌کنم.
+Bitte schaltet euch stumm, wenn ihr nicht sprecht. | Please mute yourselves when you're not speaking. | لطفاً وقتی صحبت نمی‌کنید میکروفون را ببندید.
+Ich schicke den Link in den Chat. | I'll put the link in the chat. | لینک را در چت می‌گذارم.
+Ich wähle mich noch einmal neu ein. | I'll dial in again. | یک بار خارج می‌شوم و دوباره وارد می‌شوم.
+Hast du die Freigabe beendet? | Have you stopped sharing? | اشتراک صفحه را قطع کرده‌ای؟
+Entschuldigt, das Kind ist reingeplatzt. | Sorry, my child just burst in. | ببخشید، بچه یک‌دفعه پرید توی اتاق.
+Ich arbeite zwei Tage die Woche mobil. | I work remotely two days a week. | هفته‌ای دو روز دورکارم.
+Im Homeoffice kann ich mich besser konzentrieren. | I can concentrate better at home. | در دورکاری بهتر تمرکز می‌کنم.
+Mir fehlt der Austausch mit den Kollegen. | I miss talking things over with my colleagues. | دلم برای گپ‌وگفت با همکارها تنگ شده.
+Die Firma stellt mir einen Laptop. | The company provides me with a laptop. | شرکت لپ‌تاپ در اختیارم می‌گذارد.
+Nimmst du morgen remote teil? | Are you joining remotely tomorrow? | فردا از راه دور شرکت می‌کنی؟
+Ich habe um zehn einen Call. | I've got a call at ten. | ساعت ده تماس کاری دارم.
+Der Ton kommt verzögert an. | There's a delay on the audio. | صدا با تأخیر می‌رسد.
+Lasst uns die Kameras anmachen. | Let's all turn our cameras on. | همه دوربین‌ها را روشن کنیم.
+Kannst du mir die Steuerung geben? | Can you give me control? | می‌شود کنترل صفحه را به من بدهی؟
+Die Aufnahme läuft bereits. | The recording is already running. | ضبط شروع شده است.

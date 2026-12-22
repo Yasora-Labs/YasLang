@@ -1,0 +1,53 @@
+# Programmieren | Programming
+## Code-Review & Git | Code Review & Git
+das Repository | the repository | مخزن
+der Zweig | the branch | شاخه
+der Commit | the commit | کامیت
+die Zusammenführung | the merge | ادغام
+der Konflikt | the conflict | تداخل
+die Änderungsanfrage | the pull request | پول‌ریکوئست
+die Historie | the history | تاریخچه
+die Anmerkung | the review comment | نظرِ بازبینی
+die Freigabe | the approval | تأیید
+die Codebasis | the codebase | کدبیس
+die Namenskonvention | the naming convention | قرارداد نام‌گذاری
+ein Repository klonen | to clone a repository | یک مخزن را کلون کردن
+Änderungen committen | to commit changes | تغییرات را کامیت کردن
+den Zweig pushen | to push the branch | شاخه را پوش کردن
+die neuesten Änderungen pullen | to pull the latest changes | آخرین تغییرات را پول کردن
+einen neuen Zweig abzweigen | to branch off | یک شاخه‌ی تازه منشعب کردن
+in den Hauptzweig mergen | to merge into the main branch | در شاخه‌ی اصلی ادغام کردن
+Konflikte auflösen | to resolve conflicts | تداخل‌ها را حل کردن
+den Pull Request prüfen | to review the pull request | پول‌ریکوئست را بازبینی کردن
+Feedback einarbeiten | to incorporate feedback | بازخورد را اعمال کردن
+die Commits zusammenfassen | to squash the commits | کامیت‌ها را یکی کردن
+auf den Hauptzweig rebasen | to rebase onto main | روی شاخه‌ی اصلی rebase کردن
+eine Version markieren | to tag a version | یک نسخه را تگ زدن
+Änderungen zwischenlagern | to stash changes | تغییرات را موقتاً کنار گذاشتن
+Code gemeinsam durchgehen | to walk through the code together | با هم کد را مرور کردن
+etwas nicht persönlich nehmen | to not take something personally | چیزی را به خود نگرفتن
+Vier Augen sehen mehr als zwei. | Two heads are better than one. | دو فکر بهتر از یکی است.
+an einem Strang ziehen | to pull together | همه یک‌صدا و هم‌جهت کار کردن
+Sieht gut aus, rein damit! | Looks good, ship it! | خوب است، بزن برود!
+kurz mal drüberschauen | to give it a quick once-over | یک نگاه گذرا انداختن
+das Kind beim Namen nennen | to call a spade a spade | بی‌پرده اسمِ چیزها را گفتن
+jemandem auf die Füße treten | to tread on someone's toes | به کسی برخوردن
+Kannst du dir meinen Pull Request ansehen? | Can you look at my pull request? | می‌توانی پول‌ریکوئست من را ببینی؟
+Ich habe ein paar kleine Anmerkungen. | I've got a few minor comments. | چند تا نکته‌ی کوچک دارم.
+Der Commit ist viel zu groß zum Prüfen. | The commit is far too big to review. | این کامیت برای بازبینی خیلی بزرگ است.
+Schreib bitte eine aussagekräftige Commit-Nachricht. | Please write a meaningful commit message. | لطفاً پیام کامیت گویا بنویس.
+Wir haben beide dieselbe Zeile geändert. | We've both changed the same line. | هر دو همان خط را تغییر داده‌ایم.
+Bitte nie direkt auf den Hauptzweig pushen. | Please never push straight to main. | لطفاً هیچ‌وقت مستقیم روی شاخه‌ی اصلی پوش نکن.
+Ein Force-Push kann die Arbeit anderer überschreiben. | A force push can overwrite other people's work. | ‏force push ممکن است کار دیگران را از بین ببرد.
+Wäre es nicht klarer, das auszulagern? | Wouldn't it be clearer to move that out? | بهتر نیست این را جدا کنیم تا واضح‌تر شود؟
+Das ist Geschmackssache, kein Muss. | That's a matter of taste, not a must. | این سلیقه‌ای است، اجباری نیست.
+Ich habe versehentlich ein Passwort mit eingecheckt. | I accidentally committed a password. | اشتباهی یک رمز عبور را هم کامیت کردم.
+Mein Zweig liegt zwanzig Commits zurück. | My branch is twenty commits behind. | شاخه‌ی من بیست کامیت عقب است.
+Wer hat diese Stelle zuletzt angefasst? | Who last touched this part? | آخرین بار چه کسی این قسمت را دست زده؟
+Trenne Umbau und neue Funktion in zwei Anfragen. | Split the refactoring and the new feature into two requests. | بازسازی کد و قابلیت تازه را در دو درخواست جدا بفرست.
+Danke für den Hinweis, das korrigiere ich gleich. | Thanks for pointing that out, I'll fix it right away. | ممنون که گفتی، همین الان درستش می‌کنم.
+Die Datei sollte in der .gitignore stehen. | The file should be listed in .gitignore. | این فایل باید در gitignore باشد.
+Ich sehe das anders, lass uns kurz telefonieren. | I see it differently, let's have a quick call. | نظرم فرق دارد، بیا یک تماس کوتاه بگیریم.
+Nach zwei Freigaben darf gemergt werden. | It can be merged after two approvals. | بعد از دو تأیید می‌شود ادغام کرد.
+der Fork | the fork | فورک
+einen Commit zurücknehmen | to revert a commit | یک کامیت را برگرداندن

@@ -1,0 +1,54 @@
+# Gesellschaft & Welt | Society & World
+## Politik | Politics
+die Regierung | the government | دولت
+das Parlament | the parliament | مجلس
+die Partei | the party | حزب
+die Wahl | the election | انتخابات
+der Abgeordnete | the member of parliament | نمایندهٔ مجلس
+das Gesetz | the law | قانون
+die Verfassung | the constitution | قانون اساسی
+die Opposition | the opposition | اپوزیسیون
+die Koalition | the coalition | ائتلاف
+der Wahlkampf | the election campaign | کارزار انتخاباتی
+die Volksabstimmung | the referendum | همه‌پرسی
+das Ministerium | the ministry | وزارتخانه
+wählen gehen | to go and vote | رفتن پای صندوق رأی
+seine Stimme abgeben | to cast one's vote | رأی دادن
+ein Gesetz verabschieden | to pass a law | قانونی را تصویب کردن
+an die Macht kommen | to come to power | به قدرت رسیدن
+zurücktreten | to resign | استعفا دادن
+eine Koalition bilden | to form a coalition | ائتلاف تشکیل دادن
+für ein Amt kandidieren | to run for office | نامزد یک سمت شدن
+Verhandlungen führen | to hold negotiations | مذاکره کردن
+gegen etwas demonstrieren | to demonstrate against something | علیه چیزی تظاهرات کردن
+die Mehrheit erringen | to win a majority | اکثریت را به دست آوردن
+Sanktionen verhängen | to impose sanctions | تحریم اعمال کردن
+ein Abkommen unterzeichnen | to sign an agreement | توافق‌نامه امضا کردن
+sich politisch engagieren | to be politically active | فعالیت سیاسی داشتن
+leere Versprechungen | empty promises | وعده‌های توخالی
+Die da oben machen eh, was sie wollen. | Those at the top do what they like anyway. | آن بالایی‌ها هر کاری دلشان بخواهد می‌کنند.
+auf Stimmenfang gehen | to go vote-catching | دنبال جمع کردن رأی رفتن
+etwas unter den Teppich kehren | to sweep something under the carpet | روی چیزی سرپوش گذاشتن
+ein politisches Tauziehen | a political tug-of-war | کشمکش سیاسی
+am Ruder sein | to be at the helm | سکان دست کسی بودن
+die Vetternwirtschaft | cronyism | پارتی‌بازی
+das Blatt wenden | to turn the tide | ورق را برگرداندن
+Wann finden die nächsten Wahlen statt? | When are the next elections? | انتخابات بعدی کی برگزار می‌شود؟
+Die Wahlbeteiligung war diesmal erstaunlich hoch. | Voter turnout was surprisingly high this time. | این بار مشارکت در انتخابات به‌طرز عجیبی بالا بود.
+Die Koalition ist an der Steuerfrage zerbrochen. | The coalition broke up over the tax issue. | ائتلاف سر مسئلهٔ مالیات از هم پاشید.
+Der Gesetzentwurf wurde mit knapper Mehrheit angenommen. | The bill was passed by a narrow majority. | لایحه با اکثریت ضعیفی تصویب شد.
+Ich interessiere mich kaum für Parteipolitik. | I have little interest in party politics. | من چندان به سیاست حزبی علاقه ندارم.
+Welche Partei steht dir am nächsten? | Which party are you closest to? | به کدام حزب نزدیک‌تری؟
+Der Minister steht unter enormem Druck. | The minister is under enormous pressure. | وزیر زیر فشار شدیدی است.
+In einer Demokratie muss man Kompromisse eingehen. | In a democracy you have to compromise. | در دموکراسی باید سازش کرد.
+Die Meinungsfreiheit ist ein Grundrecht. | Freedom of expression is a basic right. | آزادی بیان یک حق اساسی است.
+Am Stammtisch wird wieder über Politik gestritten. | They're arguing about politics at the pub table again. | دوباره سر میز همیشگی بحث سیاسی راه افتاده.
+Die Kanzlerin will die Reform noch dieses Jahr durchsetzen. | The chancellor wants to push the reform through this year. | صدراعظم می‌خواهد اصلاحات را همین امسال پیش ببرد.
+Vor der Wahl versprechen sie das Blaue vom Himmel. | Before an election they promise you the moon. | قبل از انتخابات وعدهٔ سر خرمن می‌دهند.
+Korruption untergräbt das Vertrauen der Bürger. | Corruption undermines citizens' trust. | فساد اعتماد مردم را از بین می‌برد.
+Die Gemeinde entscheidet über den neuen Radweg. | The local council is deciding on the new cycle path. | شهرداری دربارهٔ مسیر دوچرخهٔ جدید تصمیم می‌گیرد.
+Ausländer dürfen hier meist nicht mitwählen. | Foreigners usually aren't allowed to vote here. | خارجی‌ها اینجا معمولاً حق رأی ندارند.
+Beide Seiten haben sich auf einen Waffenstillstand geeinigt. | Both sides have agreed on a ceasefire. | دو طرف بر سر آتش‌بس توافق کردند.
+Die Proteste verliefen weitgehend friedlich. | The protests were largely peaceful. | اعتراضات عمدتاً مسالمت‌آمیز بود.
+Bei dem Thema halte ich mich lieber raus. | I'd rather stay out of that subject. | ترجیح می‌دهم وارد این بحث نشوم.
+der Bürgermeister | the mayor | شهردار

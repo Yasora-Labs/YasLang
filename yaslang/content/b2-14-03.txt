@@ -1,0 +1,53 @@
+# Programmieren | Programming
+## JavaScript & TypeScript | JavaScript & TypeScript
+das Versprechen | the promise | پرامیس
+das Ereignis | the event | رویداد
+der Geltungsbereich | the scope | دامنه‌ی دسترسی
+die Pfeilfunktion | the arrow function | تابع پیکانی
+die Typprüfung | the type check | بررسی نوع
+der Paketmanager | the package manager | مدیر بسته
+die Laufzeitumgebung | the runtime environment | محیط اجرا
+der Bündler | the bundler | باندلر
+das Framework | the framework | فریم‌ورک
+die Ereignisschleife | the event loop | حلقه‌ی رویداد
+auf eine Antwort warten | to await a response | منتظر پاسخ ماندن
+einen Event-Listener registrieren | to add an event listener | یک شنونده‌ی رویداد ثبت کردن
+das DOM manipulieren | to manipulate the DOM | DOM را دستکاری کردن
+ein Objekt destrukturieren | to destructure an object | یک آبجکت را تجزیه کردن
+eine Anfrage abschicken | to send off a request | یک درخواست فرستادن
+die Daten asynchron laden | to load the data asynchronously | داده‌ها را ناهم‌زمان بارگذاری کردن
+einen Typ annotieren | to annotate a type | نوع را مشخص کردن
+in JavaScript transpilieren | to transpile to JavaScript | به جاوااسکریپت تبدیل کردن
+den strengen Modus aktivieren | to enable strict mode | حالت سخت‌گیرانه را فعال کردن
+den Typ eingrenzen | to narrow the type | نوع را محدودتر کردن
+eine Komponente einbinden | to include a component | یک کامپوننت را به کار بردن
+das Projekt auf TypeScript umstellen | to migrate the project to TypeScript | پروژه را به تایپ‌اسکریپت منتقل کردن
+eine Kette von Methoden aufrufen | to chain method calls | متدها را زنجیره‌ای صدا زدن
+den Zustand verwalten | to manage state | وضعیت را مدیریت کردن
+die Qual der Wahl haben | to be spoilt for choice | از زیادیِ گزینه‌ها سردرگم بودن
+auf den Zug aufspringen | to jump on the bandwagon | دنبال موج رفتن
+Jeden Tag ein neues Framework! | A new framework every day! | هر روز یک فریم‌ورک تازه!
+Da blickt keiner mehr durch. | Nobody can make head or tail of it any more. | دیگر هیچ‌کس از آن سر در نمی‌آورد.
+Das ist mit heißer Nadel gestrickt. | That's been cobbled together in a rush. | سرهم‌بندی‌شده و عجله‌ای است.
+typisch JavaScript! | typical JavaScript! | از دست این جاوااسکریپت!
+den Überblick verlieren | to lose track | سررشته‌ی کار از دست رفتن
+Bei mir klappt's, keine Ahnung, warum. | It works for me, no idea why. | برای من کار می‌کند، نمی‌دانم چرا.
+Die Funktion gibt undefined zurück. | The function returns undefined. | تابع مقدار undefined برمی‌گرداند.
+Nimm lieber den Vergleich mit drei Gleichheitszeichen. | Better use the triple-equals comparison. | بهتر است مقایسه را با سه علامت مساوی انجام بدهی.
+TypeScript fängt viele Fehler schon beim Schreiben ab. | TypeScript catches many errors as you write. | تایپ‌اسکریپت خیلی از خطاها را همان موقع نوشتن می‌گیرد.
+Du hast das await vergessen. | You've forgotten the await. | ‏await را جا انداخته‌ای.
+Der Typ any hebelt die ganze Prüfung aus. | The any type defeats the whole checking. | نوع any کل بررسی نوع را بی‌اثر می‌کند.
+Warum wird die Seite bei jedem Klick neu geladen? | Why does the page reload on every click? | چرا با هر کلیک صفحه از نو بارگذاری می‌شود؟
+Lösch den Ordner node_modules und installier alles neu. | Delete the node_modules folder and reinstall everything. | پوشه‌ی node_modules را پاک کن و همه‌چیز را دوباره نصب کن.
+JavaScript läuft im Browser und mit Node auch auf dem Server. | JavaScript runs in the browser and, with Node, on the server too. | جاوااسکریپت در مرورگر اجرا می‌شود و با Node روی سرور هم.
+Der Code wird erst nach dem Laden der Seite ausgeführt. | The code only runs after the page has loaded. | کد تازه بعد از بارگذاری صفحه اجرا می‌شود.
+Schau mal in die Browserkonsole. | Have a look in the browser console. | یک نگاه به کنسول مرورگر بینداز.
+Kennst du dich mit React oder eher mit Vue aus? | Are you more familiar with React or with Vue? | با React آشنایی داری یا بیشتر با Vue؟
+Mit const kann man die Variable nicht neu zuweisen. | With const you can't reassign the variable. | با const نمی‌شود متغیر را دوباره مقداردهی کرد.
+Die Anfrage schlägt wegen CORS fehl. | The request fails because of CORS. | درخواست به خاطر CORS شکست می‌خورد.
+Das Bundle ist viel zu groß geworden. | The bundle has got far too big. | حجم باندل خیلی زیاد شده است.
+Für dieses Paket gibt es keine Typdefinitionen. | There are no type definitions for this package. | برای این پکیج تعریف نوع وجود ندارد.
+Ein abgelehntes Promise solltest du immer behandeln. | You should always handle a rejected promise. | پرامیسِ ردشده را همیشه باید مدیریت کنی.
+Worauf genau verweist this an dieser Stelle? | What exactly does this refer to here? | این‌جا this دقیقاً به چه چیزی اشاره می‌کند؟
+der Operator | the operator | عملگر
+die Konsole leeren | to clear the console | کنسول را پاک کردن

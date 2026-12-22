@@ -1,0 +1,51 @@
+# Programmieren | Programming
+## Backend & APIs | Backend & APIs
+der Server | the server | سرور
+die Antwort | the response | پاسخ
+der Endpunkt | the endpoint | اندپوینت
+der Statuscode | the status code | کد وضعیت
+die Authentifizierung | the authentication | احراز هویت
+die Autorisierung | the authorisation | تعیین سطح دسترسی
+das Zugriffstoken | the access token | توکن دسترسی
+die Nutzlast | the payload | محتوای درخواست
+die Warteschlange | the queue | صف
+der Zwischenspeicher | the cache | حافظه‌ی نهان
+die Schnittstellendokumentation | the API documentation | مستندات API
+eine API bereitstellen | to provide an API | یک API در دسترس گذاشتن
+eine Anfrage bearbeiten | to handle a request | یک درخواست را پردازش کردن
+die Eingaben validieren | to validate the inputs | ورودی‌ها را اعتبارسنجی کردن
+ein Token ausstellen | to issue a token | توکن صادر کردن
+die Antwortzeit verkürzen | to reduce response time | زمان پاسخ را کم کردن
+Ergebnisse zwischenspeichern | to cache results | نتایج را کش کردن
+die Anfragen begrenzen | to rate-limit requests | تعداد درخواست‌ها را محدود کردن
+Aufgaben im Hintergrund abarbeiten | to process jobs in the background | کارها را در پس‌زمینه انجام دادن
+die API versionieren | to version the API | API را نسخه‌بندی کردن
+Fehler protokollieren | to log errors | خطاها را ثبت کردن
+ein externes System anbinden | to connect an external system | به یک سیستم بیرونی وصل شدن
+JSON zurückliefern | to return JSON | ‏JSON برگرداندن
+die Abwärtskompatibilität wahren | to maintain backward compatibility | سازگاری با نسخه‌های قبل را حفظ کردن
+die Last verteilen | to distribute the load | بار را پخش کردن
+in die Knie gehen | to buckle under the strain | زیر فشار از پا درآمدن
+Der Laden läuft. | Things are ticking over nicely. | اوضاع روبه‌راه است.
+ein Flaschenhals sein | to be a bottleneck | گلوگاه بودن
+Land unter sein | to be swamped | زیر بار کار غرق شدن
+auf Zuruf | on an ad-hoc basis | با یک اشاره و بدون برنامه
+Der Server antwortet mit einem 500er. | The server is returning a 500. | سرور خطای ۵۰۰ برمی‌گرداند.
+404 bedeutet, dass die Ressource nicht gefunden wurde. | 404 means the resource wasn't found. | ‏۴۰۴ یعنی منبع پیدا نشده است.
+Welche Felder sind in der Anfrage verpflichtend? | Which fields are mandatory in the request? | کدام فیلدها در درخواست اجباری‌اند؟
+Das Token ist abgelaufen, bitte melde dich erneut an. | The token has expired, please log in again. | توکن منقضی شده، لطفاً دوباره وارد شو.
+Vertraue niemals Daten, die vom Client kommen. | Never trust data coming from the client. | هیچ‌وقت به داده‌ای که از کلاینت می‌آید اعتماد نکن.
+Ein POST legt in der Regel etwas Neues an. | A POST usually creates something new. | درخواست POST معمولاً چیز تازه‌ای می‌سازد.
+Die Zugangsdaten gehören nicht in den Code. | Credentials don't belong in the code. | اطلاعات ورود نباید داخل کد باشد.
+Der Aufruf läuft in eine Zeitüberschreitung. | The call is timing out. | فراخوانی به مهلت زمانی می‌خورد.
+Die Schnittstelle liefert höchstens hundert Einträge pro Seite. | The API returns at most a hundred entries per page. | این API در هر صفحه حداکثر صد مورد برمی‌گرداند.
+Habt ihr euch für REST oder GraphQL entschieden? | Have you gone for REST or GraphQL? | ‏REST را انتخاب کرده‌اید یا GraphQL؟
+Die Anfrage darf ruhig mehrfach ausgeführt werden, sie ist idempotent. | It's fine to run the request more than once, it's idempotent. | درخواست را می‌شود چند بار اجرا کرد، چون خاصیت idempotent دارد.
+Wir müssen den Dienst kurz neu starten. | We need to restart the service briefly. | باید سرویس را یک لحظه راه‌اندازی دوباره کنیم.
+In den Logs steht nichts Auffälliges. | There's nothing unusual in the logs. | در لاگ‌ها چیز مشکوکی نیست.
+Bei hoher Last bricht die Datenbankverbindung ab. | The database connection drops under heavy load. | زیر بار سنگین اتصال پایگاه داده قطع می‌شود.
+Der Webhook benachrichtigt uns, sobald die Zahlung eingegangen ist. | The webhook notifies us as soon as the payment comes in. | وب‌هوک به محض رسیدن پرداخت خبرمان می‌کند.
+Schick mir ein Beispiel für die erwartete Antwort. | Send me an example of the expected response. | یک نمونه از پاسخ مورد انتظار برایم بفرست.
+Die Umgebungsvariable ist auf dem Produktivserver nicht gesetzt. | The environment variable isn't set on the production server. | متغیر محیطی روی سرور اصلی تنظیم نشده است.
+die Middleware | the middleware | میان‌افزار
+eine Sitzung verwalten | to manage a session | نشست کاربر را مدیریت کردن

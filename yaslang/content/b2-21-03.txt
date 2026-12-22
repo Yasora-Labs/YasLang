@@ -1,0 +1,53 @@
+# Grammatik & Wortschatz-Basics | Grammar & Core Words
+## Pronomen & Fragewörter | Pronouns & Question Words
+das Pronomen | the pronoun | ضمیر
+das Personalpronomen | the personal pronoun | ضمیر شخصی
+das Reflexivpronomen | the reflexive pronoun | ضمیر انعکاسی
+das Relativpronomen | the relative pronoun | ضمیر موصولی
+das Possessivpronomen | the possessive pronoun | ضمیر ملکی
+das Fragewort | the question word | کلمه‌ی پرسشی
+der Relativsatz | the relative clause | جمله‌ی موصولی
+der Nominativ | the nominative | حالت فاعلی
+der Akkusativ | the accusative | حالت مفعولی مستقیم
+der Dativ | the dative | حالت مفعولی غیرمستقیم
+der Genitiv | the genitive | حالت اضافی
+sich auf ein Nomen beziehen | to refer to a noun | به یک اسم برگشتن
+eine Rückfrage stellen | to ask a follow-up question | سؤال تکمیلی پرسیدن
+jemandem Löcher in den Bauch fragen | to pester someone with questions | کسی را سؤال‌پیچ کردن
+eine Frage aufwerfen | to raise a question | پرسشی مطرح کردن
+einer Frage ausweichen | to dodge a question | از جواب طفره رفتن
+das Wort ersetzen | to replace the word | کلمه را جایگزین کردن
+jemanden duzen | to address someone informally | کسی را «تو» خطاب کردن
+jemanden siezen | to address someone formally | کسی را «شما» خطاب کردن
+ein gewisser Jemand | a certain someone | یک آدم خاص
+alles Mögliche versuchen | to try everything possible | هر کاری از دست برمی‌آید کردن
+nichts dergleichen sagen | to say nothing of the kind | چنین چیزی نگفتن
+irgendetwas Passendes finden | to find something suitable | یک چیز مناسب پیدا کردن
+jedem Einzelnen danken | to thank each one individually | از تک‌تک تشکر کردن
+mir nichts, dir nichts | just like that | همین‌طور بی‌مقدمه
+Hinz und Kunz | every Tom, Dick and Harry | هر کس‌وناکسی
+der Dingsbums | the thingamajig | آن چیزه
+so was von egal | couldn't care less | اصلاً عین خیال نبودن
+weiß der Geier | goodness knows | خدا می‌داند
+Was soll's? | So what? | خب که چی؟
+Wer weiß, wozu es gut ist. | Who knows what good may come of it. | خدا را چه دیدی، شاید خیری در آن باشد.
+Das geht dich nichts an. | That's none of your business. | به تو ربطی ندارد.
+Worüber habt ihr gesprochen? | What did you talk about? | درباره‌ی چه حرف زدید؟
+Mit wem soll ich mich in Verbindung setzen? | Who should I get in touch with? | با چه کسی باید تماس بگیرم؟
+Wessen Jacke liegt da auf dem Stuhl? | Whose jacket is that on the chair? | کاپشن روی صندلی مال کیست؟
+Inwiefern betrifft mich das? | In what way does that affect me? | از چه جهت به من مربوط می‌شود؟
+Woher soll ich das wissen? | How am I supposed to know? | من از کجا بدانم؟
+Welcher der beiden Termine passt dir besser? | Which of the two dates suits you better? | کدام‌یک از این دو وقت برایت بهتر است؟
+Was für ein Zimmer suchen Sie? | What kind of room are you looking for? | چه نوع اتاقی می‌خواهید؟
+Die Kollegin, deren Auto kaputt ist, kommt später. | The colleague whose car has broken down will be late. | همکاری که ماشینش خراب شده دیرتر می‌آید.
+Der Mann, dem ich geholfen habe, war sehr dankbar. | The man I helped was very grateful. | مردی که کمکش کردم خیلی قدردان بود.
+Es ist etwas, worauf ich stolz bin. | It's something I'm proud of. | چیزی است که به آن افتخار می‌کنم.
+Jemand hat nach dir gefragt. | Someone was asking for you. | یک نفر سراغت را می‌گرفت.
+Davon hat mir niemand etwas erzählt. | No one told me anything about that. | کسی در این مورد چیزی به من نگفته.
+Manche mögen es, andere überhaupt nicht. | Some like it, others not at all. | بعضی‌ها دوستش دارند، بعضی‌ها اصلاً.
+Man kann nie wissen. | You never can tell. | آدم هیچ‌وقت نمی‌داند.
+Jeder ist für sich selbst verantwortlich. | Everyone is responsible for themselves. | هر کسی مسئول خودش است.
+Wir sehen uns die Sache selbst an. | We'll look into the matter ourselves. | خودمان موضوع را بررسی می‌کنیم.
+Sie verstehen sich ohne viele Worte. | They understand each other without many words. | بدون حرف زیاد همدیگر را می‌فهمند.
+Wie lange dauert das Ganze? | How long does the whole thing take? | کل ماجرا چقدر طول می‌کشد؟
+Wofür brauchst du so viel Geld? | What do you need so much money for? | این‌همه پول را برای چه می‌خواهی؟

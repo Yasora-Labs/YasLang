@@ -1,0 +1,55 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Büro & Finanzen | Interview: Office & Finance
+die Buchhaltung | the accounts department | حسابداری
+die Bilanz | the balance sheet | ترازنامه
+der Jahresabschluss | the annual accounts | صورت‌های مالی پایان سال
+die Rechnungsprüfung | invoice checking | بررسی فاکتورها
+das Mahnwesen | debt collection procedures | پیگیری مطالبات معوق
+die Lohnbuchhaltung | payroll accounting | حسابداری حقوق و دستمزد
+die Kostenstelle | the cost centre | مرکز هزینه
+der Zahlungseingang | the incoming payment | وجه دریافتی
+die Tabellenkalkulation | the spreadsheet program | صفحه‌گسترده
+das Sekretariat | the secretarial office | دبیرخانه
+die Terminplanung | scheduling | برنامه‌ریزی قرارها
+die Umsatzsteuer | value added tax | مالیات بر ارزش افزوده
+Rechnungen verbuchen | to post invoices | فاکتورها را در دفاتر ثبت کردن
+ein Konto abstimmen | to reconcile an account | حساب را مغایرت‌گیری کردن
+eine Mahnung verschicken | to send a reminder | اخطار پرداخت فرستادن
+Belege sortieren | to sort receipts | رسیدها را دسته‌بندی کردن
+Zahlungen anweisen | to authorise payments | دستور پرداخت دادن
+Daten erfassen | to enter data | داده وارد کردن
+Dienstreisen organisieren | to organise business trips | مأموریت‌های کاری را هماهنگ کردن
+die Post bearbeiten | to deal with the mail | به نامه‌های رسیده رسیدگی کردن
+einen Bericht erstellen | to prepare a report | گزارش تهیه کردن
+das Budget planen | to plan the budget | بودجه‌بندی کردن
+Akten archivieren | to archive files | پرونده‌ها را بایگانی کردن
+den Monatsabschluss machen | to do the month-end closing | حساب‌های ماه را بستن
+Abweichungen aufklären | to clear up discrepancies | مغایرت‌ها را روشن کردن
+die Fristen überwachen | to keep track of deadlines | موعدها را زیر نظر داشتن
+ein Zahlenmensch sein | to be a numbers person | آدم اهل حساب‌وکتاب بودن
+Papierkram | paperwork | کاغذبازی
+auf Heller und Pfennig | down to the last penny | تا قران آخر
+eine Milchmädchenrechnung | a naive calculation | حساب‌وکتاب خام و ساده‌لوحانه
+schwarze Zahlen schreiben | to be in the black | سودده بودن
+rote Zahlen schreiben | to be in the red | زیان‌ده بودن
+die Fäden in der Hand halten | to be the one holding it all together | رشتهٔ امور را در دست داشتن
+Kennen Sie sich mit SAP aus? | Are you familiar with SAP? | با SAP آشنایی دارید؟
+In Excel bin ich sehr sicher. | I'm very confident with Excel. | در اکسل کاملاً مسلطم.
+Ich habe die Debitorenbuchhaltung betreut. | I was in charge of accounts receivable. | مسئول حساب‌های دریافتنی بودم.
+Wie vermeiden Sie Flüchtigkeitsfehler? | How do you avoid careless mistakes? | چطور از اشتباه‌های سهوی جلوگیری می‌کنید؟
+Ich kontrolliere jede Summe ein zweites Mal. | I double-check every total. | هر جمعی را دوباره کنترل می‌کنم.
+Vertrauliche Daten behandle ich diskret. | I handle confidential data discreetly. | با اطلاعات محرمانه رازدارانه رفتار می‌کنم.
+Das deutsche Steuerrecht lerne ich gerade. | I'm currently learning German tax law. | الان دارم قانون مالیات آلمان را یاد می‌گیرم.
+Zum Monatsende wird es bei uns hektisch. | Things get hectic here at the end of the month. | آخر ماه سرمان خیلی شلوغ می‌شود.
+Wie viele Rechnungen fallen pro Woche an? | How many invoices come in per week? | هفته‌ای چند فاکتور می‌آید؟
+Welches Buchhaltungsprogramm verwenden Sie? | Which accounting software do you use? | از چه نرم‌افزار حسابداری استفاده می‌کنید؟
+Ich tippe schnell und fehlerfrei. | I type quickly and accurately. | سریع و بی‌غلط تایپ می‌کنم.
+Den Posteingang habe ich immer im Griff. | I always keep on top of the incoming mail. | همیشه رسیدگی به نامه‌ها را تحت کنترل دارم.
+Die Weiterbildung zur Bilanzbuchhalterin reizt mich. | Training to become a chartered accountant appeals to me. | دورهٔ تخصصی حسابداری ترازنامه برایم جذاب است.
+Ich habe die Ablage auf digital umgestellt. | I switched the filing system to digital. | بایگانی را دیجیتال کردم.
+Bei Unstimmigkeiten frage ich sofort nach. | If something doesn't add up, I query it at once. | اگر چیزی جور درنیاید، فوراً پیگیری می‌کنم.
+Vorzimmerarbeit ist mir nicht fremd. | Front-office work is nothing new to me. | با کار دفتر مدیریت بیگانه نیستم.
+Die Kasse hat am Abend immer gestimmt. | The till always balanced in the evening. | صندوق آخر شب همیشه درست درمی‌آمد.
+Mit Fremdwährungen habe ich täglich gearbeitet. | I worked with foreign currencies every day. | هر روز با ارزهای خارجی سروکار داشتم.
+die Kostenrechnung | cost accounting | حسابداری بهای تمام‌شده
+Eingangsrechnungen prüfen | to check incoming invoices | فاکتورهای دریافتی را بررسی کردن

@@ -1,0 +1,53 @@
+# Berufe & Branchen | Professions & Industries
+## Recht & Kanzlei | Law Firm
+die Kanzlei | the law firm | دفتر وکالت
+der Rechtsanwalt | the lawyer | وکیل دادگستری
+der Mandant | the client (of a lawyer) | موکل
+das Mandat | the brief | وکالت پرونده
+die Vollmacht | the power of attorney | وکالت‌نامه
+die Klageschrift | the statement of claim | دادخواست
+das Urteil | the judgment | حکم دادگاه
+die Berufung | the appeal | تجدیدنظرخواهی
+der Vergleich | the settlement | سازش
+die Akte | the case file | پرونده
+der Schriftsatz | the written pleading | لایحه
+die Rechtsanwaltsfachangestellte | the paralegal | کارمند دفتر وکالت
+die Akteneinsicht | the inspection of files | دسترسی به پرونده
+Klage einreichen | to file a lawsuit | دادخواست دادن
+jemanden vor Gericht vertreten | to represent someone in court | در دادگاه وکالت کسی را کردن
+Berufung einlegen | to lodge an appeal | درخواست تجدیدنظر دادن
+eine Frist versäumen | to miss a deadline | مهلت قانونی را از دست دادن
+eine Frist verlängern | to extend a deadline | مهلت را تمدید کردن
+einen Vergleich schließen | to reach a settlement | به سازش رسیدن
+ein Gutachten einholen | to obtain an expert opinion | نظر کارشناسی گرفتن
+Akteneinsicht beantragen | to request access to the files | درخواست مطالعهٔ پرونده دادن
+den Sachverhalt schildern | to set out the facts | شرح ماجرا را گفتن
+jemanden rechtlich beraten | to give someone legal advice | به کسی مشاورهٔ حقوقی دادن
+Schadenersatz fordern | to claim damages | مطالبهٔ خسارت کردن
+das Mandat niederlegen | to withdraw from a case | از وکالت استعفا دادن
+einen Vertrag aufsetzen | to draw up a contract | قرارداد تنظیم کردن
+der Schweigepflicht unterliegen | to be bound by confidentiality | ملزم به رازداری بودن
+Recht behalten | to be proved right | حق با کسی از آب درآمدن
+den Kürzeren ziehen | to come off worst | بازنده شدن
+das Kleingedruckte lesen | to read the small print | شرایط ریزنوشته را خواندن
+auf Nummer sicher gehen | to play it safe | محکم‌کاری کردن
+Das ist eine Grauzone. | That's a grey area. | این یک منطقهٔ خاکستری است.
+schwarz auf weiß | in black and white | به‌صورت کتبی و روشن
+Ich brauche dringend eine anwaltliche Beratung. | I urgently need legal advice. | فوراً به مشاورهٔ وکیل نیاز دارم.
+Wie hoch sind die Anwaltskosten? | How much are the legal fees? | هزینهٔ وکیل چقدر است؟
+Bitte unterschreiben Sie diese Vollmacht. | Please sign this power of attorney. | لطفاً این وکالت‌نامه را امضا کنید.
+Die Frist läuft am Freitag ab. | The deadline expires on Friday. | مهلت روز جمعه تمام می‌شود.
+Wie stehen unsere Erfolgsaussichten? | What are our chances of success? | شانس موفقیت‌مان چقدر است؟
+Ich rate Ihnen, nichts ohne Rücksprache zu unterschreiben. | I advise you not to sign anything without checking with me. | توصیه می‌کنم بدون مشورت چیزی را امضا نکنید.
+Übernimmt die Rechtsschutzversicherung die Kosten? | Will the legal expenses insurance cover the costs? | بیمهٔ حمایت حقوقی هزینه‌ها را می‌دهد؟
+Wir haben Widerspruch gegen den Bescheid eingelegt. | We've appealed against the official decision. | به ابلاغیه اعتراض کرده‌ایم.
+Der Fall ist rechtlich sehr verzwickt. | The case is legally very tricky. | این پرونده از نظر حقوقی خیلی پیچیده است.
+Haben Sie dafür Beweise oder Zeugen? | Do you have any evidence or witnesses for that? | برای این موضوع مدرک یا شاهدی دارید؟
+Die Gegenseite hat ein Angebot gemacht. | The other side has made an offer. | طرف مقابل پیشنهادی داده است.
+Alles, was Sie mir sagen, bleibt vertraulich. | Everything you tell me remains confidential. | هر چه به من بگویید محرمانه می‌ماند.
+Ich reiche die Unterlagen noch heute nach. | I'll send the remaining documents today. | بقیهٔ مدارک را همین امروز می‌فرستم.
+Das Gericht hat die Klage abgewiesen. | The court dismissed the case. | دادگاه دعوا را رد کرد.
+Der Termin zur Verhandlung wurde verschoben. | The hearing has been postponed. | جلسهٔ رسیدگی عقب افتاده است.
+Lohnt sich ein Prozess überhaupt? | Is it even worth going to court? | اصلاً ارزش دارد کار به دادگاه بکشد؟
+die Gerichtskosten | the court fees | هزینهٔ دادرسی
+das Aktenzeichen | the file reference number | شمارهٔ پرونده

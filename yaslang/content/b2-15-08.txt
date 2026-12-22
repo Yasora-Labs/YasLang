@@ -1,0 +1,50 @@
+# IT, KI & SAP | IT, AI & SAP
+## Data Science & Analytics | Data Science & Analytics
+der Datensatz (Sammlung) | the dataset | مجموعه‌داده
+der Mittelwert | the mean | میانگین
+der Median | the median | میانه
+der Ausreißer | the outlier | داده‌ی پرت
+die Korrelation | the correlation | همبستگی
+die Kausalität | causality | رابطه‌ی علت و معلولی
+das Diagramm | the chart | نمودار
+die Auswertung | the analysis | تحلیل
+die Signifikanz | the statistical significance | معناداری آماری
+Daten erheben | to collect data | داده جمع‌آوری کردن
+Daten bereinigen | to clean data | داده‌ها را پاک‌سازی کردن
+fehlende Werte ergänzen | to fill in missing values | مقادیر گم‌شده را جایگزین کردن
+eine Hypothese aufstellen | to formulate a hypothesis | فرضیه مطرح کردن
+eine Hypothese widerlegen | to disprove a hypothesis | فرضیه را رد کردن
+Zusammenhänge aufdecken | to uncover relationships | ارتباط‌ها را کشف کردن
+Ergebnisse visualisieren | to visualise results | نتایج را تصویری نشان دادن
+den Durchschnitt berechnen | to calculate the average | میانگین را حساب کردن
+einen Trend ablesen | to spot a trend | یک روند را تشخیص دادن
+eine Prognose erstellen | to make a forecast | پیش‌بینی آماری تهیه کردن
+ein Dashboard aufbauen | to build a dashboard | داشبورد ساختن
+Schlüsse aus den Zahlen ziehen | to draw conclusions from the figures | از اعداد نتیجه گرفتن
+die Zielgruppe segmentieren | to segment the target group | مخاطبان هدف را دسته‌بندی کردن
+einen A/B-Test auswerten | to analyse an A/B test | نتیجه‌ی تست A/B را تحلیل کردن
+die Zahlen schönrechnen | to massage the figures | آمار را دستکاری کردن تا قشنگ به نظر برسد
+aus dem Bauch heraus | on gut instinct | دلی و بدون حساب‌وکتاب
+unterm Strich | all things considered | آخرش که حساب کنی
+Zahlen lügen nicht. | Numbers don't lie. | اعداد دروغ نمی‌گویند.
+Licht ins Dunkel bringen | to shed light on something | موضوعی را روشن کردن
+ein verzerrtes Bild liefern | to give a distorted picture | تصویر نادرستی نشان دادن
+Korrelation bedeutet noch keine Kausalität. | Correlation doesn't imply causation. | همبستگی به معنی رابطه‌ی علت و معلولی نیست.
+Die Stichprobe ist viel zu klein. | The sample is far too small. | نمونه خیلی کوچک است.
+Woher stammen diese Zahlen? | Where do these figures come from? | این اعداد از کجا آمده‌اند؟
+Der Ausreißer zieht den Mittelwert nach oben. | The outlier pulls the mean up. | داده‌ی پرت میانگین را بالا می‌کشد.
+Seit März ist der Umsatz deutlich gestiegen. | Turnover has risen significantly since March. | از ماه مارس فروش به‌طور محسوسی بالا رفته است.
+Die Kurve flacht allmählich ab. | The curve is gradually levelling off. | منحنی کم‌کم دارد مسطح می‌شود.
+Die y-Achse beginnt nicht bei null, das täuscht. | The y-axis doesn't start at zero, which is misleading. | محور عمودی از صفر شروع نمی‌شود و این گمراه‌کننده است.
+Kannst du die Daten nach Regionen aufschlüsseln? | Can you break the data down by region? | می‌توانی داده‌ها را به تفکیک منطقه نشان بدهی؟
+Das Ergebnis ist statistisch nicht signifikant. | The result isn't statistically significant. | نتیجه از نظر آماری معنادار نیست.
+Schlechte Daten führen zu falschen Entscheidungen. | Bad data leads to wrong decisions. | داده‌ی بد به تصمیم‌های غلط می‌انجامد.
+Die meiste Zeit geht für die Datenaufbereitung drauf. | Most of the time goes on preparing the data. | بیشتر وقت صرف آماده‌سازی داده می‌شود.
+Ein Balkendiagramm wäre hier übersichtlicher. | A bar chart would be clearer here. | این‌جا نمودار میله‌ای گویاتر است.
+Fast die Hälfte der Befragten hat zugestimmt. | Almost half of those surveyed agreed. | تقریباً نیمی از پرسش‌شوندگان موافق بودند.
+Gegenüber dem Vorjahr ist das ein Plus von acht Prozent. | That's eight per cent up on last year. | نسبت به پارسال هشت درصد رشد داشته است.
+Was schließen wir daraus für die nächste Kampagne? | What does that tell us about the next campaign? | برای کمپین بعدی چه نتیجه‌ای از این می‌گیریم؟
+Die Daten werden vor der Analyse anonymisiert. | The data is anonymised before analysis. | داده‌ها پیش از تحلیل ناشناس‌سازی می‌شوند.
+Das Modell passt zu gut auf die alten Daten. | The model overfits the old data. | مدل بیش‌ازحد روی داده‌های قدیمی برازش شده است.
+die Datenquelle | the data source | منبع داده
+die Daten gewichten | to weight the data | به داده‌ها وزن دادن

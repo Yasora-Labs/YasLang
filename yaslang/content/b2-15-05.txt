@@ -1,0 +1,53 @@
+# IT, KI & SAP | IT, AI & SAP
+## Netzwerke | Networks
+das Netzwerk | the network | شبکه
+der Router | the router | روتر
+der Switch | the network switch | سوئیچ
+die IP-Adresse | the IP address | آدرس IP
+die Subnetzmaske | the subnet mask | ماسک زیرشبکه
+der Netzwerkanschluss | the network port | درگاه شبکه
+die Bandbreite | the bandwidth | پهنای باند
+die Latenz | the latency | تأخیر شبکه
+das Datenpaket | the data packet | بسته‌ی داده
+der Namensserver | the name server | سرور نام (DNS)
+das LAN-Kabel | the network cable | کابل شبکه
+ein Netzwerk einrichten | to set up a network | شبکه راه‌اندازی کردن
+eine feste Adresse vergeben | to assign a static address | آدرس ثابت دادن
+Pakete weiterleiten | to forward packets | بسته‌ها را هدایت کردن
+einen Port freigeben | to open a port | یک پورت را باز کردن
+den Datenverkehr überwachen | to monitor traffic | ترافیک شبکه را زیر نظر گرفتن
+die Verbindung trennen | to disconnect | اتصال را قطع کردن
+einen Server anpingen | to ping a server | سرور را پینگ کردن
+Kabel verlegen | to lay cables | کابل‌کشی کردن
+das Netz segmentieren | to segment the network | شبکه را به بخش‌ها تقسیم کردن
+über einen Proxy laufen | to go through a proxy | از طریق پروکسی رد شدن
+eine Domain auflösen | to resolve a domain | دامنه را به آدرس تبدیل کردن
+den Router auf Werkseinstellungen zurücksetzen | to factory-reset the router | روتر را به تنظیمات کارخانه برگرداندن
+die Geschwindigkeit messen | to measure the speed | سرعت را اندازه گرفتن
+einen Engpass beseitigen | to remove a bottleneck | گلوگاه را برطرف کردن
+in der Luft hängen | to be up in the air | بلاتکلیف ماندن
+Kabelsalat | a tangle of cables | کلاف سردرگم سیم‌ها
+ein Funkloch | a dead spot | نقطه‌ی بدون آنتن
+im Schneckentempo | at a snail's pace | لاک‌پشتی
+Jetzt steht die Verbindung. | Now we're connected. | حالا وصل شد.
+Da kommt nichts an. | Nothing's getting through. | هیچ چیزی نمی‌رسد.
+den Wackelkandidaten austauschen | to replace the dodgy part | قطعه‌ی مشکوک را عوض کردن
+Das Gerät bekommt keine IP-Adresse. | The device isn't getting an IP address. | دستگاه آدرس IP نمی‌گیرد.
+DHCP verteilt die Adressen automatisch. | DHCP hands out addresses automatically. | ‏DHCP آدرس‌ها را خودکار تخصیص می‌دهد.
+Die Firewall blockiert diesen Port. | The firewall is blocking this port. | فایروال این پورت را مسدود کرده است.
+Im Obergeschoss ist das WLAN kaum zu gebrauchen. | The Wi-Fi is practically useless upstairs. | طبقه‌ی بالا وای‌فای تقریباً به‌دردنخور است.
+Ein Repeater könnte die Abdeckung verbessern. | A repeater could improve the coverage. | تقویت‌کننده می‌تواند پوشش را بهتر کند.
+Liegt das Problem am Anbieter oder an unserem Netz? | Is the problem with the provider or our network? | مشکل از ارائه‌دهنده است یا از شبکه‌ی خودمان؟
+Der Switch im Keller ist ausgefallen. | The switch in the basement has failed. | سوئیچ زیرزمین از کار افتاده است.
+TCP sorgt dafür, dass alle Pakete ankommen. | TCP makes sure all packets arrive. | ‏TCP تضمین می‌کند همه‌ی بسته‌ها برسند.
+Bei Videotelefonie ist eine niedrige Latenz wichtig. | Low latency matters for video calls. | در تماس تصویری تأخیر کم مهم است.
+Gäste bekommen ein eigenes, abgetrenntes WLAN. | Guests get their own separate Wi-Fi. | مهمان‌ها وای‌فای جداگانه‌ی خودشان را دارند.
+Zwei Geräte haben dieselbe Adresse. | Two devices have the same address. | دو دستگاه آدرس یکسان دارند.
+Zieh das Kabel raus und steck es wieder ein. | Unplug the cable and plug it back in. | کابل را دربیاور و دوباره بزن.
+Leuchtet die Lampe am Router grün oder rot? | Is the light on the router green or red? | چراغ روتر سبز است یا قرمز؟
+Über den Tunnel erreicht man das Firmennetz von zu Hause. | The tunnel lets you reach the company network from home. | از طریق تونل می‌شود از خانه به شبکه‌ی شرکت وصل شد.
+Um 18 Uhr ist die Leitung immer überlastet. | The line is always overloaded at six in the evening. | ساعت شش عصر خط همیشه شلوغ است.
+Wir brauchen mehr Anschlüsse im Büro. | We need more network sockets in the office. | در دفتر پریز شبکه‌ی بیشتری لازم داریم.
+Die Verbindung bricht alle paar Minuten ab. | The connection drops every few minutes. | اتصال هر چند دقیقه یک بار قطع می‌شود.
+die Netzwerkkarte | the network card | کارت شبکه
+Ohne Internet läuft hier gar nichts. | Nothing works here without the internet. | این‌جا بدون اینترنت هیچ کاری پیش نمی‌رود.

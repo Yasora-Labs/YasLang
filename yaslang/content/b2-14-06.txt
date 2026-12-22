@@ -1,0 +1,53 @@
+# Programmieren | Programming
+## C & C++ | C & C++
+der Zeiger | the pointer | اشاره‌گر
+die Speicheradresse | the memory address | آدرس حافظه
+der Stapelspeicher | the stack | حافظه‌ی پشته
+der Heap | the heap | حافظه‌ی هیپ
+die Headerdatei | the header file | فایل سرآیند
+das Speicherleck | the memory leak | نشت حافظه
+der Pufferüberlauf | the buffer overflow | سرریز بافر
+der Destruktor | the destructor | مخرب
+die Vorlage | the template | قالب
+der Linker | the linker | پیوندزن
+die Zugriffsverletzung | the access violation | خطای دسترسی غیرمجاز به حافظه
+Speicher dynamisch reservieren | to allocate memory dynamically | حافظه را به‌صورت پویا تخصیص دادن
+einen Zeiger dereferenzieren | to dereference a pointer | محتوای اشاره‌گر را خواندن
+die Objektdateien verlinken | to link the object files | فایل‌های شیء را به هم پیوند دادن
+eine Headerdatei einbinden | to include a header file | یک فایل سرآیند را ضمیمه کردن
+über die Arraygrenze hinausschreiben | to write past the end of the array | بیرون از محدوده‌ی آرایه نوشتن
+den Speicher wieder freigeben | to release the memory again | حافظه را دوباره آزاد کردن
+per Referenz übergeben | to pass by reference | با مرجع ارسال کردن
+per Wert übergeben | to pass by value | با مقدار ارسال کردن
+einen Operator überladen | to overload an operator | یک عملگر را سربارگذاری کردن
+mit Optimierungen übersetzen | to compile with optimisations | با بهینه‌سازی کامپایل کردن
+hardwarenah programmieren | to do low-level programming | نزدیک به سخت‌افزار برنامه نوشتن
+die Laufzeit verkürzen | to cut the running time | زمان اجرا را کم کردن
+ein Makro definieren | to define a macro | یک ماکرو تعریف کردن
+auf undefiniertes Verhalten stoßen | to run into undefined behaviour | به رفتار تعریف‌نشده برخوردن
+sich selbst ins Knie schießen | to shoot yourself in the foot | تیشه به ریشه‌ی خود زدن
+ein zweischneidiges Schwert | a double-edged sword | شمشیر دولبه
+Das kann ins Auge gehen. | That could backfire badly. | ممکن است کار دست آدم بدهد.
+Das Programm schmiert ab. | The program keeps crashing. | برنامه هنگ می‌کند و می‌پرد.
+die Nadel im Heuhaufen suchen | to look for a needle in a haystack | دنبال سوزن در انبار کاه گشتن
+Kleinvieh macht auch Mist. | Every little adds up. | قطره‌قطره جمع گردد وانگهی دریا شود.
+ein hartes Stück Arbeit | a hard slog | کاری طاقت‌فرسا
+In C musst du den Speicher selbst verwalten. | In C you have to manage memory yourself. | در زبان C باید خودت حافظه را مدیریت کنی.
+Jedem new sollte ein delete gegenüberstehen. | Every new should be matched by a delete. | برای هر new باید یک delete وجود داشته باشد.
+Smart Pointer nehmen dir diese Arbeit weitgehend ab. | Smart pointers do most of that work for you. | اشاره‌گرهای هوشمند بیشتر این کار را از دوشت برمی‌دارند.
+Der Zeiger zeigt auf bereits freigegebenen Speicher. | The pointer points to memory that's already been freed. | اشاره‌گر به حافظه‌ای اشاره می‌کند که قبلاً آزاد شده است.
+Das Programm stürzt mit einem Segmentation Fault ab. | The program crashes with a segmentation fault. | برنامه با خطای segmentation fault از کار می‌افتد.
+C++ ist schnell, aber nicht gerade anfängerfreundlich. | C++ is fast but not exactly beginner-friendly. | ‏C++ سریع است، ولی برای مبتدی‌ها چندان راحت نیست.
+Der Linker findet das Symbol nicht. | The linker can't find the symbol. | پیوندزن آن نماد را پیدا نمی‌کند.
+Ein String endet in C mit einem Nullzeichen. | A string in C ends with a null character. | رشته در C با نویسه‌ی تهی تمام می‌شود.
+Die Firmware wurde komplett in C geschrieben. | The firmware was written entirely in C. | کلِ فرم‌ور با C نوشته شده است.
+Lass den Code mal durch Valgrind laufen. | Run the code through Valgrind. | کد را یک بار با Valgrind بررسی کن.
+Initialisiere die Variable, bevor du sie liest. | Initialise the variable before you read it. | متغیر را قبل از خواندن مقداردهی کن.
+Auf dem Mikrocontroller ist jedes Byte kostbar. | Every byte counts on the microcontroller. | روی میکروکنترلر هر بایت ارزش دارد.
+Warum dauert das Übersetzen so lange? | Why does compiling take so long? | چرا کامپایل این‌قدر طول می‌کشد؟
+Die Standardbibliothek bietet fertige Container. | The standard library provides ready-made containers. | کتابخانه‌ی استاندارد ظرف‌های داده‌ی آماده دارد.
+Ein vergessenes Semikolon erzeugt manchmal kryptische Meldungen. | A missing semicolon sometimes produces cryptic messages. | یک نقطه‌ویرگولِ جاافتاده گاهی پیام‌های عجیبی تولید می‌کند.
+Der Code ist auf anderen Plattformen nicht portabel. | The code isn't portable to other platforms. | این کد روی پلتفرم‌های دیگر قابل‌حمل نیست.
+Wofür steht das Sternchen in dieser Deklaration? | What does the asterisk in this declaration stand for? | ستاره در این تعریف چه معنایی دارد؟
+der Präprozessor | the preprocessor | پیش‌پردازنده
+Zeiger machen vielen Einsteigern Angst. | Pointers scare a lot of beginners. | اشاره‌گرها خیلی از تازه‌کارها را می‌ترسانند.

@@ -1,0 +1,54 @@
+# Tiere | Animals
+## Vögel | Birds
+der Spatz | the sparrow | گنجشک
+die Taube | the pigeon | کبوتر
+die Amsel | the blackbird | توکا
+die Krähe | the crow | کلاغ
+der Adler | the eagle | عقاب
+die Eule | the owl | جغد
+der Storch | the stork | لک‌لک
+die Schwalbe | the swallow | پرستو
+die Nachtigall | the nightingale | بلبل
+der Schnabel | the beak | منقار
+die Feder | the feather | پر
+der Zugvogel | the migratory bird | پرنده‌ی مهاجر
+ein Nest bauen | to build a nest | لانه ساختن
+Eier ausbrüten | to hatch eggs | روی تخم خوابیدن و جوجه درآوردن
+in den Süden ziehen | to migrate south | به جنوب کوچ کردن
+die Flügel ausbreiten | to spread your wings | بال گشودن
+mit den Flügeln schlagen | to flap your wings | بال زدن
+Vögel beobachten | to watch birds | پرنده‌نگری کردن
+im Winter Vogelfutter aufhängen | to put out bird food in winter | زمستان برای پرنده‌ها دانه آویزان کردن
+nach Würmern picken | to peck for worms | دنبال کرم نوک زدن
+auf dem Ast sitzen | to sit on the branch | روی شاخه نشستن
+im Käfig halten | to keep in a cage | در قفس نگه داشتن
+die Küken aufziehen | to rear the chicks | جوجه‌ها را بزرگ کردن
+gegen die Scheibe fliegen | to fly into the window pane | به شیشه خوردن
+in Schwärmen auftreten | to appear in flocks | دسته‌دسته دیده شدن
+im Sturzflug herabschießen | to swoop down | شیرجه زدن به پایین
+Eine Schwalbe macht noch keinen Sommer. | One swallow doesn't make a summer. | با یک گل بهار نمی‌شود.
+zwei Fliegen mit einer Klappe schlagen | to kill two birds with one stone | با یک تیر دو نشان زدن
+der frühe Vogel | the early bird | آدم سحرخیز
+ein komischer Kauz | an odd character | آدم عجیب‌وغریب
+Reden, wie einem der Schnabel gewachsen ist. | To speak just as you please. | راحت و بی‌تکلف حرف زدن.
+Die Spatzen pfeifen es von den Dächern. | It's an open secret. | همه‌ی عالم خبر دارند.
+schimpfen wie ein Rohrspatz | to curse like a trooper | مدام بدوبیراه گفتن
+sich mit fremden Federn schmücken | to take credit for others' work | کار دیگران را به نام خود زدن
+Hörst du den Kuckuck rufen? | Can you hear the cuckoo calling? | صدای کوکو را می‌شنوی؟
+Die Vögel zwitschern schon um fünf Uhr. | The birds are already chirping at five. | پرنده‌ها از ساعت پنج جیک‌جیک می‌کنند.
+Unter dem Dach nisten Schwalben. | Swallows are nesting under the roof. | زیر سقف پرستوها لانه کرده‌اند.
+Ein Vogel ist aus dem Nest gefallen. | A bird has fallen out of the nest. | یک جوجه از لانه افتاده.
+Pinguine können nicht fliegen. | Penguins can't fly. | پنگوئن‌ها نمی‌توانند پرواز کنند.
+Der Papagei plappert alles nach. | The parrot repeats everything. | طوطی هر چه بشنود تکرار می‌کند.
+Die Möwe hat mir das Brötchen geklaut. | The seagull pinched my roll. | مرغ دریایی نانم را قاپید.
+Ein Specht hämmert gegen den Baumstamm. | A woodpecker is hammering at the tree trunk. | دارکوب دارد به تنه‌ی درخت نوک می‌کوبد.
+Am Teich schwimmen Enten und ein Schwan. | There are ducks and a swan swimming on the pond. | در برکه چند اردک و یک قو شنا می‌کنند.
+Flamingos sind wegen ihrer Nahrung rosa. | Flamingos are pink because of their food. | فلامینگوها به‌خاطر غذایشان صورتی‌اند.
+Der Falke wird oft zur Jagd abgerichtet. | Falcons are often trained for hunting. | شاهین را اغلب برای شکار تربیت می‌کنند.
+Ein Pfau schlägt ein Rad. | A peacock fans out its tail. | طاووس چتر می‌زند.
+Geier ernähren sich von Aas. | Vultures feed on carrion. | کرکس‌ها لاشه‌خوارند.
+Die Kraniche ziehen in Keilform. | Cranes fly in a V formation. | درناها به شکل هفت پرواز می‌کنند.
+Was für ein Vogel ist das da drüben? | What kind of bird is that over there? | آن پرنده‌ی آن‌طرف چیست؟
+Der Kanarienvogel singt den ganzen Morgen. | The canary sings all morning. | قناری تمام صبح آواز می‌خواند.
+Die Elster stiehlt angeblich glänzende Dinge. | Magpies supposedly steal shiny things. | می‌گویند زاغی چیزهای براق می‌دزدد.
+Störche kehren oft zum selben Nest zurück. | Storks often return to the same nest. | لک‌لک‌ها اغلب به همان لانه برمی‌گردند.

@@ -1,0 +1,45 @@
+# Dinge & Gegenstände | Everyday Objects
+## Dinge im Haus | Household Objects
+der Lichtschalter | the light switch | کلید برق
+die Steckdose | the socket | پریز برق
+das Verlängerungskabel | the extension lead | سیم سیار
+die Glühbirne | the light bulb | لامپ
+der Wäscheständer | the clothes horse | بند رخت ایستاده
+das Bügelbrett | the ironing board | میز اتو
+der Staubsauger | the vacuum cleaner | جاروبرقی
+die Fußmatte | the doormat | پادری
+der Rauchmelder | the smoke detector | دتکتور دود
+das Licht ausschalten | to switch off the light | چراغ را خاموش کردن
+die Vorhänge zuziehen | to draw the curtains | پرده‌ها را کشیدن
+die Wäsche aufhängen | to hang out the washing | لباس‌ها را پهن کردن
+ein Regal an die Wand montieren | to put up a shelf on the wall | قفسه به دیوار نصب کردن
+die Möbel umstellen | to rearrange the furniture | چیدمان وسایل را عوض کردن
+den Müll rausbringen | to take out the rubbish | آشغال را بیرون بردن
+die Bettwäsche wechseln | to change the bed linen | ملافه‌ها را عوض کردن
+ein Bild aufhängen | to hang a picture | تابلو آویزان کردن
+die Batterien wechseln | to replace the batteries | باتری‌ها را عوض کردن
+die Heizung aufdrehen | to turn up the heating | شوفاژ را زیاد کردن
+etwas an seinen Platz zurückstellen | to put something back where it belongs | چیزی را سر جایش گذاشتن
+der ganze Krempel | all that junk | این همه خرت‌وپرت
+reif für den Sperrmüll | fit only for the skip | به درد دور انداختن می‌خورد
+etwas in die Ecke pfeffern | to fling something into a corner | چیزی را پرت کردن گوشه‌ای
+alles kurz und klein schlagen | to smash everything to pieces | همه چیز را خرد و خاکشیر کردن
+Das Ding hat den Geist aufgegeben. | The thing has packed up. | این دستگاه دیگر از کار افتاد.
+Wo hast du das Zeug hingeräumt? | Where have you put all that stuff? | این وسایل را کجا گذاشته‌ای؟
+Die Sicherung ist schon wieder rausgeflogen. | The fuse has blown again. | فیوز دوباره پرید.
+Weißt du, wo die Ersatzbirnen liegen? | Do you know where the spare bulbs are? | می‌دانی لامپ‌های یدکی کجاست؟
+Der Staubsauger saugt nicht mehr richtig. | The vacuum cleaner has lost its suction. | جاروبرقی دیگر خوب مکش ندارد.
+Die Steckdose ist hinter dem Schrank versteckt. | The socket is hidden behind the cupboard. | پریز پشت کمد پنهان شده.
+Könntest du mir beim Aufhängen der Gardinen helfen? | Could you help me hang the net curtains? | می‌شود کمکم کنی پرده‌ی توری را آویزان کنم؟
+Die Fernbedienung ist bestimmt zwischen die Kissen gerutscht. | The remote has surely slipped down between the cushions. | کنترل حتماً لای کوسن‌ها افتاده.
+Der Rauchmelder piept, weil die Batterie leer ist. | The smoke alarm is beeping because the battery is flat. | دتکتور دود بوق می‌زند چون باتری‌اش تمام شده.
+Wir müssen dringend mal ausmisten. | We really need to have a clear-out. | باید حتماً وسایل اضافی را رد کنیم.
+Der Wasserhahn tropft die ganze Nacht. | The tap drips all night. | شیر آب تمام شب چکه می‌کند.
+Pass auf, das Kabel liegt mitten im Weg. | Watch out, the cable is right in the way. | مواظب باش، سیم درست سر راه است.
+Haben wir noch irgendwo eine Taschenlampe? | Have we still got a torch somewhere? | هنوز جایی چراغ‌قوه داریم؟
+Das Gerät ist noch unter Garantie. | The appliance is still under guarantee. | دستگاه هنوز گارانتی دارد.
+der Lappen | the cloth | دستمال نظافت
+das Schlüsselbrett | the key rack | جاکلیدی دیواری
+Stell die Vase bitte nicht so nah an den Rand. | Please don't put the vase so close to the edge. | لطفاً گلدان را این‌قدر لب میز نگذار.
+Die Uhr an der Wand geht zehn Minuten vor. | The clock on the wall is ten minutes fast. | ساعت دیواری ده دقیقه جلو است.
+In dieser Wohnung fehlt es an Stauraum. | This flat is short of storage space. | این خانه جای کافی برای وسایل ندارد.

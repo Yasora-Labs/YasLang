@@ -1,0 +1,51 @@
+# Programmieren | Programming
+## Java & Kotlin | Java & Kotlin
+die Klasse | the class | کلاس
+das Objekt | the object | شیء
+die Vererbung | the inheritance | وراثت
+die Kapselung | the encapsulation | کپسوله‌سازی
+der Konstruktor | the constructor | سازنده
+die Methode | the method | متد
+die Instanz | the instance | نمونه
+die Sichtbarkeit | the visibility | سطح دسترسی
+die virtuelle Maschine | the virtual machine | ماشین مجازی
+die Speicherbereinigung | the garbage collection | زباله‌روبی حافظه
+die Nullreferenz | the null reference | ارجاع تهی
+ein Objekt erzeugen | to create an object | یک شیء ساختن
+eine Methode überschreiben | to override a method | یک متد را بازنویسی کردن
+eine Methode überladen | to overload a method | یک متد را سربارگذاری کردن
+eine Schnittstelle implementieren | to implement an interface | یک اینترفیس را پیاده‌سازی کردن
+Daten kapseln | to encapsulate data | داده‌ها را کپسوله کردن
+eine Abhängigkeit injizieren | to inject a dependency | یک وابستگی را تزریق کردن
+das Projekt mit Gradle bauen | to build the project with Gradle | پروژه را با Gradle بیلد کردن
+eine Ausnahme werfen | to throw an exception | یک استثنا پرتاب کردن
+auf null prüfen | to check for null | تهی بودن را بررسی کردن
+den Stacktrace lesen | to read the stack trace | ردِ پشته را خواندن
+Speicher freigeben | to free up memory | حافظه را آزاد کردن
+eine statische Methode aufrufen | to call a static method | یک متد ایستا را صدا زدن
+die JVM konfigurieren | to configure the JVM | JVM را تنظیم کردن
+einen Thread starten | to start a thread | یک ریسه را راه انداختن
+viel Aufwand für wenig Ertrag | a lot of effort for little return | زحمت زیاد برای نتیجه‌ی کم
+mit Kanonen auf Spatzen schießen | to use a sledgehammer to crack a nut | برای کار کوچک لشکرکشی کردن
+alte Hasen | old hands | کهنه‌کارها
+Das ist der reinste Boilerplate. | That's pure boilerplate. | همه‌اش کدِ تکراریِ قالبی است.
+über den Tellerrand schauen | to look beyond your own patch | فراتر از دایره‌ی خود را دیدن
+Schon wieder eine NullPointerException! | Yet another NullPointerException! | باز هم NullPointerException!
+Kotlin ist vollständig mit Java kompatibel. | Kotlin is fully interoperable with Java. | کاتلین کاملاً با جاوا سازگار است.
+In Kotlin muss man nullbare Typen ausdrücklich kennzeichnen. | In Kotlin you have to mark nullable types explicitly. | در کاتلین نوع‌های تهی‌پذیر را باید صریحاً مشخص کرد.
+Eine Klasse kann nur von einer einzigen Klasse erben. | A class can only extend a single class. | هر کلاس فقط می‌تواند از یک کلاس ارث ببرد.
+Mach das Feld privat und biete einen Getter an. | Make the field private and provide a getter. | فیلد را خصوصی کن و برایش getter بگذار.
+Die Data Class erspart uns viel Schreibarbeit. | The data class saves us a lot of typing. | data class کلی از کدنویسیِ تکراری راحتمان می‌کند.
+Wir pflegen noch eine alte Java-Anwendung. | We're still maintaining an old Java application. | ما هنوز یک برنامه‌ی قدیمی جاوا را نگه‌داری می‌کنیم.
+Die Anwendung braucht ewig zum Hochfahren. | The application takes forever to start up. | بالا آمدن برنامه یک عمر طول می‌کشد.
+Der Garbage Collector läuft ständig. | The garbage collector is running constantly. | زباله‌روب مدام در حال کار است.
+Nutzt ihr Spring Boot im Backend? | Do you use Spring Boot in the backend? | در بک‌اند از Spring Boot استفاده می‌کنید؟
+Coroutinen machen nebenläufigen Code übersichtlicher. | Coroutines make concurrent code clearer. | کوروتین‌ها کد هم‌روند را خواناتر می‌کنند.
+Ein String ist in Java unveränderlich. | A string is immutable in Java. | رشته در جاوا تغییرناپذیر است.
+Vergleiche Strings mit equals, nicht mit zwei Gleichheitszeichen. | Compare strings with equals, not with double equals. | رشته‌ها را با equals مقایسه کن، نه با دو مساوی.
+Von der abstrakten Klasse lässt sich keine Instanz erzeugen. | You can't instantiate the abstract class. | از کلاس انتزاعی نمی‌شود نمونه ساخت.
+Die IDE generiert dir den Konstruktor automatisch. | The IDE will generate the constructor for you. | محیط توسعه سازنده را خودش برایت تولید می‌کند.
+Welches JDK ist auf deinem Rechner eingerichtet? | Which JDK is set up on your machine? | روی کامپیوترت کدام JDK نصب شده است؟
+Die Lambda-Ausdrücke haben den Code deutlich verschlankt. | The lambda expressions have slimmed the code down considerably. | عبارت‌های لامبدا کد را خیلی جمع‌وجورتر کرده‌اند.
+Statisch typisierte Sprachen verzeihen weniger. | Statically typed languages are less forgiving. | زبان‌های دارای نوع‌دهی ایستا سخت‌گیرترند.
+der Bytecode | the bytecode | بایت‌کد

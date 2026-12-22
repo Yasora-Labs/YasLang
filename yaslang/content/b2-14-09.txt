@@ -1,0 +1,48 @@
+# Programmieren | Programming
+## SQL & Datenbanken | SQL & Databases
+die Spalte | the column | ستون
+der Datensatz | the record | رکورد
+der Primärschlüssel | the primary key | کلید اصلی
+der Fremdschlüssel | the foreign key | کلید خارجی
+die Abfrage | the query | کوئری
+der Index | the index | ایندکس
+die Transaktion | the transaction | تراکنش
+die Ansicht (View) | the database view | ویو
+die Normalisierung | the normalisation | نرمال‌سازی
+eine Abfrage ausführen | to execute a query | یک کوئری اجرا کردن
+Datensätze einfügen | to insert records | رکورد درج کردن
+Zeilen aktualisieren | to update rows | ردیف‌ها را به‌روزرسانی کردن
+zwei Tabellen verknüpfen | to join two tables | دو جدول را به هم وصل کردن
+nach Datum sortieren | to sort by date | بر اساس تاریخ مرتب کردن
+die Ergebnisse filtern | to filter the results | نتایج را فیلتر کردن
+nach Kunden gruppieren | to group by customer | بر اساس مشتری گروه‌بندی کردن
+eine Transaktion zurückrollen | to roll back a transaction | یک تراکنش را برگرداندن
+die Änderungen festschreiben | to commit the changes | تغییرات را ثبت نهایی کردن
+einen Index anlegen | to create an index | یک ایندکس ساختن
+die Daten migrieren | to migrate the data | داده‌ها را منتقل کردن
+die Datenbank wiederherstellen | to restore the database | پایگاه داده را بازیابی کردن
+ein Datenbankschema entwerfen | to design a database schema | ساختار پایگاه داده را طراحی کردن
+Duplikate bereinigen | to clean out duplicates | داده‌های تکراری را پاک کردن
+ins Leere laufen | to come up empty | دست خالی برگشتن
+Weg ist weg. | Once it's gone, it's gone. | رفت که رفت.
+Da schrillen bei mir die Alarmglocken. | That sets alarm bells ringing for me. | این برایم زنگ خطر است.
+Schwein gehabt! | That was a lucky escape! | شانس آوردیم!
+Vergiss bloß die WHERE-Klausel nicht! | Whatever you do, don't forget the WHERE clause! | مبادا شرط WHERE را فراموش کنی!
+Wie viele Zeilen liefert die Abfrage zurück? | How many rows does the query return? | کوئری چند ردیف برمی‌گرداند؟
+Ohne Index muss die ganze Tabelle durchsucht werden. | Without an index the whole table has to be scanned. | بدون ایندکس باید کلِ جدول جست‌وجو شود.
+Ein LEFT JOIN behält alle Zeilen der linken Tabelle. | A left join keeps all the rows of the left table. | ‏LEFT JOIN همه‌ی ردیف‌های جدول سمت چپ را نگه می‌دارد.
+Diese Abfrage braucht fast eine Minute. | This query takes almost a minute. | این کوئری نزدیک یک دقیقه طول می‌کشد.
+Schau dir den Ausführungsplan an. | Take a look at the execution plan. | طرح اجرای کوئری را نگاه کن.
+Benutze Parameter, um SQL-Injection zu verhindern. | Use parameters to prevent SQL injection. | برای جلوگیری از تزریق SQL از پارامتر استفاده کن.
+Ist NULL dasselbe wie ein leerer Text? | Is NULL the same as an empty string? | ‏NULL همان رشته‌ی خالی است؟
+Wurde das Backup jemals testweise eingespielt? | Has anyone ever tried restoring the backup? | تا حالا بازیابی نسخه‌ی پشتیبان را امتحان کرده‌اید؟
+Teste das Skript erst auf der Testdatenbank. | Test the script on the test database first. | اول اسکریپت را روی پایگاه داده‌ی آزمایشی امتحان کن.
+Für diesen Zweck reicht SQLite völlig aus. | SQLite is perfectly adequate for this. | برای این کار SQLite کاملاً کافی است.
+Eine relationale Datenbank passt hier besser als eine dokumentenorientierte. | A relational database fits better here than a document store. | این‌جا پایگاه داده‌ی رابطه‌ای از نوع سندمحور مناسب‌تر است.
+Die Tabelle wächst jeden Tag um tausende Einträge. | The table grows by thousands of entries every day. | جدول هر روز هزاران ردیف بزرگ‌تر می‌شود.
+Die Verbindung zur Datenbank wurde abgelehnt. | The database connection was refused. | اتصال به پایگاه داده رد شد.
+Die E-Mail-Adresse muss eindeutig sein. | The email address has to be unique. | آدرس ایمیل باید یکتا باشد.
+Du fragst in der Schleife jedes Mal einzeln ab. | You're querying one at a time inside the loop. | داخل حلقه هر بار جداگانه کوئری می‌زنی.
+Zähl mir bitte die offenen Bestellungen pro Monat. | Please count the open orders per month for me. | لطفاً سفارش‌های باز را به تفکیک ماه برایم بشمار.
+die gespeicherte Prozedur | the stored procedure | رویه‌ی ذخیره‌شده
+Ich brauche nur Lesezugriff auf die Datenbank. | I only need read access to the database. | فقط دسترسی خواندن به پایگاه داده لازم دارم.

@@ -1,0 +1,50 @@
+# Programmieren | Programming
+## Grundbegriffe des Programmierens | Programming Basics
+die Variable | the variable | متغیر
+die Schleife | the loop | حلقه
+die Funktion | the function | تابع
+der Parameter | the parameter | پارامتر
+der Rückgabewert | the return value | مقدار بازگشتی
+der Datentyp | the data type | نوع داده
+die Zeichenkette | the string | رشته
+die Anweisung | the statement | دستور
+der Quellcode | the source code | کد منبع
+die Entwicklungsumgebung | the development environment | محیط توسعه
+eine Variable deklarieren | to declare a variable | یک متغیر تعریف کردن
+einen Wert zuweisen | to assign a value | مقدار دادن
+eine Funktion aufrufen | to call a function | یک تابع را صدا زدن
+ein Programm ausführen | to run a program | یک برنامه را اجرا کردن
+den Code kompilieren | to compile the code | کد را کامپایل کردن
+über ein Array iterieren | to iterate over an array | روی آرایه پیمایش کردن
+die Schleife abbrechen | to break out of the loop | از حلقه بیرون آمدن
+zwei Strings verketten | to concatenate two strings | دو رشته را به هم چسباندن
+eine Eingabe einlesen | to read an input | ورودی را خواندن
+das Ergebnis ausgeben | to print the result | نتیجه را چاپ کردن
+den Code auskommentieren | to comment out the code | کد را کامنت کردن
+die Logik nachvollziehen | to follow the logic | منطق را دنبال کردن
+ein Problem in Teilschritte zerlegen | to break a problem into steps | مسئله را به چند مرحله شکستن
+sich in eine Sprache einarbeiten | to get up to speed with a language | با یک زبان برنامه‌نویسی راه افتادن
+den Wald vor lauter Bäumen nicht sehen | to not see the wood for the trees | آن‌قدر غرق جزئیات بودن که کلِ ماجرا را ندیدن
+Übung macht den Meister. | Practice makes perfect. | کار نیکو کردن از پر کردن است.
+bei null anfangen | to start from scratch | از صفر شروع کردن
+Das ist kein Hexenwerk. | It's not rocket science. | کار شاقی نیست.
+Das läuft wie am Schnürchen. | It's running like clockwork. | مثل ساعت کار می‌کند.
+Was macht diese Zeile genau? | What exactly does this line do? | این خط دقیقاً چه کار می‌کند؟
+Die Variable ist außerhalb dieses Blocks nicht sichtbar. | The variable isn't visible outside this block. | این متغیر بیرون از این بلوک دیده نمی‌شود.
+Du hast eine Endlosschleife gebaut. | You've built an infinite loop. | یک حلقه‌ی بی‌نهایت درست کرده‌ای.
+Hier fehlt eine schließende Klammer. | There's a closing bracket missing here. | این‌جا یک پرانتز بسته کم است.
+Die Funktion sollte nur eine Aufgabe erledigen. | The function should do only one thing. | این تابع باید فقط یک کار انجام بدهد.
+Gib den Variablen sprechende Namen. | Give your variables meaningful names. | برای متغیرها اسم‌های گویا بگذار.
+Der Index beginnt bei null. | The index starts at zero. | اندیس از صفر شروع می‌شود.
+Welche Programmiersprache würdest du Anfängern empfehlen? | Which programming language would you recommend to beginners? | کدام زبان برنامه‌نویسی را به مبتدی‌ها پیشنهاد می‌کنی؟
+Ich habe mir das Programmieren selbst beigebracht. | I taught myself to program. | برنامه‌نویسی را خودم یاد گرفته‌ام.
+Kannst du mir Rekursion an einem Beispiel erklären? | Can you explain recursion to me with an example? | می‌توانی بازگشت را با یک مثال برایم توضیح بدهی؟
+Der Compiler meldet einen Syntaxfehler. | The compiler is reporting a syntax error. | کامپایلر خطای نحوی می‌دهد.
+Am Anfang sieht alles komplizierter aus, als es ist. | At first everything looks more complicated than it is. | اولش همه‌چیز پیچیده‌تر از چیزی که هست به نظر می‌رسد.
+Die Konstante darf nicht nachträglich geändert werden. | The constant mustn't be changed afterwards. | ثابت را نباید بعداً تغییر داد.
+Ist die Bedingung erfüllt, wird dieser Zweig ausgeführt. | If the condition is met, this branch is executed. | اگر شرط برقرار باشد، این شاخه اجرا می‌شود.
+Lies die Fehlermeldung erst mal in Ruhe durch. | First read the error message through calmly. | اول پیام خطا را با حوصله بخوان.
+Schreib dir den Ablauf zuerst in Pseudocode auf. | Write the steps down in pseudocode first. | اول مراحل کار را به شبه‌کد بنویس.
+Ohne die passende Bibliothek müsste man alles selbst schreiben. | Without the right library you'd have to write everything yourself. | بدون کتابخانه‌ی مناسب باید همه‌چیز را خودت بنویسی.
+die Syntax | the syntax | نحو (syntax)
+eine Bedingung verschachteln | to nest a condition | شرط تودرتو نوشتن

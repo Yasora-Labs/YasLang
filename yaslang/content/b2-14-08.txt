@@ -1,0 +1,50 @@
+# Programmieren | Programming
+## Swift & iOS | Swift & iOS
+die App | the app | اپ
+die Ansicht | the view | نما
+der Simulator | the simulator | شبیه‌ساز
+das Optional | the optional | مقدار اختیاری (optional)
+das Entwicklerkonto | the developer account | حساب توسعه‌دهنده
+die Berechtigung | the permission | مجوز دسترسی
+die Benutzeroberfläche | the user interface | رابط کاربری
+die Prüfrichtlinie | the review guideline | دستورالعمل بازبینی
+die Closure | the closure | کلوژر
+ein Optional entpacken | to unwrap an optional | مقدار optional را باز کردن
+eine App im Simulator testen | to test an app in the simulator | اپ را در شبیه‌ساز آزمایش کردن
+die App im App Store einreichen | to submit the app to the App Store | اپ را برای App Store ارسال کردن
+eine Ansicht anpassen | to customise a view | یک نما را سفارشی کردن
+zur nächsten Ansicht navigieren | to navigate to the next screen | به صفحه‌ی بعد رفتن
+den Zugriff auf die Kamera anfragen | to request camera access | اجازه‌ی دسترسی به دوربین خواستن
+Daten lokal speichern | to store data locally | داده‌ها را محلی ذخیره کردن
+den Hauptthread blockieren | to block the main thread | ریسه‌ی اصلی را مسدود کردن
+ein Gerät für Tests registrieren | to register a device for testing | یک دستگاه را برای تست ثبت کردن
+eine Betaversion verteilen | to distribute a beta | نسخه‌ی آزمایشی پخش کردن
+die Oberfläche deklarativ beschreiben | to describe the UI declaratively | رابط کاربری را اعلانی توصیف کردن
+ein Zertifikat erneuern | to renew a certificate | یک گواهی را تمدید کردن
+den Dunkelmodus unterstützen | to support dark mode | از حالت تاریک پشتیبانی کردن
+Auslöser für Haptik einbauen | to add haptic feedback | بازخورد لرزشی اضافه کردن
+grünes Licht bekommen | to get the green light | چراغ سبز گرفتن
+Da heißt es Daumen drücken. | Time to keep our fingers crossed. | حالا باید دعا کنیم.
+pingelig sein | to be picky | وسواسی و سخت‌گیر بودن
+auf den letzten Drücker | at the last minute | دقیقه‌ی نود
+ein Dorn im Auge sein | to be a thorn in one's side | خارِ چشم بودن
+Das sieht schick aus. | That looks slick. | خیلی شیک شده.
+Die App wurde bei der Prüfung abgelehnt. | The app was rejected in review. | اپ در بازبینی رد شد.
+Xcode meldet ein Problem mit dem Bereitstellungsprofil. | Xcode is reporting a provisioning profile problem. | ‏Xcode از پروفایل توزیع ایراد می‌گیرد.
+SwiftUI aktualisiert die Ansicht, sobald sich der Zustand ändert. | SwiftUI updates the view as soon as the state changes. | با تغییر وضعیت، SwiftUI خودش نما را به‌روز می‌کند.
+Vermeide das erzwungene Entpacken mit dem Ausrufezeichen. | Avoid force-unwrapping with the exclamation mark. | از باز کردن اجباری با علامت تعجب پرهیز کن.
+Welche iOS-Version soll mindestens unterstützt werden? | What's the minimum iOS version to support? | حداقل از کدام نسخه‌ی iOS باید پشتیبانی شود؟
+Ohne Mac kannst du kaum für das iPhone entwickeln. | You can hardly develop for the iPhone without a Mac. | بدون مک به‌سختی می‌شود برای آیفون برنامه نوشت.
+Auf dem echten Gerät sieht das Layout anders aus. | The layout looks different on a real device. | روی دستگاه واقعی چیدمان فرق می‌کند.
+Die Liste ruckelt beim Scrollen. | The list stutters when you scroll. | لیست موقع اسکرول گیر می‌کند.
+Strukturen werden beim Übergeben kopiert, Klassen nicht. | Structs are copied when passed, classes aren't. | ساختارها موقع ارسال کپی می‌شوند، ولی کلاس‌ها نه.
+Ein starker Referenzzyklus führt zu einem Speicherleck. | A strong reference cycle leads to a memory leak. | چرخه‌ی ارجاع قوی باعث نشت حافظه می‌شود.
+Begründe in der Info-Datei, wozu du den Standort brauchst. | Explain in the Info file why you need the location. | در فایل Info توضیح بده موقعیت مکانی را برای چه می‌خواهی.
+Die Vorschau lädt schon wieder nicht. | The preview isn't loading again. | پیش‌نمایش باز هم بالا نمی‌آید.
+Das Update steht seit gestern im Store. | The update has been in the store since yesterday. | آپدیت از دیروز در فروشگاه موجود است.
+Objective-C trifft man fast nur noch in Altprojekten an. | You mostly only come across Objective-C in legacy projects these days. | ‏Objective-C را دیگر تقریباً فقط در پروژه‌های قدیمی می‌بینی.
+Prüf bitte, ob die Schriftgröße auch bei großen Einstellungen lesbar bleibt. | Please check the text stays readable at large size settings. | لطفاً ببین با اندازه‌ی قلم بزرگ هم متن خوانا می‌ماند یا نه.
+Für In-App-Käufe gelten eigene Regeln. | In-app purchases have their own rules. | خرید درون‌برنامه‌ای قواعد خودش را دارد.
+die Eigenschaft beobachten | to observe a property | تغییرات یک ویژگی را زیر نظر گرفتن
+Hast du die App schon auf dem iPad ausprobiert? | Have you tried the app on an iPad yet? | اپ را روی آیپد امتحان کرده‌ای؟
+Die Prüfung dauert meist ein bis zwei Tage. | Review usually takes a day or two. | بازبینی معمولاً یکی دو روز طول می‌کشد.

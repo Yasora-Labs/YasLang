@@ -1,0 +1,55 @@
+# Tiere | Animals
+## Insekten & Spinnen | Insects & Spiders
+das Insekt | the insect | حشره
+die Biene | the bee | زنبور عسل
+die Wespe | the wasp | زنبور معمولی
+die Hummel | the bumblebee | زنبور مخملی
+die Mücke | the mosquito | پشه
+die Ameise | the ant | مورچه
+der Schmetterling | the butterfly | پروانه
+die Raupe | the caterpillar | کرم پروانه
+die Zecke | the tick | کنه
+die Motte | the moth | بید
+die Kakerlake | the cockroach | سوسک حمام
+das Spinnennetz | the spider's web | تار عنکبوت
+von einer Wespe gestochen werden | to get stung by a wasp | از زنبور نیش خوردن
+eine Zecke entfernen | to remove a tick | کنه را بیرون کشیدن
+eine Fliege verscheuchen | to shoo away a fly | مگس پراندن
+ein Fliegengitter anbringen | to fit a fly screen | توری پنجره نصب کردن
+Mückenspray auftragen | to apply mosquito repellent | اسپری ضدپشه زدن
+Ungeziefer bekämpfen | to control pests | با آفات مبارزه کردن
+den Kammerjäger rufen | to call the pest controller | سم‌پاش خبر کردن
+ein Netz spinnen | to spin a web | تار تنیدن
+Blüten bestäuben | to pollinate flowers | گل‌ها را گرده‌افشانی کردن
+Nektar sammeln | to collect nectar | شهد جمع کردن
+sich verpuppen | to pupate | پیله بستن
+aus dem Kokon schlüpfen | to emerge from the cocoon | از پیله بیرون آمدن
+am Stich kratzen | to scratch the bite | جای نیش را خاراندن
+Bienen züchten | to keep bees | زنبورداری کردن
+Hummeln im Hintern haben | to have ants in your pants | آرام و قرار نداشتن
+fleißig wie eine Biene | busy as a bee | مثل مورچه پرکار
+die Mücke machen | to scram | جیم زدن
+in ein Wespennest stechen | to stir up a hornets' nest | دست در لانه‌ی زنبور کردن
+keiner Fliege etwas zuleide tun | to not hurt a fly | آزار به مورچه هم نرساندن
+Spinnst du? | Are you out of your mind? | زده به سرت؟
+die Flatter machen | to clear off | فلنگ را بستن
+Mich hat heute Nacht eine Mücke wachgehalten. | A mosquito kept me awake last night. | دیشب یک پشه نگذاشت بخوابم.
+Im Schlafzimmer sitzt eine riesige Spinne. | There's a huge spider in the bedroom. | یک عنکبوت گنده در اتاق‌خواب است.
+Kannst du sie bitte nach draußen bringen? | Can you take it outside, please? | می‌شود لطفاً ببریش بیرون؟
+Ich ekle mich vor Kakerlaken. | Cockroaches make my skin crawl. | از سوسک چندشم می‌شود.
+Die Ameisen haben den Zucker entdeckt. | The ants have found the sugar. | مورچه‌ها شکر را پیدا کرده‌اند.
+Ist jemand in der Familie gegen Bienenstiche allergisch? | Is anyone in the family allergic to bee stings? | کسی در خانواده به نیش زنبور حساسیت دارد؟
+Der Stich ist stark angeschwollen. | The sting has swollen up badly. | جای نیش خیلی ورم کرده.
+Zecken können Krankheiten übertragen. | Ticks can transmit diseases. | کنه می‌تواند بیماری منتقل کند.
+Ohne Bienen gäbe es viel weniger Obst. | Without bees there would be far less fruit. | بدون زنبورها میوه خیلی کمتر می‌شد.
+Spinnen haben acht Beine, Insekten sechs. | Spiders have eight legs, insects six. | عنکبوت هشت پا دارد و حشره شش پا.
+Die Grillen zirpen die ganze Nacht. | The crickets chirp all night. | جیرجیرک‌ها تمام شب می‌خوانند.
+Die Motten haben Löcher in den Pullover gefressen. | Moths have eaten holes in the jumper. | بید پلیور را سوراخ‌سوراخ کرده.
+Ein Marienkäfer soll Glück bringen. | A ladybird is said to bring luck. | می‌گویند کفشدوزک خوش‌یمن است.
+Heuschrecken können ganze Ernten vernichten. | Locusts can destroy entire harvests. | ملخ‌ها می‌توانند کل محصول را نابود کنند.
+Nicht alle Spinnen sind giftig für Menschen. | Not all spiders are dangerous to humans. | همه‌ی عنکبوت‌ها برای انسان سمی نیستند.
+Glühwürmchen leuchten an warmen Sommerabenden. | Fireflies glow on warm summer evenings. | کرم‌های شب‌تاب در شب‌های گرم تابستان می‌درخشند.
+Schlag nicht nach der Wespe! | Don't swat at the wasp! | زنبور را نزن!
+Die Libelle schwebt über dem Teich. | The dragonfly hovers over the pond. | سنجاقک بالای برکه در هوا ایستاده.
+In der Küche wimmelt es von Fruchtfliegen. | The kitchen is swarming with fruit flies. | آشپزخانه پر از مگس سرکه است.
+Die Bettwanzen sind schwer loszuwerden. | Bedbugs are hard to get rid of. | خلاص شدن از ساس سخت است.

@@ -1,0 +1,52 @@
+# IT, KI & SAP | IT, AI & SAP
+## Agile & Scrum | Agile & Scrum
+der Sprint | the sprint | اسپرینت
+das Backlog | the backlog | بک‌لاگ
+die User-Story | the user story | داستان کاربری
+der Product Owner | the product owner | مالک محصول
+der Scrum Master | the Scrum Master | اسکرام مستر
+die Retrospektive | the retrospective | جلسه‌ی بازنگری
+das Daily | the daily stand-up | جلسه‌ی روزانه
+das Sprint-Review | the sprint review | جلسه‌ی مرور اسپرینت
+das Inkrement | the increment | افزوده‌ی محصول
+das Hindernis | the impediment | مانع
+die Selbstorganisation | self-organisation | خودسازمان‌دهی
+den Sprint planen | to plan the sprint | اسپرینت را برنامه‌ریزی کردن
+das Backlog priorisieren | to prioritise the backlog | بک‌لاگ را اولویت‌بندی کردن
+Aufwände schätzen | to estimate effort | میزان کار را برآورد کردن
+eine Story übernehmen | to pick up a story | یک داستان کاربری را برداشتن
+die Story in Aufgaben herunterbrechen | to break the story into tasks | داستان را به کارهای کوچک‌تر شکستن
+Hindernisse aus dem Weg räumen | to clear impediments | موانع را از سر راه برداشتن
+in kurzen Zyklen liefern | to deliver in short cycles | در چرخه‌های کوتاه تحویل دادن
+Rückmeldung einholen | to gather feedback | بازخورد گرفتن
+das Sprintziel erreichen | to meet the sprint goal | به هدف اسپرینت رسیدن
+die Karte auf „Erledigt“ schieben | to move the card to Done | کارت را به ستون «انجام‌شده» بردن
+Verbesserungen vereinbaren | to agree on improvements | روی بهبودها توافق کردن
+die Arbeit im Fluss halten | to keep work flowing | جریان کار را روان نگه داشتن
+Zusagen einhalten | to keep commitments | به تعهدها پایبند ماندن
+auf Änderungen reagieren | to respond to change | به تغییرات واکنش نشان دادن
+den Rahmen sprengen | to go beyond the scope | از چارچوب بحث فراتر رفتن
+auf Kurs sein | to be on track | طبق برنامه پیش رفتن
+sich verzetteln | to spread yourself too thin | خود را درگیر هزار کار کردن
+Reden wir nicht um den heißen Brei herum. | Let's not beat about the bush. | حاشیه نرویم.
+etwas auf die lange Bank schieben | to put something off indefinitely | کاری را پشت گوش انداختن
+Butter bei die Fische! | Come on, spit it out! | رک و راست بگو!
+Woran arbeitest du heute? | What are you working on today? | امروز روی چه چیزی کار می‌کنی؟
+Ich bin blockiert, weil mir der Zugang fehlt. | I'm blocked because I don't have access. | گیر افتاده‌ام چون دسترسی ندارم.
+Das schaffen wir in diesem Sprint nicht mehr. | We won't manage that in this sprint. | این دیگر به این اسپرینت نمی‌رسد.
+Die Story ist noch nicht klar genug beschrieben. | The story isn't described clearly enough yet. | این داستان کاربری هنوز به اندازه‌ی کافی روشن نیست.
+Lass uns das nach dem Daily klären. | Let's sort that out after the stand-up. | بیا بعد از جلسه‌ی روزانه حلش کنیم.
+Was lief gut und was sollten wir ändern? | What went well and what should we change? | چه چیزی خوب پیش رفت و چه چیزی را باید عوض کنیم؟
+Wie viele Punkte würdet ihr dafür vergeben? | How many points would you give that? | چند امتیاز به این می‌دهید؟
+Die Anforderungen haben sich schon wieder geändert. | The requirements have changed yet again. | نیازمندی‌ها باز هم عوض شده‌اند.
+Das Team entscheidet selbst, wie es die Arbeit aufteilt. | The team decides for itself how to divide the work. | تیم خودش تصمیم می‌گیرد کار را چطور تقسیم کند.
+Agil heißt nicht, ohne Plan zu arbeiten. | Agile doesn't mean working without a plan. | چابک بودن به معنی کار بی‌برنامه نیست.
+Das Daily soll höchstens eine Viertelstunde dauern. | The stand-up should last no more than fifteen minutes. | جلسه‌ی روزانه نباید بیش از یک ربع طول بکشد.
+Wann gilt eine Aufgabe bei uns als fertig? | When do we consider a task done? | پیش ما کار کی تمام‌شده حساب می‌شود؟
+Wir haben uns für diesen Sprint zu viel vorgenommen. | We've taken on too much for this sprint. | برای این اسپرینت زیادی کار برداشته‌ایم.
+Am Freitag zeigen wir dem Kunden den Zwischenstand. | On Friday we'll show the client where we are. | جمعه وضعیت فعلی را به مشتری نشان می‌دهیم.
+Kanban kommt ohne feste Iterationen aus. | Kanban works without fixed iterations. | کانبان به دوره‌های ثابت نیاز ندارد.
+Das gehört ins Backlog, nicht in den laufenden Sprint. | That belongs in the backlog, not the current sprint. | این باید برود توی بک‌لاگ، نه اسپرینت جاری.
+das Scrum-Board | the Scrum board | برد اسکرام
+die laufende Arbeit begrenzen | to limit work in progress | تعداد کارهای در جریان را محدود کردن
+Braucht jemand Unterstützung? | Does anyone need a hand? | کسی کمک لازم دارد؟

@@ -1,0 +1,50 @@
+# Berufe & Branchen | Professions & Industries
+## Berufsbezeichnungen | Job Titles
+der Geschäftsführer | the managing director | مدیرعامل
+die Sachbearbeiterin | the clerk, case officer | کارشناس اداری
+der Steuerberater | the tax adviser | مشاور مالیاتی
+der Notar | the notary | سردفتر
+die Kinderpflegerin | the childcare assistant | کمک‌مربی کودک
+der Mechatroniker | the mechatronics technician | تکنسین مکاترونیک
+die Informatikerin | the computer scientist | متخصص کامپیوتر
+die Apothekerin | the pharmacist | داروساز
+der Physiotherapeut | the physiotherapist | فیزیوتراپیست
+die Dolmetscherin | the interpreter | مترجم شفاهی
+der Übersetzer | the translator | مترجم کتبی
+die Bibliothekarin | the librarian | کتابدار
+der Schornsteinfeger | the chimney sweep | دودکش‌پاک‌کن
+der Zahntechniker | the dental technician | تکنسین دندان‌سازی
+die Unternehmensberaterin | the management consultant | مشاور مدیریت
+der Sozialarbeiter | the social worker | مددکار اجتماعی
+als Angestellter arbeiten | to work as an employee | به‌صورت کارمند کار کردن
+freiberuflich tätig sein | to work freelance | آزادکار بودن
+einen Beruf ausüben | to practise a profession | شغلی داشتن
+sich zum Techniker ausbilden lassen | to train as a technician | دوره‌ی تکنسینی دیدن
+im öffentlichen Dienst sein | to be in the civil service | کارمند دولت بودن
+die Berufsbezeichnung angeben | to state one's job title | عنوان شغلی را ذکر کردن
+beruflich umsatteln | to switch careers | تغییر رشته‌ی شغلی دادن
+als Aushilfe jobben | to work as a temp | کارگر موقت بودن
+die Nachfolge antreten | to take over as successor | جانشین شدن
+eine leitende Position innehaben | to hold a senior position | سمت مدیریتی داشتن
+Er ist ein Hansdampf in allen Gassen. | He's a jack of all trades. | آچارفرانسه است.
+Sie ist ein alter Hase. | She's an old hand. | کهنه‌کار است.
+Ich bin das Mädchen für alles. | I'm the general dogsbody. | من همه‌کاره و هیچ‌کاره‌ام.
+Er ist nur ein kleines Rädchen im Getriebe. | He's just a small cog in the machine. | فقط یک مهره‌ی کوچک است.
+Sie ist vom Fach. | She's an expert in the field. | این‌کاره است.
+Er ist ein Grünschnabel. | He's a greenhorn. | هنوز دهنش بوی شیر می‌دهد.
+Die ist ein echter Workaholic. | She's a real workaholic. | معتاد کار است.
+Er ist die graue Eminenz im Haus. | He's the power behind the scenes. | همه‌کاره‌ی پشت‌پرده است.
+Was sind Sie von Beruf? | What do you do for a living? | شغلتان چیست؟
+Ich bin gelernte Bankkauffrau. | I trained as a bank clerk. | رشته‌ی کاری‌ام کارمندی بانک است.
+Er arbeitet als Krankenpfleger in Wien. | He works as a nurse in Vienna. | در وین پرستار است.
+In welcher Branche sind Sie tätig? | Which industry do you work in? | در چه صنعتی فعالیت می‌کنید؟
+Meine Schwester ist Richterin am Amtsgericht. | My sister is a judge at the local court. | خواهرم قاضی دادگاه محلی است.
+Mein Onkel war früher Bergmann. | My uncle used to be a miner. | عمویم قبلاً معدنچی بود.
+Sie will Pilotin werden. | She wants to become a pilot. | می‌خواهد خلبان شود.
+Der Titel klingt wichtiger, als der Job ist. | The title sounds grander than the job is. | عنوانش از خود کار دهن‌پرکن‌تر است.
+Ich bin derzeit zwischen zwei Jobs. | I'm between jobs at the moment. | فعلاً بین دو کار هستم.
+Wir suchen dringend einen Elektroniker. | We urgently need an electronics technician. | فوراً به یک تکنسین الکترونیک نیاز داریم.
+Er ist Beamter auf Lebenszeit. | He's a civil servant with tenure. | کارمند رسمی مادام‌العمر است.
+Ist dieser Abschluss in Deutschland anerkannt? | Is this qualification recognised in Germany? | این مدرک در آلمان معتبر است؟
+Die Vertretung übernimmt mein Stellvertreter. | My deputy is standing in. | معاونم به‌جایم کار را انجام می‌دهد.
+Sie hat sich zur Fachärztin weitergebildet. | She has gone on to qualify as a specialist. | تخصص پزشکی گرفته است.

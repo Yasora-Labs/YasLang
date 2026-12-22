@@ -1,0 +1,52 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Fotografie & Video | Photography & Video
+das Objektiv | the lens | لنز دوربین
+die Blende | the aperture | دیافراگم
+die Belichtungszeit | the exposure time | مدت نوردهی
+das Stativ | the tripod | سه‌پایه
+der Blitz | the flash | فلاش
+die Speicherkarte | the memory card | کارت حافظه
+der Bildausschnitt | the framing | کادر تصویر
+die Schärfentiefe | the depth of field | عمق میدان
+das Gegenlicht | backlight | ضدنور
+der Filter | the filter | فیلتر
+ein Foto machen | to take a photo | عکس گرفتن
+scharf stellen | to focus | فوکوس کردن
+das Bild zuschneiden | to crop the picture | عکس را برش دادن
+Fotos bearbeiten | to edit photos | عکس‌ها را ویرایش کردن
+ein Video schneiden | to edit a video | ویدیو را تدوین کردن
+die Helligkeit anpassen | to adjust the brightness | روشنایی را تنظیم کردن
+Bilder entwickeln lassen | to have photos developed | دادن عکس برای ظهور و چاپ
+den richtigen Moment erwischen | to catch the right moment | لحظه‌ی مناسب را شکار کردن
+die Kamera ruhig halten | to hold the camera steady | دوربین را بدون لرزش نگه داشتن
+eine Drohne fliegen lassen | to fly a drone | پهپاد پرواز دادن
+Daten sichern | to back up data | از داده‌ها نسخه‌ی پشتیبان گرفتن
+den Ton aufnehmen | to record the sound | صدا را ضبط کردن
+ein Fotoalbum anlegen | to make a photo album | آلبوم عکس درست کردن
+in den Kasten bekommen | to get the shot in the can | برداشت را با موفقیت ثبت کردن
+wie aus dem Ei gepellt aussehen | to look immaculate | شیک و اتوکشیده بودن
+Bitte lächeln! | Smile, please! | لبخند بزنید!
+Das Bild ist total verwackelt. | The picture's completely shaky. | عکس کاملاً تار و لرزیده شده.
+Du siehst wie gemalt aus. | You look as pretty as a picture. | مثل تابلوی نقاشی شده‌ای.
+Ich bin überhaupt nicht fotogen. | I'm not photogenic at all. | من اصلاً خوش‌عکس نیستم.
+im Bilde sein | to be in the picture | در جریان بودن
+ein Schnappschuss | a snapshot | عکس یهویی
+Könnten Sie ein Foto von uns machen? | Could you take a photo of us? | می‌شود یک عکس از ما بگیرید؟
+Einfach hier draufdrücken. | Just press here. | کافی است همین‌جا را فشار بدهید.
+Rückt ein bisschen näher zusammen. | Move in a bit closer together. | کمی به هم نزدیک‌تر شوید.
+Du hast mir den Kopf abgeschnitten. | You've cut my head off. | سرم را از کادر انداخته‌ای.
+Das Licht am Abend ist am schönsten. | The evening light is the most beautiful. | نور دم غروب از همه قشنگ‌تر است.
+Mein Akku ist gleich leer. | My battery's about to die. | باتری‌ام دارد تمام می‌شود.
+Schick mir doch die Bilder von gestern. | Send me yesterday's pictures, will you? | عکس‌های دیروز را برایم بفرست دیگه.
+Ohne meine Zustimmung wird das nicht veröffentlicht. | That's not to be published without my consent. | بدون رضایت من نباید منتشر شود.
+Die Farben wirken auf dem Ausdruck ganz anders. | The colours look quite different on the print. | رنگ‌ها روی نسخه‌ی چاپی خیلی فرق دارند.
+Ich filme lieber im Querformat. | I prefer filming in landscape. | ترجیح می‌دهم افقی فیلم بگیرم.
+die Spiegelreflexkamera | the SLR camera | دوربین تک‌لنزی انعکاسی
+das Weitwinkelobjektiv | the wide-angle lens | لنز واید
+das Passfoto | the passport photo | عکس پاسپورتی
+der Selbstauslöser | the self-timer | تایمر دوربین
+die Zeitrafferaufnahme | the time-lapse | تصویربرداری تایم‌لپس
+der Weißabgleich | the white balance | تنظیم تراز سفیدی
+heranzoomen | to zoom in | زوم کردن
+ein Motiv suchen | to look for a subject | دنبال سوژه گشتن
+rote Augen entfernen | to remove red-eye | قرمزی چشم را برطرف کردن

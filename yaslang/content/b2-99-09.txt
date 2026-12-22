@@ -1,0 +1,74 @@
+# Berufe & Branchen | Professions & Industries
+## Berufsbezeichnungen | Job Titles
+der Verfahrensmechaniker | the process mechanic | مکانیک فرایند تولید
+die Mediengestalterin | the media designer | طراح رسانه (زن)
+der Gebäudereiniger | the building cleaner | نظافتچی تخصصی ساختمان
+# Behörden, Geld & Recht | Offices, Money & Law
+## Versicherungen | Insurance
+die Wartezeit bis zum Versicherungsschutz | the waiting period before cover starts | دوره‌ی انتظار تا شروع پوشش بیمه
+einen Schadensfall dokumentieren | to document a claim incident | مستند کردن حادثه‌ی بیمه‌ای
+Ist Glasbruch in meinem Tarif mitversichert? | Is broken glass covered by my plan? | شکستن شیشه هم در طرح من پوشش دارد؟
+## Verträge & Rechte | Contracts & Rights
+die salvatorische Klausel | the severability clause | بند تفکیک‌پذیری قرارداد
+eine Frist verstreichen lassen | to let a deadline lapse | مهلتی را از دست دادن
+Diese Klausel benachteiligt mich unangemessen. | This clause puts me at an unfair disadvantage. | این بند به‌طور غیرمنصفانه به ضرر من است.
+Ich behalte mir rechtliche Schritte vor. | I reserve the right to take legal action. | حق اقدام قانونی را برای خودم محفوظ می‌دارم.
+# Gesellschaft & Welt | Society & World
+## Nachrichten & Medien | News & Media
+die Pressemitteilung dementiert das Gerücht | the press release denies the rumour | بیانیه‌ی مطبوعاتی شایعه را تکذیب می‌کند
+eine Meldung gegenprüfen | to cross-check a news item | راستی‌آزمایی متقابل یک خبر
+Der Sender berichtet live vom Unglücksort. | The station is reporting live from the scene of the accident. | شبکه از محل حادثه زنده گزارش می‌دهد.
+## Religion & Werte | Religion & Values
+die Gewissensfreiheit | the freedom of conscience | آزادی وجدان
+ein Gelübde ablegen | to take a vow | نذر یا پیمان مقدس بستن
+Über Glaubensfragen lässt sich schwer streiten. | Questions of faith are hard to argue about. | درباره‌ی مسائل ایمانی سخت می‌شود بحث کرد.
+# Lernen & Wissenschaft | Study & Science
+## Forschung & Fachtexte | Research & Academic Writing
+die Forschungslücke | the research gap | خلأ پژوهشی
+einen Befund einordnen | to put a finding into context | جایگاه یک یافته را مشخص کردن
+Quellen sauber zitieren | to cite sources properly | ارجاع دقیق به منابع دادن
+Die Ergebnisse sind nur bedingt übertragbar. | The results can only be generalised to a limited extent. | نتایج فقط تا حدی قابل تعمیم‌اند.
+Der Aufsatz wurde noch nicht begutachtet. | The paper hasn't been peer-reviewed yet. | مقاله هنوز داوری نشده است.
+Im Folgenden wird die Methodik erläutert. | The methodology is explained below. | در ادامه روش‌شناسی توضیح داده می‌شود.
+Korrelation bedeutet noch lange nicht Kausalität. | Correlation is far from meaning causation. | همبستگی به هیچ وجه به معنی علیت نیست.
+die Versuchsanordnung | the experimental setup | چیدمان آزمایش
+# Diskutieren & Vortragen | Discussing & Presenting
+## Debatten & Streitgespräche | Debates
+die Redezeitbegrenzung | the speaking-time limit | محدودیت زمان صحبت
+der Zwischenruf | the heckle | پریدن وسط حرف از میان جمع
+auf die Sachebene zurückkehren | to get back to the facts | به اصل موضوع برگشتن
+jemanden in die Enge treiben | to back someone into a corner | کسی را در تنگنا گذاشتن
+Das ist ein Angriff auf die Person, nicht auf die Sache. | That's an attack on the person, not the point. | این حمله به شخص است، نه به موضوع.
+Da vergleichen Sie Äpfel mit Birnen. | You're comparing apples and oranges there. | دارید دو چیز کاملاً بی‌ربط را مقایسه می‌کنید.
+Diese Zahl ist aus dem Zusammenhang gerissen. | That figure has been taken out of context. | این عدد از متنش جدا شده است.
+Genau an diesem Punkt widerspreche ich Ihnen. | This is exactly where I disagree with you. | دقیقاً همین‌جا با شما مخالفم.
+Die Beweislast liegt bei Ihnen. | The burden of proof is on you. | بار اثبات بر عهده‌ی شماست.
+Ich lasse diesen Vorwurf so nicht stehen. | I can't let that accusation stand. | نمی‌توانم این اتهام را بی‌جواب بگذارم.
+Bleiben wir bitte beim Thema. | Let's stick to the subject, please. | لطفاً از موضوع خارج نشویم.
+Das Publikum darf jetzt abstimmen. | The audience may now vote. | حالا حاضران می‌توانند رأی بدهند.
+der Schlagabtausch | the heated exchange | بگومگوی تند
+## Offizielle Reden | Formal Speeches
+der Ehrenpreisträger | the honorary award winner | برنده‌ی جایزه‌ی افتخاری
+die Grußworte überbringen | to convey greetings at an event | پیام خوشامد رساندن
+Es ist mir eine außerordentliche Ehre, heute zu Ihnen zu sprechen. | It is an extraordinary honour to address you today. | افتخار بزرگی است که امروز برای شما سخن می‌گویم.
+Lassen Sie uns das Glas erheben. | Let us raise our glasses. | بیایید جام‌هایمان را بلند کنیم.
+In diesem Sinne erkläre ich die Ausstellung für eröffnet. | With that, I declare the exhibition open. | بدین‌وسیله نمایشگاه را افتتاح می‌کنم.
+die Schlussworte | the closing remarks | سخن پایانی
+# Lernen & Wissenschaft | Study & Science
+## Forschung & Fachtexte | Research & Academic Writing
+die Doktorandenstelle | the doctoral position | موقعیت پژوهشی دکترا
+# Diskutieren & Vortragen | Discussing & Presenting
+## Debatten & Streitgespräche | Debates
+mit offenem Visier streiten | to argue openly and honestly | رودررو و صادقانه بحث کردن
+Das müssen Sie mir erst einmal beweisen. | You'll have to prove that to me first. | اول باید این را برایم ثابت کنید.
+Die Diskussion dreht sich im Kreis. | The discussion is going round in circles. | بحث دارد دور خودش می‌چرخد.
+# Diskutieren & Vortragen | Discussing & Presenting
+## Offizielle Reden | Formal Speeches
+die Ehrengäste willkommen heißen | to welcome the guests of honour | به مهمانان ویژه خوشامد گفتن
+# Diskutieren & Vortragen | Discussing & Presenting
+## Debatten & Streitgespräche | Debates
+die Eröffnungsrede der Debatte | the opening speech of the debate | نطق آغازین مناظره
+eine Behauptung in den Raum stellen | to throw out an unproven claim | ادعایی بی‌پشتوانه مطرح کردن
+Wollen Sie das wirklich so stehen lassen? | Do you really want to leave it at that? | واقعاً می‌خواهید حرفتان همین بماند؟
+Jetzt machen Sie es sich aber sehr einfach. | Now you're making it far too easy for yourself. | دارید خیلی ساده از کنارش می‌گذرید.
+die Zwischenfrage zulassen | to accept a question mid-speech | اجازه‌ی سؤال وسط سخنرانی دادن

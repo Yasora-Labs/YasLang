@@ -1,0 +1,52 @@
+# Programmieren | Programming
+## Algorithmen & Datenstrukturen | Algorithms & Data Structures
+die Datenstruktur | the data structure | ساختمان داده
+das Feld (Array) | the array | آرایه
+die verkettete Liste | the linked list | لیست پیوندی
+der Stapel | the stack structure | پشته
+der Baum | the tree | درخت
+der Knoten | the node | گره
+der Graph | the graph | گراف
+die Kante | the edge | یال
+die Hashtabelle | the hash table | جدول درهم‌سازی
+die Zeitkomplexität | the time complexity | پیچیدگی زمانی
+die Rekursion | the recursion | بازگشت
+nach einem Element suchen | to search for an element | دنبال یک عنصر گشتن
+die Liste aufsteigend ordnen | to sort the list in ascending order | لیست را صعودی مرتب کردن
+einen Baum durchlaufen | to traverse a tree | درخت را پیمایش کردن
+den kürzesten Weg berechnen | to compute the shortest path | کوتاه‌ترین مسیر را حساب کردن
+in zwei Hälften teilen | to split into two halves | به دو نیمه تقسیم کردن
+einen Knoten entfernen | to remove a node | یک گره را حذف کردن
+ein Element oben auf den Stapel legen | to push an element onto the stack | عنصری را روی پشته گذاشتن
+die Laufzeit abschätzen | to estimate the running time | زمان اجرا را تخمین زدن
+Zwischenergebnisse merken | to memoise intermediate results | نتایج میانی را به خاطر سپردن
+Elemente vertauschen | to swap elements | جای عناصر را عوض کردن
+die Abbruchbedingung festlegen | to define the base case | شرط توقف را تعیین کردن
+linear mit der Eingabe wachsen | to grow linearly with the input | خطی با اندازه‌ی ورودی رشد کردن
+eine Heuristik anwenden | to apply a heuristic | از یک روش ابتکاری استفاده کردن
+alle Möglichkeiten durchprobieren | to try every possibility | همه‌ی حالت‌ها را امتحان کردن
+der Reihe nach | one after the other | به ترتیب
+ohne Umschweife | straight to the point | بی‌مقدمه
+eine harte Nuss | a tough nut to crack | مسئله‌ی سخت
+mit roher Gewalt | by brute force | با زور و امتحان کردن همه‌چیز
+das Pferd von hinten aufzäumen | to put the cart before the horse | کار را از ته شروع کردن
+Teile und herrsche. | Divide and conquer. | تفرقه بینداز و حکومت کن؛ مسئله را خرد کن و حل کن.
+Die binäre Suche setzt sortierte Daten voraus. | Binary search requires sorted data. | جست‌وجوی دودویی به داده‌ی مرتب نیاز دارد.
+Der Zugriff auf die Hashtabelle ist im Schnitt konstant. | Access to a hash table is constant on average. | دسترسی به جدول درهم‌سازی به‌طور متوسط زمان ثابت دارد.
+Ein Stapel arbeitet nach dem LIFO-Prinzip. | A stack works on the last in, first out principle. | پشته بر اساس اصل «آخرین ورودی، اولین خروجی» کار می‌کند.
+Zwei verschachtelte Schleifen ergeben quadratische Laufzeit. | Two nested loops give quadratic running time. | دو حلقه‌ی تودرتو زمان اجرای درجه‌دو می‌دهد.
+Ohne Abbruchbedingung läuft der Stapel über. | Without a base case you get a stack overflow. | بدون شرط توقف پشته سرریز می‌شود.
+Welche Datenstruktur würdest du hier nehmen? | Which data structure would you use here? | این‌جا از کدام ساختمان داده استفاده می‌کردی؟
+Bei kleinen Datenmengen spielt das kaum eine Rolle. | It hardly matters for small amounts of data. | برای داده‌ی کم تقریباً فرقی نمی‌کند.
+Man erkauft sich Geschwindigkeit mit mehr Speicher. | You buy speed with more memory. | سرعت بیشتر به قیمت مصرف حافظه‌ی بیشتر به دست می‌آید.
+Im Vorstellungsgespräch sollte ich eine Liste umdrehen. | In the interview I was asked to reverse a list. | در مصاحبه‌ی کاری از من خواستند یک لیست را برعکس کنم.
+Lässt sich das auch iterativ lösen? | Can it be solved iteratively as well? | به روش تکراری هم می‌شود حلش کرد؟
+Die Warteschlange gibt das älteste Element zuerst aus. | A queue returns the oldest element first. | صف اول قدیمی‌ترین عنصر را خارج می‌کند.
+Der Baum ist nicht ausbalanciert. | The tree isn't balanced. | درخت متوازن نیست.
+Zeichne dir das Problem erst einmal auf. | Draw the problem out first. | اول مسئله را روی کاغذ بکش.
+Der gierige Ansatz findet nicht immer das Optimum. | The greedy approach doesn't always find the optimum. | روش حریصانه همیشه جواب بهینه را پیدا نمی‌کند.
+Dynamische Programmierung vermeidet doppelte Berechnungen. | Dynamic programming avoids repeated calculations. | برنامه‌نویسی پویا از محاسبه‌ی تکراری جلوگیری می‌کند.
+Mein Code ist richtig, aber zu langsam. | My code is correct but too slow. | کدم درست است، ولی زیادی کند است.
+Im schlechtesten Fall muss man jedes Element anschauen. | In the worst case you have to look at every element. | در بدترین حالت باید تک‌تک عناصر را دید.
+die Sortierung | the sorting | مرتب‌سازی
+die Werte zwischenspeichern, statt sie neu zu berechnen | to store values instead of recalculating them | مقادیر را نگه داشتن به‌جای محاسبه‌ی دوباره

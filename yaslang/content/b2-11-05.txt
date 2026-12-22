@@ -1,0 +1,47 @@
+# Arbeit & Büro | Work & Office
+## Besprechungen | Meetings
+die Tagesordnung | the agenda | دستور جلسه
+der Tagesordnungspunkt | the agenda item | بند دستور جلسه
+das Protokoll | the minutes | صورت‌جلسه
+der Protokollführer | the minute-taker | منشی جلسه
+die Teilnehmerin | the female participant | شرکت‌کننده (خانم)
+die Moderation | the chairing | ادارهٔ جلسه
+der Zwischenstand | the progress so far | وضعیت فعلی کار
+die Abstimmung | the vote | رأی‌گیری
+die Wortmeldung | the request to speak | درخواست صحبت
+eine Besprechung anberaumen | to schedule a meeting | جلسه‌ای تعیین کردن
+die Sitzung eröffnen | to open the meeting | جلسه را آغاز کردن
+das Protokoll führen | to take the minutes | صورت‌جلسه نوشتن
+das Wort ergreifen | to take the floor | رشتهٔ سخن را به دست گرفتن
+zur Sprache bringen | to bring up | مطرح کردن
+vom Thema abschweifen | to go off topic | از موضوع پرت شدن
+auf den Punkt kommen | to get to the point | سر اصل مطلب رفتن
+eine Entscheidung vertagen | to postpone a decision | تصمیم را به بعد موکول کردن
+sich auf etwas einigen | to agree on something | بر سر چیزی به توافق رسیدن
+Aufgaben verteilen | to hand out tasks | وظایف را تقسیم کردن
+die Ergebnisse festhalten | to record the results | نتایج را ثبت کردن
+den Zeitrahmen sprengen | to overrun badly | از زمان تعیین‌شده خیلی گذشتن
+ein Fass aufmachen | to open a can of worms | بحث دردسرسازی را پیش کشیدن
+Das ist Zeitverschwendung. | That's a waste of time. | این وقت تلف کردن است.
+im Sande verlaufen | to fizzle out | به جایی نرسیدن
+sich im Kreis drehen | to go round in circles | دور خود چرخیدن
+etwas unter den Tisch fallen lassen | to let something drop quietly | چیزی را مسکوت گذاشتن
+Sind wir vollzählig? | Is everyone here? | همه آمده‌اند؟
+Dann legen wir mal los. | Right, let's get started. | خب، شروع کنیم.
+Wer führt heute Protokoll? | Who's taking the minutes today? | امروز چه کسی صورت‌جلسه می‌نویسد؟
+Darf ich kurz einhaken? | May I just come in here? | اجازه می‌دهید یک نکته اضافه کنم؟
+Lassen Sie mich bitte ausreden. | Please let me finish. | بگذارید حرفم تمام شود.
+Darauf kommen wir später zurück. | We'll come back to that later. | بعداً به این برمی‌گردیم.
+Kommen wir zum nächsten Punkt. | Let's move on to the next item. | برویم سراغ بند بعدی.
+Gibt es dazu noch Fragen? | Are there any more questions on this? | دربارهٔ این پرسش دیگری هست؟
+Da stimme ich Ihnen voll und ganz zu. | I couldn't agree with you more. | کاملاً با شما موافقم.
+Sollen wir darüber abstimmen? | Shall we put it to a vote? | دربارهٔ آن رأی بگیریم؟
+Wer übernimmt das bis nächste Woche? | Who'll take that on by next week? | چه کسی تا هفتهٔ بعد این را بر عهده می‌گیرد؟
+Fassen wir kurz zusammen. | Let's briefly sum up. | کوتاه جمع‌بندی کنیم.
+Die Zeit läuft uns davon. | We're running out of time. | وقتمان دارد تمام می‌شود.
+Das sprengt heute den Rahmen. | That's beyond the scope of today. | پرداختن به این از حوصلهٔ جلسهٔ امروز خارج است.
+Können wir das bilateral klären? | Can we sort that out between the two of us? | می‌شود این را دو نفری حل کنیم؟
+Ich muss leider etwas früher gehen. | I'm afraid I have to leave a bit early. | متأسفانه باید کمی زودتر بروم.
+Die Sitzung fällt heute aus. | Today's meeting is cancelled. | جلسهٔ امروز برگزار نمی‌شود.
+Könnten wir das auf Donnerstag verlegen? | Could we move it to Thursday? | می‌شود آن را به پنجشنبه موکول کنیم؟
+Damit ist die Sitzung beendet. | That concludes the meeting. | به این ترتیب جلسه تمام است.

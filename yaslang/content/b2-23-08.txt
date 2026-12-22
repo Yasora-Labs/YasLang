@@ -1,0 +1,48 @@
+# Dinge & Gegenstände | Everyday Objects
+## Musikinstrumente | Musical Instruments
+die Geige | the violin | ویولن
+das Klavier | the piano | پیانو
+die Querflöte | the flute | فلوت
+die Gitarrensaite | the guitar string | سیم گیتار
+der Bogen | the bow | آرشه
+die Trompete | the trumpet | ترومپت
+das Cello | the cello | ویولنسل
+die Trommel | the drum | طبل
+der Notenständer | the music stand | پایه‌ی نت
+das Stimmgerät | the tuner | دستگاه کوک
+ein Instrument stimmen | to tune an instrument | ساز را کوک کردن
+Klavier spielen | to play the piano | پیانو زدن
+eine Tonleiter üben | to practise a scale | گام تمرین کردن
+Unterricht nehmen | to take lessons | کلاس رفتن
+auswendig spielen | to play from memory | از حفظ نواختن
+den Takt halten | to keep time | ریتم را نگه داشتن
+in einer Band mitspielen | to play in a band | در گروه موسیقی نواختن
+jemanden am Klavier begleiten | to accompany someone on the piano | کسی را با پیانو همراهی کردن
+eine Saite neu aufziehen | to restring an instrument | سیم ساز را عوض کردن
+in die Tasten hauen | to hammer away at the keys | محکم روی کلیدها کوبیدن
+ein Stück einstudieren | to rehearse a piece | قطعه‌ای را تمرین و آماده کردن
+ein Solo hinlegen | to deliver a solo | تک‌نوازی اجرا کردن
+die zweite Geige spielen | to play second fiddle | در درجه‌ی دوم بودن
+jemandem den Marsch blasen | to read someone the riot act | حساب کسی را رسیدن
+mit Pauken und Trompeten durchfallen | to fail spectacularly | مفتضحانه رد شدن
+Trübsal blasen | to mope | غمباد گرفتن
+Spielst du ein Instrument? | Do you play an instrument? | سازی می‌زنی؟
+Ich habe als Kind Geige gelernt, aber alles verlernt. | I learnt the violin as a child, but I've forgotten it all. | بچگی ویولن یاد گرفتم ولی همه‌اش یادم رفته.
+Die Gitarre ist völlig verstimmt. | The guitar is completely out of tune. | گیتار کاملاً از کوک خارج شده.
+Mir ist beim Spielen eine Saite gerissen. | I broke a string while playing. | وسط نواختن یک سیمم پاره شد.
+Kannst du das nach Gehör nachspielen? | Can you play that by ear? | می‌توانی گوشی بزنی‌اش؟
+Sie übt jeden Tag eine halbe Stunde. | She practises for half an hour every day. | او هر روز نیم ساعت تمرین می‌کند.
+Die Nachbarn beschweren sich über das Schlagzeug. | The neighbours complain about the drums. | همسایه‌ها از صدای درامز شاکی‌اند.
+Kann man das Keyboard leise stellen? | Can you turn the keyboard down? | می‌شود صدای کیبورد را کم کرد؟
+Ein gebrauchtes Instrument reicht für den Anfang. | A second-hand instrument is fine to start with. | برای شروع ساز دست‌دوم کافی است.
+Dieses Stück ist mir noch zu schwer. | This piece is still too difficult for me. | این قطعه هنوز برایم زیادی سخت است.
+Ich komme bei der Stelle immer raus. | I always lose my place at that bit. | همیشه سر آن تکه قاطی می‌کنم.
+Du musst lockerer aus dem Handgelenk spielen. | You need to keep your wrist looser when you play. | باید با مچ رهاتری بنوازی.
+der Verstärker | the amplifier | آمپلی‌فایر
+das Saxofon | the saxophone | ساکسوفون
+die Mundharmonika | the harmonica | سازدهنی
+die Harfe | the harp | چنگ
+das Akkordeon | the accordion | آکاردئون
+der Geigenkasten | the violin case | جعبه‌ی ویولن
+die Rassel | the rattle | جغجغه
+Der Applaus wollte gar nicht mehr aufhören. | The applause just wouldn't stop. | تشویق‌ها تمامی نداشت.

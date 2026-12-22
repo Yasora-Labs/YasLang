@@ -1,0 +1,54 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Angeln & Jagen | Fishing & Hunting
+die Angelrute | the fishing rod | چوب ماهیگیری
+der Haken | the hook | قلاب
+der Köder | the bait | طعمه
+die Angelschnur | the fishing line | نخ ماهیگیری
+der Schwimmer | the float | شناور قلاب
+der Kescher | the landing net | تور دستی
+der Fang | the catch | صید
+der Angelschein | the fishing licence | مجوز ماهیگیری
+die Schonzeit | the close season | فصل ممنوعیت صید و شکار
+der Jäger | the hunter | شکارچی
+das Wild | game animals | حیوانات شکاری
+der Hochsitz | the raised hunting stand | برج دیده‌بانی شکار
+die Fährte | the animal's trail | رد حیوان
+das Revier | the hunting ground | قلمرو شکار
+die Angelrute auswerfen | to cast the line | قلاب انداختن
+einen Fisch fangen | to catch a fish | ماهی گرفتن
+den Köder befestigen | to bait the hook | طعمه را به قلاب زدن
+die Schnur einholen | to reel in the line | نخ را جمع کردن
+den Fisch zurücksetzen | to release the fish | ماهی را دوباره در آب رها کردن
+auf die Jagd gehen | to go hunting | به شکار رفتن
+das Wild aufspüren | to track down game | شکار را ردیابی کردن
+ein Reh erlegen | to shoot a deer | آهو شکار کردن
+unter Naturschutz stehen | to be a protected species | جزو گونه‌های حفاظت‌شده بودن
+einen Jagdschein erwerben | to obtain a hunting licence | مجوز شکار گرفتن
+die Bestände schonen | to conserve stocks | از ذخایر جانوری مراقبت کردن
+im Trüben fischen | to fish in troubled waters | از آب گل‌آلود ماهی گرفتن
+ein dicker Fisch | a big catch | طعمه‌ی دندان‌گیر
+jemandem ins Netz gehen | to fall into someone's net | به دام کسی افتادن
+einen Haken haben | to have a catch | یک جای کار لنگیدن
+Petri Heil! | Good fishing! | صید پربرکتی داشته باشی!
+Weidmannsheil! | Good hunting! | شکارت پربار باشد!
+auf der Lauer liegen | to lie in wait | در کمین نشستن
+Lunte riechen | to smell a rat | بو بردن
+jemandem auf den Leim gehen | to be taken in by someone | گول کسی را خوردن
+Beißen die Fische heute? | Are the fish biting today? | امروز ماهی‌ها به قلاب می‌زنند؟
+Ich sitze seit Stunden hier und nichts beißt an. | I've been sitting here for hours and nothing's biting. | ساعت‌هاست اینجا نشسته‌ام و هیچ‌چیز به قلاب نمی‌زند.
+Psst, du verscheuchst die Fische! | Shh, you're scaring the fish away! | هیس، ماهی‌ها را فراری می‌دهی!
+Ohne Erlaubnis darf man hier nicht angeln. | You're not allowed to fish here without a permit. | بدون مجوز نمی‌شود اینجا ماهی گرفت.
+Den Hecht musste ich wieder reinwerfen. | I had to throw the pike back. | مجبور شدم اردک‌ماهی را دوباره بیندازم توی آب.
+Angeln verlangt vor allem Geduld. | Fishing takes patience above all. | ماهیگیری بیش از هر چیز صبر می‌خواهد.
+Frühmorgens stehen die Chancen am besten. | The chances are best early in the morning. | صبح زود شانس از همیشه بیشتر است.
+Der Förster regelt den Wildbestand. | The forester manages the game population. | جنگل‌بان جمعیت حیوانات وحشی را تنظیم می‌کند.
+Die Wilderei wird streng bestraft. | Poaching is severely punished. | شکار غیرقانونی مجازات سنگینی دارد.
+Viele Leute lehnen die Jagd aus Tierschutzgründen ab. | Many people oppose hunting on animal welfare grounds. | خیلی‌ها به‌خاطر حمایت از حیوانات مخالف شکارند.
+die Forelle | the trout | ماهی قزل‌آلا
+der Karpfen | the carp | ماهی کپور
+das Wildschwein | the wild boar | گراز
+das Jagdgewehr | the hunting rifle | تفنگ شکاری
+die Gummistiefel | the wellington boots | چکمه‌ی لاستیکی
+das Fernglas | the binoculars | دوربین دوچشمی
+der Angelteich | the fishing pond | برکه‌ی ماهیگیری
+vom Ufer aus angeln | to fish from the bank | از کنار آب ماهی گرفتن

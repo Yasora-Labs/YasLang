@@ -1,0 +1,50 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Aufenthalt & Visum | Residence & Visa
+die Ausländerbehörde | the immigration office | اداره‌ی اتباع خارجی
+die Aufenthaltserlaubnis | the residence permit | اجازه‌ی اقامت
+die Niederlassungserlaubnis | the permanent settlement permit | اقامت دائم
+die Arbeitserlaubnis | the work permit | مجوز کار
+die Botschaft | the embassy | سفارت
+das Konsulat | the consulate | کنسولگری
+die Verpflichtungserklärung | the formal letter of sponsorship | تعهدنامه‌ی دعوت‌کننده
+das Sperrkonto | the blocked account | حساب مسدود
+die Fiktionsbescheinigung | the interim residence certificate | گواهی اقامت موقت تا صدور کارت
+die Einbürgerung | the naturalisation | تابعیت گرفتن
+die Abschiebung | the deportation | اخراج از کشور
+die Aufenthaltserlaubnis verlängern | to extend the residence permit | اقامت را تمدید کردن
+ein Visum erteilen | to grant a visa | ویزا صادر کردن
+einen Antrag ablehnen | to reject an application | درخواستی را رد کردن
+den Lebensunterhalt sichern | to support yourself financially | خرج زندگی را تأمین کردن
+Fingerabdrücke abgeben | to give your fingerprints | انگشت‌نگاری دادن
+ein biometrisches Foto vorlegen | to submit a biometric photo | عکس بیومتریک ارائه دادن
+die Staatsbürgerschaft erwerben | to acquire citizenship | تابعیت کشوری را به دست آوردن
+den Familiennachzug beantragen | to apply for family reunification | درخواست الحاق خانواده دادن
+ohne Visum einreisen | to enter without a visa | بدون ویزا وارد شدن
+aus dem Land ausreisen | to leave the country | از کشور خارج شدن
+einen Aufenthaltstitel besitzen | to hold a residence title | مجوز اقامت داشتن
+sich illegal aufhalten | to stay illegally | غیرقانونی اقامت داشتن
+auf heißen Kohlen sitzen | to be on tenterhooks | دل توی دلش نبودن
+Jetzt wird's eng. | Things are getting tight now. | دیگر وقت تنگ شده.
+Da führt kein Weg dran vorbei. | There's no way around it. | هیچ راه دیگری ندارد.
+Ich drück dir die Daumen. | I'll keep my fingers crossed for you. | برایت دعا می‌کنم که جور شود.
+Das ist nur eine Frage der Zeit. | It's only a matter of time. | فقط مسئله‌ی زمان است.
+Mir fällt ein Stein vom Herzen. | That's such a weight off my mind. | خیالم حسابی راحت شد.
+Mach dich nicht verrückt. | Don't drive yourself crazy over it. | خودت را دیوانه نکن.
+Mein Visum läuft bald ab. | My visa is about to expire. | ویزایم به‌زودی تمام می‌شود.
+Ab wann darf ich arbeiten? | From when am I allowed to work? | از کی اجازه‌ی کار دارم؟
+Wie lange ist das Visum gültig? | How long is the visa valid? | ویزا تا کی اعتبار دارد؟
+Ich habe einen Termin bei der Botschaft. | I have an appointment at the embassy. | در سفارت وقت دارم.
+Welche Nachweise werden benötigt? | What proof is required? | چه مدارک اثباتی لازم است؟
+Mein Antrag wird noch geprüft. | My application is still being reviewed. | درخواستم هنوز در حال بررسی است.
+Darf ich während der Bearbeitung ausreisen? | May I travel abroad while it's being processed? | تا وقتی در حال رسیدگی است می‌توانم خارج شوم؟
+Ich brauche eine Einladung aus Deutschland. | I need an invitation from Germany. | دعوت‌نامه از آلمان لازم دارم.
+Die Wartezeit beträgt mehrere Monate. | The waiting time is several months. | انتظار چند ماه طول می‌کشد.
+Mein Pass ist noch ein Jahr gültig. | My passport is valid for another year. | گذرنامه‌ام یک سال دیگر اعتبار دارد.
+Ich studiere hier mit einem Studentenvisum. | I'm studying here on a student visa. | با ویزای دانشجویی اینجا درس می‌خوانم.
+Kann mein Partner nachkommen? | Can my partner join me later? | همسرم می‌تواند بعداً به من ملحق شود؟
+Die Genehmigung ist an den Arbeitgeber gebunden. | The permit is tied to the employer. | مجوز به کارفرما وابسته است.
+Ich möchte mich einbürgern lassen. | I'd like to become a citizen. | می‌خواهم تابعیت بگیرم.
+Sie müssen ein Sprachzertifikat vorlegen. | You have to present a language certificate. | باید مدرک زبان ارائه دهید.
+Der Termin wurde kurzfristig verschoben. | The appointment was postponed at short notice. | وقت ملاقات یک‌باره عقب افتاد.
+Gegen die Ablehnung kann man klagen. | You can take legal action against the refusal. | می‌شود علیه رد درخواست شکایت کرد.
+Lassen Sie sich rechtlich beraten. | Get some legal advice. | مشاوره‌ی حقوقی بگیرید.

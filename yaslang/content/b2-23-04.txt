@@ -1,0 +1,52 @@
+# Dinge & Gegenstände | Everyday Objects
+## Schreibwaren & Büromaterial | Stationery & Office Supplies
+der Kugelschreiber | the ballpoint pen | خودکار
+der Textmarker | the highlighter | ماژیک هایلایت
+der Radiergummi | the rubber | پاک‌کن
+der Anspitzer | the pencil sharpener | تراش
+der Locher | the hole punch | پانچ
+der Tacker | the stapler | منگنه
+die Büroklammer | the paper clip | گیره‌ی کاغذ
+der Ordner | the ring binder | زونکن
+die Klarsichthülle | the plastic sleeve | کاور پلاستیکی
+der Klebezettel | the sticky note | کاغذ یادداشت چسب‌دار
+der Umschlag | the envelope | پاکت نامه
+das Geodreieck | the set square | گونیا
+Unterlagen abheften | to file documents | مدارک را بایگانی کردن
+ein Blatt lochen | to punch holes in a sheet | برگه را پانچ کردن
+Seiten zusammentackern | to staple pages together | برگه‌ها را منگنه کردن
+den Bleistift spitzen | to sharpen the pencil | مداد را تراشیدن
+etwas unterstreichen | to underline something | زیر چیزی خط کشیدن
+etwas durchstreichen | to cross something out | روی چیزی خط زدن
+sich Notizen machen | to take notes | یادداشت برداشتن
+einen Umschlag zukleben | to seal an envelope | در پاکت را چسباندن
+etwas doppelseitig ausdrucken | to print something double-sided | چیزی را پشت‌ورو چاپ کردن
+die Druckerpatrone austauschen | to replace the ink cartridge | کارتریج چاپگر را عوض کردن
+Büromaterial nachbestellen | to reorder office supplies | دوباره لوازم اداری سفارش دادن
+die Kappe wieder aufsetzen | to put the cap back on | سر خودکار را دوباره گذاشتن
+etwas mit Tesafilm befestigen | to fix something with sticky tape | چیزی را با چسب نواری چسباندن
+Papierkram erledigen | to get the paperwork done | کاغذبازی‌ها را انجام دادن
+etwas zu Papier bringen | to put something down on paper | چیزی را روی کاغذ آوردن
+die Akte schließen | to close the case for good | پرونده را بستن
+ein unbeschriebenes Blatt | an unknown quantity | آدم ناشناخته و بی‌سابقه
+Das kannst du dir hinter die Ohren schreiben. | You'd better remember that. | این را آویزه‌ی گوشت کن.
+Hast du mal was zum Schreiben? | Have you got something to write with? | چیزی برای نوشتن داری؟
+Der Kuli schreibt nicht mehr. | The biro has run out. | خودکار دیگر نمی‌نویسد.
+Im Drucker ist ein Papierstau. | The printer has a paper jam. | کاغذ در چاپگر گیر کرده.
+Wo ist denn die Schere geblieben? | Where have the scissors got to? | قیچی کجا رفت؟
+Kann ich mir deinen Klebestift ausleihen? | Can I borrow your glue stick? | می‌توانم چسب ماتیکی‌ات را قرض بگیرم؟
+Die Heftklammern sind alle. | We've run out of staples. | سوزن منگنه تمام شده.
+Bitte unterschreiben Sie hier mit blauer Tinte. | Please sign here in blue ink. | لطفاً اینجا با جوهر آبی امضا کنید.
+Ich habe den Termin im Kalender rot markiert. | I've marked the date in red in my diary. | تاریخ را در تقویم با قرمز علامت زده‌ام.
+Schreib das lieber auf, sonst vergisst du es. | Better write it down or you'll forget. | بهتر است بنویسی‌اش، وگرنه یادت می‌رود.
+Die Ablage auf meinem Schreibtisch quillt über. | The tray on my desk is overflowing. | سبد مدارک روی میزم سرریز کرده.
+Bring mir bitte einen Block Kästchenpapier mit. | Please bring me a pad of squared paper. | لطفاً یک دسته کاغذ شطرنجی برایم بیاور.
+Der Marker drückt auf die Rückseite durch. | The marker bleeds through to the other side. | ماژیک به پشت کاغذ پس می‌دهد.
+Haben Sie auch liniertes Papier? | Do you have lined paper too? | کاغذ خط‌دار هم دارید؟
+Vergiss nicht, die Briefmarke draufzukleben. | Don't forget to stick the stamp on. | یادت نرود تمبر بچسبانی.
+das Lineal | the ruler | خط‌کش
+der Zirkel | the pair of compasses | پرگار
+die Mappe | the folder | پوشه
+der Füller | the fountain pen | خودنویس
+der Terminplaner | the planner | سررسید
+Ein paar Seiten sind aus dem Heft gefallen. | A few pages have come out of the exercise book. | چند صفحه از دفتر جدا شده.

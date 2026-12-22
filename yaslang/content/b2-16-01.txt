@@ -1,0 +1,40 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Anmeldung & Ämter | Registration & Public Offices
+die Meldebescheinigung | the certificate of registration | گواهی ثبت سکونت
+die Wohnungsgeberbestätigung | the landlord's confirmation of residence | تأییدیه‌ی سکونت از صاحب‌خانه
+die Geburtsurkunde | the birth certificate | گواهی تولد
+das Formular | the form | فرم
+der Sachbearbeiter | the case officer | کارشناس پرونده
+die Gebühr | the fee | هزینه‌ی اداری
+die Wartenummer | the queue number | شماره‌ی نوبت
+die beglaubigte Kopie | the certified copy | کپی برابر اصل
+der Bescheid | the official notice | ابلاغیه
+das Führungszeugnis | the certificate of good conduct | گواهی عدم سوءپیشینه
+den Wohnsitz ummelden | to change your registered address | تغییر نشانی سکونت را ثبت کردن
+sich ins Ausland abmelden | to deregister when moving abroad | خروج از کشور را ثبت کردن
+Unterlagen einreichen | to hand in documents | مدارک تحویل دادن
+eine Urkunde übersetzen lassen | to have a certificate translated | مدرک را دادن برای ترجمه
+eine Gebühr entrichten | to pay a fee | هزینه را پرداخت کردن
+persönlich erscheinen | to appear in person | حضوری مراجعه کردن
+der Papierkram | the paperwork | کاغذبازی
+Amtsschimmel wiehert mal wieder. | It's red tape all over again. | باز هم کاغذبازی اداری شروع شد.
+Endlich habe ich das hinter mir. | I've finally got that out of the way. | بالاخره از شرش خلاص شدم.
+Ich möchte mich anmelden. | I'd like to register my address. | می‌خواهم نشانی‌ام را ثبت کنم.
+Welche Unterlagen muss ich mitbringen? | Which documents do I need to bring? | چه مدارکی باید بیاورم؟
+Wie lange dauert die Bearbeitung? | How long does processing take? | رسیدگی چقدر طول می‌کشد؟
+Wo muss ich unterschreiben? | Where do I have to sign? | کجا را باید امضا کنم؟
+Kann ich das auch online erledigen? | Can I do that online as well? | این کار را آنلاین هم می‌شود انجام داد؟
+Ich habe keinen Termin bekommen. | I couldn't get an appointment. | نتوانستم وقت بگیرم.
+Dafür ist eine andere Abteilung zuständig. | A different department is responsible for that. | این کار به بخش دیگری مربوط است.
+Ihr Antrag ist leider unvollständig. | I'm afraid your application is incomplete. | متأسفانه درخواستتان ناقص است.
+Sie werden schriftlich benachrichtigt. | You'll be notified in writing. | به‌صورت کتبی به شما اطلاع می‌دهند.
+Bitte ziehen Sie eine Nummer. | Please take a number. | لطفاً نوبت بگیرید.
+Könnten Sie mir das bitte erklären? | Could you please explain that to me? | می‌شود لطفاً این را برایم توضیح دهید؟
+Muss ich die Urkunde beglaubigen lassen? | Do I need to have the certificate certified? | لازم است مدرک را تأیید رسمی کنم؟
+Ich bin vor zwei Wochen umgezogen. | I moved two weeks ago. | دو هفته پیش اسباب‌کشی کردم.
+Der Ausweis ist nächsten Monat abgelaufen. | The ID card will have expired by next month. | ماه بعد اعتبار کارت تمام شده است.
+Ich warte seit Wochen auf eine Antwort. | I've been waiting for a reply for weeks. | هفته‌هاست منتظر جوابم.
+Können Sie mir den Eingang bestätigen? | Could you confirm that you've received it? | می‌شود دریافتش را تأیید کنید؟
+Das Amt hat heute geschlossen. | The office is closed today. | اداره امروز تعطیل است.
+Ich brauche Hilfe beim Ausfüllen. | I need help filling this in. | برای پر کردنش کمک لازم دارم.
+An wen kann ich mich wenden? | Who can I turn to? | به چه کسی می‌توانم مراجعه کنم؟

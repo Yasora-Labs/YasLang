@@ -1,0 +1,55 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Videospiele | Video Games
+die Konsole | the console | کنسول بازی
+der Controller | the controller | دسته‌ی بازی
+die Spielfigur | the player character | شخصیت بازی
+der Speicherstand | the saved game | بازی ذخیره‌شده
+der Schwierigkeitsgrad | the difficulty level | درجه‌ی سختی
+die Grafikkarte | the graphics card | کارت گرافیک
+das Headset | the headset | هدست
+der Endgegner | the final boss | غول مرحله‌ی آخر
+die Aufgabe im Spiel | the quest | مأموریت در بازی
+der Mitspieler | the teammate | هم‌بازی
+die Ladezeit | the loading time | زمان بارگذاری
+die Altersfreigabe | the age rating | رده‌بندی سنی
+ein Spiel installieren | to install a game | بازی نصب کردن
+ein Level schaffen | to beat a level | مرحله‌ای را رد کردن
+den Fortschritt speichern | to save your progress | پیشرفت بازی را ذخیره کردن
+online gegeneinander antreten | to compete online | آنلاین با هم رقابت کردن
+eine Runde zocken | to have a quick game | یک دست بازی کردن
+Erfahrungspunkte sammeln | to gain experience points | امتیاز تجربه جمع کردن
+die Figur steuern | to control the character | شخصیت بازی را کنترل کردن
+eine Falle umgehen | to avoid a trap | تله را دور زدن
+ein Update herunterladen | to download an update | به‌روزرسانی را دانلود کردن
+im Sprachchat reden | to talk in voice chat | در گفت‌وگوی صوتی بازی حرف زدن
+die Tasten belegen | to assign the keys | دکمه‌ها را تنظیم کردن
+das Spielkonto sperren | to ban the gaming account | حساب بازی را مسدود کردن
+Gegner ausschalten | to take out enemies | دشمن‌ها را از پا درآوردن
+Geld in Zusatzinhalte stecken | to spend money on extra content | برای محتوای اضافه پول خرج کردن
+Ich bin voll der Noob. | I'm a total noob. | کاملاً تازه‌کارم.
+Das Spiel ist ein echter Zeitfresser. | That game is a real time sink. | این بازی بدجوری وقت می‌خورد.
+Ich häng an dieser Stelle fest. | I'm stuck at this bit. | سر این قسمت گیر کرده‌ام.
+Du Cheater! | You cheat! | ای متقلب!
+Mein Rechner schmiert dauernd ab. | My computer keeps crashing. | کامپیوترم مدام هنگ می‌کند و بسته می‌شود.
+Das laggt wie verrückt. | It's lagging like mad. | بدجوری لگ دارد.
+jemanden abzocken | to rip someone off | سر کسی کلاه گذاشتن و تیغ زدن
+Jetzt bist du dran! | You're in for it now! | حالا حسابت را می‌رسم!
+Welches Spiel zockst du gerade? | What game are you playing these days? | الان چه بازی‌ای می‌کنی؟
+Warte, ich kann das Spiel nicht einfach anhalten. | Wait, I can't just pause the game. | صبر کن، بازی را که نمی‌شود همین‌طوری نگه داشت.
+Komm, lad mich in deine Gruppe ein. | Come on, invite me to your party. | بیا مرا به گروهت دعوت کن.
+Gib mir Deckung, ich gehe vor. | Cover me, I'm going in. | پوششم بده، من می‌روم جلو.
+Ich habe nur noch ein Leben. | I've only got one life left. | فقط یک جان برایم مانده.
+Wir haben die Partie haushoch gewonnen. | We won the match hands down. | بازی را با اختلاف زیاد بردیم.
+Die Steuerung ist ziemlich kompliziert. | The controls are rather complicated. | کنترل بازی خیلی پیچیده است.
+Gibt es das auch für den Rechner? | Is it available for PC too? | نسخه‌ی کامپیوترش هم هست؟
+Die Kinder dürfen am Wochenende eine Stunde spielen. | The children are allowed to play for an hour at weekends. | بچه‌ها آخر هفته اجازه دارند یک ساعت بازی کنند.
+Nach Mitternacht sollte man wirklich aufhören. | You really should stop after midnight. | بعد از نیمه‌شب واقعاً باید دست کشید.
+Die offene Spielwelt lädt zum Erkunden ein. | The open world invites you to explore. | دنیای باز بازی آدم را به گشت‌وگذار دعوت می‌کند.
+der Bildschirm | the monitor | مانیتور
+die Tastatur | the keyboard | صفحه‌کلید
+das Strategiespiel | the strategy game | بازی استراتژیک
+das Rennspiel | the racing game | بازی ماشین‌سواری
+der Spielmodus | the game mode | حالت بازی
+den Akku des Controllers laden | to charge the controller | دسته را شارژ کردن
+spielsüchtig werden | to become addicted to gaming | به بازی معتاد شدن
+Lass uns noch einen letzten Versuch starten. | Let's give it one last go. | بیا یک بار دیگر هم امتحان کنیم.

@@ -1,0 +1,48 @@
+# Grammatik & Wortschatz-Basics | Grammar & Core Words
+## Wortbildung | Word Building
+die Wortbildung | the word formation | واژه‌سازی
+das Kompositum | the compound noun | اسم مرکب
+die Nachsilbe | the suffix | پسوند
+der Wortstamm | the word stem | ریشه‌ی کلمه
+die Nominalisierung | the nominalisation | اسم‌سازی
+die Verkleinerungsform | the diminutive | صورت تصغیر
+das Fugenzeichen | the linking letter | حرف میانجی در ترکیب
+die Wortfamilie | the word family | خانواده‌ی واژگان
+das Fremdwort | the foreign loanword | وام‌واژه
+das Grundwort | the head word of a compound | هسته‌ی اسم مرکب
+ein Wort zusammensetzen | to form a compound | کلمه‌ی مرکب ساختن
+ein Wort zerlegen | to break a word down | کلمه را تجزیه کردن
+die Bedeutung aus dem Kontext erschließen | to work out the meaning from context | معنی را از متن حدس زدن
+ein Verb nominalisieren | to turn a verb into a noun | از فعل اسم ساختن
+den Artikel ableiten | to work out the article | حرف تعریف را تشخیص دادن
+die Arbeitslosigkeit bekämpfen | to fight unemployment | با بیکاری مبارزه کردن
+die Erreichbarkeit verbessern | to improve availability | دسترس‌پذیری را بهتر کردن
+die Umweltverschmutzung verringern | to reduce pollution | آلودگی محیط‌زیست را کم کردن
+eine Zumutung sein | to be unreasonable | غیرقابل‌تحمل بودن
+Gewohnheiten entwickeln | to develop habits | عادت‌هایی پیدا کردن
+die Unsicherheit überwinden | to overcome uncertainty | بر تردید غلبه کردن
+etwas unwiderruflich verändern | to change something irreversibly | چیزی را برگشت‌ناپذیر تغییر دادن
+der Besserwisser | the know-it-all | عقل کل
+der Morgenmuffel | the grumpy riser | آدم بدعنق صبحگاهی
+die Naschkatze | the person with a sweet tooth | آدم عاشق شیرینی
+der Warmduscher | the wimp | بچه‌سوسول
+die Leseratte | the bookworm | خوره‌ی کتاب
+Der Vorschlag ist leider undurchführbar. | Unfortunately, the suggestion is unworkable. | متأسفانه پیشنهاد اجراشدنی نیست.
+Das Wasser ist nicht trinkbar. | The water isn't drinkable. | آب قابل‌شرب نیست.
+Die Jacke ist wasserdicht und atmungsaktiv. | The jacket is waterproof and breathable. | کاپشن ضدآب است و هوا از آن رد می‌شود.
+Er hat die Frage völlig missverstanden. | He completely misunderstood the question. | سؤال را کاملاً اشتباه فهمید.
+Bitte zerkleinern Sie den Karton. | Please break up the cardboard box. | لطفاً کارتن را خرد کنید.
+Wir müssen den Text vereinfachen. | We need to simplify the text. | باید متن را ساده‌تر کنیم.
+Die Firma will ihr Angebot erweitern. | The company wants to expand its range. | شرکت می‌خواهد محصولاتش را گسترش دهد.
+Der Kaffee ist inzwischen abgekühlt. | The coffee has cooled down by now. | قهوه دیگر سرد شده.
+Ich habe mich schon wieder verlaufen. | I've got lost again. | باز راه را گم کردم.
+Hast du dich verschlafen? | Did you oversleep? | خواب ماندی؟
+Die Kinder haben das ganze Geld verprasst. | The children blew all the money. | بچه‌ها همه‌ی پول را به باد دادند.
+Ist dieser Ausweis noch gültig oder schon ungültig? | Is this ID still valid or already invalid? | این کارت شناسایی هنوز معتبر است یا باطل شده؟
+Aus welchen Teilen besteht dieses Wort? | What parts is this word made up of? | این کلمه از چه اجزایی تشکیل شده؟
+Die Endung „-ung“ macht das Wort weiblich. | The ending "-ung" makes the word feminine. | پسوند «-ung» کلمه را مؤنث می‌کند.
+Das letzte Wort bestimmt den Artikel. | The last word determines the article. | آخرین کلمه حرف تعریف را تعیین می‌کند.
+Wie nennt man so etwas in einem Wort? | What's the single word for that? | به چنین چیزی در یک کلمه چه می‌گویند؟
+Die Behandlung ist völlig schmerzfrei. | The treatment is completely painless. | درمان کاملاً بدون درد است.
+Sein Verhalten ist kinderfreundlich und geduldig. | His manner is child-friendly and patient. | رفتارش با بچه‌ها مهربان و صبورانه است.
+Deutsch liebt lange Wörter. | German loves long words. | آلمانی عاشق کلمه‌های طولانی است.

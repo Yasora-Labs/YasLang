@@ -1,0 +1,47 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Steuern | Taxes
+das Finanzamt | the tax office | اداره‌ی مالیات
+die Steuererklärung | the tax return | اظهارنامه‌ی مالیاتی
+die Steueridentifikationsnummer | the tax identification number | شماره‌ی شناسایی مالیاتی
+die Steuerklasse | the tax class | طبقه‌ی مالیاتی
+die Lohnsteuer | the income tax on wages | مالیات حقوق
+der Steuerbescheid | the tax assessment | برگ تشخیص مالیات
+die Werbungskosten | the work-related expenses | هزینه‌های شغلی قابل کسر
+der Freibetrag | the tax-free allowance | معافیت مالیاتی
+etwas von der Steuer absetzen | to deduct something from tax | چیزی را از مالیات کسر کردن
+Belege sammeln | to collect receipts | فاکتورها را جمع کردن
+Steuern hinterziehen | to evade taxes | از دادن مالیات فرار کردن
+die Steuerklasse wechseln | to change tax class | طبقه‌ی مالیاتی را عوض کردن
+Einspruch gegen den Bescheid einlegen | to appeal against the assessment | به برگ مالیاتی اعتراض کردن
+eine Fristverlängerung beantragen | to request an extension | درخواست تمدید مهلت دادن
+Geld vom Finanzamt zurückbekommen | to get money back from the tax office | از اداره‌ی مالیات پول پس گرفتن
+Einkünfte angeben | to declare income | درآمد را اعلام کردن
+Spenden geltend machen | to claim donations | کمک‌های خیریه را لحاظ کردن
+Vorauszahlungen leisten | to make advance payments | پیش‌پرداخت مالیات دادن
+brutto verdienen | to earn before tax | حقوق ناخالص گرفتن
+netto übrig haben | to have left after deductions | خالص دستش ماندن
+schwarzarbeiten | to work off the books | بدون اعلام رسمی کار کردن
+tief in die Tasche greifen müssen | to have to dig deep into your pocket | مجبور به خرج زیاد شدن
+Der Staat kassiert ordentlich mit. | The state takes a hefty cut. | دولت سهم حسابی‌اش را برمی‌دارد.
+Das läuft unter der Hand. | That's done on the quiet. | این کار زیرمیزی انجام می‌شود.
+Vom Brutto bleibt nicht viel hängen. | Not much of the gross pay is left over. | از حقوق ناخالص چیز زیادی نمی‌ماند.
+Ich schieb das seit Wochen vor mir her. | I've been putting it off for weeks. | هفته‌هاست امروز و فردا می‌کنم.
+Jetzt heißt es zahlen. | Time to pay up. | حالا وقت پول دادن است.
+Bis wann muss ich die Erklärung abgeben? | By when do I have to file the return? | تا کی باید اظهارنامه را بدهم؟
+Kann ich die Fahrtkosten absetzen? | Can I deduct my travel expenses? | می‌توانم هزینه‌ی رفت‌وآمد را کسر کنم؟
+Ich muss dieses Jahr nachzahlen. | I have to pay extra this year. | امسال باید مبلغی اضافه بپردازم.
+Die Mehrwertsteuer ist im Preis enthalten. | VAT is included in the price. | مالیات ارزش افزوده در قیمت حساب شده.
+Lohnt sich ein Steuerberater für mich? | Is a tax adviser worth it for me? | برای من گرفتن مشاور مالیاتی می‌صرفد؟
+Ehepaare können gemeinsam veranlagt werden. | Married couples can be assessed jointly. | زوج‌ها می‌توانند مالیاتشان را مشترک حساب کنند.
+Ich habe eine Mahnung vom Finanzamt bekommen. | I've had a reminder from the tax office. | از اداره‌ی مالیات اخطاریه گرفته‌ام.
+Die Frist läuft Ende Juli ab. | The deadline runs out at the end of July. | مهلت آخر ژوئیه تمام می‌شود.
+Arbeitest du im Homeoffice, gibt es eine Pauschale. | If you work from home, there's a flat-rate allowance. | اگر دورکاری کنی، یک مبلغ ثابت کسر می‌شود.
+Von meinem Gehalt geht ein Drittel ab. | A third of my salary goes in deductions. | یک‌سوم حقوقم کسر می‌شود.
+Die Steuern sollen nächstes Jahr sinken. | Taxes are supposed to fall next year. | قرار است سال بعد مالیات‌ها کم شود.
+Ich habe die Quittungen nicht mehr. | I no longer have the receipts. | دیگر قبض‌ها را ندارم.
+Wie viel Erstattung kann ich erwarten? | How much of a refund can I expect? | چقدر پس می‌گیرم؟
+Die Angaben müssen wahrheitsgemäß sein. | The information has to be truthful. | اطلاعات باید واقعی باشد.
+Kirchensteuer zahlt man nur als Mitglied. | Only church members pay church tax. | مالیات کلیسا را فقط اعضا می‌دهند.
+Die Software führt dich Schritt für Schritt durch. | The software guides you through step by step. | نرم‌افزار قدم‌به‌قدم راهنمایی‌ات می‌کند.
+Mein Nebenjob ist steuerfrei. | My side job is tax-free. | شغل دومم معاف از مالیات است.
+Darüber hätte man mich informieren müssen. | I should have been told about that. | باید این را به من اطلاع می‌دادند.

@@ -1,0 +1,49 @@
+# Tiere | Animals
+## Wildtiere | Wild Animals
+das Raubtier | the predator | حیوان درنده
+das Säugetier | the mammal | پستاندار
+der Löwe | the lion | شیر
+der Elefant | the elephant | فیل
+der Wolf | the wolf | گرگ
+der Fuchs | the fox | روباه
+der Hirsch | the stag | گوزن
+der Igel | the hedgehog | جوجه‌تیغی
+das Eichhörnchen | the squirrel | سنجاب
+das Rudel | the pack | دسته‌ی گرگ‌ها
+die Wildnis | the wilderness | طبیعت بکر
+auf Beutejagd gehen | to go hunting for prey | به شکار طعمه رفتن
+einem Tier auflauern | to lie in wait for an animal | در کمین حیوانی نشستن
+die Zähne fletschen | to bare your teeth | دندان نشان دادن
+Winterschlaf halten | to hibernate | به خواب زمستانی رفتن
+in freier Wildbahn leben | to live in the wild | در طبیعت آزاد زندگی کردن
+Spuren hinterlassen | to leave tracks | ردپا به جا گذاشتن
+ein verletztes Tier melden | to report an injured animal | گزارش دادن حیوان زخمی
+Wild aufschrecken | to startle game | حیوانات وحشی را رم دادن
+die Flucht ergreifen | to take flight | پا به فرار گذاشتن
+sich totstellen | to play dead | خود را به مردن زدن
+ein Revier verteidigen | to defend a territory | از قلمرو دفاع کردن
+Hunger wie ein Bär haben | to be hungry enough to eat a horse | مثل گرگ گرسنه بودن
+sich in die Höhle des Löwen wagen | to venture into the lion's den | پا در لانه‌ی شیر گذاشتن
+ein schlauer Fuchs | a sly old fox | آدم زرنگ و آب‌زیرکاه
+Mit den Wölfen heulen. | To run with the pack. | همرنگ جماعت شدن.
+wie ein Elefant im Porzellanladen | like a bull in a china shop | ناشیانه و خراب‌کارانه
+Im Wald haben wir ein Reh gesehen. | We saw a roe deer in the forest. | در جنگل یک آهو دیدیم.
+Bitte die Wildtiere nicht füttern. | Please don't feed the wildlife. | لطفاً به حیوانات وحشی غذا ندهید.
+Der Bär ist auf der Suche nach Futter. | The bear is looking for food. | خرس دنبال غذاست.
+Nachts kommen die Füchse bis in die Vorstadt. | At night the foxes come right into the suburbs. | شب‌ها روباه‌ها تا حومه‌ی شهر می‌آیند.
+Giraffen fressen Blätter von hohen Bäumen. | Giraffes eat leaves from tall trees. | زرافه‌ها برگ درخت‌های بلند را می‌خورند.
+Der Gepard ist unglaublich schnell. | The cheetah is incredibly fast. | یوزپلنگ سرعت باورنکردنی دارد.
+Der Asiatische Gepard lebt fast nur noch im Iran. | The Asiatic cheetah now survives almost only in Iran. | یوزپلنگ آسیایی تقریباً فقط در ایران باقی مانده.
+Wilderer jagen Nashörner wegen ihres Horns. | Poachers hunt rhinos for their horns. | شکارچیان غیرمجاز کرگدن‌ها را به‌خاطر شاخشان شکار می‌کنند.
+Affen sind erstaunlich lernfähig. | Monkeys are amazingly quick to learn. | میمون‌ها توانایی یادگیری شگفت‌انگیزی دارند.
+Ein Eisbär kann stundenlang schwimmen. | A polar bear can swim for hours. | خرس قطبی می‌تواند ساعت‌ها شنا کند.
+Sind Wölfe für Menschen gefährlich? | Are wolves dangerous to people? | گرگ‌ها برای انسان خطرناک‌اند؟
+Hast du schon einmal eine Safari gemacht? | Have you ever been on safari? | تا حالا سافاری رفته‌ای؟
+Das Kamel kommt tagelang ohne Wasser aus. | A camel can go for days without water. | شتر چند روز بدون آب دوام می‌آورد.
+Die Hirsche werfen jedes Jahr ihr Geweih ab. | Stags shed their antlers every year. | گوزن‌ها هر سال شاخشان را می‌اندازند.
+Ein Dachs hat unseren Garten umgegraben. | A badger has dug up our garden. | یک گورکن باغچه‌مان را زیرورو کرده.
+Am Straßenschild wird vor Wildwechsel gewarnt. | The road sign warns of animals crossing. | تابلوی جاده از عبور حیوانات وحشی هشدار می‌دهد.
+Waschbären plündern gern Mülltonnen. | Raccoons love raiding bins. | راکون‌ها عاشق زیرورو کردن سطل زباله‌اند.
+Die Jungtiere bleiben lange bei der Mutter. | The young stay with their mother for a long time. | بچه‌ها مدت زیادی پیش مادرشان می‌مانند.
+Känguru-Babys wachsen im Beutel heran. | Baby kangaroos grow up in the pouch. | بچه‌کانگوروها در کیسه بزرگ می‌شوند.
+Fledermäuse sind die einzigen Säugetiere, die aktiv fliegen. | Bats are the only mammals capable of true flight. | خفاش تنها پستانداری است که واقعاً پرواز می‌کند.

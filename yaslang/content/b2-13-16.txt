@@ -1,0 +1,53 @@
+# Berufe & Branchen | Professions & Industries
+## Chemie & Pharma | Chemicals & Pharma
+das Labor | the laboratory | آزمایشگاه
+der Wirkstoff | the active ingredient | ماده‌ی مؤثره
+die Lösung | the solution | محلول
+die Lauge | the alkali | باز، قلیا
+das Gefahrgut | hazardous goods | کالای خطرناک
+die Probe | the sample | نمونه
+die klinische Studie | the clinical trial | کارآزمایی بالینی
+die Zulassung | the marketing authorisation | مجوز عرضه به بازار
+der Reinraum | the clean room | اتاق تمیز
+das Sicherheitsdatenblatt | the safety data sheet | برگه‌ی اطلاعات ایمنی
+die Charge | the batch | بچ تولید
+eine Lösung ansetzen | to prepare a solution | محلول ساختن
+Proben entnehmen | to take samples | نمونه‌برداری کردن
+Stoffe mischen | to mix substances | مواد را با هم مخلوط کردن
+eine Reaktion auslösen | to trigger a reaction | واکنشی را ایجاد کردن
+die Konzentration bestimmen | to determine the concentration | غلظت را تعیین کردن
+ein Medikament zulassen | to approve a drug | به دارویی مجوز دادن
+Messgeräte kalibrieren | to calibrate instruments | دستگاه‌های اندازه‌گیری را کالیبره کردن
+Schutzkleidung tragen | to wear protective clothing | لباس حفاظتی پوشیدن
+Chemikalien fachgerecht entsorgen | to dispose of chemicals properly | مواد شیمیایی را اصولی دفع کردن
+eine Versuchsreihe durchführen | to run a series of experiments | یک سری آزمایش انجام دادن
+steril arbeiten | to work under sterile conditions | استریل کار کردن
+die Haltbarkeit prüfen | to test the shelf life | ماندگاری را بررسی کردن
+die Ergebnisse dokumentieren | to document the results | نتایج را مستند کردن
+einen Grenzwert überschreiten | to exceed a limit value | از حد مجاز گذشتن
+Die Chemie zwischen uns stimmt. | We really click. | با هم خیلی جور هستیم.
+Ich bin doch nicht euer Versuchskaninchen! | I'm not your guinea pig! | من که موش آزمایشگاهی شما نیستم!
+Da ist etwas in die Luft gegangen. | Something blew up. | یک چیزی منفجر شد.
+Wir tappen noch im Dunkeln. | We're still in the dark. | هنوز چیزی دستمان نیامده.
+Das ist pures Gift. | That's pure poison. | این سم خالص است.
+Jetzt kommt die Nagelprobe. | Now comes the acid test. | حالا وقت امتحان اصلی است.
+Die Ergebnisse sind nicht das Gelbe vom Ei. | The results aren't exactly brilliant. | نتایج چنگی به دل نمی‌زند.
+Bitte unter dem Abzug arbeiten. | Please work under the fume cupboard. | لطفاً زیر هود کار کنید.
+Die Dämpfe dürfen nicht eingeatmet werden. | The fumes must not be inhaled. | بخارها را نباید استنشاق کرد.
+Wo befindet sich die Augendusche? | Where is the eyewash station? | دوش چشم‌شوی کجاست؟
+Die Charge wurde aus dem Verkehr gezogen. | The batch has been withdrawn. | آن بچ از بازار جمع شد.
+Das Mittel wirkt entzündungshemmend. | The drug has an anti-inflammatory effect. | این دارو ضدالتهاب است.
+Die Studie läuft noch zwei Jahre. | The trial has two more years to run. | مطالعه دو سال دیگر ادامه دارد.
+Der Stoff ist leicht entzündlich. | The substance is highly flammable. | این ماده به‌راحتی آتش می‌گیرد.
+Nicht zusammen mit Säuren lagern. | Do not store together with acids. | در کنار اسیدها نگهداری نشود.
+Die Werte weichen von der Norm ab. | The values deviate from the standard. | مقادیر با استاندارد فرق دارد.
+Wir forschen an einem neuen Impfstoff. | We're researching a new vaccine. | روی واکسن جدیدی تحقیق می‌کنیم.
+Die Herstellung ist streng reguliert. | Manufacturing is strictly regulated. | تولید تحت مقررات سخت‌گیرانه است.
+Die Temperatur muss konstant gehalten werden. | The temperature must be kept constant. | دما باید ثابت نگه داشته شود.
+Bei Hautkontakt sofort mit Wasser abspülen. | In case of skin contact, rinse with water immediately. | در صورت تماس با پوست، فوراً با آب بشویید.
+Das Präparat ist rezeptpflichtig. | The preparation is prescription-only. | این دارو فقط با نسخه فروخته می‌شود.
+Der Versuch ist fehlgeschlagen. | The experiment failed. | آزمایش شکست خورد.
+Wir müssen die Messung wiederholen. | We have to repeat the measurement. | باید اندازه‌گیری را تکرار کنیم.
+Die Patente laufen bald aus. | The patents expire soon. | مدت پتنت‌ها به‌زودی تمام می‌شود.
+Essen im Labor ist verboten. | Eating in the laboratory is forbidden. | غذا خوردن در آزمایشگاه ممنوع است.
+Die Anlage wird nach jeder Charge gereinigt. | The equipment is cleaned after every batch. | دستگاه بعد از هر بچ تمیز می‌شود.

@@ -1,0 +1,35 @@
+# Dinge & Gegenstände | Everyday Objects
+## Fahrzeuge | Vehicles
+der Lieferwagen | the delivery van | وانت بار
+das Lastenrad | the cargo bike | دوچرخه‌ی باربر
+das Motorrad | the motorbike | موتورسیکلت
+der Hubschrauber | the helicopter | بالگرد
+der Krankenwagen | the ambulance | آمبولانس
+die Straßenbahn | the tram | تراموا
+der Gebrauchtwagen | the used car | خودروی دست‌دوم
+ein Auto anmelden | to register a car | خودرو را شماره‌گذاری کردن
+eine Probefahrt machen | to go for a test drive | آزمایشی راندن
+die Winterreifen aufziehen | to put on winter tyres | لاستیک زمستانی انداختن
+ein Fahrzeug abschleppen | to tow away a vehicle | خودرو را بکسل کردن
+in die Werkstatt bringen | to take to the garage | به تعمیرگاه بردن
+den Wagen mieten | to hire the car | ماشین کرایه کردن
+den Gang einlegen | to put it into gear | دنده را جا انداختن
+eine alte Klapperkiste | an old banger | ابوقراضه
+ein fahrbarer Untersatz | a set of wheels | وسیله‌ای زیر پا
+das fünfte Rad am Wagen sein | to feel like a gooseberry | وصله‌ی ناجور بودن
+in die Eisen steigen | to slam on the brakes | محکم زدن روی ترمز
+Mein Wagen springt nicht an. | My car won't start. | ماشینم روشن نمی‌شود.
+Die Bremsen quietschen seit gestern. | The brakes have been squealing since yesterday. | ترمزها از دیروز جیرجیر می‌کنند.
+Ich habe einen Platten. | I've got a flat tyre. | پنچر کرده‌ام.
+Wie viel verbraucht das Auto auf hundert Kilometer? | How much fuel does the car use per hundred kilometres? | مصرف ماشین در صد کیلومتر چقدر است؟
+Lohnt sich ein Elektroauto für kurze Strecken? | Is an electric car worth it for short journeys? | خودروی برقی برای مسیرهای کوتاه می‌ارزد؟
+Die nächste Ladesäule ist ziemlich weit weg. | The nearest charging point is quite far off. | نزدیک‌ترین ایستگاه شارژ نسبتاً دور است.
+Der Kofferraum ist erstaunlich geräumig. | The boot is surprisingly roomy. | صندوق‌عقب به طرز عجیبی جادار است.
+Der Wagen hat erst wenige Kilometer auf dem Tacho. | The car has very little on the clock. | ماشین کارکرد کمی دارد.
+Wegen eines Motorschadens mussten wir liegen bleiben. | We broke down because of engine failure. | به خاطر خرابی موتور در راه ماندیم.
+Bitte lassen Sie die Rettungsgasse frei. | Please keep the emergency lane clear. | لطفاً مسیر امدادرسانی را باز بگذارید.
+Seit ich Carsharing nutze, vermisse ich kein eigenes Auto. | Since joining a car-sharing scheme, I haven't missed having my own car. | از وقتی از خودروی اشتراکی استفاده می‌کنم، دلم ماشین شخصی نمی‌خواهد.
+die Windschutzscheibe | the windscreen | شیشه‌ی جلو
+das Kennzeichen | the number plate | پلاک
+Die Fahrradkette ist schon wieder abgesprungen. | The bike chain has come off again. | زنجیر دوچرخه دوباره درآمده.
+Könnten Sie mir Starthilfe geben? | Could you give me a jump start? | می‌شود باتری به باتری کنید؟

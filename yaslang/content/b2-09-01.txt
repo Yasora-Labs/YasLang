@@ -1,0 +1,54 @@
+# Sport & Fitness | Sport & Fitness
+## Fußball | Football
+der Anstoß | the kick-off | شروع بازی
+die Abwehr | the defence | خط دفاع
+der Stürmer | the striker | مهاجم
+der Schiedsrichter | the referee | داور
+der Elfmeter | the penalty kick | ضربه‌ی پنالتی
+die Verlängerung | extra time | وقت اضافه
+das Abseits | offside | آفساید
+der Freistoß | the free kick | ضربه‌ی آزاد
+die Auswechslung | the substitution | تعویض بازیکن
+der Aufstieg | promotion | صعود به دسته‌ی بالاتر
+der Abstieg | relegation | سقوط به دسته‌ی پایین‌تر
+die Tabelle | the league table | جدول رده‌بندی
+ein Tor schießen | to score a goal | گل زدن
+ein Tor kassieren | to concede a goal | گل خوردن
+in Führung gehen | to take the lead | جلو افتادن
+den Ausgleich erzielen | to equalise | بازی را مساوی کردن
+unentschieden spielen | to draw | مساوی کردن
+eine gelbe Karte bekommen | to get a yellow card | کارت زرد گرفتن
+vom Platz fliegen | to get sent off | از زمین اخراج شدن
+einen Spieler einwechseln | to bring on a player | بازیکنی را وارد زمین کردن
+den Ball abgeben | to pass the ball | توپ را پاس دادن
+eine Flanke schlagen | to cross the ball | توپ را سانتر کردن
+das Tor hüten | to keep goal | دروازه‌بانی کردن
+sich für die Endrunde qualifizieren | to qualify for the finals | به مرحله‌ی نهایی راه پیدا کردن
+die Meisterschaft gewinnen | to win the championship | قهرمان شدن
+auf der Ersatzbank sitzen | to sit on the bench | روی نیمکت ذخیره نشستن
+Das war eine glatte Schwalbe! | That was a blatant dive! | این که تمارض محض بود!
+Der Ball ist rund. | Anything can happen in football. | در فوتبال هیچ‌چیز قطعی نیست.
+ein Eigentor schießen | to score an own goal | گل به خودی زدن
+jemandem die Rote Karte zeigen | to give someone their marching orders | کسی را کنار گذاشتن
+ins Abseits geraten | to be sidelined | به حاشیه رانده شدن
+Die haben uns total vom Platz gefegt. | They completely wiped the floor with us. | کاملاً ما را له کردند.
+Das Spiel ist gelaufen. | The game's as good as over. | کار بازی دیگر تمام است.
+Wie steht es gerade? | What's the score at the moment? | الان بازی چند چند است؟
+Wer hat das Tor geschossen? | Who scored? | گل را کی زد؟
+Spielst du im Verein? | Do you play for a club? | در باشگاه بازی می‌کنی؟
+Ich spiele lieber im Mittelfeld. | I prefer playing in midfield. | ترجیح می‌دهم در خط میانی بازی کنم.
+Sie haben in der letzten Minute gewonnen. | They won in the last minute. | در دقیقه‌ی آخر بردند.
+Der Schiri hat das Foul nicht gesehen. | The ref didn't see the foul. | داور خطا را ندید.
+Unsere Mannschaft ist diese Saison in Topform. | Our team is in top form this season. | تیم ما این فصل در اوج آمادگی است.
+Der Trainer wurde nach der Niederlage entlassen. | The manager was sacked after the defeat. | سرمربی بعد از شکست اخراج شد.
+Wollen wir am Samstag eine Runde kicken? | Fancy a kickabout on Saturday? | شنبه یک دست فوتبال بزنیم؟
+Uns fehlt noch ein Mann. | We're still one player short. | هنوز یک نفر کم داریم.
+Gib ab, ich stehe frei! | Pass it, I'm open! | پاس بده، من خالی‌ام!
+Er hat sich beim Training das Knie verdreht. | He twisted his knee in training. | در تمرین زانویش پیچ خورد.
+Die Entscheidung wird vom Videoassistenten überprüft. | The decision is being checked by VAR. | تصمیم با کمک‌داور ویدیویی بررسی می‌شود.
+Das Spiel wurde wegen des Unwetters abgesagt. | The match was called off because of the storm. | بازی به‌خاطر توفان لغو شد.
+das Auswärtsspiel | the away match | بازی خارج از خانه
+die Halbzeitpause | the half-time break | استراحت بین دو نیمه
+einen Elfmeter verschießen | to miss a penalty | پنالتی را خراب کردن
+den Gegner decken | to mark an opponent | حریف را یارگیری کردن
+Nach dem Rückstand haben sie das Spiel noch gedreht. | They turned the game around after falling behind. | بعد از عقب افتادن، ورق بازی را برگرداندند.

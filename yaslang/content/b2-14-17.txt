@@ -1,0 +1,53 @@
+# Programmieren | Programming
+## Softwarearchitektur | Software Architecture
+die Architektur | the architecture | معماری
+die Komponente | the component | مؤلفه
+die Abhängigkeit | the dependency | وابستگی
+das Entwurfsmuster | the design pattern | الگوی طراحی
+der Monolith | the monolith | معماری یکپارچه
+der Mikrodienst | the microservice | میکروسرویس
+die Skalierbarkeit | the scalability | مقیاس‌پذیری
+die Wartbarkeit | the maintainability | قابلیت نگه‌داری
+die Kopplung | the coupling | وابستگی متقابل
+das Altsystem | the legacy system | سیستم قدیمی
+Zuständigkeiten trennen | to separate concerns | مسئولیت‌ها را از هم جدا کردن
+den Code entkoppeln | to decouple the code | وابستگی بخش‌های کد را کم کردن
+ein System in Module aufteilen | to split a system into modules | سیستم را به ماژول‌ها تقسیم کردن
+eine Schnittstelle festlegen | to define an interface | یک رابط تعیین کردن
+ein Muster anwenden | to apply a pattern | یک الگو به کار بردن
+bestehenden Code umstrukturieren | to refactor existing code | کد موجود را بازسازی کردن
+horizontal skalieren | to scale horizontally | افقی مقیاس دادن
+auf Ereignisse reagieren | to react to events | به رویدادها واکنش نشان دادن
+eine Entscheidung dokumentieren | to document a decision | یک تصمیم را مستند کردن
+Komplexität verringern | to reduce complexity | پیچیدگی را کم کردن
+Vor- und Nachteile abwägen | to weigh up the pros and cons | مزایا و معایب را سنجیدن
+ein Diagramm skizzieren | to sketch a diagram | یک نمودار طراحی کردن
+den Monolithen schrittweise ablösen | to replace the monolith step by step | معماری یکپارچه را مرحله‌به‌مرحله کنار گذاشتن
+für künftige Anforderungen vorsorgen | to plan for future requirements | برای نیازهای آینده پیش‌بینی کردن
+auf Sand gebaut sein | to be built on sand | پایه‌اش سست بودن
+Weniger ist mehr. | Less is more. | کم ولی باکیفیت بهتر است.
+ein Kartenhaus | a house of cards | خانه‌ی پوشالی
+über das Ziel hinausschießen | to overshoot the mark | زیاده‌روی کردن
+die eierlegende Wollmilchsau | the all-singing, all-dancing solution | چیزی که همه‌کاره باشد و همه‌چیز را یک‌جا داشته باشد
+Spaghetticode | spaghetti code | کد درهم‌وبرهم
+Stück für Stück | bit by bit | ذره‌ذره
+Das rächt sich später. | That'll come back to bite you. | بعداً تاوانش را می‌دهی.
+Die Geschäftslogik gehört nicht in die Oberfläche. | Business logic doesn't belong in the UI. | منطق کسب‌وکار جایش در رابط کاربری نیست.
+Wir sollten nicht gleich überkonstruieren. | We shouldn't over-engineer it from the start. | از همان اول نباید زیادی پیچیده‌اش کنیم.
+Jeder Dienst hat seine eigene Datenbank. | Each service has its own database. | هر سرویس پایگاه داده‌ی خودش را دارد.
+Fällt ein Dienst aus, soll der Rest weiterlaufen. | If one service fails, the rest should keep running. | اگر یک سرویس از کار بیفتد، بقیه باید کار کنند.
+Wie soll das System mit zehnmal so vielen Nutzern klarkommen? | How is the system supposed to cope with ten times as many users? | سیستم قرار است چطور از پسِ ده برابر کاربر بربیاید؟
+Lose Kopplung erleichtert spätere Änderungen. | Loose coupling makes later changes easier. | وابستگی کم تغییرات بعدی را آسان‌تر می‌کند.
+Das ist historisch gewachsen. | It's grown that way over the years. | در طول زمان همین‌طور روی هم انباشته شده است.
+Niemand traut sich, das alte Modul anzufassen. | Nobody dares touch the old module. | هیچ‌کس جرئت نمی‌کند به ماژول قدیمی دست بزند.
+Warum habt ihr euch gegen Microservices entschieden? | Why did you decide against microservices? | چرا میکروسرویس را انتخاب نکردید؟
+Die Entscheidung lässt sich nur schwer rückgängig machen. | The decision is hard to reverse. | برگشتن از این تصمیم سخت است.
+Halte die Lösung so einfach wie möglich. | Keep the solution as simple as possible. | راه‌حل را تا حد ممکن ساده نگه دار.
+Zwischen den beiden Modulen gibt es eine zirkuläre Abhängigkeit. | There's a circular dependency between the two modules. | بین این دو ماژول وابستگی چرخشی وجود دارد.
+Eine Nachrichtenwarteschlange puffert die Lastspitzen ab. | A message queue absorbs the load spikes. | صف پیام بارهای ناگهانی را جذب می‌کند.
+Zeichne mal auf, wie die Daten durch das System fließen. | Draw how the data flows through the system. | بکش ببینم داده چطور در سیستم جریان دارد.
+Der Neubau von Grund auf ist meistens riskanter, als man denkt. | Rebuilding from the ground up is usually riskier than you think. | بازنویسی از پایه معمولاً پرخطرتر از چیزی است که فکرش را می‌کنی.
+Diese Schicht kapselt den Zugriff auf externe Systeme. | This layer encapsulates access to external systems. | این لایه دسترسی به سیستم‌های بیرونی را پنهان می‌کند.
+die Schnittmenge der Anforderungen | the overlap between requirements | بخش مشترک نیازمندی‌ها
+Wer trifft bei euch die Architekturentscheidungen? | Who makes the architecture decisions on your team? | در تیم شما تصمیم‌های معماری را چه کسی می‌گیرد؟
+Das funktioniert auf dem Papier besser als in der Praxis. | It works better on paper than in practice. | روی کاغذ بهتر از عمل جواب می‌دهد.

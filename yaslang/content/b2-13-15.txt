@@ -1,0 +1,52 @@
+# Berufe & Branchen | Professions & Industries
+## Energie & Elektrotechnik | Energy & Electrical
+die Stromversorgung | the power supply | برق‌رسانی
+das Kraftwerk | the power station | نیروگاه
+die erneuerbare Energie | renewable energy | انرژی تجدیدپذیر
+das Stromnetz | the power grid | شبکه‌ی برق
+der Schaltschrank | the control cabinet | تابلو برق
+die Sicherung | the fuse, breaker | فیوز
+die Spannung | the voltage | ولتاژ
+der Kurzschluss | the short circuit | اتصال کوتاه
+die Erdung | the earthing | اتصال زمین
+das Windrad | the wind turbine | توربین بادی
+der Stromausfall | the power cut | قطعی برق
+Strom erzeugen | to generate electricity | برق تولید کردن
+ins Netz einspeisen | to feed into the grid | به شبکه‌ی برق تزریق کردن
+eine Leitung freischalten | to isolate a line | خط را بی‌برق کردن
+die Spannung prüfen | to test for voltage | ولتاژ را چک کردن
+Kabel verdrahten | to wire up cables | سیم‌کشی کردن
+eine Solaranlage installieren | to install a solar system | پنل خورشیدی نصب کردن
+Energie speichern | to store energy | انرژی ذخیره کردن
+den Verbrauch drosseln | to curb consumption | مصرف را مهار کردن
+ein Netz überlasten | to overload a grid | شبکه را بیش از ظرفیت بار کردن
+Wärmeverluste vermeiden | to avoid heat loss | از هدررفت گرما جلوگیری کردن
+die Energiewende vorantreiben | to drive the energy transition | گذار انرژی را پیش بردن
+unter Spannung stehen | to be live | برق‌دار بودن
+einen Stecker ziehen | to pull out a plug | دوشاخه را کشیدن
+Die Sicherung ist rausgeflogen. | The fuse has tripped. | فیوز پریده.
+Da ist Saft drauf. | It's live. | برق دارد.
+Ich habe eine gewischt bekommen. | I got a shock. | برق من را گرفت.
+Die Leitung ist tot. | The line is dead. | خط قطعِ قطع است.
+Das frisst unheimlich viel Strom. | It guzzles electricity. | خیلی برق می‌خورد.
+Bei uns gehen die Lichter aus. | We're going under. | کارمان دارد تمام می‌شود.
+Wir sind voll unter Strom. | We're completely wired and stressed. | حسابی در تب‌وتاب کاریم.
+Vor dem Arbeiten die Spannungsfreiheit feststellen. | Verify that there is no voltage before starting work. | قبل از شروع کار مطمئن شوید برقی در مدار نیست.
+Die Strompreise sind stark gestiegen. | Electricity prices have risen sharply. | قیمت برق خیلی بالا رفته.
+Im ganzen Viertel ist der Strom weg. | The power is out across the whole district. | برق کل محله رفته.
+Das Kabel ist beschädigt und muss ersetzt werden. | The cable is damaged and must be replaced. | کابل آسیب دیده و باید عوض شود.
+Deutschland steigt aus der Kohle aus. | Germany is phasing out coal. | آلمان دارد زغال‌سنگ را کنار می‌گذارد.
+Der Wechselrichter zeigt einen Fehlercode an. | The inverter is showing an error code. | اینورتر کد خطا نشان می‌دهد.
+Nur eine Elektrofachkraft darf das anschließen. | Only a qualified electrician may connect that. | این را فقط برق‌کار مجاز می‌تواند وصل کند.
+Wie viel Kilowattstunden verbrauchen Sie im Jahr? | How many kilowatt-hours do you use a year? | سالانه چند کیلووات‌ساعت مصرف می‌کنید؟
+Die Anlage liefert bei Sonne genug Strom. | On sunny days the system supplies enough power. | در روزهای آفتابی سامانه برق کافی تولید می‌کند.
+Der Motor läuft mit Drehstrom. | The motor runs on three-phase current. | موتور با برق سه‌فاز کار می‌کند.
+Die Wärmepumpe ersetzt die Gasheizung. | The heat pump is replacing the gas heating. | پمپ حرارتی جای گرمایش گازی را می‌گیرد.
+Der Schutzleiter fehlt. | The protective earth conductor is missing. | سیم ارت وصل نیست.
+Das Netz muss stabil bleiben. | The grid has to stay stable. | شبکه باید پایدار بماند.
+Achtung, Hochspannung! | Danger, high voltage! | خطر، فشار قوی!
+Wir messen den Widerstand mit dem Multimeter. | We measure the resistance with a multimeter. | مقاومت را با مولتی‌متر اندازه می‌گیریم.
+Die Abhängigkeit von Importen ist hoch. | Dependence on imports is high. | وابستگی به واردات زیاد است.
+Das Gerät hat eine schlechte Energiebilanz. | The appliance has a poor energy rating. | این دستگاه از نظر مصرف انرژی ضعیف است.
+Windkraft allein reicht nicht aus. | Wind power alone isn't enough. | انرژی باد به‌تنهایی کافی نیست.
+Bitte schalten Sie den Hauptschalter aus. | Please switch off the main switch. | لطفاً کلید اصلی را قطع کنید.

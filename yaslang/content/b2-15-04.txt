@@ -1,0 +1,54 @@
+# IT, KI & SAP | IT, AI & SAP
+## Cloud & DevOps | Cloud & DevOps
+die Cloud | the cloud | ابر
+der Container | the container | کانتینر
+das Abbild | the image | ایمیج
+die Bereitstellung | the deployment | استقرار
+die Pipeline | the pipeline | پایپ‌لاین
+die Überwachung | the monitoring | پایش
+das Rechenzentrum | the data centre | مرکز داده
+die Verfügbarkeit | the availability | دسترس‌پذیریِ سرویس
+die Infrastruktur | the infrastructure | زیرساخت
+der Anbieter | the provider | ارائه‌دهنده
+die Instanz (Server) | the server instance | اینستنس
+das Geheimnis (Secret) | the secret | اطلاعات محرمانه (secret)
+in die Cloud migrieren | to migrate to the cloud | به ابر مهاجرت کردن
+eine Anwendung ausrollen | to roll out an application | یک برنامه را مستقر کردن
+auf die vorige Version zurückgehen | to roll back to the previous version | به نسخه‌ی قبلی برگشتن
+ein Abbild bauen | to build an image | ایمیج ساختن
+Container orchestrieren | to orchestrate containers | کانتینرها را هماهنگ و مدیریت کردن
+Ressourcen bereitstellen | to provision resources | منابع را فراهم کردن
+automatisch skalieren | to autoscale | خودکار مقیاس دادن
+Alarme einrichten | to set up alerts | هشدار تنظیم کردن
+die Kosten im Blick behalten | to keep an eye on costs | حواس‌ به هزینه‌ها بودن
+Infrastruktur als Code beschreiben | to define infrastructure as code | زیرساخت را به‌صورت کد تعریف کردن
+die Pipeline durchlaufen | to go through the pipeline | از پایپ‌لاین رد شدن
+regelmäßig Sicherungen anlegen | to take regular backups | مرتب پشتیبان گرفتن
+den Ausfall überbrücken | to fail over | هنگام قطعی روی سیستم جایگزین رفتن
+Umgebungen angleichen | to align environments | محیط‌ها را یکسان کردن
+Bereitschaft haben | to be on call | آماده‌باش بودن
+aus den Federn klingeln | to drag someone out of bed with a call | کسی را با زنگ از خواب بیدار کردن
+wie von Geisterhand | as if by magic | انگار خودبه‌خود
+in Rauch aufgehen | to go up in smoke | دود شدن و به هوا رفتن
+alle Eier in einen Korb legen | to put all your eggs in one basket | همه‌ی تخم‌مرغ‌ها را در یک سبد گذاشتن
+freitags bloß nichts ausrollen | never deploy on a Friday | جمعه‌ها به هیچ وجه استقرار نده
+Entwarnung geben | to give the all-clear | اعلام کردن که خطر رفع شده
+Der Server ist nicht erreichbar. | The server is unreachable. | سرور در دسترس نیست.
+Der Dienst läuft in drei verschiedenen Regionen. | The service runs in three different regions. | سرویس در سه منطقه‌ی مختلف اجرا می‌شود.
+Die Bereitstellung ist auf halbem Weg gescheitert. | The deployment failed halfway through. | استقرار وسط کار شکست خورد.
+Die monatliche Rechnung hat sich verdoppelt. | The monthly bill has doubled. | صورت‌حساب ماهانه دو برابر شده است.
+Wer hat die Testmaschinen über Nacht laufen lassen? | Who left the test machines running overnight? | چه کسی ماشین‌های آزمایشی را شب تا صبح روشن گذاشته؟
+Ein Container ist leichter als eine virtuelle Maschine. | A container is lighter than a virtual machine. | کانتینر سبک‌تر از ماشین مجازی است.
+Kubernetes startet abgestürzte Pods automatisch neu. | Kubernetes automatically restarts crashed pods. | ‏Kubernetes پادهای ازکارافتاده را خودکار دوباره بالا می‌آورد.
+Die Platte läuft voll, wir müssen die Logs aufräumen. | The disk is filling up, we need to clear out the logs. | دیسک دارد پر می‌شود، باید لاگ‌ها را پاک کنیم.
+Die CPU-Auslastung liegt seit einer Stunde bei hundert Prozent. | CPU usage has been at a hundred per cent for an hour. | مصرف CPU یک ساعت است روی صددرصد مانده.
+Wir streben eine Verfügbarkeit von 99,9 Prozent an. | We're aiming for 99.9 per cent availability. | هدف ما دسترس‌پذیری ۹۹٫۹ درصدی است.
+Trennt ihr Entwicklung, Test und Produktion sauber? | Do you keep development, test and production properly separate? | محیط توسعه، تست و عملیاتی را کاملاً جدا کرده‌اید؟
+Nach dem Ausfall schreiben wir einen Bericht ohne Schuldzuweisungen. | After the outage we write a blameless report. | بعد از قطعی گزارشی می‌نویسیم که دنبال مقصر نمی‌گردد.
+Mit einem Klick ist die neue Umgebung hochgezogen. | The new environment is up with a single click. | با یک کلیک محیط تازه بالا می‌آید.
+Wo liegen unsere Daten eigentlich physisch? | Where is our data actually physically stored? | داده‌های ما عملاً کجا نگه‌داری می‌شوند؟
+Das Zertifikat läuft nächste Woche ab. | The certificate expires next week. | گواهی هفته‌ی بعد منقضی می‌شود.
+Die Entwickler betreiben ihre Dienste selbst. | The developers run their own services. | توسعه‌دهنده‌ها خودشان سرویس‌هایشان را اداره می‌کنند.
+die Serverless-Funktion | the serverless function | تابع بدون‌سرور
+den Dienst hochverfügbar machen | to make the service highly available | سرویس را همیشه در دسترس کردن
+Die Nachtschicht hat den Ausfall sofort bemerkt. | The night shift noticed the outage straight away. | شیفت شب بلافاصله متوجه قطعی شد.

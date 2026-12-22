@@ -1,0 +1,43 @@
+# Tiere | Animals
+## Haus- & Nutztiere | Pets & Farm Animals
+das Haustier | the pet | حیوان خانگی
+das Nutztier | the farm animal | حیوان اهلی پرورشی
+die Kuh | the cow | گاو ماده
+das Schaf | the sheep | گوسفند
+die Ziege | the goat | بز
+das Huhn | the hen | مرغ
+die Leine | the lead | قلاده و بند
+die Katze füttern | to feed the cat | به گربه غذا دادن
+das Katzenklo reinigen | to clean the litter tray | خاک گربه را تمیز کردن
+ein Haustier halten | to keep a pet | حیوان خانگی نگه داشتن
+den Hund an die Leine nehmen | to put the dog on the lead | قلاده‌ی سگ را بستن
+den Hund erziehen | to train the dog | سگ را تربیت کردن
+ein Tier impfen lassen | to have an animal vaccinated | به حیوان واکسن زدن
+eine Katze kastrieren lassen | to have a cat neutered | گربه را عقیم کردن
+Schafe scheren | to shear sheep | پشم گوسفند را چیدن
+Eier legen | to lay eggs | تخم گذاشتن
+Junge bekommen | to have young | بچه زاییدن
+Das ist alles für die Katz. | It's all for nothing. | همه‌اش بی‌فایده است.
+wie Hund und Katze sein | to fight like cat and dog | مثل سگ و گربه بودن
+das schwarze Schaf | the black sheep | وصله‌ی ناجور
+Die dümmsten Bauern ernten die dicksten Kartoffeln. | Fortune favours fools. | شانس درِ خانه‌ی نادان‌ها را می‌زند.
+Ist Ihr Hund bissig? | Does your dog bite? | سگتان گاز می‌گیرد؟
+Darf ich den Hund streicheln? | May I stroke the dog? | می‌توانم سگ را نوازش کنم؟
+Unser Kater schläft den ganzen Tag. | Our tomcat sleeps all day. | گربه‌ی نرمان تمام روز می‌خوابد.
+Sie haart gerade ganz furchtbar. | She's shedding terribly at the moment. | این روزها بدجوری مو می‌ریزد.
+Der Hund bellt, sobald es klingelt. | The dog barks as soon as the bell rings. | سگ تا زنگ می‌خورد پارس می‌کند.
+Die Katze hat mich gekratzt. | The cat scratched me. | گربه چنگم زد.
+Wer kümmert sich im Urlaub um die Tiere? | Who'll look after the animals while we're on holiday? | در سفر چه کسی از حیوان‌ها مراقبت می‌کند؟
+Sind Haustiere in der Wohnung erlaubt? | Are pets allowed in the flat? | نگه داشتن حیوان خانگی در آپارتمان مجاز است؟
+Er frisst seit gestern nichts mehr. | He hasn't eaten anything since yesterday. | از دیروز لب به غذا نزده.
+Ich glaube, sie hat Flöhe. | I think she's got fleas. | فکر کنم کک دارد.
+Wir müssen dringend zum Tierarzt. | We need to get to the vet urgently. | باید فوری ببریمش دامپزشک.
+Der Hund gehorcht aufs Wort. | The dog obeys every command. | سگ حرف‌شنوی کامل دارد.
+Ich bin gegen Katzenhaare allergisch. | I'm allergic to cat hair. | به موی گربه حساسیت دارم.
+Die Hühner laufen bei uns frei herum. | Our hens roam freely. | مرغ‌های ما آزاد می‌گردند.
+Der Hahn kräht schon vor Sonnenaufgang. | The cockerel crows before sunrise. | خروس پیش از طلوع آفتاب می‌خواند.
+Ist der Hund gechipt und versichert? | Is the dog microchipped and insured? | سگ میکروچیپ و بیمه دارد؟
+Ein Hund braucht viel Auslauf. | A dog needs plenty of exercise. | سگ به تحرک زیادی نیاز دارد.
+Das Pferd scheut vor lauten Geräuschen. | The horse shies at loud noises. | اسب از صدای بلند رم می‌کند.
+Wir haben den Hund einschläfern lassen müssen. | We had to have the dog put down. | مجبور شدیم سگ را خلاص کنیم.
+Sie ist ein richtiger Familienhund. | She's a real family dog. | سگ خانوادگی تمام‌عیاری است.

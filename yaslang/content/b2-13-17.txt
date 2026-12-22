@@ -1,0 +1,47 @@
+# Berufe & Branchen | Professions & Industries
+## Landwirtschaft | Farming
+der Bauernhof | the farm | مزرعه
+der Acker | the arable field | زمین زراعی
+die Ernte | the harvest | برداشت محصول
+der Traktor | the tractor | تراکتور
+das Pflanzenschutzmittel | the pesticide | سم دفع آفات
+die Viehzucht | livestock farming | دامداری
+der Stall | the barn, stable | اصطبل
+die Dürre | the drought | خشکسالی
+die Weide | the pasture | چراگاه
+der Mähdrescher | the combine harvester | کمباین
+das Feld bestellen | to cultivate the field | زمین را کشت کردن
+Getreide anbauen | to grow cereals | غله کاشتن
+Kühe melken | to milk cows | گاو دوشیدن
+das Vieh füttern | to feed the livestock | به دام‌ها غذا دادن
+die Felder bewässern | to irrigate the fields | مزارع را آبیاری کردن
+den Boden pflügen | to plough the soil | زمین را شخم زدن
+Obstbäume beschneiden | to prune fruit trees | درختان میوه را هرس کردن
+Hühner halten | to keep chickens | مرغ نگه داشتن
+auf Bio umstellen | to switch to organic | به کشت ارگانیک روی آوردن
+Heu wenden | to turn the hay | علوفه‌ی خشک را زیرورو کردن
+den Stall ausmisten | to muck out the stable | اصطبل را تمیز کردن
+Fördergelder beantragen | to apply for subsidies | درخواست یارانه دادن
+Der Bauer hat einen Bärenhunger. | The farmer is ravenous. | کشاورز از گرسنگی دارد ضعف می‌رود.
+Auf dem Hof gibt es immer etwas zu tun. | There's always something to do on a farm. | در مزرعه همیشه کاری برای انجام دادن هست.
+Er steht mit den Hühnern auf. | He gets up with the lark. | کله‌ی سحر بیدار می‌شود.
+Das ist nicht auf meinem Mist gewachsen. | That wasn't my idea. | این فکر من نبود.
+Er hat die Scheune voll. | His barn is full to bursting. | انبارش پر پر است.
+Jetzt ernten wir die Früchte unserer Arbeit. | Now we're reaping the rewards of our work. | حالا داریم حاصل زحمتمان را می‌چینیم.
+Der Hagel hat die halbe Ernte vernichtet. | The hail destroyed half the harvest. | تگرگ نصف محصول را از بین برد.
+Die Kartoffeln sind reif zur Ernte. | The potatoes are ready for harvesting. | سیب‌زمینی‌ها آماده‌ی برداشت‌اند.
+Bei dem Regen kommt man nicht aufs Feld. | You can't get onto the field in this rain. | با این باران نمی‌شود وارد زمین شد.
+Die Preise für Milch sind zu niedrig. | Milk prices are too low. | قیمت شیر خیلی پایین است.
+Verkaufen Sie auch direkt ab Hof? | Do you also sell direct from the farm? | مستقیم از مزرعه هم می‌فروشید؟
+Die Tiere haben bei uns viel Auslauf. | Our animals have plenty of room to roam. | دام‌های ما فضای زیادی برای حرکت دارند.
+Im Frühjahr beginnt die Aussaat. | Sowing begins in spring. | بذرپاشی در بهار شروع می‌شود.
+Der Boden ist völlig ausgetrocknet. | The soil is completely dried out. | خاک کاملاً خشک شده.
+Die Kuh bekommt bald ein Kalb. | The cow is about to calve. | گاو به‌زودی می‌زاید.
+Die Schädlinge breiten sich aus. | The pests are spreading. | آفت‌ها دارند پخش می‌شوند.
+Wir suchen Erntehelfer für den Sommer. | We're looking for seasonal pickers for the summer. | برای تابستان کارگر فصلی برداشت می‌خواهیم.
+Viele kleine Höfe geben auf. | Many small farms are giving up. | خیلی از مزارع کوچک دست از کار می‌کشند.
+Die Gülle darf nicht ins Grundwasser gelangen. | Slurry must not get into the groundwater. | کود مایع نباید وارد آب زیرزمینی شود.
+Der Hof ist seit drei Generationen in Familienbesitz. | The farm has been in the family for three generations. | مزرعه سه نسل است در دست خانواده است.
+Die Erträge sind dieses Jahr gering. | Yields are low this year. | امسال بازده محصول کم است.
+Gegen Frost decken wir die Pflanzen ab. | We cover the plants against frost. | برای محافظت در برابر سرمازدگی روی گیاهان را می‌پوشانیم.
+Morgen früh holen wir die Schafe von der Weide. | Tomorrow morning we'll bring the sheep in from the pasture. | فردا صبح گوسفندها را از چراگاه برمی‌گردانیم.

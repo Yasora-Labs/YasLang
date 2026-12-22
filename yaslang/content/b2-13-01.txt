@@ -1,0 +1,45 @@
+# Berufe & Branchen | Professions & Industries
+## Ingenieurwesen & Fertigung | Engineering & Manufacturing
+die Fertigungsstraße | the production line | خط تولید
+das Werkstück | the workpiece | قطعه‌ی کار
+der Ausschuss | the scrap, rejects | ضایعات
+das Pflichtenheft | the requirements specification | سند الزامات فنی
+die Baugruppe | the assembly | مجموعه‌ی مونتاژی
+die Stückzahl | the output quantity | تیراژ تولید
+der Schichtleiter | the shift supervisor | سرشیفت
+eine Maschine einrichten | to set up a machine | تنظیم کردن دستگاه
+Bauteile montieren | to assemble components | قطعات را مونتاژ کردن
+die Vorgaben einhalten | to meet the specifications | الزامات را رعایت کردن
+einen Fehler eingrenzen | to narrow down a fault | محدوده‌ی خطا را مشخص کردن
+die Produktion hochfahren | to ramp up production | تولید را بالا بردن
+die Anlage stilllegen | to shut the plant down | از کار انداختن دستگاه
+in Serie gehen | to go into series production | به تولید انبوه رسیدن
+einen Belastungstest durchführen | to carry out a load test | آزمون بارگذاری انجام دادن
+Messwerte protokollieren | to log readings | ثبت کردن مقادیر اندازه‌گیری‌شده
+ein Ersatzteil nachbestellen | to reorder a spare part | قطعه‌ی یدکی را دوباره سفارش دادن
+die Arbeitsabläufe optimieren | to optimise workflows | فرایندهای کاری را بهینه کردن
+eine Schwachstelle beheben | to fix a weak point | نقطه‌ضعف را برطرف کردن
+Da hakt es noch. | It's still not quite working. | یک جای کار هنوز گیر دارد.
+Die Kiste spinnt schon wieder. | The damn thing is playing up again. | این لامصب باز قاطی کرده.
+Das ist nur eine Bastellösung. | That's just a botch job. | این فقط یک راه‌حل سرهم‌بندی است.
+Das passt auf den Millimeter. | It fits to the millimetre. | میلی‌متری جفت می‌شود.
+Jetzt sind wir aus dem Schneider. | We're off the hook now. | حالا دیگر خیالمان راحت شد.
+Die Maschine steht seit heute Morgen still. | The machine has been standing idle since this morning. | دستگاه از صبح خوابیده است.
+Wann ist die nächste Wartung fällig? | When is the next service due? | سرویس بعدی کی است؟
+Das Bauteil entspricht nicht den Maßen. | The part doesn't match the dimensions. | قطعه با اندازه‌ها جور درنمی‌آید.
+Bitte drücken Sie im Notfall den roten Knopf. | In an emergency, please press the red button. | در مواقع اضطراری لطفاً دکمه‌ی قرمز را فشار دهید.
+Wir haben den Liefertermin gerade noch geschafft. | We only just made the delivery date. | تازه به‌زور به موعد تحویل رسیدیم.
+Könnten Sie mir die Zeichnung schicken? | Could you send me the drawing? | می‌شود نقشه را برایم بفرستید؟
+Der Sensor liefert unplausible Werte. | The sensor is giving implausible readings. | حسگر مقادیر غیرمنطقی نشان می‌دهد.
+Vor dem Eingriff muss die Anlage stromlos sein. | The system must be de-energised before any work on it. | قبل از دست زدن باید برق دستگاه قطع باشد.
+Die Konstruktion muss noch einmal überarbeitet werden. | The design needs to be revised once more. | طرح باید یک بار دیگر بازنگری شود.
+Die Ursache liegt vermutlich im Material. | The cause is probably the material. | احتمالاً علت در جنس مواد است.
+Ohne Schutzbrille darf hier niemand arbeiten. | Nobody is allowed to work here without safety goggles. | بدون عینک ایمنی کسی حق کار در اینجا را ندارد.
+Die Stückkosten sind deutlich gesunken. | The unit costs have fallen considerably. | هزینه‌ی هر قطعه به‌طور محسوسی پایین آمده.
+Wer hat die Anlage zuletzt gewartet? | Who last serviced the system? | آخرین بار چه کسی دستگاه را سرویس کرد؟
+Die Ergebnisse der Prüfung liegen morgen vor. | The test results will be available tomorrow. | نتایج آزمون فردا آماده است.
+Wir arbeiten hier im Dreischichtbetrieb. | We work a three-shift system here. | اینجا سه‌شیفته کار می‌کنیم.
+Die Übergabe an die Spätschicht steht an. | The handover to the late shift is coming up. | وقت تحویل به شیفت عصر است.
+Das Projekt liegt im Zeitplan. | The project is on schedule. | پروژه طبق برنامه پیش می‌رود.
+Haben Sie Erfahrung mit CNC-Maschinen? | Do you have experience with CNC machines? | با دستگاه‌های سی‌ان‌سی کار کرده‌اید؟
+Wir suchen die Fehlerquelle im Steuerungsprogramm. | We're looking for the source of the error in the control program. | داریم منشأ خطا را در برنامه‌ی کنترل می‌گردیم.

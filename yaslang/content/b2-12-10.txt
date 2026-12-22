@@ -1,0 +1,53 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Interview: Vertrieb & Kundenservice | Interview: Sales & Service
+der Vertrieb | sales | بخش فروش
+der Außendienst | field sales | فروش حضوری در خارج از شرکت
+der Innendienst | office-based sales support | پشتیبانی فروش در دفتر
+die Kundenbindung | customer loyalty | وفاداری مشتری
+die Neukundengewinnung | acquiring new customers | جذب مشتری جدید
+der Verkaufsabschluss | the closed sale | نهایی کردن فروش
+der Umsatz | the turnover | گردش فروش
+die Provision | the commission | پورسانت
+das Verkaufsgespräch | the sales conversation | گفت‌وگوی فروش
+das Verhandlungsgeschick | negotiating skill | مهارت چانه‌زنی
+Kunden betreuen | to look after customers | به مشتریان رسیدگی کردن
+Kunden akquirieren | to win new customers | مشتری جذب کردن
+ein Produkt anpreisen | to push a product | کالایی را تبلیغ و تعریف کردن
+den Bedarf ermitteln | to establish the customer's needs | نیاز مشتری را شناسایی کردن
+eine Beschwerde aufnehmen | to log a complaint | شکایتی را ثبت کردن
+einen Umtausch anbieten | to offer an exchange | پیشنهاد تعویض کالا دادن
+Umsatzziele erreichen | to hit sales targets | به هدف فروش رسیدن
+ein Angebot nachfassen | to follow up on a quotation | پیشنهاد قیمت را پیگیری کردن
+am Ball beim Kunden bleiben | to keep in touch with the customer | ارتباط با مشتری را رها نکردن
+Kaltakquise betreiben | to do cold calling | بدون آشنایی قبلی مشتری‌یابی کردن
+den Kunden beschwichtigen | to placate the customer | مشتری را آرام کردن
+eine Gutschrift ausstellen | to issue a credit note | اعتبار خرید صادر کردن
+das Vertrauen zurückgewinnen | to win back trust | اعتماد را دوباره به دست آوردن
+Einwände entkräften | to overcome objections | ایرادهای مشتری را برطرف کردن
+Der Kunde ist König. | The customer is always right. | همیشه حق با مشتری است.
+jemandem etwas aufschwatzen | to talk someone into buying something | چیزی را به کسی قالب کردن
+den Nerv der Kunden treffen | to strike a chord with customers | دقیقاً دست روی خواستهٔ مشتری گذاشتن
+weggehen wie warme Semmeln | to sell like hot cakes | مثل نان داغ فروش رفتن
+ein Verkaufstalent sein | to be a born salesperson | ذاتاً فروشنده بودن
+Klinken putzen | to go from door to door | در به در دنبال مشتری رفتن
+jemanden um den Finger wickeln | to wrap someone round your little finger | کسی را رام خود کردن
+Verkaufen Sie mir diesen Kugelschreiber! | Sell me this pen! | این خودکار را به من بفروشید!
+Wozu brauchen Sie ihn denn vor allem? | What do you mainly need it for? | بیشتر برای چه کاری لازمش دارید؟
+Wie reagieren Sie auf ein klares Nein? | How do you react to a flat no? | به «نه»ی قاطع چه واکنشی نشان می‌دهید؟
+Ich frage höflich nach dem Grund. | I politely ask for the reason. | مؤدبانه دلیلش را می‌پرسم.
+Im Einzelhandel habe ich viel Erfahrung gesammelt. | I've gained a lot of experience in retail. | در خرده‌فروشی تجربهٔ زیادی دارم.
+Ich gehe gern auf Menschen zu. | I enjoy approaching people. | با علاقه سر صحبت را با آدم‌ها باز می‌کنم.
+Es tut mir leid, dass Sie Ärger hatten. | I'm sorry you've had trouble. | متأسفم که به دردسر افتادید.
+Ich kümmere mich sofort darum. | I'll see to it straight away. | همین الان رسیدگی می‌کنم.
+Darf ich Ihnen eine Alternative vorschlagen? | May I suggest an alternative? | اجازه می‌دهید گزینهٔ دیگری پیشنهاد کنم؟
+Ehrliche Beratung zahlt sich langfristig aus. | Honest advice pays off in the long run. | مشاورهٔ صادقانه در بلندمدت نتیجه می‌دهد.
+Wie hoch ist der variable Gehaltsanteil? | How large is the variable part of the salary? | سهم متغیر حقوق چقدر است؟
+Welches Gebiet würde ich betreuen? | Which territory would I cover? | مسئول کدام منطقه می‌شوم؟
+Meine Verkaufszahlen lagen über dem Durchschnitt. | My sales figures were above average. | آمار فروشم بالاتر از میانگین بود.
+Schwierige Kunden bringen mich nicht aus der Ruhe. | Difficult customers don't ruffle me. | مشتری سخت‌گیر آرامشم را به هم نمی‌زند.
+Ein Führerschein der Klasse B ist vorhanden. | I hold a category B driving licence. | گواهینامهٔ رانندگی سواری دارم.
+Im Callcenter nehme ich bis zu sechzig Anrufe an. | At the call centre I take up to sixty calls. | در مرکز تماس تا شصت تماس پاسخ می‌دهم.
+Stammkunden liegen mir besonders am Herzen. | Regular customers are especially important to me. | مشتریان دائمی برایم اهمیت ویژه‌ای دارند.
+die Zielgruppe | the target group | گروه هدف
+die Kundenzufriedenheit | customer satisfaction | رضایت مشتری
+Kann ich sonst noch etwas für Sie tun? | Is there anything else I can do for you? | کار دیگری هست که برایتان انجام دهم؟

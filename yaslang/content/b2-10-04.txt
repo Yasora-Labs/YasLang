@@ -1,0 +1,54 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Bücher & Lesen | Books & Reading
+der Roman | the novel | رمان
+die Kurzgeschichte | the short story | داستان کوتاه
+das Gedicht | the poem | شعر
+der Verlag | the publishing house | انتشارات
+die Auflage | the edition | چاپ
+das Kapitel | the chapter | فصل کتاب
+das Lesezeichen | the bookmark | نشانک کتاب
+die Bücherei | the lending library | کتابخانه‌ی امانی
+der Buchrücken | the spine of a book | عطف کتاب
+die Übersetzung | the translation | ترجمه
+das Taschenbuch | the paperback | کتاب جیبی
+das Hörbuch | the audiobook | کتاب صوتی
+ein Buch ausleihen | to borrow a book | کتاب امانت گرفتن
+die Leihfrist verlängern | to renew a loan | مهلت امانت را تمدید کردن
+in einem Buch blättern | to leaf through a book | کتاب را ورق زدن
+ein Kapitel überfliegen | to skim a chapter | فصلی را سرسری خواندن
+eine Stelle unterstreichen | to underline a passage | زیر قسمتی خط کشیدن
+in die Geschichte eintauchen | to immerse yourself in the story | غرق داستان شدن
+einen Roman veröffentlichen | to publish a novel | رمان منتشر کردن
+aus dem Englischen übersetzen | to translate from English | از انگلیسی ترجمه کردن
+aus einem Werk vorlesen | to read aloud from a work | بخشی از اثری را بلند خواندن
+ein Buch zu Ende lesen | to finish a book | کتابی را تا آخر خواندن
+ein Buch weiterempfehlen | to recommend a book to others | کتابی را به دیگران پیشنهاد دادن
+auf der Bestsellerliste landen | to make the bestseller list | وارد فهرست پرفروش‌ها شدن
+eine Figur beschreiben | to describe a character | شخصیتی را توصیف کردن
+eine Leseratte sein | to be a bookworm | خوره‌ی کتاب بودن
+ein Buch verschlingen | to devour a book | کتابی را یک‌نفس خواندن
+ein dicker Wälzer | a hefty tome | کتاب قطور و سنگین
+ein Buch mit sieben Siegeln sein | to be a closed book | سر درنیاوردنی بودن
+Schmöker | a good old read | کتاب قطور سرگرم‌کننده
+reden wie ein Buch | to talk nineteen to the dozen | یک‌بند حرف زدن
+Das steht auf einem anderen Blatt. | That's another story. | آن حساب دیگری دارد.
+die Lesung | the author's reading | نشست کتاب‌خوانی با حضور نویسنده
+Was liest du zurzeit? | What are you reading at the moment? | این روزها چه می‌خوانی؟
+Ich kann das Buch gar nicht mehr aus der Hand legen. | I just can't put the book down. | اصلاً نمی‌توانم کتاب را زمین بگذارم.
+Vor dem Einschlafen lese ich immer ein paar Seiten. | I always read a few pages before going to sleep. | همیشه قبل از خواب چند صفحه می‌خوانم.
+Wer ist der Autor? | Who's the author? | نویسنده‌اش کیست؟
+Das Buch ist leider vergriffen. | I'm afraid the book is out of print. | متأسفانه این کتاب نایاب است.
+Können Sie mir das Buch bestellen? | Can you order the book for me? | می‌توانید این کتاب را برایم سفارش بدهید؟
+Der Schluss lässt vieles offen. | The ending leaves a lot open. | پایانش خیلی چیزها را باز می‌گذارد.
+Die Verfilmung wird dem Buch nicht gerecht. | The film version doesn't do the book justice. | اقتباس سینمایی حق کتاب را ادا نکرده.
+Lieber ein echtes Buch als ein E-Reader. | I'd rather have a real book than an e-reader. | کتاب کاغذی را به کتاب‌خوان الکترونیکی ترجیح می‌دهم.
+Ich habe das Buch nach fünfzig Seiten abgebrochen. | I gave up on the book after fifty pages. | بعد از پنجاه صفحه کتاب را کنار گذاشتم.
+Der Stil ist gewöhnungsbedürftig. | The style takes some getting used to. | طول می‌کشد تا آدم به سبک نگارشش عادت کند.
+In unserem Lesekreis besprechen wir jeden Monat ein Werk. | In our book club we discuss one work a month. | در حلقه‌ی کتاب‌خوانی‌مان هر ماه درباره‌ی یک اثر گفت‌وگو می‌کنیم.
+das Sachbuch | the non-fiction book | کتاب غیرداستانی
+die Biografie | the biography | زندگی‌نامه
+der Buchumschlag | the dust jacket | جلد رویی کتاب
+das Inhaltsverzeichnis | the table of contents | فهرست مطالب
+die Widmung | the dedication | تقدیم‌نامه
+ein Buch signieren lassen | to get a book signed | کتاب را دادن برای امضای نویسنده
+Darf ich mir den Band übers Wochenende mitnehmen? | May I take the volume home for the weekend? | می‌توانم این جلد را آخر هفته با خودم ببرم؟

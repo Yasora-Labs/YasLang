@@ -1,0 +1,48 @@
+# Sport & Fitness | Sport & Fitness
+## Wandern & Klettern | Hiking & Climbing
+der Wanderweg | the hiking trail | مسیر پیاده‌روی در طبیعت
+der Gipfel | the summit | قله
+die Wanderschuhe | the hiking boots | کفش کوهنوردی
+der Rucksack | the rucksack | کوله‌پشتی
+der Proviant | provisions | آذوقه
+die Wanderkarte | the hiking map | نقشه‌ی مسیر کوهنوردی
+die Berghütte | the mountain hut | پناهگاه کوهستانی
+der Klettergurt | the climbing harness | هارنس صخره‌نوردی
+das Kletterseil | the climbing rope | طناب صخره‌نوردی
+der Karabiner | the carabiner | کارابین
+die Blase am Fuß | the blister on your foot | تاول پا
+der Höhenunterschied | the elevation difference | اختلاف ارتفاع
+wandern gehen | to go hiking | به پیاده‌روی در طبیعت رفتن
+eine Rast einlegen | to stop for a rest | استراحت کوتاهی کردن
+der Markierung folgen | to follow the trail markers | علامت‌های مسیر را دنبال کردن
+an der Wand klettern | to climb on the wall | روی دیواره صعود کردن
+jemanden beim Klettern sichern | to belay someone | حمایت سنگ‌نورد را به عهده گرفتن
+sich abseilen | to abseil | با طناب فرود آمدن
+im Zelt übernachten | to spend the night in a tent | شب را در چادر ماندن
+die Aussicht genießen | to enjoy the view | از منظره لذت بردن
+trittsicher sein | to be sure-footed | قدم محکم و مطمئن داشتن
+schwindelfrei sein | to have a head for heights | از ارتفاع نترسیدن
+vor Einbruch der Dunkelheit zurück sein | to be back before nightfall | قبل از تاریک شدن برگشتن
+über den Berg sein | to be over the worst | از مرحله‌ی سخت گذشتن
+Berge versetzen | to move mountains | کوه را از جا کندن
+die Kirche im Dorf lassen | to not get carried away | شلوغش نکردن
+Ich bin fix und foxi. | I'm totally wiped out. | دیگر جنازه‌ام.
+am Ende der Welt liegen | to be in the back of beyond | آن سر دنیا بودن
+sich die Beine vertreten | to stretch your legs | قدمی زدن برای باز شدن پاها
+Wie lange brauchen wir noch bis zum Gipfel? | How much longer to the summit? | تا قله چقدر دیگر راه داریم؟
+Welche Tour eignet sich für Anfänger? | Which route is suitable for beginners? | کدام مسیر برای مبتدی‌ها مناسب است؟
+Der Aufstieg ist steiler, als ich dachte. | The ascent is steeper than I thought. | سربالایی تندتر از آن است که فکر می‌کردم.
+Pack genug Wasser ein. | Pack enough water. | آب کافی بردار.
+Es zieht ein Gewitter auf, wir sollten umkehren. | A thunderstorm is brewing; we should turn back. | رعدوبرق در راه است، باید برگردیم.
+Hier gibt es keinen Handyempfang. | There's no mobile signal here. | اینجا گوشی آنتن نمی‌دهد.
+Ich bin mit dem Knöchel umgeknickt. | I've turned my ankle. | مچ پایم پیچ خورد.
+Ruf die Bergwacht, er kann nicht weiterlaufen. | Call mountain rescue, he can't walk any further. | امداد کوهستان را خبر کن، دیگر نمی‌تواند راه برود.
+Nimm deinen Müll bitte wieder mit. | Please take your rubbish back with you. | لطفاً زباله‌هایت را با خودت برگردان.
+Nach Regen sind die Felsen rutschig. | The rocks are slippery after rain. | صخره‌ها بعد از باران لغزنده‌اند.
+Beim Bouldern braucht man kein Seil. | You don't need a rope for bouldering. | در بولدرینگ به طناب نیاز نیست.
+Der Abstieg geht ganz schön in die Knie. | The descent is really hard on the knees. | سرازیری حسابی به زانو فشار می‌آورد.
+der Wanderstock | the walking pole | عصای کوهنوردی
+der Steinschlag | falling rocks | ریزش سنگ
+die Schlucht | the gorge | تنگه
+ein Lagerfeuer machen | to make a campfire | آتش روشن کردن در اردو
+Oben angekommen, war alle Mühe vergessen. | Once at the top, all the effort was forgotten. | به بالا که رسیدیم، همه‌ی خستگی یادمان رفت.

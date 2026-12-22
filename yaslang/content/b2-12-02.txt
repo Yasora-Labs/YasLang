@@ -1,0 +1,54 @@
+# Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
+## Lebenslauf & Anschreiben | CV & Cover Letter
+der Lebenslauf | the CV | رزومه
+das Anschreiben | the cover letter | نامهٔ همراه درخواست کار
+die Bewerbungsunterlagen | the application documents | مدارک درخواست کار
+das Bewerbungsfoto | the application photo | عکس رزومه
+der Werdegang | the career history | پیشینهٔ تحصیلی و شغلی
+die Qualifikation | the qualification | صلاحیت
+das Zertifikat | the certificate | گواهی‌نامهٔ دوره
+der Schulabschluss | the school-leaving qualification | مدرک پایان مدرسه
+die Weiterbildung | further training | دورهٔ تکمیلی
+die Sprachkenntnisse | language skills | مهارت‌های زبانی
+die Referenz | the reference | معرف
+die Lücke im Lebenslauf | the gap in the CV | فاصلهٔ خالی در رزومه
+ein Anschreiben formulieren | to draft a cover letter | نامهٔ همراه نوشتن
+den Lebenslauf auf den neuesten Stand bringen | to bring your CV up to date | رزومه را به‌روز کردن
+Zeugnisse beifügen | to enclose certificates | گواهی‌ها را ضمیمه کردن
+Unterlagen beglaubigen lassen | to have documents certified | مدارک را رسمی تأیید کردن
+einen Abschluss anerkennen lassen | to have a degree recognised | مدرک خود را ارزشیابی کردن
+ein Studium abschließen | to complete a degree | تحصیلات دانشگاهی را تمام کردن
+ein Praktikum absolvieren | to do an internship | دورهٔ کارورزی گذراندن
+etwas tabellarisch auflisten | to list something in table form | چیزی را جدول‌وار فهرست کردن
+die Motivation darlegen | to set out your motivation | انگیزهٔ خود را توضیح دادن
+seine Stärken hervorheben | to highlight your strengths | نقاط قوت خود را برجسته کردن
+auf Rechtschreibfehler prüfen | to check for spelling mistakes | غلط‌های املایی را بررسی کردن
+als PDF hochladen | to upload as a PDF | به‌صورت پی‌دی‌اف بارگذاری کردن
+eine Zusage erhalten | to receive an offer of employment | جواب قبولی گرفتن
+eine Absage bekommen | to get a rejection | جواب رد گرفتن
+zu einem Gespräch eingeladen werden | to be invited to an interview | به مصاحبه دعوت شدن
+aus der Masse herausstechen | to stand out from the crowd | از بقیه متمایز بودن
+dick auftragen | to lay it on thick | غلو کردن
+sich ins rechte Licht rücken | to show yourself to best advantage | خود را خوب جلوه دادن
+auf dem Stapel landen | to end up on the pile | در انبوه پرونده‌ها ماندن
+der letzte Schliff | the finishing touches | آخرین دستکاری‌ها
+abgeschrieben klingen | to sound copied | رونویسی‌شده به نظر آمدن
+mit großem Interesse habe ich Ihre Anzeige gelesen | I read your advertisement with great interest | آگهی شما را با علاقهٔ بسیار خواندم
+hiermit bewerbe ich mich um die Stelle als Buchhalterin | I am writing to apply for the position of accountant | بدین‌وسیله برای موقعیت حسابداری درخواست می‌دهم
+Derzeit bin ich als Entwickler bei einer kleinen Firma tätig. | I currently work as a developer at a small company. | در حال حاضر به‌عنوان برنامه‌نویس در شرکتی کوچک مشغولم.
+Zu meinen Stärken zählt eine strukturierte Arbeitsweise. | One of my strengths is a structured way of working. | کار منظم و ساختارمند از نقاط قوت من است.
+Über eine Einladung zum Gespräch würde ich mich sehr freuen. | I would welcome the opportunity to come for an interview. | بسیار خوشحال می‌شوم به مصاحبه دعوت شوم.
+Ich kann die Stelle ab dem 1. Mai antreten. | I can take up the post from 1 May. | از اول ماه مه می‌توانم کار را شروع کنم.
+Meine Gehaltsvorstellung liegt bei 45.000 Euro brutto. | My salary expectation is 45,000 euros gross. | حقوق مورد نظرم ۴۵ هزار یورو ناخالص در سال است.
+Könntest du mein Anschreiben gegenlesen? | Could you proofread my cover letter? | می‌شود نامهٔ همراهم را بازخوانی کنی؟
+Der Lebenslauf sollte nicht länger als zwei Seiten sein. | A CV shouldn't be longer than two pages. | رزومه نباید بیشتر از دو صفحه باشد.
+Die neueste Station steht ganz oben. | The most recent position goes at the top. | تازه‌ترین سابقه بالاتر از همه می‌آید.
+Wie erkläre ich die Lücke am besten? | What's the best way to explain the gap? | آن فاصلهٔ خالی را چطور بهتر توضیح دهم؟
+Vergiss nicht, das Schreiben zu unterschreiben. | Don't forget to sign the letter. | یادت نرود نامه را امضا کنی.
+Mein Diplom wird gerade übersetzt. | My degree certificate is being translated. | دانشنامه‌ام در دست ترجمه است.
+Ich habe schon dreißig Bewerbungen verschickt. | I've already sent off thirty applications. | تا حالا سی درخواست فرستاده‌ام.
+Bisher kam keine einzige Antwort. | I haven't had a single reply so far. | تا حالا حتی یک جواب هم نیامده.
+Vielen Dank für die Prüfung meiner Unterlagen. | Thank you for considering my application. | از بررسی مدارکم سپاسگزارم.
+Ich spreche fließend Persisch und gutes Englisch. | I speak fluent Persian and good English. | فارسی را روان و انگلیسی را خوب صحبت می‌کنم.
+Passe jedes Anschreiben an die Stelle an. | Tailor each cover letter to the job. | هر نامهٔ همراه را با همان شغل تطبیق بده.
+Die Unterlagen sind leider unvollständig. | I'm afraid the documents are incomplete. | متأسفانه مدارک ناقص است.
