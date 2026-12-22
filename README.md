@@ -1,51 +1,69 @@
 <h1><img src="web/public/logo.svg" width="30" height="30" align="absmiddle" alt=""> YasMemora</h1>
 
-**Learn. Remember. Master.** Flashcards for German and English, on Android, iPhone and iPad, the web, Mac and Windows. Offline, with no account.
+**Learn. Remember. Master.** German and English flashcards with spaced repetition, offline and without an account, on Android, Windows, macOS, Linux and the web.
 
-A Yasora Labs product, sister to YasNava.
+A Yasora Labs product, sister to YasNava. YasMemora (formerly YasLang) is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6 and is not affiliated with or endorsed by the Etude project.
 
-YasMemora (formerly YasLang) is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6. It is not affiliated with or endorsed by the Etude project.
+[Download](https://github.com/Yasora-Labs/YasMemora/releases/latest) · [Open in the browser](https://yasora-labs.github.io/YasMemora/) · [Changelog](CHANGELOG.md)
+
+| Home | Library | Study |
+|---|---|---|
+| <img src="docs/screenshots/yasmemora/phone-home.png" width="240" alt="Home with today's cards for German and English"> | <img src="docs/screenshots/yasmemora/phone-library.png" width="240" alt="Topic library with one icon per category"> | <img src="docs/screenshots/yasmemora/phone-study.png" width="240" alt="A German card with pronunciation, audio and grade buttons"> |
+
+<img src="docs/screenshots/yasmemora/desktop-library.png" width="740" alt="The library on a desktop screen">
+
+## Features
 
 - Separate German and English queues, with the other language on the back of each card.
-- Previous, Flip, Audio, Skip, Next, Again/Hard/Good/Easy, "I know it" and Preview.
-- Home with today's queue, daily progress and streak; a topic library with search; review history and forecast; a calendar.
-- Interface in English, German or Persian (right to left).
-- FSRS-6 spaced repetition.
+- Again, Hard, Good and Easy from the front of a card or after the answer; Previous, Flip, Audio, Skip, Next, "I know it" and Preview; keys 1 to 4 and swipes.
+- Topic library with subtopics and search, today's progress and streak, review history and forecast, and a study calendar.
+- Interface in English, German or Persian (right to left), light and dark.
+- FSRS-6 scheduling.
 
-The installers hold only the app. On first start it offers the learning packages (German B2-C1 and English B2-C1 Rich V3), downloaded from this repository's releases, checked against a SHA-256 manifest and usable offline. German voice audio is an optional download. English voice audio is not distributed: its voice was trained on research-only data. Your own Anki files can be imported as before.
+## Learning packages
 
-Upgrading from YasLang keeps your cards and progress: the Android application id and the desktop collection folder are unchanged.
+The installers hold only the app. On first start it offers German B2-C1 and English B2-C1 Rich V3 (600 learning units and 1,200 cards each). A download shows its size, can be paused, resumed or cancelled, and is checked against a SHA-256 manifest before it is installed. German voice audio is an optional 37.5 MB download. English voice audio is not distributed, because that voice was trained on research-only data. Updating a package keeps your progress, decks and suspended cards. Your own Anki files can be imported too.
 
-## iPhone and iPad
+Credits: German IPA from Wiktionary (CC BY-SA), English IPA from ipa-dict, German voice by Piper Thorsten (CC0).
 
-Open <https://yasora-labs.github.io/YasMemora/> in Safari, wait for the cards to load, then choose Share, Add to Home Screen. Open it from the new icon. The same page works in any current browser.
+## Install
 
-## Build
+| Platform | File | Notes | Tested |
+|---|---|---|---|
+| Android 7+ | `YasMemora-Android.apk` | Debug-signed; allow installing from this source | Emulator: clean install, download, offline study, upgrade from 1.0.2 |
+| Windows 10/11 x64 | `YasMemora-Windows-setup.exe` | Unsigned: More info, Run anyway | CI: silent install and start. Not on a physical PC |
+| macOS, Apple silicon | `YasMemora-Mac-apple-silicon.dmg` | Not notarized: right-click, Open | Packaged engine started; window not re-checked for 1.1 |
+| Linux x86-64 | `YasMemora-linux-x86_64.AppImage`, `.deb` | | CI: AppImage start under a virtual display |
+| iPhone, iPad, web | <https://yasora-labs.github.io/YasMemora/> | Safari: Share, Add to Home Screen | iPhone simulator (1.0.2); not on a physical device |
+
+`YasMemora-Android-unsigned.aab` is for a future store upload; it needs your own upload key.
+
+## Privacy, offline use and sync
+
+Cards, progress and history stay on your device. YasMemora needs the network only to list and download learning packages from this project's GitHub Pages site, and for features you switch on yourself (sync). It sends no usage or error reports.
+
+On Windows, macOS and Linux, Settings can sync through an encrypted folder, for example inside Google Drive. Android and the web have no live sync: use Settings, Data, Download backup and Restore. Restoring replaces the whole collection on that device.
+
+## Architecture
+
+One TypeScript core (scheduler, SQLite collection, package installer) and one React interface serve every platform. Desktop apps are Electron around a local server; Android is Capacitor and the web app runs the same core on SQLite WASM in the browser. Card templates run in sandboxed frames. See [docs/](docs/) and [SECURITY.md](SECURITY.md).
+
+## Build and test
 
 Node 26 or newer.
 
 ```sh
 npm ci
-npm run build:browser              # web app, in dist-browser/
-sh scripts/build-apk.sh            # Android; needs the Android SDK and Java 21
-npm run build && node desktop/build.ts   # desktop installers, in desktop/dist/out/
+npm test && npm run typecheck && npm run lint
+npm run build:browser                              # web app, in dist-browser/
+sh scripts/build-apk.sh                            # Android; needs the Android SDK and Java 21
+npm run build && node desktop/build.ts             # desktop installers, in desktop/dist/out/
+node scripts/build-packages.ts <collection> <out>  # learning packages from a clean collection
 ```
 
-To put your own collection inside a private build, set `SEED=<backup.zip>` for Android or `SEED_DIR=<folder with etude.db and media/>` for the desktop. Such a build shares that collection and its review history with whoever gets it.
+## Engineering and development toolchain
 
-## Sync
-
-On Mac and Windows, turn on sync in Settings and pick a folder inside Google Drive (Google Drive for desktop). Use the same folder and password on each computer. The collection is encrypted before it is written there.
-
-Android has no live sync. Move progress with Settings, Data, Download backup (save it to Google Drive) and Restore; restoring replaces the whole collection on that device.
-
-## Brand
-
-The mark is the Yasora jasmine with an open book at its heart. `node brand/make_icons.mjs` regenerates every icon; vector variants are in `brand/out/`. Colours: midnight navy #101828, lavender #B6A6FA, jasmine white #F8F9FF, soft gold #E9CA82.
-
-## Development
-
-Development uses AI-assisted engineering tools alongside human design, review and testing. Verified tooling in this repository includes Orca, Unslop, Playwright, Maestro, ADB, Oxlint and `node:test`. See [SECURITY.md](SECURITY.md) for the security model and [docs/](docs/) for architecture and CLI guides.
+Human-led product development, supported by AI-assisted engineering, automated testing and systematic quality assurance. Tools used: Claude Code, RTK and context-mode, Unslop, Ponytail, Maestro, ADB, Playwright, Oxlint, `node:test` and GitHub Actions. Multi-agent coordination from this point on is done with Orca.
 
 ## License
 
