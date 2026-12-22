@@ -3,7 +3,7 @@
 import { Action, SearchField, PageTitle } from "@/components/ui/workspace";
 import { Fragment, memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useScreenRefresh } from "@/lib/screen-refresh";
-import { ArrowDown, ArrowUp, ArrowUpDown, Check, ChevronDown, ListChecks, SlidersHorizontal, SearchX, FolderInput, MoreHorizontal, Pause, Play, Plus, RotateCcw, Tag, Trash2, Upload, X, Archive, ArchiveRestore } from "lucide-react";
+import { ArrowDown, ArrowUp, ArrowUpDown, Check, ChevronDown, ListChecks, SlidersHorizontal, SearchX, FolderInput, MoreHorizontal, Pause, Play, Plus, RotateCcw, Tag, Trash2, Upload, X, Archive, ArchiveRestore, Copy } from "lucide-react";
 import { toast } from "sonner";
 import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
@@ -214,6 +214,7 @@ export function BrowsePage({ initialQuery, openItem }: { initialQuery: string; o
   const [types, setTypes] = useState<TypeSummary[]>([]);
   const [library, setLibrary] = useState<number | null>(null);
   const [moveOpen, setMoveOpen] = useState(false);
+  const [copyOpen, setCopyOpen] = useState(false);
   const [tagOpen, setTagOpen] = useState(false);
   const [confirm, setConfirm] = useState<null | "delete" | "reset">(null);
   const shownConfirm = useRetainedValue(confirm ? { kind: confirm, count: checked.size } : null);
@@ -615,6 +616,13 @@ export function BrowsePage({ initialQuery, openItem }: { initialQuery: string; o
       after(t("editor.browse.movedToast", { count: ids.length, n: fmtNumber(ids.length), deck: deck.split("::").pop() ?? deck }), async () => { for (const [d, list] of was) await api.bulkItems("move", list, { deck: d }); });
     } catch (e) { fail(e); }
   };
+  // The originals stay where they are; the copies start as new cards in the chosen deck.
+  const bulkCopy = async (deck: string) => {
+    try {
+      await api.bulkItems("copy", ids, { deck });
+      after(`${t("editor.common.duplicate")}: ${fmtNumber(ids.length)} → ${deck.split("::").pop()}`);
+    } catch (e) { fail(e); }
+  };
   const bulkTag = async (add: string[], remove: string[]) => {
     const had = (tag: string) => items.filter((r) => checked.has(r.itemId) && r.tags.includes(tag)).map((r) => r.itemId);
     const undoRemove = add.map((tag) => {
@@ -809,6 +817,7 @@ export function BrowsePage({ initialQuery, openItem }: { initialQuery: string; o
     <div {...bulkPresence.props} className="browse-fi browse-bulk">
       <b>{t("editor.bulk.selectedCount", { n: fmtNumber(shownBulkCount) })}</b>
       <Action variant="ghost" onClick={() => setMoveOpen(true)} aria-label={t("editor.common.move")}><FolderInput size={16} /><span>{t("editor.common.move")}</span></Action>
+      <Action variant="ghost" onClick={() => setCopyOpen(true)} aria-label={t("editor.common.duplicate")}><Copy size={16} /><span>{t("editor.common.duplicate")}</span></Action>
       <Action variant="ghost" onClick={() => setTagOpen(true)} aria-label={t("editor.common.tags")}><Tag size={16} /><span>{t("editor.common.tags")}</span></Action>
       <Action variant="ghost" className="browse-bulk-wide" onClick={() => bulkSuspend(true)}><Pause size={16} />{t("editor.common.suspend")}</Action>
       <Action variant="ghost" className="browse-bulk-wide" onClick={() => setConfirm("reset")}><RotateCcw size={16} />{t("editor.common.startOver")}</Action>
@@ -854,6 +863,7 @@ export function BrowsePage({ initialQuery, openItem }: { initialQuery: string; o
   const dialogs = (
     <>
       <MoveDialog open={moveOpen} onOpenChange={setMoveOpen} decks={deckNames} onMove={bulkMove} />
+      <MoveDialog copy open={copyOpen} onOpenChange={setCopyOpen} decks={deckNames} onMove={bulkCopy} />
       <TagDialog open={tagOpen} onOpenChange={setTagOpen} tags={tags} onApply={bulkTag} />
       <AlertDialog open={Boolean(confirm)} onOpenChange={(o) => !o && setConfirm(null)}>
         <AlertDialogContent>

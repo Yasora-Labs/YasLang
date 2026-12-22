@@ -1,10 +1,9 @@
 // Home, Library, Progress and the navigation of YasMemora, on the same API every platform serves.
 import { useEffect, useState } from "react";
-import { CalendarDays, ChartColumn, ChevronLeft, ChevronRight, Download, House, Languages, Library, Play, RotateCw, Search, Settings } from "lucide-react";
+import { CalendarDays, ChartColumn, Download, House, Languages, Library, Play, RotateCw, Settings } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { api, type DeckNode, type Stats } from "@/lib/api";
-import { navigate, useLocation } from "@/lib/router";
-import { topicOf } from "./icons";
+import { navigate } from "@/lib/router";
 import { PETALS } from "./petals";
 import { setLang, useText, type Lang } from "./strings";
 
@@ -32,7 +31,7 @@ export function MemoraNav({ path }: { path: string }) {
 }
 
 /** Loads once per mount and again when the window regains focus, so counts follow a study session. */
-function useLoaded<T>(load: () => Promise<T>) {
+export function useLoaded<T>(load: () => Promise<T>) {
   const [data, setData] = useState<T | null>(null);
   const [failed, setFailed] = useState(false);
   const [round, setRound] = useState(0);
@@ -50,7 +49,7 @@ function useLoaded<T>(load: () => Promise<T>) {
   return { data, failed, retry: () => setRound((r) => r + 1) };
 }
 
-function Failed({ retry }: { retry(): void }) {
+export function Failed({ retry }: { retry(): void }) {
   const { m } = useText();
   return <button type="button" className="mm-quiet" onClick={retry}><RotateCw size={18} strokeWidth={1.5} aria-hidden="true" />{m("failed")}</button>;
 }
@@ -62,17 +61,17 @@ const titleOf = (m: Word, name: string) => {
   return code ? m(code === "de" ? "german" : "english") + (/ [ABC]\d$/.exec(name) ?? "") : short(name);
 };
 /** The language a top-level deck teaches, from its name. */
-const languageOf = (name: string) => (/deutsch|german/i.test(name) ? "de" : /english|englisch/i.test(name) ? "en" : null);
-const short = (name: string) => name.split("::").pop()!.replace(/^Reza /, "").replace(/^\d+\s+/, "");
-const study = (deck: string) => navigate(`/study?deck=${encodeURIComponent(deck)}`);
+export const languageOf = (name: string) => (/deutsch|german/i.test(name) ? "de" : /english|englisch/i.test(name) ? "en" : null);
+export const short = (name: string) => name.split("::").pop()!.replace(/^Reza /, "").replace(/^\d+\s+/, "");
+export const study = (deck: string) => navigate(`/study?deck=${encodeURIComponent(deck)}`);
 const toStudy = (d: DeckNode) => d.new + d.learning + d.review;
 /** Cards in study under a deck. Stats leaves out suspended cards, so a switched-off reverse side isn't counted twice. */
-function inStudy(rows: NonNullable<Stats["decks"]>, name: string) {
+export function inStudy(rows: NonNullable<Stats["decks"]>, name: string) {
   let cards = 0, learned = 0;
   for (const r of rows) if (r.deck === name || r.deck.startsWith(`${name}::`)) (cards += r.cards), (learned += r.cards - r.new);
   return { cards, learned };
 }
-const tops = (decks: DeckNode[]) => decks.filter((d) => d.depth === 0 && !d.archived && d.cards > 0);
+export const tops = (decks: DeckNode[]) => decks.filter((d) => d.depth === 0 && !d.archived && d.cards > 0);
 
 /** Days in a row with at least one review, counted back from today (or from yesterday before today's first). */
 function streakOf(days: Stats["days"]) {
@@ -163,100 +162,6 @@ export function MemoraHome() {
   );
 }
 
-/** A category, or one of its subtopics, with its icon, progress and the count of cards in study. */
-function Tile({ deck, rows, onClick, drill, label }: { deck: DeckNode; rows: NonNullable<Stats["decks"]>; onClick(): void; drill?: boolean; label?: string }) {
-  const { m, n, dir } = useText();
-  const { icon: Icon, hue } = topicOf(deck.name);
-  const { cards, learned } = inStudy(rows, deck.name);
-  const Chevron = dir === "rtl" ? ChevronLeft : ChevronRight;
-  const Action = drill ? Chevron : Play;
-  return (
-    <button type="button" className="mm-tile" data-hue={hue} onClick={onClick}>
-      <span className="mm-icon"><Icon size={20} strokeWidth={1.5} aria-hidden="true" /></span>
-      <b dir="ltr">{label ?? short(deck.name)}</b>
-      <Action className="mm-go" size={16} strokeWidth={1.5} aria-hidden="true" />
-      <small>{n(learned)} / {n(cards)} {m("learned")}</small>
-      <span className="mm-bar"><i style={{ width: `${(100 * learned) / Math.max(1, cards)}%` }} /></span>
-    </button>
-  );
-}
-
-export function MemoraLibrary() {
-  const { m, n, dir } = useText();
-  const { data: loaded, failed, retry } = useLoaded(() => Promise.all([api.decks(), api.stats({}, 1)]));
-  const data = loaded?.[0];
-  const rows = loaded?.[1].decks ?? [];
-  const topic = useLocation().params.get("topic");
-  const [filter, setFilter] = useState<"all" | "de" | "en">("all");
-  const [query, setQuery] = useState("");
-  const all = (data ?? []).filter((d) => !d.archived);
-  const childrenOf = (d: DeckNode) => all.filter((c) => c.depth === d.depth + 1 && c.name.startsWith(`${d.name}::`));
-  const open = (d: DeckNode) => (childrenOf(d).length ? navigate(`/library?topic=${encodeURIComponent(d.name)}`) : study(d.name));
-  const chosen = topic ? all.find((d) => d.name === topic) : undefined;
-  const q = query.trim().toLowerCase();
-  const groups = tops(data ?? [])
-    .filter((top) => filter === "all" || languageOf(top.name) === filter)
-    .map((top) => ({
-      top,
-      // Searching reaches every subtopic; browsing shows the categories.
-      shown: all.filter((d) => d.name.startsWith(`${top.name}::`) && (q ? d.name.slice(top.name.length).toLowerCase().includes(q) : d.depth === 1)),
-    }))
-    .filter((g) => g.shown.length);
-  if (chosen) {
-    return (
-      <div className="mm-page" dir={dir}>
-        <header className="mm-head">
-          <button type="button" className="mm-quiet" onClick={() => navigate("/library")}>
-            {dir === "rtl" ? <ChevronRight size={18} strokeWidth={1.5} aria-hidden="true" /> : <ChevronLeft size={18} strokeWidth={1.5} aria-hidden="true" />}
-            {m("library")}
-          </button>
-          <button type="button" className="mm-primary" onClick={() => study(chosen.name)}>
-            <Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}
-          </button>
-        </header>
-        <h1 className="mm-title" dir="ltr">{short(chosen.name)}</h1>
-        <div className="mm-tiles">
-          {childrenOf(chosen).map((d) => <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)} />)}
-        </div>
-      </div>
-    );
-  }
-  return (
-    <div className="mm-page" dir={dir}>
-      <header className="mm-head">
-        <h1>{m("library")}</h1>
-        <button type="button" className="mm-quiet" onClick={() => navigate("/packages")}><Download size={18} strokeWidth={1.5} aria-hidden="true" />{m("packages")}</button>
-      </header>
-      <div className="mm-tools">
-        <label className="mm-search">
-          <Search size={18} strokeWidth={1.5} aria-hidden="true" />
-          <input type="search" aria-label={m("search")} placeholder={m("search")} value={query} onChange={(e) => setQuery(e.target.value)} />
-        </label>
-        <div className="mm-seg" role="group">
-          {(["all", "de", "en"] as const).map((v) => (
-            <button key={v} type="button" aria-pressed={filter === v} onClick={() => setFilter(v)}>
-              {m(v === "all" ? "all" : v === "de" ? "german" : "english")}
-            </button>
-          ))}
-        </div>
-      </div>
-      {failed && <Failed retry={retry} />}
-      {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
-      {data && !groups.length && <p className="mm-muted">{m("none")}</p>}
-      {groups.map(({ top, shown }) => (
-        <section key={top.id} className="mm-section">
-          <h2><bdi dir="ltr">{short(top.name)}</bdi> · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
-          <div className="mm-tiles">
-            {shown.map((d) => (
-              <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)}
-                label={q ? d.name.slice(top.name.length + 2).split("::").map(short).join(" · ") : undefined} />
-            ))}
-          </div>
-        </section>
-      ))}
-    </div>
-  );
-}
 
 function Bars({ values, days, quiet }: { values: number[]; days: string[]; quiet?: boolean }) {
   const { n, date } = useText();

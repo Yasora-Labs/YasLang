@@ -642,15 +642,15 @@ export { TagInput };
 export { NewItemDialog, CompactComposer, BatchReceipt } from "./card-composer";
 export type { CompactComposerProps, ComposerHandle } from "./card-composer";
 
-export function MoveDialog({ open, onOpenChange, decks, onMove }: { open: boolean; onOpenChange(o: boolean): void; decks: string[]; onMove(d: string): void }) {
+export function MoveDialog({ open, onOpenChange, decks, onMove, copy }: { open: boolean; onOpenChange(o: boolean): void; decks: string[]; onMove(d: string): void; copy?: boolean }) {
   const { t } = useI18n();
   const [deck, setDeck] = useState("");
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent>
-        <DialogHeader><DialogTitle>{t("editor.moveDialog.title")}</DialogTitle></DialogHeader>
+        <DialogHeader><DialogTitle>{t(copy ? "editor.common.duplicate" : "editor.moveDialog.title")}</DialogTitle></DialogHeader>
         <DeckInput value={deck} decks={decks} onChange={setDeck} />
-        <DialogFooter><Button disabled={!deck.trim()} onClick={() => { onMove(deck.trim()); onOpenChange(false); }}>{t("editor.common.move")}</Button></DialogFooter>
+        <DialogFooter><Button disabled={!deck.trim()} onClick={() => { onMove(deck.trim()); onOpenChange(false); }}>{t(copy ? "editor.common.duplicate" : "editor.common.move")}</Button></DialogFooter>
       </DialogContent>
     </Dialog>
   );

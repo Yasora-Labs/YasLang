@@ -32,7 +32,7 @@ jobs:
           gh release download ${TAG:+"$TAG"} --repo "$GITHUB_REPOSITORY" --pattern YasMemora-Web-hosted.zip
           unzip -q YasMemora-Web-hosted.zip -d site
           # Release downloads send no CORS headers, so every client fetches the packages from here.
-          gh release download packages-v3.1.0 --repo "$GITHUB_REPOSITORY" --dir site/packages
+          gh release download packages-v3.1.1 --repo "$GITHUB_REPOSITORY" --dir site/packages
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: site

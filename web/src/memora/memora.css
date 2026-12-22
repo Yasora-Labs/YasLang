@@ -169,3 +169,10 @@ html[data-memora] .mm-room:has(> .screen-fill) { padding-bottom: 0; }
 .mm-progress::-moz-progress-bar { background: var(--primary); }
 .mm-credits { font-size: 0.75rem; }
 section.mm-section.mm-glass p svg { display: inline; vertical-align: -3px; }
+
+/* Icon choice for a category */
+.mm-icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 4px; margin-top: 12px; padding: 12px; max-height: 260px; overflow-y: auto; }
+.mm-icons button { min-height: 44px; display: grid; place-items: center; border-radius: 10px; background: transparent; border: 1px solid transparent; color: var(--foreground); cursor: pointer; }
+.mm-icons button:hover { background: var(--accent); }
+.mm-icons button[aria-pressed="true"] { border-color: var(--primary); background: var(--accent); }
+.mm-icons button:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }

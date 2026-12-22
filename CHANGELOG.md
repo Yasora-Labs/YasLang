@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.2.0
+
+- Add your own categories under German or English, add cards to them, copy or move cards from other categories, rename or delete a category and pick one of 135 icons for it.
+
 ## YasMemora 1.1.3
 
 - Learning packages are split by level (German and English B2 and C1; A1, A2, B1 and C2 are listed as coming). Deck names no longer carry the owner's name.

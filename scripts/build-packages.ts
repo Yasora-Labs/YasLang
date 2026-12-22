@@ -10,7 +10,7 @@ import { Etude } from "../src/core/engine.ts";
 const [source, out] = process.argv.slice(2);
 if (!source || !out) throw new Error("usage: build-packages.ts <collection dir> <out dir>");
 
-const VERSION = "3.1.0";
+const VERSION = "3.1.1";
 const LANGUAGES = [
   { code: "de", name: "German", deck: "Deutsch", source: "Reza Deutsch B2-C1", personal: "08 Persönliche Fehler" },
   { code: "en", name: "English", deck: "English", source: "Reza English B2-C1", personal: "08 Personal Corrections" },
@@ -64,7 +64,11 @@ function file(name: string, pack: object) {
 
 const packages = PACKS.map((p) => {
   const { mediaFiles = {}, ...pack } = etude.exportPack({ deck: p.deck, name: p.name });
-  for (const type of (pack.types ?? []) as { name?: string }[]) type.name = type.name?.replace(/\bReza /, "");
+  // Lists show the word being learned, not the record code in the first field.
+  for (const type of (pack.types ?? []) as { name?: string; titleField?: string }[]) {
+    type.name = type.name?.replace(/\bReza /, "");
+    type.titleField = "Target";
+  }
   const media = Object.entries(mediaFiles as Record<string, string>);
   // Sorted, so both languages share one voice file when they use the same recordings.
   const audio = Object.fromEntries(media.filter(([n]) => n.endsWith(".mp3")).sort(([a], [b]) => a.localeCompare(b)));

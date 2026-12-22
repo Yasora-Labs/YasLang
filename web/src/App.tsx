@@ -1,5 +1,5 @@
 import { shortcutBlocked, sidebarShortcut } from "@/lib/shortcut-blocked";
-import { MemoraHome, MemoraLibrary, MemoraNav, MemoraProgress } from "@/memora/screens";
+import { MemoraHome, MemoraNav, MemoraProgress } from "@/memora/screens";
 import { autoSync, MEDIA_EVENT, setMediaPending, STATUS_EVENT, syncStatus, type SyncSeen } from "@/lib/sync";
 import { onWindowWake } from "@/lib/focus-wake";
 import { Activity, Fragment, lazy, memo, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
@@ -228,6 +228,7 @@ const EtudexWorkbenchHost = memo(function EtudexWorkbenchHost({ active }: { acti
   );
 });
 
+const MemoraLibrary = lazy(() => import("@/memora/library").then((m) => ({ default: m.MemoraLibrary })));
 const MemoraPackages = lazy(() => import("@/memora/packages-screen").then((m) => ({ default: m.MemoraPackages })));
 const LazyWinterGreetingHost = lazy(() => import("@/components/winter-greeting").then((m) => ({ default: m.WinterGreetingHost })));
 
@@ -349,7 +350,7 @@ const RouteHost = memo(function RouteHost({
     if (typeof __YASLANG__ !== "undefined") {
       // YasMemora's own screens; a deck, a search or the archive still opens the shared pages.
       if ((path === "/" && !search) || path.startsWith("/plugin/reza-study-home") || path === "/start") return <MemoraHome />;
-      if (path === "/library") return <MemoraLibrary />;
+      if (path === "/library") return <Suspense fallback={null}><MemoraLibrary /></Suspense>;
       if (path === "/packages") return <Suspense fallback={null}><MemoraPackages /></Suspense>;
       if (path === "/stats" && !params.get("deck")) return <MemoraProgress />;
     }

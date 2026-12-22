@@ -341,6 +341,10 @@ export function collectionRoutes(app: Hono, etude: Etude) {
     switch (b.action) {
       case "archive": etude.setArchived(ids, true); break;
       case "unarchive": etude.setArchived(ids, false); break;
+      case "copy":
+        if (typeof b.deck !== "string") throw new EtudeError("deck must be a string", 400);
+        etude.moveItems(ids.map((id) => etude.duplicateItem(id)), b.deck);
+        break;
       case "move":
         if (typeof b.deck !== "string") throw new EtudeError("deck must be a string", 400);
         etude.moveItems(ids, b.deck);
