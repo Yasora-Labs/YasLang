@@ -33,7 +33,8 @@ const hasData = (dir) => ["yasmemora.db", "etude.db"].some((name) => existsSync(
 const home = [earlier, renamed].find(hasData) ?? join(support, "YasMemora", "collection");
 const db = join(home, "yasmemora.db");
 const seed = join(process.resourcesPath, "collection");
-if (!existsSync(db) && existsSync(join(seed, "etude.db"))) {
+// Never over an existing collection, under either name.
+if (!hasData(home) && existsSync(join(seed, "etude.db"))) {
   const partial = home + ".partial";
   rmSync(partial, { recursive: true, force: true });
   cpSync(seed, partial, { recursive: true });
