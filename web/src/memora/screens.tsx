@@ -21,7 +21,7 @@ export function MemoraNav({ path }: { path: string }) {
   const { m, dir } = useText();
   return (
     <nav className="mm-nav" dir={dir} aria-label="YasMemora">
-      <div className="mm-brand"><Logo className="size-7" /> YasMemora</div>
+      <div className="mm-brand"><Logo className="size-10" /> YasMemora</div>
       {NAV.map(([to, key, Icon]) => (
         <button key={to} type="button" aria-current={path === to ? "page" : undefined} onClick={() => navigate(to)}>
           <Icon size={20} strokeWidth={1.5} aria-hidden="true" />

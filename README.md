@@ -40,7 +40,7 @@ Phonetics: the newer cards are generated with eSpeak NG and are automatic; the o
 
 | Ready | In development | Open |
 |---|---|---|
-| Android, macOS (Apple silicon), Windows, Linux, web (release 1.4.12) | none | native iOS app, TV |
+| Android, macOS (Apple silicon), Windows, Linux, web (release 1.4.13) | none | native iOS app, TV |
 
 On iPhone and iPad the web app works in Safari; it was not tried on a physical device.
 

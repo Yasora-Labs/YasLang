@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.4.13
+
+- The logo and name in the navigation are larger.
+
 ## YasMemora 1.4.12
 
 - About introduces Yasora Labs and its other products, each with its own jasmine mark, and has a Check for updates button.

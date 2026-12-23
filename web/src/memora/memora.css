@@ -46,7 +46,7 @@ html[data-memora] { --mm-nav: 64px; }
   .mm-nav { inset: 8px auto auto 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; width: max-content; }
   .mm-nav button { flex-direction: row; gap: 8px; min-height: 40px; padding: 0 16px; font-size: 0.875rem; }
   .mm-nav button:hover { background: var(--accent); }
-  .mm-nav .mm-brand { display: flex; align-items: center; gap: 8px; padding: 0 16px 0 12px; font-weight: 600; font-size: 0.9375rem; }
+  .mm-nav .mm-brand { display: flex; align-items: center; gap: 8px; padding: 0 16px 0 12px; font-weight: 600; font-size: 1.25rem; }
   .mm-shell { padding-top: 64px; }
   .mm-room { padding-bottom: 32px; }
 }
