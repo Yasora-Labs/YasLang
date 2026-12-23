@@ -1,5 +1,58 @@
 # Changelog
 
+## YasMemora 1.4.12
+
+- About introduces Yasora Labs and its other products, each with its own jasmine mark, and has a Check for updates button.
+- Installing over the app keeps your progress.
+
+## YasMemora 1.4.11
+
+- Settings show only what works in YasMemora: the leftover Etude options, command and feedback form are gone, the version is correct and the new study keys are listed.
+
+## YasMemora 1.4.10
+
+- Choose what stands behind a card: the other language with Persian, without it, or Persian alone.
+- The study screen fits phones again; the header controls are one size.
+- The app now and then asks how you like it.
+
+## YasMemora 1.4.9
+
+- Every learning card has phonetics, a speak button and one design, with Persian under the translation.
+- The library shows the levels as tiles.
+- Arrow keys move between cards, F flips, S skips, R plays.
+- The app offers new versions from the GitHub releases page; installing one over the app keeps your progress.
+
+## YasMemora 1.4.8
+
+- All cards from A1 to C2 come with the app and install on first start; only the voices are a download.
+- A star marks a card as important, and each category can study only those.
+- Written cards are moved to the level they belong to, with their ids kept.
+
+## YasMemora 1.4.7
+
+- Your own cards have a Persian translation too; the button on the study screen shows or hides it.
+
+## YasMemora 1.4.6
+
+- Learning packages can be deleted again.
+- The press-and-hold or right-click menu opens Home, Library, Progress, Calendar and Settings.
+- The Mac, Windows and Linux database file is now `yasmemora.db` (renamed on first start).
+
+## YasMemora 1.4.5
+
+- A button on the study screen shows or hides the Persian translation.
+- The library also lists A1, A2, B1 and C2 with their categories; their cards came later.
+
+## YasMemora 1.4.4
+
+- Line icons for every category.
+- C1 cards are in the learning packages.
+
+## YasMemora 1.4.3
+
+- B2 and C1 cards are grouped into the new categories.
+- Updating a learning package no longer leaves empty categories behind.
+
 ## YasMemora 1.4.2
 
 - A topic lists its cards, and each can be heard.
