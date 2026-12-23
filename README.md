@@ -36,6 +36,14 @@ A speech engine in the app reads any card aloud on the device, also cards you wr
 
 Phonetics: the newer cards are generated with eSpeak NG and are automatic; the older B2 and C1 cards use Wiktionary (CC BY-SA) and ipa-dict.
 
+## Platform status
+
+| Ready | In development | Open |
+|---|---|---|
+| Android, macOS (Apple silicon), Windows, Linux, web (release 1.4.12) | none | native iOS app, TV |
+
+On iPhone and iPad the web app works in Safari; it was not tried on a physical device.
+
 ## Install
 
 | Platform | File | Notes | Tested |
