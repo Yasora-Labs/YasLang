@@ -3,7 +3,7 @@
 set -eu
 here=$(cd "$(dirname "$0")" && pwd)
 root="$HOME/Developer/YasoraLabs"
-for pair in apps/YasForma:yasforma apps/YasGuard:yasguard apps/YasCareer:yascareer web/Website:yasora-labs web/org-profile:yasora-labs; do
+for pair in apps/YasForma:yasforma apps/YasGuard:yasguard apps/YasCareer:yascareer web/yasora-labs/website:yasora-labs web/yasora-labs/github-profile:yasora-labs; do
   repo="$root/${pair%%:*}"; id=${pair#*:}
   [ -d "$repo/.git" ] || continue
   mkdir -p "$repo/assets" && cp "$here/$id.svg" "$repo/assets/icon.svg"
