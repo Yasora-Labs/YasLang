@@ -14,8 +14,8 @@ import { readContent, readTopics } from "./content.ts";
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
 
-const VERSION = "3.8.0";
-const MIN_APP = "1.4.7";
+const VERSION = "3.8.1";
+const MIN_APP = "1.4.2";
 // Voices need the app that has their engine.
 const VOICE_APP = "1.4.0";
 // Changes only with the voice files, so a card update does not ask for them again.

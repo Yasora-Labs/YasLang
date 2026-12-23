@@ -37,3 +37,9 @@ test("content files use only the categories of topics.md", () => {
   for (const name of readdirSync(dir).filter((f) => f.endsWith(".txt")))
     for (const row of readContent(readFileSync(join(dir, name), "utf8"))) for (const used of [row.areas[0], row.topics[0]]) assert.ok(known.has(used), `${name}: ${used}`);
 });
+
+test("the app knows its own version, or packages would call it too old", () => {
+  const root = join(import.meta.dirname, "..");
+  const built = /versionName "([^"]+)"/.exec(readFileSync(join(root, "android", "app", "build.gradle"), "utf8"))![1]!;
+  assert.match(readFileSync(join(root, "web", "src", "memora", "packages.ts"), "utf8"), new RegExp(`APP_VERSION = "${built}"`));
+});
