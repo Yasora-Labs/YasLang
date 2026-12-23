@@ -12,9 +12,9 @@ About 18,000 German and 18,000 English cards from A1 to C2, sorted by topic, eac
 |---|---|---|
 | <img src="docs/screenshots/yasmemora/phone-home.png" width="240" alt="Home with today's cards for German and English"> | <img src="docs/screenshots/yasmemora/phone-library.png" width="240" alt="Level tiles A1 to C2"> | <img src="docs/screenshots/yasmemora/phone-study.png" width="240" alt="A German card with its level, topic, speak button and phonetics"> |
 
-<img src="docs/screenshots/yasmemora/desktop-study.png" width="740" alt="The answer side of a card with English, Persian and phonetics">
+<img src="docs/screenshots/yasmemora/macos-study.png" width="740" alt="The macOS app: a German card with its answer side and the four rating buttons">
 
-<img src="docs/screenshots/yasmemora/desktop-library.png" width="740" alt="The topics of one level on a desktop screen">
+<img src="docs/screenshots/yasmemora/macos-library.png" width="740" alt="The macOS app: the Library with the levels of German and English">
 
 ## Features
 
