@@ -121,7 +121,7 @@ const config: Configuration = {
     enableNodeOptionsEnvironmentVariable: false,
     enableNodeCliInspectArguments: false,
   },
-  publish: { provider: "github", owner: "Zibhelina", repo: "etude" },
+  publish: { provider: "github", owner: "Yasora-Labs", repo: "YasMemora" },
   mac: {
     category: "public.app-category.education",
     target: [

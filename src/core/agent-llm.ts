@@ -330,7 +330,7 @@ async function chatTurn(req: LlmRequest, p: Extract<ChatProvider, { kind: "opena
     Accept: "text/event-stream",
     ...(hosted
       ? { Authorization: `Bearer ${auth!.token}`, ...(auth!.deviceKey ? { "X-Etude-Device-Key": auth!.deviceKey } : {}) }
-      : { ...(key ? { Authorization: `Bearer ${key}` } : {}), "X-Title": "Etude" }),
+      : { ...(key ? { Authorization: `Bearer ${key}` } : {}), "X-Title": "YasMemora" }),
   };
   const post = () =>
     fetch(url, {

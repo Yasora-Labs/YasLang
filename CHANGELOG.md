@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.4.16
+
+- The version number and names shown by the apps are YasMemora's own.
+
 ## YasMemora 1.4.15
 
 - Dark theme takes its colours from the app logo.

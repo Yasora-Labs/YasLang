@@ -17,4 +17,4 @@ export function reportMail(e: { name: string; key: string }): string {
 }
 
 /** mailto: to the Etude team, with a subject. */
-export const contactMail = (subject = "Etude") => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
+export const contactMail = (subject = "YasMemora") => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;

@@ -156,7 +156,7 @@ export async function transcribeOpenRouter({ data, format }: AudioClip, openRout
       Authorization: `Bearer ${key}`,
       "Content-Type": "application/json",
       "HTTP-Referer": "https://etude.study",
-      "X-Title": "Etude",
+      "X-Title": "YasMemora",
     },
     body: JSON.stringify({
       model,
@@ -188,7 +188,7 @@ export async function speakOpenRouter(url: string, key: string, model: string, i
       Authorization: `Bearer ${key}`,
       "Content-Type": "application/json",
       "HTTP-Referer": "https://etude.study",
-      "X-Title": "Etude",
+      "X-Title": "YasMemora",
     },
     body: JSON.stringify(payload),
     signal: AbortSignal.timeout(60_000),

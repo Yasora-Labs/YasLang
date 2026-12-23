@@ -60,7 +60,7 @@ export interface UpdateState {
 
 const EVERY = 6 * 60 * 60 * 1000;
 const CHECK_THROTTLE_MS = 10 * 60_000;
-const RELEASE_API = "https://api.github.com/repos/Zibhelina/etude/releases/latest";
+const RELEASE_API = "https://api.github.com/repos/Yasora-Labs/YasMemora/releases/latest";
 
 const newer = (a: string, b: string) => {
   const pa = a.replace(/^v/, "").split(/[.-]/).map((x) => Number(x) || 0);

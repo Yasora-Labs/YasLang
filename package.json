@@ -1,6 +1,6 @@
 {
-  "name": "@zibhelina/etude",
-  "version": "3.9.6",
+  "name": "yasmemora",
+  "version": "1.4.16",
   "description": "Free, open-source, local-first spaced-repetition flashcards and Markdown note-taking app with programmable card types, FSRS-6, AI grading, CLI, and MCP.",
   "keywords": [
     "spaced-repetition",
@@ -27,7 +27,7 @@
   "homepage": "https://github.com/Zibhelina/etude#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Zibhelina/etude.git"
+    "url": "git+https://github.com/Yasora-Labs/YasMemora.git"
   },
   "bugs": {
     "url": "https://github.com/Zibhelina/etude/issues"

@@ -47,8 +47,6 @@ test("every Market entry page has the menu and the 13+ mark; the Market says wha
   // Hidden authors leave every list Discover builds (featured, shelves and search all come from `items`).
   assert.match(market, /\]\.filter\(\(it\) => !\(data\?\.hiddenAuthors \?\? \[\]\)\.some\(\(a\) => sameAuthor\(a, it\.e\.author\)\)\)/);
   const settings = read("web/src/pages/settings.tsx");
-  assert.match(settings, /openMail\(contactMail\(\)\)/);
-  assert.match(settings, /Contact us/);
   assert.match(settings, /<HiddenAuthorsSection \/>/);
   // In the phone and desktop apps a mailto: goes through window.open, which their shells hand to the system.
   assert.match(read("web/src/lib/account.ts"), /if \(isNativeApp\(\) \|\| desktopApp\(\)\) openOutside\(url\);/);

@@ -19,7 +19,7 @@ export const CHATGPT_RESPONSES_URL = "https://api.openai.com/v1/responses";
 export const CHATGPT_RESOURCE = "https://api.openai.com/v1";
 export const CHATGPT_PLAN_SCOPE = "chatgpt.tokens.use.direct";
 export const CHATGPT_SCOPES = ["openid", "profile", "email", "offline_access", "resource.invoke", CHATGPT_PLAN_SCOPE];
-export const CHATGPT_AGENT_NAME = "Etude";
+export const CHATGPT_AGENT_NAME = "YasMemora";
 export const CHATGPT_USAGE_URL = "https://chatgpt.com/settings/usage";
 /** First entry in the documented example catalog; the model list endpoint has the real choices. */
 export const DEFAULT_CHATGPT_MODEL = "gpt-6.1-sol";
@@ -604,7 +604,7 @@ export interface ChatGptLoginSession {
   cancel(): void;
 }
 
-const SUCCESS_PAGE = `<!doctype html><meta charset="utf-8"><title>Signed in to Etude</title>
+const SUCCESS_PAGE = `<!doctype html><meta charset="utf-8"><title>Signed in to YasMemora</title>
 <body style="font:16px/1.5 system-ui,sans-serif;margin:4rem auto;max-width:32rem;padding:0 1.5rem">
 <h1 style="font-size:1.25rem">You're signed in to Etude</h1>
 <p>You can close this window and return to the app.</p></body>`;

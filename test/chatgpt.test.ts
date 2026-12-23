@@ -250,13 +250,13 @@ test("the authorize URL carries every documented parameter", () => {
       challenge: "ch",
       hostId: "urn:uuid:11111111-1111-1111-1111-111111111111",
       clientId: "dynamic_agent_client",
-      agentNameHint: "Etude",
+      agentNameHint: "YasMemora",
     }),
   );
   assert.equal(url.origin + url.pathname, "https://auth.openai.com/api/accounts/authorize");
   const q = url.searchParams;
   assert.equal(q.get("client_id"), "dynamic_agent_client");
-  assert.equal(q.get("agent_name_hint"), "Etude");
+  assert.equal(q.get("agent_name_hint"), "YasMemora");
   assert.equal(q.get("ext_agent_host_id"), "urn:uuid:11111111-1111-1111-1111-111111111111");
   assert.equal(q.get("response_type"), "code");
   assert.equal(q.get("redirect_uri"), "http://127.0.0.1:1455/auth/callback");
@@ -293,7 +293,7 @@ test("sign-in exchanges the code, validates the ID token and stores 0600 credent
     fake.registerAuthorize(session.url);
     const q = new URL(session.url).searchParams;
     assert.equal(q.get("client_id"), "dynamic_agent_client");
-    assert.equal(q.get("agent_name_hint"), "Etude");
+    assert.equal(q.get("agent_name_hint"), "YasMemora");
     assert.match(q.get("ext_agent_host_id") ?? "", /^urn:uuid:[0-9a-f-]{36}$/);
     const { code, state } = fake.approve("oaiapp_test");
     assert.equal(await callback(session, { code, state, client_id: "oaiapp_test" }), 200);

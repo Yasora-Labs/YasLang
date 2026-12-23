@@ -244,7 +244,7 @@ async function post(url: string, body: unknown, apiKeyEnv: string | undefined, t
     headers: {
       "Content-Type": "application/json",
       ...(k ? { Authorization: `Bearer ${k}` } : {}),
-      "X-Title": "Etude",
+      "X-Title": "YasMemora",
     },
     body: JSON.stringify(body),
     signal: AbortSignal.timeout(timeoutMs),

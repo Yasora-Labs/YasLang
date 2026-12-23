@@ -127,7 +127,7 @@ export async function updateStatus(opts: Opts = {}): Promise<UpdateStatus> {
   const version: string = pkg.version;
 
   if (!isCheckout(root)) {
-    const slug = repoSlug(pkg) ?? "Zibhelina/etude";
+    const slug = repoSlug(pkg) ?? "Yasora-Labs/YasMemora";
     const url = `https://github.com/${slug}/releases/latest`;
     if (due(root, opts)) {
       const at = new Date().toISOString();

@@ -3,7 +3,7 @@ import { APP_VERSION } from "@/memora/packages";
 import { currentLocale, fmtHour, fmtPercent, t as tr, useI18n } from "@/lib/i18n";
 import { useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import { BookOpen, Bug, ChevronLeft, ChevronRight, Clock, Cloud, Database, Globe, Info, Keyboard, Lightbulb, Loader2, Mail, MessageSquareCheck, Palette, Puzzle, RotateCcw, Save, Shield } from "lucide-react";
+import { BookOpen, Bug, ChevronLeft, ChevronRight, Clock, Cloud, Database, Info, Keyboard, Lightbulb, Loader2, MessageSquareCheck, Palette, Puzzle, RotateCcw, Save, Shield } from "lucide-react";
 import { toast } from "sonner";
 import { Select, SelectItem, SelectValue } from "@/components/ui/select";
 import { Slider } from "@/components/ui/slider";
@@ -33,8 +33,7 @@ import { PluginsSection } from "@/components/settings-plugins";
 import { canShowPurchases, desktopApp, isNativeApp } from "@/lib/platform";
 import { isPhone, usePhone } from "@/lib/device";
 import { useLocation, ReplaceRouteContext } from "@/lib/router";
-import { account, openMail, peekAccountStatus, type AccountStatus } from "@/lib/account";
-import { CONTACT_EMAIL, contactMail } from "@/lib/contact";
+import { account, peekAccountStatus, type AccountStatus } from "@/lib/account";
 import { openFeedback } from "@/components/feedback-dialog";
 import { currentTheme, THEME_EVENT } from "@/lib/theme";
 import { themeLabel } from "@/lib/theme-label";
@@ -248,14 +247,10 @@ function GithubMark({ className }: { className?: string }) {
   );
 }
 
-const ABOUT_LINKS = typeof __YASLANG__ !== "undefined" ? [
+const ABOUT_LINKS = [
   { label: "GitHub", href: "https://github.com/Yasora-Labs/YasMemora", icon: GithubMark },
   { label: "Docs", href: "https://github.com/Yasora-Labs/YasMemora#readme", icon: BookOpen },
   { label: "Feedback & ideas", href: "https://github.com/Yasora-Labs/YasMemora/issues/new", icon: BookOpen },
-] : [
-  { label: "GitHub", href: "https://github.com/Zibhelina/etude", icon: GithubMark },
-  { label: "Website", href: "https://etude.study/", icon: Globe },
-  { label: "Docs", href: "https://github.com/Zibhelina/etude/tree/main/docs", icon: BookOpen },
 ];
 
 const hour12 = (h: number) => h === 0 ? tr("settings.page.midnight") : h === 12 ? tr("settings.page.noon") : currentLocale() === "en" ? `${h < 12 ? h : h - 12} ${h < 12 ? "am" : "pm"}` : fmtHour(h);
@@ -1045,14 +1040,7 @@ export function SettingsPage() {
                       {l.label === "Website" ? tr("settings.page.website") : l.label === "Docs" ? tr("settings.page.docs") : l.label}
                     </a>
                   ))}
-                  {typeof __YASLANG__ === "undefined" && <a href={contactMail()} onClick={(e) => (e.preventDefault(), openMail(contactMail()))} className="inline-flex items-center gap-1.5 font-medium text-muted-foreground transition-colors hover:text-foreground" data-contact>
-                    <Mail className="size-3.5" />
-                    {tr("settings.page.contactUs")}
-                  </a>}
                 </div>
-                {typeof __YASLANG__ === "undefined" && <p className="text-[13px] text-muted-foreground">
-                  {rich(tr("settings.page.contactDescription", { email: CONTACT_EMAIL }), { email: (v) => <span className="text-foreground/90">{v}</span> })}
-                </p>}
                 {typeof __YASLANG__ === "undefined" && !serverless() && (
                   <p className="text-[13px] text-muted-foreground">
                     {rich(tr("settings.page.updateCommand"), { code: (v) => <code className="rounded bg-muted px-1 py-0.5 font-mono text-[11.5px] text-foreground/85">{v}</code> })}

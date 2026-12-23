@@ -8,7 +8,7 @@ export function appMenuDataHome(home: string, dataHome: string | undefined) {
 export const desktopEntry = (share: string) => join(share, "applications", "etude-desktop.desktop");
 
 function entryText(appImage: string): string {
-  return ["[Desktop Entry]", "Type=Application", "Name=Etude", "Comment=Spaced repetition with programmable card types", `Exec="${appImage.replaceAll('"', '\\"')}" %U`, "Icon=etude-desktop", "Categories=Education;", "Terminal=false", ""].join("\n");
+  return ["[Desktop Entry]", "Type=Application", "Name=YasMemora", "Comment=Spaced repetition with programmable card types", `Exec="${appImage.replaceAll('"', '\\"')}" %U`, "Icon=etude-desktop", "Categories=Education;", "Terminal=false", ""].join("\n");
 }
 
 export function syncAppMenuEntry(share: string, appImage: string, root: string) {

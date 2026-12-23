@@ -339,7 +339,7 @@ export class AcpConnection {
       this.request("initialize", {
         protocolVersion: ACP_PROTOCOL_VERSION,
         clientCapabilities: { fs: { readTextFile: false, writeTextFile: false }, terminal: false, elicitation: { form: {} } },
-        clientInfo: { name: "etude", title: "Etude", version: "1" },
+        clientInfo: { name: "etude", title: "YasMemora", version: "1" },
       }, 60_000),
       failed,
     ])) as AcpInit;
