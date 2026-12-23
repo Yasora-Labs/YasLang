@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.4.15
+
+- Dark theme takes its colours from the app logo.
+
 ## YasMemora 1.4.14
 
 - New logo everywhere, the app name on the phone layout and a soft background mark.

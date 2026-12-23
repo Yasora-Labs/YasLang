@@ -8,14 +8,14 @@ html[data-memora] {
   --c-lavender: #6a4fb3; --c-blue: #1f5fae; --c-amber: #8a5a00; --c-turquoise: #0b6e73; --c-rose: #a8325f; --c-indigo: #3f48a8; --c-green: #2f7040; --c-coral: #a84430;
 }
 html[data-memora].dark {
-  --background: #101116; --foreground: #faf6ee; --card: #181a22; --card-foreground: #faf6ee; --popover: #232532; --popover-foreground: #faf6ee;
-  --primary: #c5b2f2; --primary-foreground: #101116; --secondary: #232532; --secondary-foreground: #faf6ee; --muted: #232532; --muted-foreground: #bdb6c8;
-  --accent: #2b2d3c; --accent-foreground: #faf6ee; --border: rgb(211 196 238 / 16%); --ring: #c5b2f2; --highlight: #d6b16a;
-  --glass: rgb(24 26 34 / 52%); --glass-edge: rgb(211 196 238 / 18%); --glass-lit: rgb(255 255 255 / 12%); --glass-shadow: 0 10px 24px rgb(0 0 0 / 22%);
+  --background: #0c1220; --foreground: #faf6ee; --card: #131c30; --card-foreground: #faf6ee; --popover: #1d2844; --popover-foreground: #faf6ee;
+  --primary: #b6a6fa; --primary-foreground: #0c1220; --secondary: #1d2844; --secondary-foreground: #faf6ee; --muted: #1d2844; --muted-foreground: #b9bdd4;
+  --accent: #253256; --accent-foreground: #faf6ee; --border: rgb(182 166 250 / 18%); --ring: #b6a6fa; --highlight: #d6b16a;
+  --glass: rgb(22 32 56 / 52%); --glass-edge: rgb(182 166 250 / 22%); --glass-lit: rgb(255 255 255 / 12%); --glass-shadow: 0 10px 24px rgb(0 0 0 / 22%);
   --c-lavender: #c5b2f2; --c-blue: #8fc0ff; --c-amber: #e8bd6a; --c-turquoise: #6fd6d2; --c-rose: #f3a0bd; --c-indigo: #a9b0ff; --c-green: #93d0a0; --c-coral: #ffa38c;
 }
 /* Low light from two corners, so the glass has something to carry. */
-html[data-memora] { background: radial-gradient(60vmax 50vmax at 0% 0%, rgb(125 99 184 / 20%), transparent 70%), radial-gradient(55vmax 45vmax at 100% 100%, rgb(214 177 106 / 11%), transparent 70%), var(--background); background-attachment: fixed; }
+html[data-memora] { background: radial-gradient(60vmax 50vmax at 0% 0%, rgb(120 108 214 / 24%), transparent 70%), radial-gradient(55vmax 45vmax at 100% 100%, rgb(214 177 106 / 11%), transparent 70%), var(--background); background-attachment: fixed; }
 html[data-memora] body { background: transparent; }
 html[data-memora][data-glass="solid"] { --glass: var(--card); --blur: 0px; }
 @media (prefers-reduced-transparency: reduce) { html[data-memora] { --glass: var(--card); --blur: 0px; } }
