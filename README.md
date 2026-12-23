@@ -62,7 +62,7 @@ One TypeScript core (scheduler, SQLite collection, package installer) and one Re
 
 ## Build and test
 
-Node 26 or newer.
+Node 24 or newer.
 
 ```sh
 npm ci
