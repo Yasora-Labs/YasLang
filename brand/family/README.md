@@ -36,3 +36,4 @@ The About screen reads the same file, so the product appears there with its mark
 - On the About screen, the other products are listed with their marks.
 
 Keep the tile's corner radius and the space around the flower. Do not redraw the petals, recolour the heart or add effects.
+- After changing a mark: `node brand/family/make.mjs && sh brand/family/sync.sh`, then review and push each repository.
