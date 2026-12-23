@@ -23,9 +23,11 @@ export const SIGNS = {
 
 export const PRODUCTS = JSON.parse(readFileSync(new URL("products.json", import.meta.url), "utf8"));
 
-export function svg({ id, tile, edge, sign }) {
+/** `tile: false` leaves only the flower, cropped close, for a top bar or a splash screen. */
+export function svg({ id, tile, edge, sign }, { boxed = true } = {}) {
   if (sign && !SIGNS[sign]) throw new Error(`${id}: no sign called ${sign}; add it to SIGNS`);
   const petals = PETALS.map((d) => `<path d="${d}" fill="${WHITE}" stroke="${edge}" stroke-width="1.6" stroke-linejoin="round"/>`).join("");
   const heart = `<path d="${HEART}" fill="${GOLD}"/>${sign ? `<path d="${SIGNS[sign]}" fill="${tile}" fill-rule="evenodd"/>` : ""}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"><rect width="108" height="108" rx="24" fill="${tile}"/>${petals}${heart}</svg>\n`;
+  const box = boxed ? `<rect width="108" height="108" rx="24" fill="${tile}"/>` : "";
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${boxed ? "0 0 108 108" : "10 8 88 88"}">${box}${petals}${heart}</svg>\n`;
 }

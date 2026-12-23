@@ -15,6 +15,7 @@ One jasmine for every product: five identical white petals and a golden heart. O
 
 This folder (`brand/family` in Yasora-Labs/YasMemora, public) is the only home of the marks. No other repository draws or edits a logo.
 
+- Every build takes the mark with `get.sh <id> <destination.svg>` (add `mark` for the flower without its tile) and never keeps its own drawing. On this Mac the folder is also at `~/Developer/YasoraLabs/shared/brand`.
 - `mark.mjs` holds the shapes and signs, `products.json` the colours and the product list, `<id>.svg` is the result of `node brand/family/make.mjs`.
 - Every other app's icon step downloads its mark at build time from `https://raw.githubusercontent.com/Yasora-Labs/YasMemora/main/brand/family/<id>.svg` and generates all platform sizes from that file (launcher, maskable, installer, favicon, in-app). Stop the build if the download fails or is not an SVG.
 - YasMemora itself: `node brand/make_icons.mjs` imports `mark.mjs`.
