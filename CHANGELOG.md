@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.4.17
+
+- The desktop loading screen shows the new logo.
+
 ## YasMemora 1.4.16
 
 - The version number and names shown by the apps are YasMemora's own.

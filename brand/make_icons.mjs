@@ -55,6 +55,8 @@ writeFileSync("brand/out/yasmemora-app.svg", svg("dark", { tile: NAVY }));
 rmSync("brand/out/yasmemora-light.svg", { force: true });
 writeFileSync("web/public/logo.svg", svg("dark", { tile: NAVY }));
 writeFileSync("web/public/logo-mark.svg", svg("dark"));
+// the desktop app's "Starting" and error pages
+writeFileSync("desktop/pages/mark.svg", APP);
 writeFileSync("web/public/favicon.svg", svg("dark", { tile: NAVY }));
 writeFileSync("web/public/icon-192.png", await png(192));
 writeFileSync("web/public/icon-512.png", await png(512));

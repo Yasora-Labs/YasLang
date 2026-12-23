@@ -1,6 +1,6 @@
 {
   "name": "yasmemora",
-  "version": "1.4.16",
+  "version": "1.4.17",
   "description": "Free, open-source, local-first spaced-repetition flashcards and Markdown note-taking app with programmable card types, FSRS-6, AI grading, CLI, and MCP.",
   "keywords": [
     "spaced-repetition",
