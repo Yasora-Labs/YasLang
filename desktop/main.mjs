@@ -29,8 +29,9 @@ const support =
   : process.env.XDG_DATA_HOME || join(homedir(), ".local/share");
 // An install from before the rename keeps using its collection where it is.
 const renamed = join(support, "YasLang", "collection");
-const home = [earlier, renamed].find((dir) => existsSync(join(dir, "etude.db"))) ?? join(support, "YasMemora", "collection");
-const db = join(home, "etude.db");
+const hasData = (dir) => ["yasmemora.db", "etude.db"].some((name) => existsSync(join(dir, name)));
+const home = [earlier, renamed].find(hasData) ?? join(support, "YasMemora", "collection");
+const db = join(home, "yasmemora.db");
 const seed = join(process.resourcesPath, "collection");
 if (!existsSync(db) && existsSync(join(seed, "etude.db"))) {
   const partial = home + ".partial";
@@ -39,6 +40,9 @@ if (!existsSync(db) && existsSync(join(seed, "etude.db"))) {
   rmSync(home, { recursive: true, force: true });
   renameSync(partial, home);
 }
+// Older installs called the file etude.db. The journal files move first, so a stop half way loses nothing.
+const old = join(home, "etude.db");
+if (!existsSync(db) && existsSync(old)) for (const end of ["-wal", "-shm", ""]) if (existsSync(old + end)) renameSync(old + end, db + end);
 process.env.ETUDE_HOME = home;
 process.env.ETUDE_DB = db;
 process.env.ETUDE_PORT = "4627";

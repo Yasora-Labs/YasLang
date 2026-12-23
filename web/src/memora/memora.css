@@ -160,6 +160,7 @@ html[data-memora] .mm-room:has(> .screen-fill) { padding-bottom: 0; }
 
 /* Learning packages */
 .mm-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.mm-queue .mm-actions .mm-primary { flex: 1; }
 .mm-check { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-bottom: 8px; font-size: 0.875rem; }
 .mm-check input { width: 20px; height: 20px; accent-color: var(--primary); }
 .mm-done { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 0.875rem; color: var(--c-green); }

@@ -34,6 +34,8 @@ import { navigate } from "@/lib/router";
 import { canOpenWindows, openNewWindow } from "@/lib/window-store";
 import { getPluginCommands, type PluginCommand } from "@/lib/plugins";
 import { t } from "@/lib/i18n";
+import { NAV } from "@/memora/screens";
+import { label } from "@/memora/strings";
 
 export interface EditorContextMenuHelpers {
   mac: boolean;
@@ -506,6 +508,13 @@ function buildRadialContext(el: Element, x: number, y: number, props: LiveProps)
           onSelect: () => onSidebar(sidebar === "none" ? "rail" : "none"),
         }
       : null;
+
+  if (typeof __YASLANG__ !== "undefined") {
+    const items: RadialMenuItem[] = NAV.map(([to, key, icon]) => ({ id: to, label: label(key), shortLabel: label(key), icon, disabled: path === to, onSelect: () => navigate(to, { top: true }) }));
+    items.push(backSlice, reloadSlice);
+    if (hasPicked) items.unshift({ id: "page-copy", label: t("shell.context.copy"), shortLabel: "Copy", icon: Copy, hint: k("C"), onSelect: () => void writeClip(picked) });
+    return { contextLabel: "Page", items };
+  }
 
   const pluginItems = buildPluginItems(getPluginCommands().filter((c) => c.contextMenu));
   const extraItems = buildExtraItems(extra?.(x, y) ?? []);

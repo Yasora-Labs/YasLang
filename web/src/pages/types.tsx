@@ -407,7 +407,7 @@ function TypeLibrary() {
 function YoursEmpty({ onStart }: { onStart(s: Start): void }) {
   const { t: tr } = useI18n();
   const starts: [Start, React.ReactNode, string, string][] = [
-    ["describe", <Logo className="size-6" />, tr("editor.types.startDescribeTitle"), tr("editor.types.startDescribeSub", { who: "Etude" })],
+    ["describe", <Logo className="size-6" />, tr("editor.types.startDescribeTitle"), tr("editor.types.startDescribeSub", { who: "YasMemora" })],
     ["copy", <Copy className="size-5" />, tr("editor.types.startCopyTitle"), tr("editor.types.startCopySub")],
     ["blank", <Plus className="size-5" />, tr("editor.types.startBlankTitle"), tr("editor.types.startBlankSub")],
   ];

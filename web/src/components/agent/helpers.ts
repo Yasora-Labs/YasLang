@@ -45,7 +45,7 @@ export interface TabMeta {
 }
 
 /** What the box says: "Ask Tutor", or "Ask Etude" for Minimi with Fun mode off. */
-export const askName = (p: ProfileView, fun: boolean) => (p.id === MINIMI_PROFILE_ID && !fun ? "Etude" : p.name);
+export const askName = (p: ProfileView, fun: boolean) => (p.id === MINIMI_PROFILE_ID && !fun ? "YasMemora" : p.name);
 
 /** The side panel's width: at least 280px, and like the bar between two Notebook pages it can take up to 95%
  *  of the room it shares with the page (`room`: the window less the app's sidebar). */

@@ -1,6 +1,6 @@
 // Learning Packages: what can be installed, what already is, and how much room it takes.
 import { useEffect, useRef, useState } from "react";
-import { Check, Download, FileUp, HardDrive, Pause, Play, RotateCw, ShieldCheck, Volume2, X } from "lucide-react";
+import { Check, Download, FileUp, HardDrive, Pause, Play, RotateCw, ShieldCheck, Volume2, Trash2, X } from "lucide-react";
 import { AnkiImportButton } from "@/components/anki-import-button";
 import { api } from "@/lib/api";
 import { navigate } from "@/lib/router";
@@ -26,6 +26,8 @@ const WORDS = {
   install: ["Install", "Installieren", "نصب"],
   update: ["Update", "Aktualisieren", "به‌روزرسانی"],
   installed: ["Installed", "Installiert", "نصب شده"],
+  remove: ["Delete", "Löschen", "حذف"],
+  removeAsk: ["Delete this level with every card in it, your own cards and their review history included?", "Diese Stufe mit allen Karten löschen, auch deinen eigenen Karten und ihrem Lernverlauf?", "این سطح با همه‌ی کارت‌هایش پاک شود؟ کارت‌های خودتان و سابقه‌ی مرورشان هم پاک می‌شود."],
   installing: ["Installing", "Wird installiert", "در حال نصب"],
   pause: ["Pause", "Anhalten", "توقف"],
   resume: ["Resume", "Fortsetzen", "ادامه"],
@@ -53,7 +55,7 @@ export function MemoraPackages() {
   const { m: common, n, dir, lang } = useText();
   const m = (key: keyof typeof WORDS | Parameters<typeof common>[0]) => (key in WORDS ? WORDS[key as keyof typeof WORDS][lang === "de" ? 1 : lang === "fa" ? 2 : 0] : common(key as Parameters<typeof common>[0]));
   const [list, setList] = useState<Package[] | null>(null);
-  const [decks, setDecks] = useState<string[]>([]);
+  const [decks, setDecks] = useState<{ name: string; cards: number }[]>([]);
   const [failed, setFailed] = useState(false);
   const [voices, setVoices] = useState<Voice[]>([]);
   // Models already on the device switch without downloading again.
@@ -70,7 +72,7 @@ export function MemoraPackages() {
 
   const refresh = async () => {
     setOnDevice((await (await caches.open(VOICE_CACHE)).keys()).map((r) => r.url));
-    setDecks((await api.decks()).filter((d) => d.cards > 0).map((d) => d.name));
+    setDecks(await api.decks());
     const estimate = await navigator.storage?.estimate?.();
     if (estimate) setSpace({ used: estimate.usage ?? 0, free: (estimate.quota ?? 0) - (estimate.usage ?? 0), kept: (await navigator.storage.persisted?.()) ?? false });
   };
@@ -102,7 +104,17 @@ export function MemoraPackages() {
 
   const size = (bytes: number) => `${n(Math.round(bytes / 104_857.6) / 10)} MB`;
   /** What is installed: our record, or for a collection that came with its cards, the deck itself. */
-  const installed = (p: Package) => (decks.includes(p.deck) ? (recorded()[p.id] ?? { version: "3.0.0" }) : null);
+  const installed = (p: Package) => {
+    const deck = decks.find((d) => d.name === p.deck);
+    return deck ? (recorded()[p.id] ?? (deck.cards ? { version: "3.0.0" } : null)) : null;
+  };
+  const remove = async (p: Package) => {
+    if (!confirm(`${p.name}: ${m("removeAsk")}`)) return;
+    await api.deleteDeck(p.deck, true);
+    const { [p.id]: _, ...rest } = recorded();
+    localStorage.setItem(RECORD, JSON.stringify(rest));
+    await refresh();
+  };
 
   /** What the download would still cost; for a voice already here, its whole size. */
   const toFetch = (v: Voice) => {
@@ -245,15 +257,18 @@ export function MemoraPackages() {
                     {mine.state !== "installing" && <button type="button" className="mm-quiet" onClick={() => cancel(p.id, [p])}><X size={18} strokeWidth={1.5} aria-hidden="true" />{m("cancel")}</button>}
                   </div>
                 </>
-              ) : have && !update ? (
-                <div className="mm-actions">
-                  <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("installed")}</span>
-                </div>
               ) : (
-                <button type="button" className="mm-primary" disabled={tooOld} onClick={() => install(p)}>
-                  <Download size={18} strokeWidth={1.5} aria-hidden="true" />
-                  {tooOld ? m("appTooOld") : update ? m("update") : m("install")}
-                </button>
+                <div className="mm-actions">
+                  {have && !update ? (
+                    <span className="mm-done"><Check size={18} strokeWidth={1.5} aria-hidden="true" />{m("installed")}</span>
+                  ) : (
+                    <button type="button" className="mm-primary" disabled={tooOld} onClick={() => install(p)}>
+                      <Download size={18} strokeWidth={1.5} aria-hidden="true" />
+                      {tooOld ? m("appTooOld") : update ? m("update") : m("install")}
+                    </button>
+                  )}
+                  {have && <button type="button" className="mm-quiet" onClick={() => void remove(p)}><Trash2 size={18} strokeWidth={1.5} aria-hidden="true" />{m("remove")}</button>}
+                </div>
               )}
             </article>
           );

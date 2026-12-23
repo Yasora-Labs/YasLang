@@ -109,7 +109,7 @@ export function SyncSection({ direct = false }: { direct?: boolean }) {
           {flow === "plan" && acct && (
             <div className="flex flex-col gap-4" data-sync-step="plan">
               <StepTitle
-                title={canShowPurchases() ? t("sync.plan.pickTitle") : "Etude Sync"}
+                title={canShowPurchases() ? t("sync.plan.pickTitle") : "YasMemora Sync"}
                 lead={
                   status.email
                     ? withInline(t("sync.plan.signedInAsLead", { email: "\u0000" }), "\u0000", <span className="text-foreground/90">{status.email}</span>)

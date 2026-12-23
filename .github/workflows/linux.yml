@@ -38,7 +38,7 @@ jobs:
           XDG_DATA_HOME="$RUNNER_TEMP/data" ETUDE_TELEMETRY=0 xvfb-run -a ./squashfs-root/AppRun --no-sandbox > app.log 2>&1 &
           for i in $(seq 1 60); do curl -sf -o /dev/null http://127.0.0.1:4627/ && break; sleep 3; done
           curl -sf -o /dev/null http://127.0.0.1:4627/ || { cat app.log; exit 1; }
-          count=$(python3 -c "import sqlite3,sys; print(sqlite3.connect(sys.argv[1]).execute('select count(*) from cards').fetchone()[0])" "$RUNNER_TEMP/data/YasMemora/collection/etude.db")
+          count=$(python3 -c "import sqlite3,sys; print(sqlite3.connect(sys.argv[1]).execute('select count(*) from cards').fetchone()[0])" "$RUNNER_TEMP/data/YasMemora/collection/yasmemora.db")
           echo "cards: $count"
           test "$count" = 0
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

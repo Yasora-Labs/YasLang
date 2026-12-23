@@ -137,7 +137,7 @@ export function NewTypeDialog({
     }
   };
 
-  const who = fun ? "Minimi" : "Etude";
+  const who = fun ? "Minimi" : "YasMemora";
   const starts: { k: Start; icon: React.ReactNode; title: string; sub: string }[] = [
     {
       k: "describe",

@@ -51,6 +51,9 @@ export function setLang(lang: Lang) {
   listeners.forEach((f) => f());
 }
 
+/** A label outside React, for menus built on demand. */
+export const label = (k: keyof typeof TEXT) => TEXT[k][getLang() === "de" ? 1 : getLang() === "fa" ? 2 : 0];
+
 export function useText() {
   const lang = useSyncExternalStore((f) => (listeners.add(f), () => void listeners.delete(f)), getLang);
   const at = lang === "de" ? 1 : lang === "fa" ? 2 : 0;

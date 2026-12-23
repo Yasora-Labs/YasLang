@@ -8,7 +8,7 @@ import { PETALS } from "./petals";
 import { VoiceSwitch } from "./speed";
 import { setLang, useText, type Lang } from "./strings";
 
-const NAV = [
+export const NAV = [
   ["/", "home", House],
   ["/library", "library", Library],
   ["/stats", "progress", ChartColumn],

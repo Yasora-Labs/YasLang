@@ -23,7 +23,7 @@ import { fmtDate, fmtTime, t, useI18n } from "@/lib/i18n";
 
 const CHAT_WINDOW_STEP = 80;
 
-const agentLabel = (p: Pick<ProfileView, "id" | "name">) => (p.id === MINIMI_PROFILE_ID && p.name === "Minimi" ? "Etude" : p.name);
+const agentLabel = (p: Pick<ProfileView, "id" | "name">) => (p.id === MINIMI_PROFILE_ID && p.name === "Minimi" ? "YasMemora" : p.name);
 
 type Hit = { id: string; snippet: string; role: "title" | "user" | "assistant" };
 

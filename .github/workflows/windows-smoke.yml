@@ -42,7 +42,7 @@ jobs:
           $exe = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter YasMemora.exe | Select-Object -First 1
           if (-not $exe) { throw 'YasMemora.exe was not installed' }
           Start-Process $exe.FullName
-          $db = "$env:APPDATA\YasMemora\collection\etude.db"
+          $db = "$env:APPDATA\YasMemora\collection\yasmemora.db"
           foreach ($i in 1..60) { if (Test-Path $db) { break }; Start-Sleep 3 }
           if (-not (Test-Path $db)) { throw 'no collection was created' }
           $page = $null

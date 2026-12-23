@@ -184,7 +184,7 @@ export function AgentLauncher({ onOpen, profile, closing = false, animateEnter =
   const currentPreset = LAUNCHER_SIZE_PRESETS[sizeIndex];
   const [menu, setMenu] = useState<{ x: number; y: number } | null>(null);
   const other = profile && !(profile.id === MINIMI_PROFILE_ID && !fun) ? profile : null;
-  const targetName = other ? other.name : "Etude";
+  const targetName = other ? other.name : "YasMemora";
   // Right-click opens a menu to hide it on this device (same flag as Minimi); right-clicking an empty spot brings it back.
   const hide = () => {
     setMinimiHidden(true);
