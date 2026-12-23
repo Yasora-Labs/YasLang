@@ -60,6 +60,20 @@ body {
 /* The Persian line, when the learner has switched it off. */
 .e-muted[dir="auto"]:dir(rtl) { text-align: left; }
 [data-fa="off"] .e-muted[dir="auto"]:dir(rtl) { display: none; }
+/* Persian in place of the other language, only where the card has a Persian line. */
+[data-other="off"] .e-reveal:has(> .e-muted[dir="auto"]) > .ym-other { display: none; }
+[data-other="off"] .e-reveal > .e-muted[dir="auto"] { font-size: 1.35rem; }
+/* The imported B2/C1 cards: the Persian sits inside the translation, so only the text around it goes. */
+[data-other="off"] .meaning:has(.e-muted) { font-size: 0; }
+[data-other="off"] .meaning:has(.e-muted) + .audio { display: none; }
+[data-other="off"] .meaning .e-muted { font-size: 1.25rem; }
+[data-other="off"] .body:has(> .target + .audio [data-lang="de"]) .example .en:has(.e-muted) { font-size: 0; }
+[data-other="off"] .body:has(> .target + .audio [data-lang="de"]) .example .en:has(.e-muted) .e-muted { font-size: 1rem; }
+[data-other="off"] .body:has(> .target + .audio [data-lang="de"]) .example .en:has(.e-muted) + .audio,
+[data-other="off"] .body:has(> .target + .audio [data-lang="de"]) :is(.box, .section) .en,
+[data-other="off"] .body:has(> .target + .audio [data-lang="en"]) .example:has(.e-muted) .de,
+[data-other="off"] .body:has(> .target + .audio [data-lang="en"]) .example:has(.e-muted) .de + .audio,
+[data-other="off"] .body:has(> .target + .audio [data-lang="en"]) :is(.box, .section) .de { display: none; }
 .e-label { font-size: 0.8rem; font-weight: 500; color: var(--muted-foreground); letter-spacing: 0.01em; }
 .e-row { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
 .e-stack { display: flex; flex-direction: column; gap: 0.6rem; }

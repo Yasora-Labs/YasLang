@@ -1,5 +1,5 @@
 /* The learning cards (they name their level): a navy sheet with the level, the category, a speak button and the IPA. */
-#card:has(> .ym-hero) { background: #1b3044; border: 1px solid #324b62; border-radius: 18px; padding: 0 22px 22px; overflow: hidden; gap: 0.6rem; }
+#card:has(> .ym-hero) { box-sizing: border-box; width: 100%; align-self: stretch; background: #1b3044; border: 1px solid #324b62; border-radius: 18px; padding: 0 22px 22px; overflow: hidden; gap: 0.6rem; }
 .ym-hero { margin: 0 -22px 0.4rem; padding: 18px 22px; background: #14344e; border-bottom: 5px solid #7654bd; color: #fff; }
 .ym-chips { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; }
 .ym-chips span { background: #ffffff1f; border-radius: 5px; padding: 3px 8px; }

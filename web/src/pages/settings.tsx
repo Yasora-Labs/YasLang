@@ -250,6 +250,7 @@ function GithubMark({ className }: { className?: string }) {
 const ABOUT_LINKS = typeof __YASLANG__ !== "undefined" ? [
   { label: "GitHub", href: "https://github.com/Yasora-Labs/YasMemora", icon: GithubMark },
   { label: "Docs", href: "https://github.com/Yasora-Labs/YasMemora#readme", icon: BookOpen },
+  { label: "Feedback & ideas", href: "https://github.com/Yasora-Labs/YasMemora/issues/new", icon: BookOpen },
 ] : [
   { label: "GitHub", href: "https://github.com/Zibhelina/etude", icon: GithubMark },
   { label: "Website", href: "https://etude.study/", icon: Globe },

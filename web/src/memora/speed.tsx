@@ -1,6 +1,7 @@
 // Which voice reads and how fast. Kept on this device.
 import { useEffect, useState } from "react";
-import { persian, rate, setPersian, setRate } from "./rate";
+import { backLanguage, rate, setBackLanguage, setRate, type Back } from "./rate";
+import { languageOf } from "./screens";
 import { hush, setDeck } from "./say";
 import { choose, chosen, downloaded } from "./tts";
 import { navigate } from "@/lib/router";
@@ -41,14 +42,17 @@ export function VoiceSwitch() {
   );
 }
 
-/** Shows or hides the Persian line under answers. */
-export function PersianSwitch() {
+/** Which language stands behind the cards: the other one, Persian, or both. */
+export function BackSwitch({ deck }: { deck?: string }) {
   const { lang } = useText();
-  const [show, setShow] = useState(persian);
-  const label = lang === "de" ? "Persische Übersetzung" : lang === "fa" ? "ترجمه‌ی فارسی" : "Persian translation";
+  const [value, setValue] = useState(backLanguage);
+  const other = languageOf(deck ?? "") === "en" ? "DE" : "EN";
+  const label = lang === "de" ? "Sprache der Rückseite" : lang === "fa" ? "زبان پشت کارت" : "Language behind the card";
   return (
-    <button type="button" className="mm-speed" aria-pressed={show} aria-label={label} title={label} style={show ? undefined : { opacity: 0.45, textDecoration: "line-through" }} onClick={() => { setPersian(!show); setShow(!show); }}>
-      فا
-    </button>
+    <select className="mm-speed" aria-label={label} title={label} value={value} onChange={(e) => { setBackLanguage(e.target.value as Back); setValue(e.target.value as Back); }}>
+      <option value="both">{other} + فا</option>
+      <option value="other">{other}</option>
+      <option value="fa">فا</option>
+    </select>
   );
 }

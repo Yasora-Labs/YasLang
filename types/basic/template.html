@@ -4,9 +4,9 @@
 {{#ipa}}<div class="ym-ipa">{{ipa}}</div>{{/ipa}}
 <template data-on="result">
   <div class="e-reveal">
-    <div class="prose">{{md:back}}</div>
-    {{#langBack}}<button type="button" class="ym-say" data-say="{{back}}" data-lang="{{langBack}}" aria-label="Audio">🔊</button>{{/langBack}}
-    {{#ipaBack}}<div class="ym-ipa">{{ipaBack}}</div>{{/ipaBack}}
+    <div class="prose ym-other">{{md:back}}</div>
+    {{#langBack}}<button type="button" class="ym-say ym-other" data-say="{{back}}" data-lang="{{langBack}}" aria-label="Audio">🔊</button>{{/langBack}}
+    {{#ipaBack}}<div class="ym-ipa ym-other">{{ipaBack}}</div>{{/ipaBack}}
     {{#extra}}<div class="prose e-muted" dir="auto">{{md:extra}}</div>{{/extra}}
   </div>
 </template>

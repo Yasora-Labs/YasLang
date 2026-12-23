@@ -99,11 +99,13 @@ export function MemoraLibrary() {
             {dir === "rtl" ? <ChevronRight size={18} strokeWidth={1.5} aria-hidden="true" /> : <ChevronLeft size={18} strokeWidth={1.5} aria-hidden="true" />}
             {m("library")}
           </button>
-          <StudyImportant key={chosen.name} deck={chosen.name} />
-          {!chosen.depth && <Suspense fallback={null}><NewCategory parent={chosen.name} changed={retry} /></Suspense>}
-          <button type="button" className="mm-primary" onClick={() => study(chosen.name)}>
-            <Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}
-          </button>
+          <div className="mm-actions">
+            <StudyImportant key={chosen.name} deck={chosen.name} />
+            {!chosen.depth && <Suspense fallback={null}><NewCategory parent={chosen.name} changed={retry} /></Suspense>}
+            <button type="button" className="mm-primary" onClick={() => study(chosen.name)}>
+              <Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}
+            </button>
+          </div>
         </header>
         <h1 className="mm-title" dir="ltr">{short(chosen.name)}</h1>
         <Suspense fallback={null}>

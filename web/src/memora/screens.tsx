@@ -5,6 +5,7 @@ import { Logo } from "@/components/logo";
 import { api, type DeckNode, type Stats } from "@/lib/api";
 import { navigate } from "@/lib/router";
 import { PETALS } from "./petals";
+import { Rating } from "./rating";
 import { VoiceSwitch } from "./speed";
 import { setLang, useText, type Lang } from "./strings";
 
@@ -121,6 +122,7 @@ export function MemoraHome() {
         </label>
         </div>
       </header>
+      <Rating />
       {failed && <Failed retry={retry} />}
       {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
       {data && !data.decks.length && (

@@ -181,3 +181,23 @@ section.mm-section.mm-glass p svg { display: inline; vertical-align: -3px; }
 .mm-speed { min-height: 32px; padding: 0 8px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--foreground); font-size: 13px; }
 .mm-voice { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 0; }
 .mm-section > .mm-actions { margin-bottom: 12px; }
+
+/* The home header: the voice and the language controls are one size. */
+.mm-head .mm-speed, .mm-head .mm-quiet { height: 40px; min-height: 40px; border-radius: 12px; font-size: 0.875rem; font-weight: 500; }
+.mm-head .mm-speed { padding: 0 12px; }
+.mm-head .mm-select { font: inherit; }
+.mm-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+
+/* A phone has no room for the voice, speed, translation and star controls beside the title: they take a second row. */
+@media (max-width: 700px) {
+  .st-top:has(.mm-speed) { flex-wrap: wrap; height: auto; min-height: calc(54px + env(safe-area-inset-top)); gap: 4px; padding-bottom: 8px; }
+  .st-top:has(.mm-speed)::after { content: ""; flex-basis: 100%; }
+  .st-top:has(.mm-speed) .st-crumb { display: none; }
+  .st-top > .mm-speed { order: 1; flex: 0 0 auto; min-width: 0; padding: 0 6px; }
+  .st-top > select.mm-speed:first-of-type { flex: 1 1 0; }
+  .mm-head { flex-wrap: wrap; }
+}
+
+.mm-ask { display: flex; flex-direction: column; gap: 12px; border-radius: 20px; padding: 16px 20px; margin-bottom: 20px; }
+.mm-ask > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.mm-ask a { display: inline-flex; align-items: center; text-decoration: none; }

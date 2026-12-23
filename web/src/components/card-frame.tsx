@@ -1,6 +1,6 @@
 // Hosts a card in a sandboxed iframe. The card's code runs with an opaque origin and talks to
 // the app only through postMessage, so a shared deck can't touch your data.
-import { persian, rate } from "@/memora/rate";
+import { backLanguage, rate } from "@/memora/rate";
 import { say } from "@/memora/say";
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
@@ -251,7 +251,7 @@ const FrameInstance = forwardRef<CardFrameHandle, Props>(function FrameInstance(
   useEffect(() => {
     if (typeof __YASLANG__ === "undefined" || !__YASLANG__) return;
     const send = () => post({ type: "rate", rate: rate() });
-    const fa = () => post({ type: "fa", show: persian() });
+    const fa = () => post({ type: "fa", show: backLanguage() !== "other", other: backLanguage() !== "fa" });
     window.addEventListener("yasmemora:rate", send);
     window.addEventListener("yasmemora:fa", fa);
     return () => {
@@ -376,7 +376,7 @@ const FrameInstance = forwardRef<CardFrameHandle, Props>(function FrameInstance(
         case "loaded":
           if (typeof __YASLANG__ !== "undefined" && __YASLANG__) {
             post({ type: "rate", rate: rate() });
-            post({ type: "fa", show: persian() });
+            post({ type: "fa", show: backLanguage() !== "other", other: backLanguage() !== "fa" });
           }
           prefsFor(typeOfSrc(p.src))
             .catch(() => ({}))

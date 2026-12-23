@@ -1,3 +1,4 @@
+import { due } from "../web/src/memora/ask.ts";
 import { newer } from "../web/src/memora/newer.ts";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
@@ -55,4 +56,11 @@ test("a release tag is offered only when it is later than the app", () => {
   assert.ok(newer("v1.4.10", "1.4.9"));
   assert.ok(!newer("1.4.9", "1.4.9"));
   assert.ok(!newer("1.4", "1.4.9"));
+});
+
+test("the rating question waits, comes back, and stops for good", () => {
+  assert.ok(!due(null, 10), "not on a new install");
+  assert.ok(!due("20", 10));
+  assert.ok(due("5", 10));
+  assert.ok(!due("never", 10));
 });

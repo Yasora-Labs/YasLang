@@ -4,9 +4,16 @@ export function setRate(value: number) {
   window.dispatchEvent(new Event("yasmemora:rate"));
 }
 
-/** Whether the Persian line under an answer is shown. Kept on this device. */
-export const persian = () => localStorage.getItem("yasmemora.fa") !== "off";
-export function setPersian(show: boolean) {
-  localStorage.setItem("yasmemora.fa", show ? "on" : "off");
+/**
+ * What stands behind a card, kept on this device: the other language with Persian ("both"), without
+ * Persian ("other"), or Persian in its place ("fa"). Older installs stored "on" and "off".
+ */
+export type Back = "both" | "other" | "fa";
+export const backLanguage = (): Back => {
+  const v = localStorage.getItem("yasmemora.fa");
+  return v === "off" || v === "other" ? "other" : v === "fa" ? "fa" : "both";
+};
+export function setBackLanguage(value: Back) {
+  localStorage.setItem("yasmemora.fa", value);
   window.dispatchEvent(new Event("yasmemora:fa"));
 }
