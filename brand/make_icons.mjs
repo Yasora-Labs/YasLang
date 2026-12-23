@@ -1,20 +1,12 @@
-// Draws the YasMemora mark (the Yasora jasmine with an open book at its heart) and writes every icon the builds use.
+// Writes every YasMemora icon the builds use, from the shared mark in brand/family.
 // Run from the repository root: node brand/make_icons.mjs
 import { createCanvas, loadImage, Path2D } from "@napi-rs/canvas";
 import { execFileSync } from "node:child_process";
+import { GOLD, HEART, PETALS, PRODUCTS, SIGNS, WHITE } from "./family/mark.mjs";
 import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
-const NAVY = "#101828", LAVENDER = "#B6A6FA", WHITE = "#F8F9FF", GOLD = "#E9CA82";
-// Five petals in a 108 unit square, shared with the YasNava jasmine.
-export const PETALS = [
-  "M54,44 C37,36 43,19 54,13 C65,19 71,36 54,44 Z",
-  "M63.5,50.9 C65.9,32.3 83.9,32.7 93,41.3 C90.7,53.6 76.4,64.6 63.5,50.9 Z",
-  "M59.9,62.1 C78.3,58.6 83.5,75.8 78.1,87.2 C65.7,88.8 50.8,78.6 59.9,62.1 Z",
-  "M48.1,62.1 C57.2,78.6 42.3,88.8 29.9,87.2 C24.5,75.8 29.7,58.6 48.1,62.1 Z",
-  "M44.5,50.9 C31.6,64.6 17.3,53.6 15,41.3 C24.1,32.7 42.1,32.3 44.5,50.9 Z",
-];
-export const HEART = "M54,42.5 a11.5,11.5 0 1,1 -0.01,0 Z";
-export const BOOK = "M53.2,50.2 C51,48.4 48.4,48 46,48.6 L46,58 C48.4,57.5 51,57.9 53.2,59.6 Z M54.8,50.2 C57,48.4 59.6,48 62,48.6 L62,58 C59.6,57.5 57,57.9 54.8,59.6 Z";
+const { tile: NAVY, edge: LAVENDER, sign } = PRODUCTS.find((p) => p.id === "yasmemora");
+const BOOK = SIGNS[sign];
 
 const VARIANTS = {
   dark: { petal: WHITE, edge: LAVENDER, heart: GOLD, book: NAVY },
