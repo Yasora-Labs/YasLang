@@ -83,7 +83,7 @@ node scripts/build-packages.ts <collection> <out>  # learning packages from a cl
 
 ## Engineering and development toolchain
 
-Human-led product development, supported by AI-assisted engineering, automated testing and systematic quality assurance. Tools used: Claude Code, RTK and context-mode, Unslop, Ponytail, Maestro, ADB, Playwright, Oxlint, `node:test` and GitHub Actions. Multi-agent coordination from this point on is done with Orca.
+Human-led product development, supported by automated testing and systematic quality assurance. Tools used: Maestro, ADB, Playwright, Oxlint, `node:test` and GitHub Actions.
 
 ## License
 
