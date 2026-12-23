@@ -4,7 +4,6 @@ import { CalendarDays, ChartColumn, Download, House, Languages, Library, Play, R
 import { Logo } from "@/components/logo";
 import { api, type DeckNode, type Stats } from "@/lib/api";
 import { navigate } from "@/lib/router";
-import { PETALS } from "./petals";
 import { Rating } from "./rating";
 import { VoiceSwitch } from "./speed";
 import { setLang, useText, type Lang } from "./strings";
@@ -101,7 +100,6 @@ export function MemoraHome() {
   });
   const left = data?.decks.reduce((s, d) => s + toStudy(d), 0) ?? 0;
   const done = data?.decks.reduce((s, d) => s + d.doneToday, 0) ?? 0;
-  const petals = done + left ? Math.floor((5 * done) / (done + left)) : 0;
   const next = data?.decks.find((d) => toStudy(d) > 0);
   return (
     <div className="mm-page" dir={dir}>
@@ -127,7 +125,7 @@ export function MemoraHome() {
       {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
       {data && !data.decks.length && (
         <div className="mm-today mm-glass">
-          <svg className="mm-meter" viewBox="10 8 88 88" aria-hidden="true">{PETALS.map((d, i) => <path key={i} d={d} />)}<circle cx="54" cy="54" r="9" /></svg>
+          <Logo className="mm-meter" />
           <div>
             <p className="mm-muted">{m("noDecks")}</p>
             <button type="button" className="mm-primary" style={{ marginTop: 12 }} onClick={() => navigate("/packages")}>
@@ -139,10 +137,7 @@ export function MemoraHome() {
       {data && !!data.decks.length && (
         <>
           <div className="mm-today mm-glass">
-            <svg className="mm-meter" viewBox="10 8 88 88" role="img" aria-label={`${n(done)} / ${n(done + left)}`}>
-              {PETALS.map((d, i) => <path key={i} d={d} data-on={i < petals || undefined} />)}
-              <circle cx="54" cy="54" r="9" />
-            </svg>
+            <Logo className="mm-meter" />
             <div>
               <div className="mm-figure">{n(left)}</div>
               <div className="mm-muted">{m("toStudy")}</div>

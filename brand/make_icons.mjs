@@ -1,72 +1,38 @@
 // Writes every YasMemora icon the builds use, from the shared mark in brand/family.
 // Run from the repository root: node brand/make_icons.mjs
-import { createCanvas, loadImage, Path2D } from "@napi-rs/canvas";
+import { createCanvas, loadImage } from "@napi-rs/canvas";
 import { execFileSync } from "node:child_process";
-import { GOLD, HEART, PETALS, PRODUCTS, SIGNS, WHITE } from "./family/mark.mjs";
+import { PRODUCTS, svg as mark } from "./family/mark.mjs";
 import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
-const { tile: NAVY, edge: LAVENDER, sign } = PRODUCTS.find((p) => p.id === "yasmemora");
-const BOOK = SIGNS[sign];
-
-const VARIANTS = {
-  dark: { petal: WHITE, edge: LAVENDER, heart: GOLD, book: NAVY },
-  light: { petal: LAVENDER, edge: "#4B3F99", heart: GOLD, book: NAVY },
-  mono: { petal: "currentColor", edge: "none", heart: "currentColor", book: "cut" },
-};
-
-function svg(v, { tile } = {}) {
-  const c = VARIANTS[v];
-  const petals = PETALS.map((d) => `<path d="${d}" fill="${c.petal}" stroke="${c.edge}" stroke-width="1.6" stroke-linejoin="round"/>`).join("");
-  // In one colour the heart is separated from the petals by a ring and the book is a hole.
-  const heart = c.book === "cut"
-    ? `<mask id="h"><rect width="108" height="108" fill="#fff"/><circle cx="54" cy="54" r="14" fill="#000"/></mask><g mask="url(#h)">${petals}</g><path fill="currentColor" fill-rule="evenodd" d="${HEART} ${BOOK}"/>`
-    : `${petals}<path d="${HEART}" fill="${c.heart}"/><path d="${BOOK}" fill="${c.book}"/>`;
-  const bg = tile ? `<rect width="108" height="108" rx="24" fill="${tile}"/>` : "";
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${tile ? "0 0 108 108" : "10 8 88 88"}">${bg}${heart}</svg>\n`;
-}
-
-/** Paints the mark so that its 80-unit flower spans `scale` of the canvas. */
-function paint(ctx, size, scale, v = "dark", color = WHITE) {
-  const c = VARIANTS[v];
-  ctx.save();
-  ctx.translate(size / 2, size / 2);
-  ctx.scale((size * scale) / 80, (size * scale) / 80);
-  ctx.translate(-54, -51.5);
-  for (const d of PETALS) {
-    const p = new Path2D(d);
-    ctx.fillStyle = v === "mono" ? color : c.petal;
-    ctx.fill(p);
-    if (v !== "mono") { ctx.strokeStyle = c.edge; ctx.lineWidth = 1.6; ctx.lineJoin = "round"; ctx.stroke(p); }
-  }
-  if (v === "mono") { ctx.globalCompositeOperation = "destination-out"; ctx.beginPath(); ctx.arc(54, 54, 14, 0, 7); ctx.fill(); ctx.globalCompositeOperation = "source-over"; }
-  ctx.fillStyle = v === "mono" ? color : c.heart;
-  ctx.fill(new Path2D(HEART));
-  if (v === "mono") ctx.globalCompositeOperation = "destination-out";
-  ctx.fillStyle = v === "mono" ? "#000" : c.book;
-  ctx.fill(new Path2D(BOOK));
-  ctx.restore();
-}
+const PRODUCT = PRODUCTS.find((p) => p.id === "yasmemora");
+const NAVY = PRODUCT.tile;
+const VARIANTS = ["dark", "mono"];
+const svg = (v, { tile } = {}) => mark(PRODUCT, { boxed: Boolean(tile), flat: v === "mono" });
+const raster = async (text, px) => loadImage(Buffer.from(text.replace("<svg ", `<svg width="${px}" height="${px}" `)));
+const APP = mark(PRODUCT);
+const FLOWER = {};
+for (const v of VARIANTS) FLOWER[v] = await raster(svg(v).replaceAll("currentColor", "#000"), 1024);
 
 /** shape: "none" | "square" (full bleed) | "rounded" | "circle". inset leaves a transparent margin. */
-function png(size, { shape = "rounded", scale = 0.7, inset = 0, bg = NAVY, variant = "dark", color } = {}) {
+async function png(size, { shape = "rounded", scale = 1, inset = 0, variant = "dark", color } = {}) {
   const canvas = createCanvas(size, size), ctx = canvas.getContext("2d"), a = size * inset, w = size - 2 * a;
-  if (shape !== "none") {
-    ctx.fillStyle = bg;
-    ctx.beginPath();
-    if (shape === "circle") ctx.arc(size / 2, size / 2, w / 2, 0, 7);
-    else ctx.roundRect(a, a, w, w, shape === "rounded" ? w * 0.22 : 0);
-    ctx.fill();
+  if (shape === "none") {
+    const d = scale * w;
+    ctx.drawImage(FLOWER[variant], (size - d) / 2, (size - d) / 2, d, d);
+    if (variant === "mono" && color) { ctx.globalCompositeOperation = "source-in"; ctx.fillStyle = color; ctx.fillRect(0, 0, size, size); }
+  } else {
+    // The app icon is the mark itself; only the tile's corners differ by platform.
+    if (shape === "circle") { ctx.beginPath(); ctx.arc(size / 2, size / 2, w / 2, 0, 7); ctx.clip(); }
+    const art = shape === "rounded" ? APP : APP.replaceAll(/ rx="1[67](\.5)?"/g, ' rx="0"');
+    ctx.drawImage(await raster(art, Math.round(w)), a, a, w, w);
   }
-  // Painted on its own layer so the one-colour cut-outs don't pierce the background.
-  const layer = createCanvas(size, size);
-  paint(layer.getContext("2d"), size, scale * (w / size), variant, color);
-  ctx.drawImage(layer, 0, 0);
   return canvas.toBuffer("image/png");
 }
 
 /** Windows .ico holding PNG entries. */
-function ico(sizes) {
-  const images = sizes.map((s) => png(s, { scale: s < 48 ? 0.86 : 0.74 }));
+async function ico(sizes) {
+  const images = await Promise.all(sizes.map((s) => png(s)));
   const head = Buffer.alloc(6 + 16 * sizes.length);
   head.writeUInt16LE(1, 2);
   head.writeUInt16LE(sizes.length, 4);
@@ -84,22 +50,24 @@ function ico(sizes) {
 }
 
 mkdirSync("brand/out", { recursive: true });
-for (const v of Object.keys(VARIANTS)) writeFileSync(`brand/out/yasmemora-${v}.svg`, svg(v));
+for (const v of VARIANTS) writeFileSync(`brand/out/yasmemora-${v}.svg`, svg(v));
 writeFileSync("brand/out/yasmemora-app.svg", svg("dark", { tile: NAVY }));
+rmSync("brand/out/yasmemora-light.svg", { force: true });
 writeFileSync("web/public/logo.svg", svg("dark", { tile: NAVY }));
+writeFileSync("web/public/logo-mark.svg", svg("dark"));
 writeFileSync("web/public/favicon.svg", svg("dark", { tile: NAVY }));
-writeFileSync("web/public/icon-192.png", png(192));
-writeFileSync("web/public/icon-512.png", png(512));
-writeFileSync("web/public/icon-maskable-512.png", png(512, { shape: "square", scale: 0.6 }));
-writeFileSync("web/public/apple-touch-icon.png", png(180, { shape: "square", scale: 0.7 }));
-writeFileSync("desktop/build/icon.png", png(1024, { inset: 0.09 }));
-writeFileSync("brand/out/yasmemora.ico", ico([16, 24, 32, 48, 64, 128, 256]));
+writeFileSync("web/public/icon-192.png", await png(192));
+writeFileSync("web/public/icon-512.png", await png(512));
+writeFileSync("web/public/icon-maskable-512.png", await png(512, { shape: "square", scale: 0.6 }));
+writeFileSync("web/public/apple-touch-icon.png", await png(180, { shape: "square", scale: 0.7 }));
+writeFileSync("desktop/build/icon.png", await png(1024, { inset: 0.09 }));
+writeFileSync("brand/out/yasmemora.ico", await ico([16, 24, 32, 48, 64, 128, 256]));
 if (process.platform === "darwin") {
   const set = "brand/out/yasmemora.iconset";
   mkdirSync(set, { recursive: true });
   for (const s of [16, 32, 128, 256, 512]) {
-    writeFileSync(`${set}/icon_${s}x${s}.png`, png(s, { inset: 0.09 }));
-    writeFileSync(`${set}/icon_${s}x${s}@2x.png`, png(s * 2, { inset: 0.09 }));
+    writeFileSync(`${set}/icon_${s}x${s}.png`, await png(s, { inset: 0.09 }));
+    writeFileSync(`${set}/icon_${s}x${s}@2x.png`, await png(s * 2, { inset: 0.09 }));
   }
   execFileSync("iconutil", ["-c", "icns", set, "-o", "brand/out/yasmemora.icns"]);
   rmSync(set, { recursive: true });
@@ -109,11 +77,11 @@ const res = "android/app/src/main/res";
 const sizeOf = async (path) => (await loadImage(readFileSync(path))).width;
 for (const path of globSync(`${res}/mipmap-*/ic_launcher*.png`)) {
   const size = await sizeOf(path);
-  if (path.endsWith("foreground.png")) writeFileSync(path, png(size, { shape: "none", scale: 0.56 }));
-  else writeFileSync(path, png(size, { shape: path.endsWith("round.png") ? "circle" : "rounded" }));
+  if (path.endsWith("foreground.png")) writeFileSync(path, await png(size, { shape: "none", scale: 0.66 }));
+  else writeFileSync(path, await png(size, { shape: path.endsWith("round.png") ? "circle" : "rounded" }));
 }
 for (const path of globSync(`${res}/mipmap-*/ic_launcher_foreground.png`)) {
-  writeFileSync(path.replace("foreground", "monochrome"), png(await sizeOf(path), { shape: "none", scale: 0.56, variant: "mono", color: "#000" }));
+  writeFileSync(path.replace("foreground", "monochrome"), await png(await sizeOf(path), { shape: "none", scale: 0.66, variant: "mono", color: "#000" }));
 }
 for (const name of ["ic_launcher", "ic_launcher_round"]) {
   writeFileSync(`${res}/mipmap-anydpi-v26/${name}.xml`, `<?xml version="1.0" encoding="utf-8"?>
@@ -134,7 +102,7 @@ for (const path of globSync(`${res}/drawable*/splash.png`)) {
   const canvas = createCanvas(width, height), ctx = canvas.getContext("2d"), s = Math.round(Math.min(width, height) / 3);
   ctx.fillStyle = NAVY;
   ctx.fillRect(0, 0, width, height);
-  ctx.drawImage(await loadImage(png(s, { shape: "none", scale: 1 })), (width - s) / 2, (height - s) / 2);
+  ctx.drawImage(await loadImage(await png(s, { shape: "none", scale: 1 })), (width - s) / 2, (height - s) / 2);
   writeFileSync(path, canvas.toBuffer("image/png"));
 }
 console.log("icons written");

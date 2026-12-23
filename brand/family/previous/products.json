@@ -1,0 +1,8 @@
+[
+  {"id": "yasora-labs", "name": "Yasora Labs", "tile": "#18181f", "edge": "#d8d4e8", "sign": ""},
+  {"id": "yasmemora", "name": "YasMemora", "tile": "#101828", "edge": "#b6a6fa", "sign": "book"},
+  {"id": "yasnava", "name": "YasNava", "tile": "#341426", "edge": "#f5a3d3", "sign": "play", "url": "https://github.com/Yasora-Labs/YasNava-Support", "about": {"en": "Multimedia playback. In development.", "de": "Medienwiedergabe. In Entwicklung.", "fa": "پخش چندرسانه‌ای. در دست توسعه."}},
+  {"id": "yasforma", "name": "YasForma", "tile": "#143134", "edge": "#a3eef5", "sign": "page", "url": "https://github.com/Yasora-Labs/YasForma", "about": {"en": "Documents to editable Markdown. Alpha.", "de": "Dokumente als bearbeitbares Markdown. Alpha.", "fa": "تبدیل سند به Markdown قابل ویرایش. نسخه‌ی آلفا."}},
+  {"id": "yascareer", "name": "YasCareer", "tile": "#142134", "edge": "#a3c5f5", "sign": "bars", "url": "https://github.com/Yasora-Labs/YasCareer", "about": {"en": "Local-first job search and career workflows. In development.", "de": "Lokale Jobsuche und Bewerbungsabläufe. In Entwicklung.", "fa": "جستجوی کار و روند استخدام به‌صورت محلی. در دست توسعه."}},
+  {"id": "yasguard", "name": "YasGuard", "tile": "#14341e", "edge": "#a3f5be", "sign": "check", "url": "https://github.com/Yasora-Labs/YasGuard", "about": {"en": "Coordinates AI coding agents locally.", "de": "Koordiniert KI-Programmieragenten lokal.", "fa": "هماهنگی محلی ایجنت‌های برنامه‌نویسی."}}
+]

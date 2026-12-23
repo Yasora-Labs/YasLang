@@ -1,5 +1,9 @@
 # Changelog
 
+## YasMemora 1.4.14
+
+- New logo everywhere, the app name on the phone layout and a soft background mark.
+
 ## YasMemora 1.4.13
 
 - The logo and name in the navigation are larger.
