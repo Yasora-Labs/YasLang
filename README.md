@@ -4,53 +4,61 @@
 
 A Yasora Labs product, sister to YasNava. YasMemora (formerly YasLang) is a fork of [Etude](https://github.com/Zibhelina/etude) 3.9.6 and is not affiliated with or endorsed by the Etude project.
 
-[Download](https://github.com/Yasora-Labs/YasMemora/releases/latest) · [Open in the browser](https://yasora-labs.github.io/YasMemora/) · [Changelog](CHANGELOG.md)
+### [⬇ Download](https://github.com/Yasora-Labs/YasMemora/releases/latest) · [Open in the browser](https://yasora-labs.github.io/YasMemora/) · [⭐ Star this project](https://github.com/Yasora-Labs/YasMemora)
 
-| Home | Library | Study |
+About 18,000 German and 18,000 English cards from A1 to C2, sorted by topic, each with phonetics and Persian. They come with the app.
+
+| Home | Levels | A card |
 |---|---|---|
-| <img src="docs/screenshots/yasmemora/phone-home.png" width="240" alt="Home with today's cards for German and English"> | <img src="docs/screenshots/yasmemora/phone-library.png" width="240" alt="Topic library with one icon per category"> | <img src="docs/screenshots/yasmemora/phone-study.png" width="240" alt="A German card with pronunciation, audio and grade buttons"> |
+| <img src="docs/screenshots/yasmemora/phone-home.png" width="240" alt="Home with today's cards for German and English"> | <img src="docs/screenshots/yasmemora/phone-library.png" width="240" alt="Level tiles A1 to C2"> | <img src="docs/screenshots/yasmemora/phone-study.png" width="240" alt="A German card with its level, topic, speak button and phonetics"> |
 
-<img src="docs/screenshots/yasmemora/desktop-library.png" width="740" alt="The library on a desktop screen">
+<img src="docs/screenshots/yasmemora/desktop-study.png" width="740" alt="The answer side of a card with English, Persian and phonetics">
+
+<img src="docs/screenshots/yasmemora/desktop-library.png" width="740" alt="The topics of one level on a desktop screen">
 
 ## Features
 
-- Separate German and English queues, with the other language on the back of each card.
-- Again, Hard, Good and Easy from the front of a card or after the answer; Previous, Flip, Audio, Skip, Next, "I know it" and Preview; keys 1 to 4 and swipes.
-- Topic library with subtopics and search, today's progress and streak, review history and forecast, and a study calendar.
-- Interface in English, German or Persian (right to left), light and dark.
-- FSRS-6 scheduling.
+- German and English courses; each level is a tile that opens into its topics.
+- One card design: level, topic, speak button, phonetics, translation and Persian. Choose what stands behind a card: the other language with Persian, without it, or Persian alone.
+- Mark a card as important and study only those.
+- Again, Hard, Good and Easy; keys 1 to 4, ← → for previous and next, F to flip, S to skip, R to hear; swipes on touch screens.
+- Your own categories and cards, and your own Anki files.
+- Progress, streak, review history, forecast and a study calendar. FSRS-6 scheduling.
+- Interface in English, German or Persian (right to left).
 
 ## Learning packages
 
-The installers hold only the app. On first start it offers German and English packages by level: B2 (360 learning units, 720 cards) and C1 (210 units, 420 cards). A1, A2, B1 and C2 are not written yet. A download can be paused, resumed or cancelled, and is checked against a SHA-256 manifest before it is installed. Updating a package keeps your progress, decks and suspended cards. Your own categories and cards, and your own Anki files, work too.
+Every installer carries all levels and installs them on the first start. Card counts differ a lot between levels: B2 and C1 are large, A1 and C2 are small. A new version of the app updates the installed levels and keeps your progress and marks. Edits you made to a ready-made card are replaced, and a ready-made card you deleted on its own comes back; a level you deleted stays deleted.
 
 ## Voices
 
-A speech engine in the app reads any card aloud on the device, also cards you write yourself. Voices are optional downloads (60 to 400 MB), female and male, for German and English. After the download no connection is needed. Speaking speed can be set while studying.
+A speech engine in the app reads any card aloud on the device, also cards you write yourself. The voices are the one optional download: [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) by Supertone, a female and a male voice that read both German and English, about 380 MB, under the [OpenRAIL-M licence](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE). You may not use it to impersonate anyone or to cause harm. The engine uses ONNX Runtime (MIT).
 
-Credits: German IPA from Wiktionary (CC BY-SA), English IPA from ipa-dict. The best voices are [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) by Supertone (a female and a male voice that read both German and English, one 400 MB download), under the [OpenRAIL-M licence](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE): you may not use it to impersonate anyone or to cause harm. The engine uses ONNX Runtime (MIT).
+Phonetics: the newer cards are generated with eSpeak NG and are automatic; the older B2 and C1 cards use Wiktionary (CC BY-SA) and ipa-dict.
 
 ## Install
 
 | Platform | File | Notes | Tested |
 |---|---|---|---|
-| Android 7+ | `YasMemora-Android.apk` | Debug-signed; allow installing from this source | Emulator: clean install, download, offline study, upgrade from 1.0.2 |
-| Windows 10/11 x64 | `YasMemora-Windows-setup.exe` | Unsigned: More info, Run anyway | CI: silent install and start. Not on a physical PC |
-| macOS, Apple silicon | `YasMemora-Mac-apple-silicon.dmg` | Not notarized: right-click, Open | Packaged engine started; window not re-checked for 1.1 |
-| Linux x86-64 | `YasMemora-linux-x86_64.AppImage`, `.deb` | | CI: AppImage start under a virtual display |
-| iPhone, iPad, web | <https://yasora-labs.github.io/YasMemora/> | Safari: Share, Add to Home Screen | iPhone simulator (1.0.2); not on a physical device |
+| Android 7+ | `YasMemora-Android.apk` | Debug-signed; allow installing from this source | Emulator: clean install with all cards. Not re-checked on a physical phone |
+| Windows 10/11 x64 | `YasMemora-Windows-setup.exe` | Unsigned: More info, Run anyway | CI: silent install, all cards installed. Not on a physical PC |
+| macOS, Apple silicon | `YasMemora-Mac-apple-silicon.dmg` | Not notarized: right-click, Open | Clean install on a Mac with all cards |
+| Linux x86-64 | `YasMemora-linux-x86_64.AppImage`, `.deb` | | CI: AppImage installs all cards under a virtual display |
+| iPhone, iPad, web | <https://yasora-labs.github.io/YasMemora/> | Safari: Share, Add to Home Screen | Not on a physical device |
 
 `YasMemora-Android-unsigned.aab` is for a future store upload; it needs your own upload key.
 
 ## Privacy, offline use and sync
 
-Cards, progress and history stay on your device. YasMemora needs the network only to list and download learning packages from this project's GitHub Pages site, and for features you switch on yourself (sync). It sends no usage or error reports.
+Cards, progress and history stay on your device. The network is used to download voices and package updates from this project's GitHub pages, and by the desktop and Android apps to ask GitHub whether a newer version exists. YasMemora sends no usage or error reports. It asks now and then how you like it; the answer is not sent anywhere.
+
+To update, install the newer file over the app: your progress stays. Ideas and problems are welcome in [Issues](https://github.com/Yasora-Labs/YasMemora/issues/new).
 
 On Windows, macOS and Linux, Settings can sync through an encrypted folder, for example inside Google Drive. Android and the web have no live sync: use Settings, Data, Download backup and Restore. Restoring replaces the whole collection on that device.
 
 ## Architecture
 
-One TypeScript core (scheduler, SQLite collection, package installer) and one React interface serve every platform. Desktop apps are Electron around a local server; Android is Capacitor and the web app runs the same core on SQLite WASM in the browser. Card templates run in sandboxed frames. See [docs/](docs/) and [SECURITY.md](SECURITY.md).
+One TypeScript core (scheduler, SQLite collection, package installer) and one React interface serve every platform. Desktop apps are Electron around a local server; Android is Capacitor and the web app runs the same core on SQLite WASM in the browser. Card templates run in sandboxed frames. See [docs/](docs/) and [SECURITY.md](.github/SECURITY.md).
 
 ## Build and test
 

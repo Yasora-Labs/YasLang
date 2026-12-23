@@ -27,6 +27,12 @@ const GROUPS: { id: string; titleKey: string; descriptionKey?: string; rows: Row
       { keys: ["@"], whatKey: "settings.shortcuts.study.suspendCard" },
       { keys: ["U", `${mod}+Z`], whatKey: "settings.shortcuts.study.undoRating" },
       { keys: ["Esc"], whatKey: "settings.shortcuts.study.backToDecks" },
+      ...(typeof __YASLANG__ === "undefined" ? [] : [
+        { keys: ["←"], whatKey: "study.control.previous" },
+        { keys: ["→"], whatKey: "study.control.next" },
+        { keys: ["F"], whatKey: "study.control.flip" },
+        { keys: ["S"], whatKey: "study.control.skip" },
+      ]),
     ],
   },
   {
@@ -142,8 +148,8 @@ export function ShortcutsSection() {
   return (
     <Section id="keys" title={t("settings.shortcuts.title")}>
       {/* Notes, its file editor, and desktop sidebar shortcuts aren't on phones. */}
-      {!phone && <VimBlock />}
-      {GROUPS.filter((g) => !phone || (g.id !== "notes-files" && g.id !== "notebook-pages" && g.id !== "anywhere")).map((g) => (
+      {typeof __YASLANG__ === "undefined" && !phone && <VimBlock />}
+      {GROUPS.filter((g) => typeof __YASLANG__ === "undefined" || g.id === "studying" || g.id === "settings").filter((g) => !phone || (g.id !== "notes-files" && g.id !== "notebook-pages" && g.id !== "anywhere")).map((g) => (
         <Block key={g.id} title={t(g.titleKey)} description={g.descriptionKey ? t(g.descriptionKey) : undefined}>
           <dl className="flex flex-col">
             {g.rows.map((r, i) => (

@@ -345,17 +345,17 @@ export function AppearanceSection({ deferred = false }: { deferred?: boolean }) 
         />
       )}
 
-      {!editing && !phone && (
+      {typeof __YASLANG__ === "undefined" && !editing && !phone && (
         <>
           <NavigationBlock />
           <WorkspaceSidebarBlock />
         </>
       )}
-      {!editing && <SoundsBlock />}
+      {typeof __YASLANG__ === "undefined" && !editing && <SoundsBlock />}
       {!editing && <ReduceMotionBlock />}
-      {!editing && <WinterComposerSnowBlock />}
+      {typeof __YASLANG__ === "undefined" && !editing && <WinterComposerSnowBlock />}
       {!editing && <LanguageBlock />}
-      {!editing && <TypingSuggestionsBlock />}
+      {typeof __YASLANG__ === "undefined" && !editing && <TypingSuggestionsBlock />}
       {!editing && <ZoomBlock />}
 
       {themes && !editing && (

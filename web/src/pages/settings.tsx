@@ -1031,7 +1031,7 @@ export function SettingsPage() {
                     <span data-settings-title className="sr-only">{tr("settings.page.etude_6ae937")}</span>
                     <Wordmark className="text-[1.35rem] leading-none" />
                     <div className="mt-1 text-[13px] text-muted-foreground">
-                      {typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> }) : "YasMemora 1.4.2 · Yasora Labs · FSRS-6 · AGPL-3.0 · based on Etude"}
+                      {typeof __YASLANG__ === "undefined" ? rich(tr("settings.page.aboutVersion", { version: saved.version ?? tr("settings.page.unknown") }), { version: (v) => <span className="font-mono text-[12px] text-foreground/90">{v}</span> }) : `YasMemora ${APP_VERSION} · Yasora Labs · FSRS-6 · AGPL-3.0 · based on Etude`}
                     </div>
                   </div>
                 </div>
@@ -1049,21 +1049,21 @@ export function SettingsPage() {
                     {tr("settings.page.contactUs")}
                   </a>}
                 </div>
-                <p className="text-[13px] text-muted-foreground">
+                {typeof __YASLANG__ === "undefined" && <p className="text-[13px] text-muted-foreground">
                   {rich(tr("settings.page.contactDescription", { email: CONTACT_EMAIL }), { email: (v) => <span className="text-foreground/90">{v}</span> })}
-                </p>
-                {!serverless() && (
+                </p>}
+                {typeof __YASLANG__ === "undefined" && !serverless() && (
                   <p className="text-[13px] text-muted-foreground">
                     {rich(tr("settings.page.updateCommand"), { code: (v) => <code className="rounded bg-muted px-1 py-0.5 font-mono text-[11.5px] text-foreground/85">{v}</code> })}
                   </p>
                 )}
               </Block>
-              <Block
+              {typeof __YASLANG__ === "undefined" && <Block
                 title={tr("feedback.settingsTitle")}
                 description={tr("feedback.settingsDescription")}
                 stackAside
                 aside={
-                  typeof __YASLANG__ === "undefined" && <div className="flex gap-2" data-feedback-buttons>
+                  <div className="flex gap-2" data-feedback-buttons>
                     <Action variant="outline" onClick={() => openFeedback({ kind: "bug", screen: "settings" })}>
                       <Bug className="size-4" />
                       {tr("feedback.reportBug")}
@@ -1074,7 +1074,7 @@ export function SettingsPage() {
                     </Action>
                   </div>
                 }
-              />
+              />}
 
             </Group>
             <DesktopSection />

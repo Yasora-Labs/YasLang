@@ -122,7 +122,7 @@ export function DesktopSection() {
 
   return (
     <Section id="desktop" title={t("settings.desktop.title")}>
-      <Block
+      {typeof __YASLANG__ === "undefined" && <Block
         title={t("settings.desktop.command.title")}
         description={t("settings.desktop.command.description")}
         stackAside
@@ -136,11 +136,11 @@ export function DesktopSection() {
         }
       >
         <CommandStatus cmd={cmd} />
-      </Block>
+      </Block>}
       {canWebTabs() && <WebBlocks />}
-      <Block title={t("settings.desktop.mcp.title")} description={t("settings.desktop.mcp.description")}>
+      {typeof __YASLANG__ === "undefined" && <Block title={t("settings.desktop.mcp.title")} description={t("settings.desktop.mcp.description")}>
         <AgentSetup cmd={cmd} />
-      </Block>
+      </Block>}
       <Block
         title={t("settings.desktop.logs.title")}
         description={t("settings.desktop.logs.description")}

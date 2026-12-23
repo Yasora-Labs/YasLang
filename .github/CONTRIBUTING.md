@@ -37,7 +37,7 @@ CI runs the same three commands.
 
 ## Conventions
 
-[`AGENTS.md`](AGENTS.md) describes the layout and the rules in detail. The short version:
+[`AGENTS.md`](../AGENTS.md) describes the layout and the rules in detail. The short version:
 
 - New operations go in the engine (`src/core/engine.ts`) and are exposed by both the HTTP server and the CLI. Anything the UI can do needs a CLI command.
 - After changing any CLI command, regenerate the reference with `node scripts/gen-cli-docs.ts`. A test fails when `docs/cli.md` is stale.
@@ -49,4 +49,4 @@ CI runs the same three commands.
 
 ## Card types and packs
 
-New card types can live in a pack instead of the core. See [`docs/types.md`](docs/types.md) and [`docs/packs.md`](docs/packs.md), and check a pack with `node scripts/check-pack.ts my.pack.json`.
+New card types can live in a pack instead of the core. See [`docs/types.md`](../docs/types.md) and [`docs/packs.md`](../docs/packs.md), and check a pack with `node scripts/check-pack.ts my.pack.json`.
