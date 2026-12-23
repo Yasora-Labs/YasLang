@@ -1,0 +1,17 @@
+# Wohnen & Haushalt | Home & Household
+## Möbel & Geräte | Furniture & Appliances
+die Kommode | the chest of drawers | دراور
+die Garderobe | the coat stand | جالباسی
+ein Gerät an den Strom anschließen | to plug in an appliance | دستگاه را به برق زدن
+den Stecker ziehen | to pull the plug | دوشاخه را کشیدن
+Ohne Kaffeemaschine läuft bei mir nichts. | I can't function without the coffee machine. | بدون قهوه‌ساز کارم راه نمی‌افتد.
+Es fehlt eine Schraube. | There's a screw missing. | یک پیچ کم است.
+Der Stuhl wackelt. | The chair is wobbly. | صندلی لق می‌زند.
+Lässt sich die Höhe verstellen? | Is the height adjustable? | ارتفاعش قابل تنظیم است؟
+Wie lange ist die Lieferzeit? | How long is the delivery time? | تحویلش چقدر طول می‌کشد؟
+Wird bis in die Wohnung geliefert? | Is it delivered right into the flat? | تا داخل خانه تحویل می‌دهید؟
+Gibt es den Bezug auch in Grau? | Does the cover come in grey too? | روکشش رنگ طوسی هم دارد؟
+Wie laut ist der Geschirrspüler im Betrieb? | How loud is the dishwasher when it's running? | ماشین ظرف‌شویی موقع کار چقدر صدا دارد؟
+Könntest du mir beim Aufbauen helfen? | Could you help me put it together? | کمکم می‌کنی سرهمش کنم؟
+Die Reparatur lohnt sich nicht mehr. | It's not worth repairing any more. | دیگر تعمیرش نمی‌صرفد.
+Die Lampe gibt ein warmes Licht. | The lamp gives off a warm light. | چراغ نور گرمی می‌دهد.

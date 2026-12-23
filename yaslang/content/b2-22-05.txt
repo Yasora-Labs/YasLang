@@ -1,54 +1,48 @@
 # Tiere | Animals
-## Insekten & Spinnen | Insects & Spiders
-das Insekt | the insect | حشره
-die Biene | the bee | زنبور عسل
-die Wespe | the wasp | زنبور زرد
-die Hummel | the bumblebee | زنبور مخملی
-die Mücke | the mosquito | پشه
-die Ameise | the ant | مورچه
-der Schmetterling | the butterfly | پروانه
-die Raupe | the caterpillar | کرم پروانه
-die Zecke | the tick | کنه
-die Motte | the moth | بید
-die Kakerlake | the cockroach | سوسک حمام
-das Spinnennetz | the spider's web | تار عنکبوت
-von einer Wespe gestochen werden | to get stung by a wasp | از زنبور نیش خوردن
-eine Zecke entfernen | to remove a tick | کنه را بیرون کشیدن
-eine Fliege verscheuchen | to shoo away a fly | مگس پراندن
-ein Fliegengitter anbringen | to fit a fly screen | توری پنجره نصب کردن
-Mückenspray auftragen | to apply mosquito repellent | اسپری ضدپشه زدن
-Ungeziefer bekämpfen | to control pests | با آفات مبارزه کردن
-den Kammerjäger rufen | to call the pest controller | سم‌پاش خبر کردن
-ein Netz spinnen | to spin a web | تار تنیدن
-Blüten bestäuben | to pollinate flowers | گل‌ها را گرده‌افشانی کردن
-Nektar sammeln | to collect nectar | شهد جمع کردن
-sich verpuppen | to pupate | پیله بستن
-aus dem Kokon schlüpfen | to emerge from the cocoon | از پیله بیرون آمدن
-am Stich kratzen | to scratch the bite | جای نیش را خاراندن
-Bienen züchten | to keep bees | زنبورداری کردن
-Hummeln im Hintern haben | to have ants in your pants | آرام و قرار نداشتن
-fleißig wie eine Biene | busy as a bee | مثل مورچه پرکار
-die Mücke machen | to scram | جیم زدن
-in ein Wespennest stechen | to stir up a hornets' nest | دست در لانه‌ی زنبور کردن
-keiner Fliege etwas zuleide tun | to not hurt a fly | آزار به مورچه هم نرساندن
-Spinnst du? | Are you out of your mind? | زده به سرت؟
-Mich hat heute Nacht eine Mücke wachgehalten. | A mosquito kept me awake last night. | دیشب یک پشه نگذاشت بخوابم.
-Im Schlafzimmer sitzt eine riesige Spinne. | There's a huge spider in the bedroom. | یک عنکبوت گنده در اتاق‌خواب است.
-Kannst du sie bitte nach draußen bringen? | Can you take it outside, please? | می‌شود لطفاً ببریش بیرون؟
-Ich ekle mich vor Kakerlaken. | Cockroaches make my skin crawl. | از سوسک چندشم می‌شود.
-Die Ameisen haben den Zucker entdeckt. | The ants have found the sugar. | مورچه‌ها شکر را پیدا کرده‌اند.
-Ist jemand in der Familie gegen Bienenstiche allergisch? | Is anyone in the family allergic to bee stings? | کسی در خانواده به نیش زنبور حساسیت دارد؟
-Der Stich ist stark angeschwollen. | The sting has swollen up badly. | جای نیش خیلی ورم کرده.
-Zecken können Krankheiten übertragen. | Ticks can transmit diseases. | کنه می‌تواند بیماری منتقل کند.
-Ohne Bienen gäbe es viel weniger Obst. | Without bees there would be far less fruit. | بدون زنبورها میوه خیلی کمتر می‌شد.
-Spinnen haben acht Beine, Insekten sechs. | Spiders have eight legs, insects six. | عنکبوت هشت پا دارد و حشره شش پا.
-Die Grillen zirpen die ganze Nacht. | The crickets chirp all night. | جیرجیرک‌ها تمام شب می‌خوانند.
-Die Motten haben Löcher in den Pullover gefressen. | Moths have eaten holes in the jumper. | بید پلیور را سوراخ‌سوراخ کرده.
-Ein Marienkäfer soll Glück bringen. | A ladybird is said to bring luck. | می‌گویند کفشدوزک خوش‌یمن است.
-Heuschrecken können ganze Ernten vernichten. | Locusts can destroy entire harvests. | ملخ‌ها می‌توانند کل محصول را نابود کنند.
-Nicht alle Spinnen sind für Menschen gefährlich. | Not all spiders are dangerous to humans. | همهٔ عنکبوت‌ها برای انسان خطرناک نیستند.
-Glühwürmchen leuchten an warmen Sommerabenden. | Fireflies glow on warm summer evenings. | کرم‌های شب‌تاب در شب‌های گرم تابستان می‌درخشند.
-Schlag nicht nach der Wespe! | Don't swat at the wasp! | زنبور را نزن!
-Die Libelle schwebt über dem Teich. | The dragonfly hovers over the pond. | سنجاقک بالای برکه در هوا ایستاده.
-In der Küche wimmelt es von Fruchtfliegen. | The kitchen is swarming with fruit flies. | آشپزخانه پر از مگس سرکه است.
-Die Bettwanzen sind schwer loszuwerden. | Bedbugs are hard to get rid of. | خلاص شدن از ساس سخت است.
+## Reptilien & Amphibien | Reptiles & Amphibians
+das Reptil | the reptile | خزنده
+die Amphibie | the amphibian | دوزیست
+die Eidechse | the lizard | مارمولک
+das Krokodil | the crocodile | کروکودیل
+die Kröte | the toad | وزغ
+der Salamander | the salamander | سمندر
+die Kaulquappe | the tadpole | بچه‌قورباغه
+der Panzer | the shell | لاک
+das Terrarium | the terrarium | تراریوم
+sich häuten | to shed its skin | پوست انداختن
+in der Sonne liegen | to lie in the sun | در آفتاب لم دادن
+den Schwanz abwerfen | to shed its tail | دم خود را انداختن
+die Farbe wechseln | to change colour | تغییر رنگ دادن
+Gift verspritzen | to spray venom | زهر پاشیدن
+seine Beute verschlingen | to swallow its prey whole | طعمه را بلعیدن
+sich unter Steinen verstecken | to hide under stones | زیر سنگ‌ها پنهان شدن
+sich im Schlamm eingraben | to burrow into the mud | خود را در گل فرو کردن
+in Kältestarre verfallen | to become torpid from cold | از سرما کرخت و بی‌حرکت شدن
+von einer Schlange gebissen werden | to be bitten by a snake | مار کسی را گزیدن
+ein Gegengift verabreichen | to administer antivenom | پادزهر تزریق کردن
+Kröten über die Straße tragen | to carry toads across the road | وزغ‌ها را از جاده رد کردن
+die Körpertemperatur regulieren | to regulate body temperature | دمای بدن را تنظیم کردن
+im Wasser und an Land leben | to live in water and on land | هم در آب و هم در خشکی زندگی کردن
+Krokodilstränen weinen | to shed crocodile tears | اشک تمساح ریختن
+eine Kröte schlucken | to swallow a bitter pill | ناچار چیز ناخوشایندی را پذیرفتن
+Sei kein Frosch! | Don't be a chicken! | ترسو نباش!
+einen Frosch im Hals haben | to have a frog in your throat | صدای کسی گرفتن
+eine falsche Schlange | a snake in the grass | مار خوش‌خط‌وخال
+die paar Kröten | those few quid | همان چندرغاز
+Die meisten Schlangen greifen nur an, wenn sie sich bedroht fühlen. | Most snakes attack only when they feel threatened. | بیشتر مارها فقط وقتی احساس خطر کنند حمله می‌کنند.
+Am Abend quaken die Frösche am See. | In the evening the frogs croak by the lake. | غروب قورباغه‌ها کنار دریاچه قورقور می‌کنند.
+Aus Kaulquappen werden Frösche. | Tadpoles turn into frogs. | بچه‌قورباغه‌ها تبدیل به قورباغه می‌شوند.
+An der Wand klebt ein Gecko. | There's a gecko clinging to the wall. | یک مارمولک گکو به دیوار چسبیده.
+Ein Chamäleon wechselt je nach Stimmung die Farbe. | A chameleon changes colour with its mood. | آفتاب‌پرست با حال‌وهوایش رنگ عوض می‌کند.
+Manche Schildkröten werden über hundert Jahre alt. | Some tortoises live for more than a hundred years. | بعضی لاک‌پشت‌ها بیش از صد سال عمر می‌کنند.
+Die Kobra richtet sich auf. | The cobra rears up. | کبرا سرش را بالا می‌آورد.
+Eine Python erwürgt ihre Opfer. | A python strangles its victims. | مار پیتون طعمه‌اش را خفه می‌کند.
+Krokodile gab es schon zur Zeit der Dinosaurier. | Crocodiles existed back in the age of the dinosaurs. | کروکودیل‌ها از زمان دایناسورها وجود داشته‌اند.
+Braucht man für dieses Tier eine Genehmigung? | Do you need a permit for this animal? | برای نگهداری این حیوان مجوز لازم است؟
+Im Frühling wandern die Kröten zum Laichen. | In spring the toads migrate to spawn. | بهار وزغ‌ها برای تخم‌ریزی کوچ می‌کنند.
+Rühr den Salamander lieber nicht an. | Better not touch the salamander. | بهتر است به سمندر دست نزنی.
+Die Blindschleiche ist eigentlich eine Echse. | The slow worm is actually a lizard. | کرم‌مار در واقع نوعی مارمولک است.
+Ruf sofort den Notarzt, sie wurde gebissen! | Call an emergency doctor now, she's been bitten! | فوراً اورژانس خبر کن، نیشش زده!
+Der Waran ist eine besonders große Echse. | The monitor lizard is a particularly large lizard. | بزمجه مارمولک بسیار بزرگی است.
+Ein Leguan frisst vor allem Pflanzen. | An iguana mainly eats plants. | ایگوانا بیشتر گیاه می‌خورد.
+Die Haut eines Frosches muss feucht bleiben. | A frog's skin has to stay moist. | پوست قورباغه باید مرطوب بماند.

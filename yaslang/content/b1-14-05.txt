@@ -1,0 +1,4 @@
+# Programmieren | Programming
+## C# & .NET | C# & .NET
+Finger weg davon! | Hands off that! | به آن دست نزن!
+Vergiss nicht, die Verbindung zu schließen. | Don't forget to close the connection. | یادت نرود اتصال را ببندی.

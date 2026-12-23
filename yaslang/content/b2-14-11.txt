@@ -1,7 +1,5 @@
 # Programmieren | Programming
 ## Backend & APIs | Backend & APIs
-der Server | the server | سرور
-die Antwort | the response | پاسخ
 der Endpunkt | the endpoint | اندپوینت
 der Statuscode | the status code | کد وضعیت
 die Authentifizierung | the authentication | احراز هویت
@@ -29,7 +27,6 @@ in die Knie gehen | to buckle under the strain | زیر فشار از پا در�
 Der Laden läuft. | Things are ticking over nicely. | اوضاع روبه‌راه است.
 ein Flaschenhals sein | to be a bottleneck | گلوگاه بودن
 Land unter sein | to be swamped | زیر بار کار غرق شدن
-auf Zuruf | on an ad-hoc basis | با یک اشاره و بدون برنامه
 Der Server antwortet mit einem 500er. | The server is returning a 500. | سرور خطای ۵۰۰ برمی‌گرداند.
 404 bedeutet, dass die Ressource nicht gefunden wurde. | 404 means the resource wasn't found. | ‏۴۰۴ یعنی منبع پیدا نشده است.
 Welche Felder sind in der Anfrage verpflichtend? | Which fields are mandatory in the request? | کدام فیلدها در درخواست اجباری‌اند؟
@@ -49,3 +46,9 @@ Schick mir ein Beispiel für die erwartete Antwort. | Send me an example of the 
 Die Umgebungsvariable ist auf dem Produktivserver nicht gesetzt. | The environment variable isn't set on the production server. | متغیر محیطی روی سرور اصلی تنظیم نشده است.
 die Middleware | the middleware | میان‌افزار
 eine Sitzung verwalten | to manage a session | نشست کاربر را مدیریت کردن
+die Ratenbegrenzung | the rate limiting | محدودیت نرخ درخواست
+Der Endpunkt antwortet mit einem Zeitüberschreitungsfehler. | The endpoint returns a timeout error. | اندپوینت خطای اتمام مهلت می‌دهد.
+eine Anfrage authentifizieren | to authenticate a request | هویت درخواست را تأیید کردن
+die Warteschlange für Nachrichten | the message queue | صف پیام
+die Sitzung | session | نشست
+Das Token ist abgelaufen, bitte melden Sie sich neu an. | The token has expired, please sign in again. | توکن منقضی شده است، لطفاً دوباره وارد شوید.

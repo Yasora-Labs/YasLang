@@ -1,51 +1,34 @@
 # Umgangssprache | Colloquial Language
 ## Zustimmen & Widersprechen | Agreeing & Disagreeing
-die Zustimmung | the agreement | موافقت
 der Einwand | the objection | ایراد
 der Standpunkt | the point of view | دیدگاه
 das Gegenargument | the counterargument | استدلال مخالف
-der Kompromiss | the compromise | سازش
 die Einigung | the agreement reached | توافق
-der Konsens | the consensus | اجماع
-die Überzeugung | the conviction | باور راسخ
 der Zweifel | the doubt | تردید
 die Ablehnung | the rejection | رد کردن
 die Gegenfrage | the counter-question | سؤال متقابل
-jemandem recht geben | to agree that someone is right | حق را به کسی دادن
 jemandem widersprechen | to contradict someone | با حرف کسی مخالفت کردن
 eine Ansicht teilen | to share a view | هم‌عقیده بودن
 auf seinem Standpunkt beharren | to stick to your position | بر موضع خود پافشاری کردن
 Einspruch erheben | to raise an objection | اعتراض کردن
 sich auf halbem Weg treffen | to meet halfway | هر دو کمی کوتاه آمدن
-zu einer Einigung kommen | to reach an agreement | به توافق رسیدن
 Bedenken äußern | to voice concerns | نگرانی خود را بیان کردن
 ein Argument entkräften | to refute an argument | استدلالی را رد کردن
 jemanden eines Besseren belehren | to prove someone wrong | خلاف نظر کسی را ثابت کردن
 sich geschlagen geben | to admit defeat | تسلیم شدن
-klein beigeben | to back down | کوتاه آمدن
-jemandem den Rücken stärken | to back someone up | پشت کسی ایستادن
-sich quer stellen | to dig your heels in | سنگ انداختن و مخالفت کردن
-Genau! | Exactly! | دقیقاً!
-Und ob! | You bet! | پس چی!
 Ach, Quatsch! | Oh, nonsense! | ای بابا، چرت است!
 Da hast du nicht ganz unrecht. | You've got a point there. | بیراه هم نمی‌گویی.
 Du sprichst mir aus der Seele. | You're saying just what I feel. | حرف دلم را زدی.
 Darauf kannst du Gift nehmen. | You can bet your life on it. | شک نکن.
 Nie und nimmer! | Never in a million years! | عمراً!
-Das ist doch an den Haaren herbeigezogen. | That's really far-fetched. | این دیگر خیلی من‌درآوردی است.
 Ich sehe das etwas anders. | I see it a bit differently. | من کمی جور دیگری می‌بینم.
-So einfach ist das nicht. | It's not that simple. | به این سادگی هم نیست.
 Darüber lässt sich streiten. | That's debatable. | جای بحث دارد.
 Teils, teils. | Yes and no. | هم آره هم نه.
 Da liegst du falsch. | You're wrong there. | اینجا را اشتباه می‌کنی.
-Einigen wir uns darauf, dass wir uns nicht einig sind. | Let's agree to disagree. | قبول کنیم که با هم موافق نیستیم.
-So habe ich das noch nie betrachtet. | I've never looked at it that way. | تا حالا از این زاویه نگاه نکرده بودم.
 Ich lasse mich gern eines Besseren belehren. | I'm happy to be proved wrong. | اگر خلافش را نشان بدهی، با کمال میل قبول می‌کنم.
-Du drehst mir das Wort im Mund um. | You're twisting my words. | داری حرفم را وارونه می‌کنی.
-Da reden wir aneinander vorbei. | We're talking at cross purposes. | حرف همدیگر را نمی‌فهمیم.
 Na gut, du hast gewonnen. | All right, you win. | خیلی خب، تو بردی.
-Ich kann beide Seiten verstehen. | I can see both sides. | هر دو طرف را درک می‌کنم.
-Ich halte das für keine gute Idee. | I don't think that's a good idea. | به نظرم فکر خوبی نیست.
 Warum bist du so sicher? | What makes you so sure? | چرا این‌قدر مطمئنی؟
 Ganz genau so ist es. | That's precisely how it is. | دقیقاً همین‌طور است.
 Da bin ich skeptisch. | I have my doubts about that. | من در این مورد تردید دارم.
+Bei allem Respekt, das sehe ich anders. | With all due respect, I disagree. | با احترام، نظرِ من چیز دیگری است.
+Mag sein, dass ich mich irre. | I may be mistaken. | شاید هم من اشتباه می‌کنم.

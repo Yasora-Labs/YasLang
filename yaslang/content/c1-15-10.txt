@@ -1,5 +1,7 @@
 # IT, KI & SAP | IT, AI & SAP
 ## Projektmanagement | Project Management
+ins Hintertreffen geraten | to fall behind | عقب ماندن
+aneinander vorbeireden | to talk at cross purposes | حرف همدیگر را نفهمیدن
 der Projektauftrag | project charter | منشور پروژه
 die Umfangsausweitung | scope creep | گسترش تدریجی دامنه
 die Zeitplanung | scheduling | زمان‌بندی

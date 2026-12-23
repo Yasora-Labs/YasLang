@@ -1,52 +1,26 @@
 # Einkaufen & Dienstleistungen | Shopping & Services
 ## Bezahlen & Preise | Paying & Prices
-das Bargeld | the cash | پول نقد
 die Girokarte | the German debit card | کارت بانکی (برداشت مستقیم از حساب)
-das Wechselgeld | the change | باقی‌مانده‌ی پول
-die Quittung | the receipt | رسید
 die Mehrwertsteuer | the value added tax | مالیات بر ارزش افزوده
 der Endpreis | the final price | قیمت نهایی
-der Rabatt | the discount | تخفیف
-der Gutschein | the voucher | کوپن هدیه
 die Ratenzahlung | the payment by instalments | پرداخت قسطی
 die Anzahlung | the deposit paid in advance | بیعانه
-die Überweisung | the bank transfer | حواله‌ی بانکی
 der Dauerauftrag | the standing order | دستور پرداخت دوره‌ای
 kontaktlos bezahlen | to pay contactless | بدون تماس کارت کشیدن
-Geld abheben | to withdraw money | از حساب پول برداشتن
 eine Rechnung begleichen | to settle a bill | صورت‌حساب را تسویه کردن
 auf Rechnung kaufen | to buy on account | خرید با پرداخت بعدی طبق فاکتور
-einen Rabatt gewähren | to grant a discount | تخفیف دادن
 den Preis herunterhandeln | to haggle the price down | چانه زدن و قیمت را پایین آوردن
 einen Gutschein einlösen | to redeem a voucher | کوپن هدیه را خرج کردن
-Schulden machen | to run into debt | قرض بالا آوردن
 in Verzug geraten | to fall behind with payments | در پرداخت عقب افتادن
-Geld zurückerstatten | to refund money | پول را پس دادن
 etwas aus eigener Tasche bezahlen | to pay for something out of your own pocket | از جیب خود هزینه کردن
 über die Runden kommen | to make ends meet | دخل و خرج را سر هم آوردن
 jemandem Geld vorstrecken | to advance someone some money | موقتاً به کسی پول قرض دادن
-passend bezahlen | to pay the exact amount | پول دقیق و بدون باقی دادن
 Die Runde geht auf mich. | This round is on me. | این دور مهمان من.
 Das ist ja geschenkt! | That's practically free! | این که مفت است!
 Ich bin gerade total blank. | I'm completely skint right now. | الان آه در بساط ندارم.
 Er ist ein richtiger Pfennigfuchser. | He's a real penny-pincher. | خیلی گداصفت است.
 Wir haben draufgezahlt. | We ended up out of pocket. | آخرش ضرر هم دادیم.
 Unterm Strich kommt es aufs Gleiche raus. | In the end it comes to the same thing. | آخر سر فرقی نمی‌کند.
-Dafür muss eine alte Frau lange stricken. | That's an awful lot of money. | پول کمی نیست ها!
-Über Geld spricht man nicht. | One doesn't talk about money. | از پول حرف نمی‌زنند.
-Umsonst ist nur der Tod. | Nothing in life is free. | هیچ چیزی مفت و مجانی نیست.
-Kann ich mit Karte zahlen? | Can I pay by card? | می‌توانم با کارت پرداخت کنم؟
-Stimmt so, danke. | Keep the change, thanks. | بقیه‌اش مال شما، ممنون.
-Haben Sie es vielleicht kleiner? | Do you have anything smaller? | پول خردتر ندارید؟
-Sie haben mir zu wenig zurückgegeben. | You've given me too little change. | باقی پولم را کم دادید.
-Meine Karte wird nicht angenommen. | My card is being declined. | کارتم قبول نمی‌شود.
-Kartenzahlung erst ab zehn Euro. | Card payments only from ten euros. | پرداخت با کارت فقط از ده یورو به بالا.
-Ist die Lieferung im Preis inbegriffen? | Is delivery included in the price? | هزینه‌ی ارسال در قیمت حساب شده؟
 Geht da preislich noch etwas? | Can you do anything on the price? | از نظر قیمت راه می‌آیید؟
 Der Betrag wird von Ihrem Konto abgebucht. | The amount will be debited from your account. | مبلغ از حساب شما برداشت می‌شود.
-Ich überweise dir das Geld heute Abend. | I'll transfer you the money this evening. | امشب پول را برایت واریز می‌کنم.
-Du kriegst noch fünf Euro von mir. | I still owe you five euros. | هنوز پنج یورو از من طلب داری.
-Ab nächstem Monat wird alles teurer. | Everything gets more expensive from next month. | از ماه بعد همه‌چیز گران‌تر می‌شود.
 Diesen Betrag können Sie von der Steuer absetzen. | You can deduct this amount from your taxes. | این مبلغ را می‌توانید از مالیات کم کنید.
-Das ist mir schlicht zu teuer. | That's simply too expensive for me. | راستش برای من زیادی گران است.
-Hast du mal eben zehn Euro? | Have you got ten euros for a sec? | یک ده یورویی دم دستت هست؟

@@ -1,5 +1,15 @@
 # Gefühle & Persönlichkeit | Feelings & Personality
 ## Träume & Wünsche | Dreams & Wishes
+die Wunschvorstellung | wishful notion | تصور آرمانی
+das Wunschdenken | wishful thinking | خوش‌خیالی
+sich etwas in den schönsten Farben ausmalen | to picture something in glowing colours | چیزی را با آب‌وتاب در خیال مجسم کردن
+jemandem jeden Wunsch von den Augen ablesen | to anticipate someone's every wish | خواسته‌ی کسی را نگفته فهمیدن
+ins Blaue hinein fantasieren | to fantasise wildly | بی‌حساب‌وکتاب خیال بافتن
+Träume sind Schäume. | Dreams are just froth. | خواب چیزی جز خیال نیست.
+Da ist wohl der Wunsch der Vater des Gedankens. | That sounds like wishful thinking. | انگار دلت می‌خواهد این‌طور باشد و خیال می‌کنی هست.
+Er schwebt in höheren Sphären. | He's got his head in the clouds. | در عالم دیگری سیر می‌کند.
+Mein Traum ist zum Greifen nah. | My dream is within reach. | رؤیایم دم دست است.
+Das bleibt wohl ein frommer Wunsch. | That will probably remain a pious hope. | احتمالاً در حد آرزو می‌ماند.
 der Sehnsuchtsort | dream destination | جای رؤیایی
 der Lebenstraum | lifelong dream | رؤیای زندگی
 das Hirngespinst | pipe dream | خیالِ باطل
@@ -8,7 +18,6 @@ die Vorahnung | premonition | دل‌آگاهی
 die Traumdeutung | dream interpretation | تعبیرِ خواب
 unerfüllbar | unattainable | دست‌نیافتنی
 sehnlich | ardent, fervent | با تمامِ وجود (آرزو)
-traumwandlerisch | with effortless instinct | بی‌خطا و غریزی
 etwas herbeisehnen | to long for something to come | چشم‌به‌راهِ چیزی بودن
 sich einen Traum erfüllen | to make a dream come true | رؤیای خود را محقق کردن
 seinen Träumen nachjagen | to chase one's dreams | دنبالِ رؤیاها دویدن
@@ -26,4 +35,3 @@ Wenn ich im Lotto gewänne, würde ich um die Welt reisen. | If I won the lotter
 Ich hätte nur allzu gern Klavier spielen gelernt. | I'd have loved to learn the piano. | خیلی دلم می‌خواست پیانو یاد گرفته بودم.
 Könnte ich doch die Zeit zurückdrehen! | If only I could turn back time! | کاش می‌شد زمان را به عقب برگرداند!
 Wäre ich bloß früher aufgebrochen! | If only I had set off sooner! | کاش زودتر راه افتاده بودم!
-Ich habe geträumt, ich könnte fliegen. | I dreamt I could fly. | خواب دیدم می‌توانم پرواز کنم.

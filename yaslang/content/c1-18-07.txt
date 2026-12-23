@@ -1,5 +1,8 @@
 # Diskutieren & Vortragen | Discussing & Presenting
 ## Debatten & Streitgespräche | Debates
+das Totschlagargument | the conversation-stopping argument | استدلالی که راه بحث را می‌بندد
+das Scheinargument | the bogus argument | مغلطه
+sich in Widersprüche verwickeln | to tie oneself in contradictions | دچار تناقض‌گویی شدن
 die Zwischenbemerkung | interjection | اظهارنظر میان‌کلام
 das Plädoyer | impassioned plea | دفاعیهٔ پرشور
 die Entgegnung | rejoinder | پاسخ متقابل
@@ -15,5 +18,4 @@ Mit Verlaub, das ist schlicht falsch. | With respect, that is simply false. | ب
 Ich nehme die Bemerkung zurück. | I withdraw the remark. | حرفم را پس می‌گیرم.
 Hier scheiden sich die Geister. | This is where opinions part ways. | اینجاست که نظرها از هم جدا می‌شود.
 Lasst uns das sachlich klären. | Let's settle this objectively. | بیایید منطقی حلش کنیم.
-Da sind wir uns ausnahmsweise einig. | For once we agree. | این یک مورد استثنائاً هم‌نظریم.
 Der Streit ist völlig aus dem Ruder gelaufen. | The argument got completely out of hand. | دعوا پاک از کنترل خارج شد.

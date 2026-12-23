@@ -21,7 +21,6 @@ einen Zusammenhang herstellen | to draw a connection | بین دو چیز ارت
 etwas in Betracht ziehen | to take something into consideration | چیزی را در نظر گرفتن
 Das hat weder Hand noch Fuß. | That makes no sense at all. | این حرف سر و ته ندارد.
 Das ist ein schlagendes Argument. | That's a compelling argument. | این استدلالِ دندان‌شکنی است.
-Komm endlich auf den Punkt! | Get to the point! | برو سر اصل مطلب!
 Das eine schließt das andere nicht aus. | One doesn't rule out the other. | این دو همدیگر را نقض نمی‌کنند.
 Dagegen spricht vor allem der hohe Preis. | The main argument against it is the high price. | مهم‌ترین دلیل مخالف، قیمت بالاست.
 Dafür spricht, dass es Zeit spart. | In its favour is the fact that it saves time. | حسنش این است که در وقت صرفه‌جویی می‌کند.
@@ -41,3 +40,12 @@ Lassen Sie mich das an einem Beispiel erläutern. | Let me explain that with an 
 Dieses Argument greift zu kurz. | This argument doesn't go far enough. | این استدلال کافی نیست.
 Gerade deshalb sollten wir vorsichtig sein. | That's precisely why we should be careful. | دقیقاً به همین دلیل باید احتیاط کنیم.
 Wer das behauptet, kennt die Fakten nicht. | Anyone who claims that doesn't know the facts. | هر کس این ادعا را می‌کند، از واقعیت‌ها خبر ندارد.
+die Beweislast | the burden of proof | بار اثبات
+den Spieß umdrehen | to turn the tables | ورق را برگرداندن
+Genau da liegt der Haken. | That's exactly the catch. | گیر کار دقیقاً همین‌جاست.
+Selbst wenn dem so wäre, änderte das nichts. | Even if that were so, it would change nothing. | حتی اگر این‌طور هم باشد، چیزی عوض نمی‌شود.
+Worauf stützt du diese Behauptung? | What do you base that claim on? | این ادعا را بر چه اساسی می‌گویی؟
+die Gegenthese | the counter-thesis | تز مخالف
+ein Beispiel ins Feld führen | to cite an example in support | مثالی را به عنوان شاهد آوردن
+Das greift zu kurz. | That doesn't go far enough. | این نگاه خیلی سطحی است.
+Diesen Schuh ziehe ich mir nicht an. | I'm not accepting the blame for that. | این وصله به من نمی‌چسبد.

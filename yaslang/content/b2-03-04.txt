@@ -8,44 +8,31 @@ der Leistungsdruck | pressure to perform | فشارِ خوب ظاهر شدن
 die Anspannung | tension | تنش
 die Verspannung | muscle tension | گرفتگی عضلات
 die Schlafstörung | sleep disorder | اختلال خواب
-die Nervosität | nervousness | دستپاچگی
-die Erholung | recovery and rest | تجدید قوا
 die Auszeit | time out | وقفه برای استراحت
 die Achtsamkeit | mindfulness | ذهن‌آگاهی
 unter Strom stehen | to be wired | سراپا تنش بودن
 an seine Grenzen stoßen | to reach your limits | به آخر توان خود رسیدن
-Stress abbauen | to reduce stress | استرس را کم کردن
 neue Kraft tanken | to recharge your batteries | دوباره انرژی گرفتن
 zur Ruhe kommen | to settle down and rest | آرام گرفتن
-einen Gang zurückschalten | to slow down a gear | کمی از سرعت کار کاستن
 abends schlecht abschalten können | to struggle to switch off in the evening | شب‌ها نتوانستن ذهن را خاموش کردن
 sich eine Verschnaufpause gönnen | to treat yourself to a breather | به خود مجال نفس کشیدن دادن
 sich zu viel zumuten | to take on too much | بیش از توان به خود بار دادن
 Überstunden anhäufen | to pile up overtime | اضافه‌کاری روی هم تلنبار کردن
 den Kopf frei bekommen | to clear your head | ذهن را خالی کردن
-tief durchatmen | to take a deep breath | نفس عمیق کشیدن
 Grenzen setzen | to set boundaries | حد و مرز تعیین کردن
 Aufgaben abgeben | to delegate tasks | کارها را به دیگران سپردن
 Ich bin total ausgepowert. | I'm completely drained. | باطری‌ام پاک خالی شده.
 Mir wächst alles über den Kopf. | It's all getting too much for me. | از پس این همه کار برنمی‌آیم.
 Ich weiß nicht, wo mir der Kopf steht. | I don't know whether I'm coming or going. | سرم آن‌قدر شلوغ است که نمی‌دانم دست کجا بند کنم.
-Mach dich nicht so verrückt. | Don't get so worked up. | این‌قدر خودت را اذیت نکن.
-Ich brauche dringend Tapetenwechsel. | I badly need a change of scenery. | حسابی به تغییر آب‌وهوا احتیاج دارم.
 Ich liege heute nur auf der faulen Haut. | I'm just lazing about today. | امروز فقط می‌خواهم لم بدهم.
-Ich bin reif für die Insel. | I really need a holiday. | دلم لک زده برای یک تعطیلات درست‌وحسابی.
-Wie schaltest du nach der Arbeit ab? | How do you switch off after work? | بعد از کار چطور ذهنت را آزاد می‌کنی؟
-Gönn dir doch mal eine Pause. | Give yourself a break. | یک کم به خودت استراحت بده.
 Der Termindruck macht mir zu schaffen. | The deadline pressure is getting to me. | فشار مهلت‌ها اذیتم می‌کند.
-Am Wochenende bleibt der Laptop zu. | The laptop stays shut at the weekend. | آخر هفته لپ‌تاپ را باز نمی‌کنم.
 Ein Spaziergang wirkt manchmal Wunder. | A walk can sometimes work wonders. | یک پیاده‌روی گاهی معجزه می‌کند.
-Ich habe mich für einen Yogakurs angemeldet. | I've signed up for a yoga course. | در کلاس یوگا ثبت‌نام کرده‌ام.
 Bevor du antwortest, zähl bis zehn. | Count to ten before you answer. | قبل از جواب دادن تا ده بشمار.
-Ich muss lernen, Fünfe gerade sein zu lassen. | I need to learn to let things slide. | باید یاد بگیرم گاهی سخت نگیرم.
 Ich nehme mir bewusst Zeit für mich. | I deliberately make time for myself. | آگاهانه برای خودم وقت می‌گذارم.
-Dauerstress kann krank machen. | Constant stress can make you ill. | استرس دائمی می‌تواند آدم را بیمار کند.
 Er hat sich krankschreiben lassen. | He's got himself signed off sick. | مرخصی استعلاجی گرفته است.
 Die Sauna ist mein Ausgleich zum Bürojob. | The sauna is my counterbalance to office work. | سونا راه من برای جبران خستگی کار اداری است.
 Kannst du mir heute etwas abnehmen? | Can you take something off my hands today? | امروز می‌توانی بخشی از کارم را به عهده بگیری؟
 Die Kinder halten mich ganz schön auf Trab. | The kids really keep me on my toes. | بچه‌ها حسابی نمی‌گذارند یک جا بنشینم.
 Endlich kann ich wieder aufatmen. | At last I can breathe again. | بالاخره می‌توانم نفس راحتی بکشم.
 Atme erst einmal tief aus. | Breathe out deeply first. | اول یک بازدم عمیق بکش.
+Immer mit der Ruhe! | Easy does it! | یواش‌یواش، عجله‌ای نیست!

@@ -1,0 +1,12 @@
+# Wohnen & Haushalt | Home & Household
+## Haustiere | Pets
+das Kaninchen | the rabbit | خرگوش
+die Schildkröte | the tortoise | لاک‌پشت
+Darf ich ihn streicheln? | May I stroke him? | می‌شود نازش کنم؟
+Wie alt ist Ihre Katze? | How old is your cat? | گربه‌تان چند سالش است؟
+Haben Sie meine Katze gesehen? | Have you seen my cat? | گربه‌ی من را ندیده‌اید؟
+das Haustier | the pet | حیوان خانگی
+die Kuh | the cow | گاو ماده
+das Schaf | the sheep | گوسفند
+das Huhn | the hen | مرغ
+die Katze füttern | to feed the cat | به گربه غذا دادن

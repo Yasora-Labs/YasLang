@@ -1,12 +1,9 @@
 # Arbeit & Büro | Work & Office
 ## Feedback geben | Giving Feedback
 das Mitarbeitergespräch | the staff appraisal | جلسهٔ ارزیابی کارمند
-die Stärke | the strength | نقطهٔ قوت
 die Schwäche | the weakness | نقطهٔ ضعف
 die konstruktive Kritik | constructive criticism | انتقاد سازنده
-das Lob | the praise | تحسین
 die Wertschätzung | appreciation | قدردانی
-die Verbesserung | the improvement | بهبود
 die Zielvereinbarung | the agreement on targets | توافق بر سر اهداف
 die Selbsteinschätzung | the self-assessment | خودارزیابی
 der Verbesserungsvorschlag | the suggestion for improvement | پیشنهاد اصلاحی
@@ -17,17 +14,14 @@ Kritik einstecken | to take criticism | انتقاد را تاب آوردن
 jemanden für etwas loben | to praise someone for something | کسی را بابت چیزی تحسین کردن
 etwas beanstanden | to take issue with something | از چیزی ایراد گرفتن
 an sich arbeiten | to work on yourself | روی خود کار کردن
-Fortschritte machen | to make progress | پیشرفت کردن
 jemandes Leistung würdigen | to acknowledge someone's performance | از عملکرد کسی قدردانی کردن
 etwas sachlich ansprechen | to raise something objectively | موضوعی را منطقی مطرح کردن
-etwas persönlich nehmen | to take something personally | چیزی را شخصی برداشت کردن
 sich rechtfertigen | to justify yourself | خود را توجیه کردن
 die Erwartungen übertreffen | to exceed expectations | فراتر از انتظار بودن
 hinter den Erwartungen zurückbleiben | to fall short of expectations | انتظارات را برآورده نکردن
 Hut ab! | Hats off! | دست‌مریزاد!
 Das hast du super hingekriegt. | You've done a brilliant job there. | عالی از پسش برآمدی.
 Da ist noch Luft nach oben. | There's still room for improvement. | هنوز جای پیشرفت دارد.
-jemandem den Kopf waschen | to give someone a telling-off | حسابی کسی را گوشمالی لفظی دادن
 ein Haar in der Suppe finden | to find fault with something | مته به خشخاش گذاشتن
 jemanden in den höchsten Tönen loben | to sing someone's praises | کسی را تا عرش بالا بردن
 Darf ich dir ein ehrliches Feedback geben? | May I give you some honest feedback? | می‌توانم نظر صادقانه‌ام را بگویم؟
@@ -36,16 +30,11 @@ Ich schätze sehr, wie gründlich du arbeitest. | I really appreciate how thorou
 Besonders gut gefallen hat mir der Einstieg. | I particularly liked the opening. | به‌خصوص از شروع کار خوشم آمد.
 Beim nächsten Mal könntest du früher nachfragen. | Next time you could ask sooner. | دفعهٔ بعد می‌توانی زودتر بپرسی.
 Versteh das bitte nicht als Vorwurf. | Please don't take that as an accusation. | لطفاً این را سرزنش برداشت نکن.
-Wie siehst du das selbst? | How do you see it yourself? | خودت چه نظری داری؟
-Danke, dass du das so offen sagst. | Thanks for being so open about it. | ممنون که این‌قدر رک می‌گویی.
 Das nehme ich mir für die Zukunft mit. | I'll bear that in mind for the future. | این را برای آینده آویزهٔ گوشم می‌کنم.
-Was könnte ich noch besser machen? | What could I do better? | چه کاری را می‌توانم بهتر انجام دهم؟
-Kannst du mir ein konkretes Beispiel nennen? | Can you give me a specific example? | می‌توانی یک مثال مشخص بزنی؟
 Ich fühle mich da zu Unrecht kritisiert. | I feel I'm being criticised unfairly there. | فکر می‌کنم این انتقاد در حق من منصفانه نیست.
 Insgesamt bin ich sehr zufrieden mit Ihrer Arbeit. | Overall I'm very satisfied with your work. | در مجموع از کارتان خیلی راضی‌ام.
 Sie haben sich enorm weiterentwickelt. | You've come on enormously. | پیشرفت فوق‌العاده‌ای کرده‌اید.
 Lass uns in vier Wochen noch mal schauen. | Let's have another look in four weeks. | چهار هفتهٔ دیگر دوباره بررسی کنیم.
-Der Bericht ist gut, nur etwas zu lang. | The report is good, just a bit too long. | گزارش خوب است، فقط کمی طولانی است.
 Ich hätte mir mehr Unterstützung gewünscht. | I would have liked more support. | دلم می‌خواست بیشتر پشتیبانی می‌شدم.
-Weiter so! | Keep it up! | همین‌طور ادامه بده!
 Das ist kein Grund, den Kopf hängen zu lassen. | That's no reason to be downhearted. | این دلیلی برای دلسرد شدن نیست.
+Kritik nicht persönlich nehmen | not to take criticism personally | انتقاد را به خود نگرفتن

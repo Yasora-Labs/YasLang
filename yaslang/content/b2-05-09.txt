@@ -1,50 +1,23 @@
 # Essen & Kochen | Food & Cooking
 ## Küchen der Welt | World Cuisines
-das Nationalgericht | the national dish | غذای ملی
-die Spezialität | the speciality | غذای مخصوص
-die Delikatesse | the delicacy | خوراک نفیس
 das Fladenbrot | the flatbread | نان مسطح
 die Teigtasche | the dumpling | پیراشکی
 der Spieß | the skewer | سیخ
 der Schmorbraten | the braised roast | گوشت دم‌پخت
 das Currygericht | the curry dish | غذای کاری
 die Kokosmilch | the coconut milk | شیر نارگیل
-die Sojasoße | the soy sauce | سس سویا
 die Meeresfrüchte | the seafood | غذاهای دریایی
-mit Stäbchen essen | to eat with chopsticks | با چاپستیک غذا خوردن
-mit den Händen essen | to eat with one's hands | با دست غذا خوردن
-traditionell zubereitet werden | to be prepared the traditional way | به روش سنتی پخته شدن
 über Holzkohle grillen | to grill over charcoal | روی زغال کباب کردن
 im Lehmofen backen | to bake in a clay oven | در تنور پختن
-von einer Kultur geprägt sein | to be shaped by a culture | از فرهنگی تأثیر گرفته بودن
 Gewürze aus aller Welt | spices from all over the world | ادویه از سراسر دنیا
-sich durch die Stadt probieren | to eat one's way around the city | غذاهای شهر را یکی‌یکی امتحان کردن
 authentisch schmecken | to taste authentic | مزهٔ اصیل دادن
-dem Geschmack der Gäste anpassen | to adapt to guests' tastes | با ذائقهٔ مهمان‌ها تطبیق دادن
 ein Rezept über Generationen weitergeben | to hand down a recipe through generations | دستور پختی را نسل به نسل منتقل کردن
-zum Fest auftischen | to serve up for the feast | برای جشن سر سفره آوردن
-sich an fremde Gerichte wagen | to venture into unfamiliar dishes | دل به امتحان غذای ناآشنا دادن
 eine Speise halal zubereiten | to prepare food halal | غذا را حلال آماده کردن
 Die persische Küche ist für ihre Reisgerichte bekannt. | Persian cuisine is famous for its rice dishes. | آشپزی ایرانی به غذاهای برنجی‌اش معروف است.
-Safran gibt dem Reis seine goldene Farbe. | Saffron gives the rice its golden colour. | زعفران به برنج رنگ طلایی می‌دهد.
-Bei uns isst man Joghurt zu fast allem. | Where I'm from, people eat yoghurt with almost everything. | پیش ما ماست کنار تقریباً همه‌چیز خورده می‌شود.
-Italienisches Essen kommt überall gut an. | Italian food goes down well everywhere. | غذای ایتالیایی همه‌جا طرفدار دارد.
-Die indische Küche ist mir manchmal zu scharf. | Indian food is sometimes too hot for me. | غذای هندی گاهی برایم زیادی تند است.
-Ich vermisse das Essen aus der Heimat. | I miss the food from home. | دلم برای غذای وطن تنگ شده.
 Der Appetit kommt beim Essen. | Appetite comes with eating. | اشتها موقع خوردن باز می‌شود.
 Liebe geht durch den Magen. | The way to a man's heart is through his stomach. | راه دل از شکم می‌گذرد.
-Nimm dir ruhig noch, es ist genug da. | Do help yourself to more, there's plenty. | باز هم بکش، زیاد است.
-Wie heißt dieses Gericht auf Deutsch? | What is this dish called in German? | اسم این غذا به آلمانی چیست؟
-Woraus besteht die Füllung? | What is the filling made of? | مواد داخلش چیست؟
 Dieses Lokal kocht wie in Neapel. | This place cooks like in Naples. | این رستوران مثل ناپل آشپزی می‌کند.
-Jede Region hat ihre eigene Variante. | Every region has its own version. | هر منطقه‌ای نوع خودش را دارد.
 Bei Festen kommt oft ein ganzes Lamm auf den Tisch. | At festivals a whole lamb is often served. | در جشن‌ها اغلب یک برهٔ کامل سر سفره می‌آید.
-Ich würde dich gern mal persisch bekochen. | I'd love to cook you a Persian meal sometime. | دوست دارم یک بار برایت غذای ایرانی بپزم.
-Wir haben uns für Thailändisch entschieden. | We've decided on Thai. | تصمیم گرفتیم غذای تایلندی بخوریم.
 In Japan gilt Schlürfen nicht als unhöflich. | In Japan, slurping isn't considered rude. | در ژاپن هورت کشیدن بی‌ادبی نیست.
 Mexikanisches Essen lebt von Mais und Chili. | Mexican food is built on maize and chilli. | اساس غذای مکزیکی ذرت و فلفل است.
-Fusionsküche verbindet verschiedene Traditionen. | Fusion cuisine combines different traditions. | آشپزی تلفیقی سنت‌های مختلف را کنار هم می‌گذارد.
 Im Orientladen finde ich getrocknete Limetten. | I find dried limes at the Middle Eastern shop. | لیمو عمانی را از فروشگاه شرقی پیدا می‌کنم.
-Was isst man bei euch zum Frühstück? | What do people eat for breakfast where you're from? | پیش شما صبحانه چی می‌خورند؟
-In Spanien isst man sehr spät zu Abend. | In Spain people eat dinner very late. | در اسپانیا خیلی دیر شام می‌خورند.
-Am Essen lernt man ein Land am besten kennen. | Food is the best way to get to know a country. | از راه غذا بهتر از هر چیز می‌شود کشوری را شناخت.

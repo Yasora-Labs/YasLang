@@ -1,0 +1,26 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Bank & Konto | Banking
+das Girokonto | the current account | حساب جاری
+die Bankverbindung | the bank details | مشخصات حساب بانکی
+der Kontoauszug | the bank statement | صورت‌حساب بانکی
+der Geldautomat | the cash machine | خودپرداز
+ein Konto eröffnen | to open an account | حساب باز کردن
+Geld einzahlen | to pay money in | پول واریز کردن
+einen Betrag überweisen | to transfer an amount | مبلغی را انتقال دادن
+den Kontostand prüfen | to check the balance | موجودی را چک کردن
+Ich bin total pleite. | I'm completely broke. | آه در بساط ندارم.
+Der Automat hat meine Karte geschluckt. | The machine swallowed my card. | دستگاه کارتم را خورد.
+Gibt es monatliche Gebühren? | Are there any monthly charges? | کارمزد ماهانه دارد؟
+Wie hoch ist mein Dispo? | How high is my overdraft limit? | سقف اضافه‌برداشتم چقدر است؟
+Die Überweisung dauert einen Werktag. | The transfer takes one working day. | انتقال یک روز کاری طول می‌کشد.
+Ich kenne diese Abbuchung nicht. | I don't recognise this debit. | این برداشت را نمی‌شناسم.
+Bitte sperren Sie sofort meine Karte. | Please block my card immediately. | لطفاً فوراً کارتم را مسدود کنید.
+Nehmen Sie auch Bargeld an? | Do you accept cash as well? | پول نقد هم قبول می‌کنید؟
+Wie ist Ihre IBAN? | What's your IBAN? | شماره‌ی شبای شما چیست؟
+Das Gehalt wird am Monatsende gutgeschrieben. | The salary is credited at the end of the month. | حقوق آخر ماه واریز می‌شود.
+Ich möchte mein tägliches Limit erhöhen. | I'd like to raise my daily limit. | می‌خواهم سقف برداشت روزانه را بالا ببرم.
+Geben Sie nie Ihre TAN weiter. | Never pass on your transaction code. | رمز پویا را هرگز به کسی ندهید.
+Das war eine betrügerische E-Mail. | That was a fraudulent email. | آن یک ایمیل کلاهبرداری بود.
+Ich habe mich beim Betrag vertippt. | I mistyped the amount. | مبلغ را اشتباه تایپ کردم.
+eine Zahlung stornieren | to cancel a payment | پرداخت را لغو کردن
+Ich möchte mein Konto auflösen. | I'd like to close my account. | می‌خواهم حسابم را ببندم.

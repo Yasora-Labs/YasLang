@@ -1,5 +1,7 @@
 # Programmieren | Programming
 ## Softwarearchitektur | Software Architecture
+auf Sand gebaut sein | to be built on sand | پایه‌اش سست بودن
+über das Ziel hinausschießen | to overshoot the mark | زیاده‌روی کردن
 die Schichtenarchitektur | layered architecture | معماری لایه‌ای
 der Microservice | microservice | ریزسرویس
 die lose Kopplung | loose coupling | وابستگی سست

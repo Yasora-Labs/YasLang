@@ -9,7 +9,6 @@ die Rasteranordnung | grid layout | چیدمان شبکه‌ای
 der Umbruchpunkt | breakpoint | نقطهٔ شکست چیدمان
 das responsive Design | responsive design | طراحی واکنش‌گرا
 die Bildkomprimierung | image compression | فشرده‌سازی تصویر
-der Kontrast | contrast | تضاد رنگی
 der Alternativtext | alternative text | متن جایگزین
 der Bildschirmleser | screen reader | صفحه‌خوان
 die Tastaturbedienbarkeit | keyboard operability | قابلیت کار با صفحه‌کلید

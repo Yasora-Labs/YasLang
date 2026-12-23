@@ -8,7 +8,6 @@ die Bauleitung | site management | سرپرستی کارگاه ساختمانی
 die technische Zeichnung | the technical drawing | نقشهٔ فنی
 der Prototyp | the prototype | نمونهٔ اولیه
 die Toleranz | the tolerance | رواداری
-das Lastenheft | the customer requirements specification | سند خواسته‌های کارفرما
 die Qualitätssicherung | quality assurance | تضمین کیفیت
 die Norm | the standard | استاندارد
 die Instandhaltung | maintenance | نگهداری و تعمیرات
@@ -29,7 +28,6 @@ mit CAD arbeiten | to work with CAD | با نرم‌افزار CAD کار کرد
 Stillstandzeiten verringern | to reduce downtime | زمان توقف دستگاه را کم کردن
 ein Praktiker sein | to be a hands-on person | آدم اهل عمل بودن
 auf Herz und Nieren prüfen | to put through its paces | موبه‌مو آزمودن
-Hand und Fuß haben | to make solid sense | اساس و منطق درست داشتن
 Pi mal Daumen | at a rough guess | تقریبی و سرانگشتی
 in den Kinderschuhen stecken | to be in its infancy | هنوز در ابتدای راه بودن
 Schwerpunkt meines Studiums war die Thermodynamik. | My studies focused on thermodynamics. | گرایش اصلی تحصیلم ترمودینامیک بود.

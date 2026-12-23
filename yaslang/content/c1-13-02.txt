@@ -1,5 +1,8 @@
 # Berufe & Branchen | Professions & Industries
 ## Bau & Architektur | Construction & Architecture
+Die stampfen das Haus aus dem Boden. | They're throwing the house up in no time. | ساختمان را یک‌شبه بالا می‌برند.
+Wir haben nah am Limit kalkuliert. | We cut the calculation very fine. | حساب‌وکتاب را لب مرز بستیم.
+Jetzt geht es ans Eingemachte. | Now we're getting to the serious part. | حالا رسیدیم به اصل ماجرا.
 die tragende Wand | load-bearing wall | دیوار باربر
 der Ausbau | interior fit-out | نازک‌کاری
 die Wärmedämmung | thermal insulation | عایق حرارتی

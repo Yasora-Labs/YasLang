@@ -13,7 +13,6 @@ die Fluktuation | staff turnover | ترک و جابه‌جایی کارکنان
 der Führungsstil | the leadership style | سبک رهبری
 ein Team leiten | to lead a team | تیمی را سرپرستی کردن
 Verantwortung übertragen | to hand over responsibility | مسئولیت واگذار کردن
-Entscheidungen treffen | to make decisions | تصمیم گرفتن
 Mitarbeiter motivieren | to motivate staff | به کارکنان انگیزه دادن
 Konflikte schlichten | to settle conflicts | اختلاف‌ها را حل‌وفصل کردن
 Ziele vorgeben | to set targets | هدف تعیین کردن
@@ -24,14 +23,10 @@ Prozesse optimieren | to optimise processes | فرایندها را بهینه �
 mit gutem Beispiel vorangehen | to lead by example | الگوی خوب دیگران بودن
 Mitarbeiter fördern | to develop your staff | زمینهٔ رشد کارکنان را فراهم کردن
 die Weichen stellen | to set the course | مسیر آینده را تعیین کردن
-Rechenschaft ablegen | to be held to account | پاسخ‌گو بودن و گزارش دادن
 das Sagen haben | to call the shots | حرف آخر را زدن
-die Zügel fest in der Hand halten | to keep a tight rein | افسار کار را محکم در دست داشتن
-Chefsache sein | to be a matter for the boss | کاری در حد شخص رئیس بودن
 jemandem auf die Finger schauen | to keep a close eye on someone | زیر نظر داشتن دقیق کسی
 den Laden am Laufen halten | to keep the show on the road | چرخ کار را چرخاندن
 frischen Wind hineinbringen | to bring a breath of fresh air | خون تازه به کار دادن
-alles über einen Kamm scheren | to lump everything together | همه را با یک چوب راندن
 Führen heißt auch zuhören. | Leading also means listening. | رهبری یعنی گوش دادن هم.
 Ich trage die Verantwortung für zehn Leute. | I'm responsible for ten people. | مسئولیت ده نفر با من است.
 Wir müssen die Abteilung neu aufstellen. | We need to reorganise the department. | باید بخش را از نو سازمان‌دهی کنیم.

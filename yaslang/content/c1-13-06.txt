@@ -1,5 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Kundenservice | Customer Service
+Das lässt sich nicht übers Knie brechen. | That can't be rushed. | این کار را نمی‌شود هول‌هولکی انجام داد.
 das Kundenanliegen | customer concern | مسئلهٔ مشتری
 die Vorgangsnummer | case number | شمارهٔ پیگیری
 die Bearbeitungsdauer | processing time | مدت رسیدگی

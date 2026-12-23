@@ -2,19 +2,10 @@
 ## Falsche Freunde | False Friends
 die Mitgift | dowry given to a bride | جهیزیهٔ نقدی
 der Akademiker | university graduate | فرد دانشگاه‌دیده
-die Milliarde | billion | میلیارد
-eventuell | possibly | شاید، احیاناً
-schließlich | eventually, after all | سرانجام
-aktuell | current | به‌روز و جاری
-tatsächlich | actually | در واقع
 sensibel | sensitive to feelings | حساس و زودرنج
-vernünftig | sensible | عاقلانه
-sympathisch | likeable | دوست‌داشتنی
 mitfühlend | sympathetic and compassionate | هم‌دل
 der Fabrikant | manufacturer | کارخانه‌دار
 die Provision | sales commission | حق کمیسیون
-die Rente | pension | مستمری بازنشستگی
-die Miete | rent | اجاره‌بها
 die Gage | performer's fee | دستمزد هنرمند
 ordinär | vulgar | مبتذل و بی‌ادبانه
 gewöhnlich | ordinary | معمولی
@@ -22,11 +13,8 @@ dezent | discreet | ملایم و بی‌جلوه
 anständig | decent | آبرومند و نجیب
 das Lokal | pub or restaurant | رستوران یا کافه
 das Präservativ | condom | کاندوم
-spenden | to donate | اهدا کردن
 übersehen | to overlook by mistake | از چشم افتادن
 beaufsichtigen | to oversee | سرپرستی و نظارت کردن
-bekommen | to receive | دریافت کردن
 irritieren | to confuse or unsettle | گیج و حواس‌پرت کردن
-verärgern | to irritate | کلافه و دلخور کردن
 realisieren | to carry out a plan | عملی کردن
 begreifen | to realise that something is so | دریافتن

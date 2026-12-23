@@ -1,5 +1,9 @@
 # Umgangssprache | Colloquial Language
 ## Alltagsfloskeln | Everyday Fillers
+sich räuspern | to clear your throat | سینه صاف کردن
+Kann man so oder so sehen. | You can see it either way. | هر دو جورش را می‌شود دید.
+Ach, du weißt schon. | Oh, you know. | خودت که می‌دانی.
+Das sagt man halt so. | It's just something people say. | همین‌طوری می‌گویند دیگر.
 gewissermaßen | in a manner of speaking | تا حدی، به نوعی
 quasi | as good as, more or less | یک‌جورهایی
 im Grunde genommen | basically, when it comes down to it | در اصل
@@ -9,17 +13,11 @@ sprich | in other words | یعنی
 sage und schreibe | no less than, believe it or not | باورت بشود یا نه
 im Großen und Ganzen | by and large | در مجموع
 wenn man so will | if you like | اگر بشود این‌طور گفت
-ohnehin | anyway, in any case | به هر صورت
 allen Ernstes | in all seriousness | جدی‌جدی
 na ja, wie man's nimmt | well, depends how you look at it | خب، بستگی دارد چطور نگاهش کنی
 Sagen wir mal so. | Let's put it this way. | بگذار این‌طور بگویم.
-Wie soll ich sagen? | How shall I put it? | چطور بگویم؟
 Was ich eigentlich sagen wollte … | What I was actually going to say … | چیزی که می‌خواستم بگویم…
 Nur so am Rande: | Just as an aside: | حالا در حاشیه:
-Das versteht sich von selbst. | That goes without saying. | این که دیگر گفتن ندارد.
 Na, das kann ja heiter werden. | Well, this should be fun. | خدا به‌خیر بگذراند.
 Na, wenn das so ist … | Well, in that case … | خب، اگر این‌طور است…
 Lass mal gut sein. | Just leave it. | ولش کن دیگر.
-Halt mal die Luft an! | Hold your horses! | دندان روی جگر بگذار!
-Ich meine ja nur. | I'm just saying. | همین‌طوری گفتم.
-Wie auch immer. | Whatever the case. | حالا هر چی.

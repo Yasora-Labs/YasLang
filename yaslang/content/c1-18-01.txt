@@ -1,5 +1,7 @@
 # Diskutieren & Vortragen | Discussing & Presenting
 ## Meinung äußern | Giving Opinions
+Da scheiden sich die Geister. | Opinions are divided on that. | سر این موضوع نظرها خیلی فرق دارد.
+Das sei mal dahingestellt. | That remains to be seen. | این را فعلاً کنار بگذاریم، معلوم نیست.
 die Auffassung | view | برداشت و عقیده
 die Voreingenommenheit | prejudiced stance | پیش‌داوری
 die Grundhaltung | basic attitude | نگرش بنیادی
@@ -18,9 +20,6 @@ Wenn du mich fragst, ist das Augenwischerei. | If you ask me, that's window dres
 Ich will mich da nicht festlegen. | I don't want to commit myself on that. | نمی‌خواهم در این مورد نظر قطعی بدهم.
 Ganz von der Hand zu weisen ist das nicht. | That can't be dismissed entirely. | این را نمی‌شود کاملاً رد کرد.
 Ich halte das für einen Irrweg. | I consider that the wrong track. | به نظرم این راه به خطا می‌رود.
-Versteh mich nicht falsch, aber ... | Don't get me wrong, but ... | منظورم را بد نگیر، ولی...
-Das ist Geschmackssache. | It's a matter of taste. | سلیقه‌ای است.
 Offen gestanden bin ich wenig begeistert. | Frankly, I'm not very enthusiastic. | راستش را بخواهی چندان ذوق‌زده نیستم.
-In dem Punkt muss ich dir widersprechen. | I have to disagree with you on that point. | در این نکته باید با تو مخالفت کنم.
 Das Für und Wider halten sich die Waage. | The pros and cons balance each other out. | موافق و مخالفش سربه‌سرند.
 Ich bin da hin- und hergerissen. | I'm torn on that one. | سر این موضوع بین دو راه مانده‌ام.

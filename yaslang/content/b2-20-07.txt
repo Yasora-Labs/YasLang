@@ -1,11 +1,7 @@
 # Natur, Zeit & Zahlen | Nature, Time & Numbers
 ## Weltall & Astronomie | Space & Astronomy
-das Weltall | outer space | فضا
 die Galaxie | the galaxy | کهکشان
 die Milchstraße | the Milky Way | راه شیری
-der Stern | the star | ستاره
-der Planet | the planet | سیاره
-der Mond | the moon | ماه
 die Umlaufbahn | the orbit | مدار
 die Sonnenfinsternis | the solar eclipse | خورشیدگرفتگی
 der Meteorit | the meteorite | شهاب‌سنگ
@@ -35,10 +31,7 @@ Ich könnte stundenlang in den Sternenhimmel schauen. | I could gaze at the star
 in anderen Sphären schweben | to have one's head in the clouds | توی ابرها سیر کردن
 Die Erde braucht ein Jahr für eine Runde um die Sonne. | The Earth takes a year to go round the sun. | یک دور گردش زمین به دور خورشید یک سال طول می‌کشد.
 Jupiter ist der größte Planet unseres Sonnensystems. | Jupiter is the largest planet in our solar system. | مشتری بزرگ‌ترین سیارهٔ منظومهٔ شمسی ماست.
-Heute Nacht ist Vollmond. | There's a full moon tonight. | امشب ماه کامل است.
 Das Licht der Sonne erreicht uns nach etwa acht Minuten. | Sunlight takes about eight minutes to reach us. | نور خورشید حدود هشت دقیقه بعد به ما می‌رسد.
-Glaubst du, dass es Außerirdische gibt? | Do you believe aliens exist? | به نظرت موجودات فضایی وجود دارند؟
-Schnell, wünsch dir was! | Quick, make a wish! | زود آرزو کن!
 Ohne Teleskop sieht man die Ringe des Saturn nicht. | You can't see Saturn's rings without a telescope. | حلقه‌های زحل را بدون تلسکوپ نمی‌شود دید.
 Ein Schwarzes Loch lässt nicht einmal Licht entkommen. | A black hole doesn't even let light escape. | از سیاه‌چاله حتی نور هم نمی‌تواند فرار کند.
 Die Sonde ist seit Jahren zum Rand des Sonnensystems unterwegs. | The probe has been heading for the edge of the solar system for years. | کاوشگر سال‌هاست به سمت لبهٔ منظومهٔ شمسی در راه است.
@@ -52,3 +45,4 @@ Die Gezeiten werden vor allem vom Mond verursacht. | The tides are caused mainly
 Schau nie ohne Schutz direkt in die Sonne. | Never look straight at the sun without protection. | هیچ‌وقت بدون محافظ مستقیم به خورشید نگاه نکن.
 Der Countdown läuft. | The countdown is on. | شمارش معکوس شروع شده.
 die Sternwarte | the observatory | رصدخانه
+Angesichts des Alls kommt man sich winzig vor. | In the face of the cosmos you feel tiny. | در برابر کیهان آدم خودش را ناچیز می‌بیند.

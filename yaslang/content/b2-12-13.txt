@@ -29,21 +29,23 @@ Pfusch am Bau | botched building work | سمبل‌کاری در ساختمان
 Das haben wir im Nu. | We'll have that done in no time. | این را در یک چشم به هم زدن درست می‌کنیم.
 sich die Hände schmutzig machen | to get your hands dirty | دست به کار یدی زدن
 Ordentlich anpacken | to really pitch in | حسابی آستین همت بالا زدن
-Welche Ausbildung haben Sie gemacht? | What training have you done? | چه دورهٔ حرفه‌ای دیده‌اید؟
-Ich habe im Iran als Kfz-Mechaniker gearbeitet. | I worked as a car mechanic in Iran. | در ایران مکانیک خودرو بودم.
 Meinen Abschluss lasse ich gerade prüfen. | I'm currently having my qualification assessed. | مدرکم الان در حال ارزشیابی است.
 Haben Sie den Staplerschein? | Do you have a forklift licence? | گواهینامهٔ لیفتراک دارید؟
 Mit Drehmaschinen kenne ich mich gut aus. | I know my way around lathes. | با دستگاه تراش خوب آشنا هستم.
 Schwindelfrei bin ich auch. | I've also got a good head for heights. | از ارتفاع هم نمی‌ترسم.
 Arbeitssicherheit nehme ich sehr ernst. | I take safety at work very seriously. | ایمنی کار را خیلی جدی می‌گیرم.
-Wann beginnt morgens die erste Schicht? | What time does the early shift start? | شیفت صبح کی شروع می‌شود؟
 Stellen Sie das Werkzeug oder bringe ich eigenes mit? | Do you provide tools, or do I bring my own? | ابزار را شما می‌دهید یا خودم بیاورم؟
 Fahre ich direkt zum Kunden? | Do I drive straight to the customer? | مستقیم می‌روم سراغ مشتری؟
 Ich habe selbstständig Bäder saniert. | I've renovated bathrooms on my own. | خودم به‌تنهایی حمام بازسازی کرده‌ام.
-Wie lange dauert die Einarbeitung? | How long is the induction? | دورهٔ آشنایی با کار چقدر طول می‌کشد؟
 Körperliche Arbeit bin ich gewohnt. | I'm used to physical work. | به کار بدنی عادت دارم.
 Ich arbeite sauber und räume hinterher auf. | I work tidily and clean up afterwards. | تمیز کار می‌کنم و آخرش جمع‌وجور می‌کنم.
 Bei Regen fällt die Arbeit draußen oft flach. | Outdoor work often gets called off when it rains. | با باران، کار در فضای باز اغلب تعطیل می‌شود.
 Ich würde gern später den Meister machen. | I'd like to do the master's qualification later. | دوست دارم بعداً مدرک استادکاری بگیرم.
 Die Kunden waren stets zufrieden mit mir. | My customers were always happy with me. | مشتری‌ها همیشه از من راضی بودند.
 Übernehmen Sie Azubis nach der Ausbildung? | Do you keep apprentices on after training? | کارآموزها را بعد از دوره استخدام می‌کنید؟
+der Gesellenbrief | the journeyman's certificate | گواهی‌نامهٔ پایان کارآموزی فنی
+Ich kann Schaltpläne sicher lesen. | I'm confident reading circuit diagrams. | نقشه‌های مدار را خوب می‌خوانم.
+Haben Sie schon auf Montage gearbeitet? | Have you worked on installation jobs away from home? | تا حالا کار نصب خارج از شهر انجام داده‌اید؟
+Arbeitssicherheit steht für mich an erster Stelle. | Safety at work comes first for me. | ایمنی کار برای من در اولویت است.
+eine Störung systematisch eingrenzen | to narrow down a fault systematically | عیب را مرحله‌به‌مرحله پیدا کردن
+Ich besitze einen Staplerschein. | I have a forklift licence. | گواهینامه‌ی لیفتراک دارم.

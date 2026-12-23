@@ -1,0 +1,4 @@
+# Programmieren | Programming
+## Backend & APIs | Backend & APIs
+der Server | the server | سرور
+die Antwort | the response | پاسخ

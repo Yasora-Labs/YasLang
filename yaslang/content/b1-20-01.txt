@@ -1,0 +1,10 @@
+# Natur, Zeit & Zahlen | Nature, Time & Numbers
+## Zahlen & Mengen | Numbers & Quantities
+die Menge | the quantity | مقدار
+das Viertel | the quarter | یک‌چهارم
+das Dutzend | the dozen | دوجین
+Ich brauche anderthalb Kilo Mehl. | I need one and a half kilos of flour. | یک کیلو و نیم آرد لازم دارم.
+Mindestens die Hälfte fehlt noch. | At least half is still missing. | دست‌کم نصفش هنوز کم است.
+Es sind nur noch wenige Plätze frei. | There are only a few places left. | فقط چند جای خالی مانده.
+Das sind gerade mal zwei Prozent. | That's only two per cent. | فقط دو درصد است.
+Es waren schätzungsweise zweihundert Leute da. | There were an estimated two hundred people there. | تخمیناً دویست نفر آنجا بودند.

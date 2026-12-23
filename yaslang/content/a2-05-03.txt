@@ -1,0 +1,6 @@
+# Essen & Kochen | Food & Cooking
+## Kochen & Rezepte | Cooking & Recipes
+der Teelöffel | the teaspoon | قاشق چای‌خوری
+die Vorspeise | the starter | پیش‌غذا
+Kochst du heute oder ich? | Are you cooking today, or am I? | امروز تو می‌پزی یا من؟
+Sag Bescheid, wenn das Wasser kocht. | Let me know when the water boils. | آب که جوش آمد خبرم کن.

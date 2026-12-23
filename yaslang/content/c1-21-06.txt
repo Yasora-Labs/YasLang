@@ -1,5 +1,8 @@
 # Grammatik & Wortschatz-Basics | Grammar & Core Words
 ## Modalverben | Modal Verbs
+nicht umhinkönnen | to have no choice but | چاره‌ای جز این نداشتن
+nicht aus seiner Haut können | to be unable to change your nature | نتوانستن ذات خود را عوض کردن
+Du kannst mich mal gernhaben. | You can get lost. | برو پی کارت.
 die subjektive Modalität | epistemic use of modals | کاربرد ظنی افعال وجهی
 Sie will nichts davon gewusst haben. | She claims to have known nothing about it. | ادعا می‌کند از هیچ‌چیز خبر نداشته.
 Das dürfte stimmen. | That is probably right. | به احتمال زیاد درست است.
@@ -15,20 +18,17 @@ Die Rechnung ist sofort zu begleichen. | The bill is to be settled immediately. 
 Er vermag sich kaum zu beherrschen. | He can scarcely contain himself. | به‌سختی می‌تواند خودش را کنترل کند.
 Ich sehe mich gezwungen, abzulehnen. | I find myself obliged to decline. | ناچارم رد کنم.
 Sie hat das gefälligst zu respektieren. | She had jolly well better respect that. | باید هم به این احترام بگذارد.
-Du brauchst dich nicht zu rechtfertigen. | You needn't justify yourself. | لازم نیست خودت را توجیه کنی.
 Das muss nicht unbedingt heißen, dass er lügt. | That doesn't necessarily mean he's lying. | این لزوماً به این معنی نیست که دروغ می‌گوید.
 Ich möchte nicht in seiner Haut stecken. | I wouldn't want to be in his shoes. | دلم نمی‌خواهد جای او باشم.
 Wie dem auch sein mag, wir machen weiter. | However that may be, we carry on. | هرطور که باشد، ادامه می‌دهیم.
 Er könnte längst zu Hause sein. | He could easily be home by now. | ممکن است خیلی وقت باشد رسیده خانه.
 Das lässt sich einrichten. | That can be arranged. | می‌شود ترتیبش را داد.
 Man darf wohl davon ausgehen, dass er zusagt. | We can probably assume he'll accept. | احتمالاً می‌شود فرض کرد قبول می‌کند.
-Was soll das denn heißen? | What's that supposed to mean? | یعنی چه؟
 Da kann ich nur den Kopf schütteln. | I can only shake my head at that. | فقط می‌توانم سر تکان بدهم.
 Sollte er anrufen, sag ihm Bescheid. | Should he call, let him know. | اگر زنگ زد، خبرش کن.
 Ich kann nicht umhin, ihr zuzustimmen. | I can't help but agree with her. | ناگزیرم با او موافقت کنم.
 Er hat sich nichts sagen lassen wollen. | He wouldn't be told anything. | حاضر نبود حرف کسی را بشنود.
 Das muss man ihm lassen. | You have to give him that. | این یکی را باید به حسابش گذاشت.
 Du kannst mir viel erzählen. | You can tell me what you like. | هرچه می‌خواهی بگو، من باور نمی‌کنم.
-Von mir aus kann er bleiben. | As far as I'm concerned, he can stay. | از نظر من می‌تواند بماند.
 Sie dürfte Mitte vierzig sein. | She's probably in her mid-forties. | باید حدود چهل‌وپنج ساله باشد.
 Das will ich nicht gehört haben. | I'll pretend I didn't hear that. | فرض می‌کنم این را نشنیدم.

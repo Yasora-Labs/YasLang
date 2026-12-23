@@ -25,7 +25,6 @@ die Anforderungen überprüfen | to verify the requirements | نیازمندی�
 technische Schulden abbauen | to pay off technical debt | بدهی فنی را کم کردن
 Vertrauen ist gut, Kontrolle ist besser. | Trust is good, but checking is better. | اعتماد خوب است، ولی بازبینی بهتر.
 durch die Lappen gehen | to slip through the net | از دست در رفتن
-auf Biegen und Brechen | by hook or by crook | به هر قیمتی
 Alle Tests sind grün. | All the tests are green. | همه‌ی تست‌ها سبز شده‌اند.
 Der Test schlägt nur in der Pipeline fehl. | The test only fails in the pipeline. | تست فقط در پایپ‌لاین رد می‌شود.
 Dieser Test ist wackelig und muss repariert werden. | This test is flaky and needs fixing. | این تست ناپایدار است و باید درستش کرد.
@@ -44,4 +43,10 @@ Wir wollen Fehler finden, bevor die Kunden sie finden. | We want to find bugs be
 Die Freigabe erfolgt erst, wenn alle Kriterien erfüllt sind. | Sign-off only happens once all criteria are met. | تأیید نهایی فقط وقتی داده می‌شود که همه‌ی معیارها برآورده شده باشند.
 der Rauchtest | the smoke test | تست دود (بررسی اولیه)
 die Testergebnisse auswerten | to evaluate the test results | نتایج تست را بررسی کردن
-Hast du das auch in einem anderen Browser ausprobiert? | Did you try it in another browser as well? | در یک مرورگر دیگر هم امتحانش کردی؟
+der Regressionstest | the regression test | آزمون رگرسیون
+die Abnahmeprüfung | the acceptance testing | آزمون پذیرش
+eine Abhängigkeit mocken | to mock a dependency | وابستگی را ماک کردن
+Der Test schlägt nur sporadisch fehl. | The test only fails intermittently. | تست فقط گاهی شکست می‌خورد.
+Vor dem Zusammenführen muss alles grün sein. | Everything has to be green before merging. | قبل از ادغام همه‌چیز باید پاس شود.
+Hat das schon jemand gegengelesen? | Has anyone reviewed this yet? | کسی این را بازبینی کرده؟
+bei genauerem Hinsehen | on closer inspection | با نگاه دقیق‌تر

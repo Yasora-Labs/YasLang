@@ -1,7 +1,5 @@
 # Sport & Fitness | Sport & Fitness
 ## Schwimmen & Wassersport | Swimming & Water Sports
-das Freibad | the outdoor pool | استخر روباز
-das Hallenbad | the indoor pool | استخر سرپوشیده
 die Bahn | the swimming lane | خط شنا
 der Sprungturm | the diving tower | سکوی شیرجه
 die Schwimmweste | the life jacket | جلیقه‌ی نجات
@@ -11,13 +9,10 @@ die Schwimmbrille | the swimming goggles | عینک شنا
 das Paddel | the paddle | پارو
 der Neoprenanzug | the wetsuit | لباس غواصی نئوپرنی
 das Brustschwimmen | breaststroke | شنای قورباغه
-ins Wasser springen | to jump into the water | توی آب پریدن
 einen Kopfsprung machen | to dive in head first | با سر شیرجه زدن
-Bahnen ziehen | to swim lengths | طول استخر را شنا کردن
 auf dem Rücken schwimmen | to swim backstroke | کرال پشت رفتن
 die Luft anhalten | to hold your breath | نفس را حبس کردن
 tauchen gehen | to go diving | غواصی رفتن
-ein Boot mieten | to hire a boat | قایق کرایه کردن
 die Segel setzen | to set sail | بادبان برافراشتن
 an Land rudern | to row ashore | تا ساحل پارو زدن
 den Grund berühren | to touch the bottom | به کف آب رسیدن
@@ -25,26 +20,16 @@ sich abduschen | to rinse off in the shower | دوش گرفتن و آب کشید
 sich abtrocknen | to dry yourself | خود را خشک کردن
 vor dem Ertrinken retten | to save from drowning | از غرق شدن نجات دادن
 auf dem Surfbrett stehen | to stand on a surfboard | روی تخته‌ی موج‌سواری ایستادن
-Ich schwimme wie eine bleierne Ente. | I swim like a brick. | شنا کردنم مثل سنگ است.
-sich über Wasser halten | to keep your head above water | گلیم خود را از آب بیرون کشیدن
 wie ein Fisch im Wasser sein | to be in your element | مثل ماهی در آب بودن
-Du bist ja klatschnass! | You're soaking wet! | تو که موش آب‌کشیده شده‌ای!
-mit allen Wassern gewaschen sein | to know every trick in the book | هفت‌خط بودن
 Mir steht das Wasser bis zum Hals. | I'm up to my neck in trouble. | دیگر کارد به استخوانم رسیده.
-baden gehen | to come a cropper | بدجوری ناکام شدن
-Ist das Wasser warm genug zum Baden? | Is the water warm enough for a swim? | آب برای آب‌تنی به‌اندازه‌ی کافی گرم است؟
-Wie tief ist es hier? | How deep is it here? | اینجا عمقش چقدر است؟
 Ich kann nur bis dahin, wo ich stehen kann. | I only go as far as I can stand. | فقط تا جایی می‌روم که پایم به کف برسد.
 Bei roter Flagge darf man nicht ins Meer. | You mustn't go in the sea when the red flag is up. | وقتی پرچم قرمز است نباید وارد دریا شد.
 Vom Beckenrand springen ist verboten. | Jumping from the poolside is not allowed. | پریدن از لبه‌ی استخر ممنوع است.
-Ich habe Wasser ins Ohr bekommen. | I've got water in my ear. | آب رفته توی گوشم.
 Das Chlor brennt mir in den Augen. | The chlorine stings my eyes. | کلر چشم‌هایم را می‌سوزاند.
 Ich habe einen Krampf in der Wade. | I've got cramp in my calf. | ساق پایم گرفته.
 Unsere Tochter macht gerade ihr Seepferdchen. | Our daughter is doing her first swimming badge. | دخترمان دارد اولین مدرک شنایش را می‌گیرد.
 Beim Kraulen muss ich noch an der Atmung arbeiten. | I still need to work on my breathing in front crawl. | در کرال هنوز باید روی نفس‌گیری‌ام کار کنم.
 Zieh dir die Schwimmweste an, bevor wir rausfahren. | Put your life jacket on before we head out. | قبل از حرکت جلیقه‌ی نجاتت را بپوش.
-Das Kajak ist beim Wenden gekentert. | The kayak capsized while turning. | کایاک موقع دور زدن چپ شد.
-Wo kann man sich hier umziehen? | Where can you get changed here? | اینجا کجا می‌شود لباس عوض کرد؟
 der Schnorchel | the snorkel | اسنورکل
 die Badekappe | the swimming cap | کلاه شنا
 der Rettungsring | the lifebuoy | حلقه‌ی نجات

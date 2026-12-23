@@ -46,3 +46,7 @@ Du fragst in der Schleife jedes Mal einzeln ab. | You're querying one at a time 
 Zähl mir bitte die offenen Bestellungen pro Monat. | Please count the open orders per month for me. | لطفاً سفارش‌های باز را به تفکیک ماه برایم بشمار.
 die gespeicherte Prozedur | the stored procedure | رویه‌ی ذخیره‌شده
 Ich brauche nur Lesezugriff auf die Datenbank. | I only need read access to the database. | فقط دسترسی خواندن به پایگاه داده لازم دارم.
+die Abfrageoptimierung | the query optimisation | بهینه‌سازی کوئری
+Die Abfrage dauert ewig. | The query takes forever. | کوئری خیلی کند اجرا می‌شود.
+die Datenredundanz | the data redundancy | تکرار زائد داده‌ها
+Zwei Prozesse blockieren sich gegenseitig. | Two processes are deadlocked. | دو فرایند در بن‌بست همدیگر را قفل کرده‌اند.

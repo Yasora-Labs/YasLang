@@ -1,0 +1,18 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Umtausch & Reklamation | Returns & Complaints
+der Umtausch | the exchange | تعویض کالا
+die Rückgabe | the return | پس دادن جنس
+der Kundendienst | the customer service | خدمات مشتریان
+sich beschweren | to complain | شکایت کردن
+ein Foto beifügen | to attach a photo | عکس پیوست کردن
+eine Lösung anbieten | to offer a solution | راه‌حل پیشنهاد دادن
+Ich hätte gern mein Geld zurück. | I'd like my money back. | لطفاً پولم را پس بدهید.
+Den Kassenbon habe ich leider verlegt. | I'm afraid I've mislaid the receipt. | متأسفانه قبضش را گم کرده‌ام.
+Das war beim Auspacken schon beschädigt. | It was already damaged when I unpacked it. | وقتی از بسته درآوردم خراب بود.
+Ich habe das so nicht bestellt. | That's not what I ordered. | من این را سفارش نداده‌ام.
+Wer übernimmt die Rücksendekosten? | Who pays the return postage? | هزینه‌ی پس فرستادن با کیست؟
+Könnte ich bitte mit Ihrem Vorgesetzten sprechen? | Could I speak to your supervisor, please? | می‌شود با مسئول بالاتر صحبت کنم؟
+So kann das nicht weitergehen. | This can't go on. | این‌طوری نمی‌شود ادامه داد.
+Mir wurde etwas anderes zugesagt. | I was promised something different. | به من قول دیگری داده بودند.
+Was genau funktioniert denn nicht? | What exactly isn't working? | دقیقاً چه چیزی کار نمی‌کند؟
+Als Entschuldigung erhalten Sie einen Rabatt. | As an apology, you'll get a discount. | برای عذرخواهی به شما تخفیف می‌دهیم.

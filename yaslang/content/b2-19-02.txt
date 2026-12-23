@@ -1,18 +1,13 @@
 # Gesellschaft & Welt | Society & World
 ## Politik | Politics
-die Regierung | the government | دولت
 das Parlament | the parliament | مجلس
-die Partei | the party | حزب
-die Wahl | the election | انتخابات
 der Abgeordnete | the member of parliament | نمایندهٔ مجلس
-das Gesetz | the law | قانون
 die Verfassung | the constitution | قانون اساسی
 die Opposition | the opposition | اپوزیسیون
 die Koalition | the coalition | ائتلاف
 der Wahlkampf | the election campaign | کارزار انتخاباتی
 die Volksabstimmung | the referendum | همه‌پرسی
 das Ministerium | the ministry | وزارتخانه
-wählen gehen | to go and vote | رفتن پای صندوق رأی
 seine Stimme abgeben | to cast one's vote | رأی دادن
 ein Gesetz verabschieden | to pass a law | قانونی را تصویب کردن
 an die Macht kommen | to come to power | به قدرت رسیدن
@@ -27,11 +22,8 @@ ein Abkommen unterzeichnen | to sign an agreement | توافق‌نامه امض
 sich politisch engagieren | to be politically active | فعالیت سیاسی داشتن
 leere Versprechungen | empty promises | وعده‌های توخالی
 Die da oben machen eh, was sie wollen. | Those at the top do what they like anyway. | آن بالایی‌ها هر کاری دلشان بخواهد می‌کنند.
-auf Stimmenfang gehen | to go vote-catching | دنبال جمع کردن رأی رفتن
 etwas unter den Teppich kehren | to sweep something under the carpet | روی چیزی سرپوش گذاشتن
-ein politisches Tauziehen | a political tug-of-war | کشمکش سیاسی
 am Ruder sein | to be at the helm | زمام امور را در دست داشتن
-die Vetternwirtschaft | cronyism | پارتی‌بازی
 das Blatt wenden | to turn the tide | ورق را برگرداندن
 Wann finden die nächsten Wahlen statt? | When are the next elections? | انتخابات بعدی کی برگزار می‌شود؟
 Die Wahlbeteiligung war diesmal erstaunlich hoch. | Voter turnout was surprisingly high this time. | این بار مشارکت در انتخابات به‌طرز عجیبی بالا بود.
@@ -51,4 +43,4 @@ Ausländer dürfen hier meist nicht mitwählen. | Foreigners usually aren't allo
 Beide Seiten haben sich auf einen Waffenstillstand geeinigt. | Both sides have agreed on a ceasefire. | دو طرف بر سر آتش‌بس توافق کردند.
 Die Proteste verliefen weitgehend friedlich. | The protests were largely peaceful. | اعتراضات عمدتاً مسالمت‌آمیز بود.
 Bei dem Thema halte ich mich lieber raus. | I'd rather stay out of that subject. | ترجیح می‌دهم وارد این بحث نشوم.
-der Bürgermeister | the mayor | شهردار
+Niemand will die Verantwortung übernehmen. | No one wants to take responsibility. | هیچ‌کس نمی‌خواهد مسئولیت را گردن بگیرد.

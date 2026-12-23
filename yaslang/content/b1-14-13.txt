@@ -1,0 +1,5 @@
+# Programmieren | Programming
+## Debugging & Fehler | Debugging & Errors
+Seit wann besteht das Problem? | Since when has the problem been occurring? | از کی این مشکل وجود دارد؟
+Was hast du zuletzt geändert? | What did you change last? | آخرین بار چه چیزی را تغییر دادی؟
+Nach dem Neustart war alles wieder in Ordnung. | After a restart everything was fine again. | بعد از راه‌اندازی دوباره همه‌چیز درست شد.

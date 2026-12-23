@@ -1,0 +1,15 @@
+# IT, KI & SAP | IT, AI & SAP
+## UX & Design | UX & Design
+die Nutzerfreundlichkeit | user-friendliness | کاربرپسندی
+die Persona | the persona | پرسونا
+die Farbpalette | the colour palette | پالت رنگ
+die Typografie | the typography | تایپوگرافی
+das Symbol | the icon | آیکون
+auf den ersten Blick | at first glance | در نگاه اول
+Die Nutzer finden den Bestellknopf nicht. | Users can't find the order button. | کاربرها دکمه‌ی سفارش را پیدا نمی‌کنند.
+Was soll man auf diesem Bildschirm zuerst sehen? | What should you see first on this screen? | در این صفحه اول از همه چه چیزی باید دیده شود؟
+Der Ablauf hat einfach zu viele Schritte. | The process simply has too many steps. | این مسیر زیادی مرحله دارد.
+Das Design gefällt mir, ist aber nicht praktisch. | I like the design, but it isn't practical. | طرح را دوست دارم، ولی کاربردی نیست.
+Gute Gestaltung fällt kaum auf. | Good design is hardly noticeable. | طراحی خوب تقریباً به چشم نمی‌آید.
+Die Seite soll auch auf kleinen Displays funktionieren. | The page should work on small screens too. | صفحه باید روی نمایشگرهای کوچک هم درست کار کند.
+Der Nutzer weiß nicht, wo er klicken soll. | The user doesn't know where to click. | کاربر نمی‌داند کجا کلیک کند.

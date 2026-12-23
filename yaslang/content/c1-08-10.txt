@@ -1,5 +1,12 @@
 # Gesundheit | Health
 ## Krankenkasse | Health Insurance
+der Beitragssatz | the contribution rate | نرخ حق بیمه
+beitragsfrei mitversichert sein | to be co-insured at no extra cost | بدون حق بیمه‌ی اضافه تحت پوشش بودن
+rückwirkend gelten | to apply retroactively | عطف به ماسبق شدن
+auf den Kosten sitzen bleiben | to be left footing the bill | هزینه گردن خود آدم ماندن
+von Pontius zu Pilatus laufen | to be sent from pillar to post | از این اداره به آن اداره پاس داده شدن
+Ich blicke da nicht mehr durch. | I can't make head or tail of it any more. | دیگر سر در نمی‌آورم.
+Das gehört leider nicht zum Leistungsumfang. | I'm afraid that isn't covered. | متأسفانه این جزو خدمات تحت پوشش نیست.
 die Versichertenkarte | insurance card | کارتِ بیمه
 die Pflegeversicherung | long-term care insurance | بیمه‌ی مراقبتِ بلندمدت
 der Leistungskatalog | schedule of covered benefits | فهرستِ خدماتِ تحتِ پوشش

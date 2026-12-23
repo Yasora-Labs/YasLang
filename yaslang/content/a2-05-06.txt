@@ -1,0 +1,8 @@
+# Essen & Kochen | Food & Cooking
+## Restaurant | Restaurant
+einen Tisch reservieren | to book a table | میز رزرو کردن
+mit Karte zahlen | to pay by card | با کارت پرداختن
+Was können Sie mir empfehlen? | What can you recommend? | چه چیزی پیشنهاد می‌کنید؟
+Ich nehme das Gleiche wie er. | I'll have the same as him. | من هم همان که او سفارش داد.
+Das habe ich nicht bestellt. | I didn't order this. | من این را سفارش نداده‌ام.
+Könnte ich bitte eine Quittung haben? | Could I have a receipt, please? | می‌شود لطفاً رسید بدهید؟

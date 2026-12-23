@@ -30,7 +30,6 @@ Vier Augen sehen mehr als zwei. | Two heads are better than one. | دو فکر �
 an einem Strang ziehen | to pull together | همه یک‌صدا و هم‌جهت کار کردن
 Sieht gut aus, rein damit! | Looks good, ship it! | خوب است، بزن برود!
 kurz mal drüberschauen | to give it a quick once-over | یک نگاه گذرا انداختن
-das Kind beim Namen nennen | to call a spade a spade | بی‌پرده اسمِ چیزها را گفتن
 jemandem auf die Füße treten | to tread on someone's toes | کسی را رنجاندن
 Kannst du dir meinen Pull Request ansehen? | Can you look at my pull request? | می‌توانی پول‌ریکوئست من را ببینی؟
 Ich habe ein paar kleine Anmerkungen. | I've got a few minor comments. | چند تا نکته‌ی کوچک دارم.

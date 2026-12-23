@@ -3,16 +3,13 @@
 der Vertragspartner | the contracting party | طرف قرارداد
 die Klausel | the clause | بند قرارداد
 die Laufzeit | the term | مدت قرارداد
-die Garantie | the guarantee | گارانتی
 der Schadensersatz | the compensation for damages | غرامت
 die Mahnung | the payment reminder | اخطار پرداخت
-das Gericht | the court | دادگاه
 die Klage | the lawsuit | دادخواست
 die Rechtsschutzversicherung | the legal expenses insurance | بیمه‌ی هزینه‌های حقوقی
 gegen den Vertrag verstoßen | to breach the contract | قرارداد را نقض کردن
 in Kraft treten | to come into force | لازم‌الاجرا شدن
 vom Vertrag zurücktreten | to withdraw from the contract | از قرارداد کنار کشیدن
-einen Vertrag anfechten | to contest a contract | اعتبار قرارداد را زیر سؤال بردن
 sein Recht geltend machen | to assert your right | حق خود را مطالبه کردن
 rechtliche Schritte einleiten | to take legal action | اقدام قانونی کردن
 vor Gericht gehen | to go to court | کار را به دادگاه کشاندن
@@ -27,18 +24,21 @@ Das ist doch Abzocke! | That's a rip-off! | این که دزدی است!
 Ich lass das nicht auf mir sitzen. | I'm not going to take that lying down. | زیر بار این نمی‌روم.
 Diese Klausel ist unwirksam. | This clause is invalid. | این بند فاقد اعتبار است.
 Mündliche Absprachen sind schwer zu beweisen. | Verbal agreements are hard to prove. | توافق شفاهی را سخت می‌شود اثبات کرد.
-Ich möchte mein Geld zurück. | I want my money back. | پولم را پس می‌خواهم.
 Die Ware weist einen Defekt auf. | The goods have a fault. | کالا ایراد دارد.
-Die Garantie ist leider abgelaufen. | Unfortunately the guarantee has expired. | متأسفانه گارانتی تمام شده.
 Sie haben vierzehn Tage Widerrufsrecht. | You have a fourteen-day right of withdrawal. | چهارده روز حق انصراف دارید.
 Unwissenheit schützt vor Strafe nicht. | Ignorance of the law is no excuse. | ندانستن قانون عذر محسوب نمی‌شود.
-Das Urteil ist noch nicht rechtskräftig. | The ruling isn't final yet. | رأی هنوز قطعی نشده.
-Im Zweifel für den Angeklagten. | The accused gets the benefit of the doubt. | در موارد تردید به نفع متهم حکم می‌شود.
 Wer trägt die Kosten des Verfahrens? | Who bears the costs of the proceedings? | هزینه‌ی دادرسی با کیست؟
 Ich behalte mir weitere Schritte vor. | I reserve the right to take further action. | حق اقدام‌های بعدی را برای خودم محفوظ می‌دارم.
 Darf der Vermieter das überhaupt? | Is the landlord even allowed to do that? | صاحب‌خانه اصلاً حق چنین کاری دارد؟
-Alle Änderungen bedürfen der Schriftform. | All amendments must be in writing. | هر تغییری باید کتبی باشد.
 Ich habe fristlos gekündigt bekommen. | I was dismissed without notice. | بدون مهلت قبلی اخراجم کردند.
 Die Verbraucherzentrale berät Sie günstig. | The consumer advice centre offers cheap advice. | مرکز حمایت از مصرف‌کننده با هزینه‌ی کم مشاوره می‌دهد.
-Die Forderung ist längst verjährt. | The claim became time-barred long ago. | این طلب مدت‌هاست مشمول مرور زمان شده.
-Gleiches Recht für alle! | Equal rights for everyone! | قانون برای همه یکسان است!
+das Kleingedruckte | the small print | بندهای ریز قرارداد
+Anspruch auf Schadenersatz haben | to be entitled to compensation | مستحق دریافت خسارت بودن
+eine Klausel anfechten | to challenge a clause | به یک بند قرارداد اعتراض کردن
+Das ist rechtlich nicht haltbar. | That won't stand up legally. | این از نظر قانونی قابل دفاع نیست.
+Unterschreiben Sie nichts, was Sie nicht verstehen. | Don't sign anything you don't understand. | چیزی را که نمی‌فهمید امضا نکنید.
+die salvatorische Klausel | the severability clause | بند تفکیک‌پذیری قرارداد
+eine Frist verstreichen lassen | to let a deadline lapse | مهلتی را از دست دادن
+Diese Klausel benachteiligt mich unangemessen. | This clause puts me at an unfair disadvantage. | این بند به‌طور غیرمنصفانه به ضرر من است.
+Ich behalte mir rechtliche Schritte vor. | I reserve the right to take legal action. | حق اقدام قانونی را برای خودم محفوظ می‌دارم.
+Lies das lieber zweimal, bevor du unterschreibst. | Better read that twice before you sign. | قبل از امضا بهتر است دو بار بخوانی‌اش.

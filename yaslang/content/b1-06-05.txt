@@ -1,0 +1,22 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Online-Shopping | Online Shopping
+der Warenkorb | the shopping basket | سبد خرید
+die Lieferadresse | the delivery address | نشانی تحویل
+die Versandkosten | the shipping costs | هزینه‌ی ارسال
+die Lieferzeit | the delivery time | زمان تحویل
+der Paketbote | the parcel courier | مأمور تحویل بسته
+eine Bestellung aufgeben | to place an order | سفارش ثبت کردن
+eine Bewertung abgeben | to leave a review | نظر ثبت کردن
+auf die Lieferung warten | to wait for the delivery | منتظر رسیدن بسته ماندن
+ein Paket entgegennehmen | to accept a parcel | بسته را تحویل گرفتن
+Wann kommt mein Paket an? | When will my parcel arrive? | بسته‌ام کی می‌رسد؟
+Laut App wurde es schon zugestellt. | According to the app it's already been delivered. | طبق اپلیکیشن، تحویل داده شده.
+Ihr Paket liegt beim Nachbarn. | Your parcel is with your neighbour. | بسته‌تان پیش همسایه است.
+Sie können das Paket ab morgen abholen. | You can collect the parcel from tomorrow. | از فردا می‌توانید بسته را تحویل بگیرید.
+In der Lieferung fehlt ein Teil. | One item is missing from the delivery. | یک قلم در بسته نیست.
+Bitte bestätigen Sie Ihre E-Mail-Adresse. | Please confirm your email address. | لطفاً نشانی ایمیل خود را تأیید کنید.
+Bitte wählen Sie eine Zahlungsart. | Please choose a payment method. | لطفاً روش پرداخت را انتخاب کنید.
+Der Code funktioniert bei mir nicht. | The code doesn't work for me. | این کد تخفیف برای من کار نمی‌کند.
+Kann ich die Adresse noch ändern? | Can I still change the address? | هنوز می‌توانم نشانی را عوض کنم؟
+Hast du den Verkäufer überprüft? | Have you checked out the seller? | فروشنده را بررسی کرده‌ای؟
+Ich habe das Paket beim Kiosk abgeholt. | I picked the parcel up from the kiosk. | بسته را از دکه تحویل گرفتم.

@@ -1,7 +1,5 @@
 # Sport & Fitness | Sport & Fitness
 ## Fitnessstudio & Training | Gym & Training
-das Fitnessstudio | the gym | باشگاه بدن‌سازی
-die Mitgliedschaft | the membership | عضویت
 die Hantel | the dumbbell | دمبل
 das Laufband | the treadmill | تردمیل
 der Trainingsplan | the training plan | برنامه‌ی تمرین
@@ -12,10 +10,8 @@ die Bauchmuskulatur | the abdominal muscles | عضلات شکم
 das Krafttraining | strength training | تمرین قدرتی
 die Zerrung | the pulled muscle | کشیدگی عضله
 der Spind | the locker | کمد رختکن
-Gewichte stemmen | to lift weights | وزنه زدن
 die Haltung korrigieren | to correct your posture | فرم بدن را اصلاح کردن
 ein Probetraining vereinbaren | to arrange a trial session | وقت جلسه‌ی آزمایشی گرفتن
-in Form kommen | to get into shape | رو فرم آمدن
 das Gewicht steigern | to increase the weight | وزنه را سنگین‌تر کردن
 sich dehnen | to stretch | حرکات کششی انجام دادن
 sich überanstrengen | to overexert yourself | بیش از حد به خود فشار آوردن
@@ -25,10 +21,8 @@ eine Trainingspause einlegen | to take a break from training | مدتی تمری
 Ich bin total eingerostet. | I'm completely out of practice. | بدنم حسابی زنگ زده.
 eine Couch-Potato sein | to be a couch potato | اهل لم دادن و تنبلی بودن
 sich ins Zeug legen | to put your back into it | سنگ تمام گذاشتن
-Er ist ein richtiges Muskelpaket. | He's a real mass of muscle. | هیکلش سرتاپا عضله است.
 die Kurve kriegen | to get yourself back on track | بالاخره خود را جمع‌وجور کردن
 Heute war ich richtig am Limit. | I really hit my limit today. | امروز واقعاً به آخر توانم رسیدم.
-Ist dieses Gerät gerade frei? | Is this machine free right now? | این دستگاه الان خالی است؟
 Wie viele Durchgänge hast du noch? | How many rounds have you got left? | چند دور دیگر داری؟
 Kannst du mich kurz sichern? | Can you spot me for a moment? | یک لحظه هوای وزنه‌ام را داری؟
 Ich zahle monatlich und kann jederzeit aussteigen. | I pay monthly and can leave at any time. | ماهانه پول می‌دهم و هر وقت بخواهم می‌توانم انصراف بدهم.
@@ -36,8 +30,6 @@ Bitte wisch das Gerät nach dem Benutzen ab. | Please wipe the machine after use
 Ich habe mir beim Heben den Rücken verzogen. | I strained my back lifting. | موقع بلند کردن وزنه کمرم رگ‌به‌رگ شد.
 Achte darauf, den Rücken gerade zu halten. | Make sure you keep your back straight. | حواست باشد کمرت صاف بماند.
 Zwischen den Einheiten braucht der Körper Erholung. | The body needs to recover between sessions. | بدن بین جلسات تمرین به استراحت نیاز دارد.
-Ich komme kaum noch zum Trainieren. | I hardly find time to work out any more. | دیگر به‌ندرت فرصت تمرین پیدا می‌کنم.
-Gibt es hier auch Kurse für Einsteiger? | Do you run classes for beginners as well? | اینجا کلاس مخصوص تازه‌کارها هم دارید؟
 Ich will vor allem etwas für meinen Rücken tun. | I mainly want to do something for my back. | بیشتر می‌خواهم کاری برای کمرم بکنم.
 Regelmäßigkeit ist wichtiger als Intensität. | Consistency matters more than intensity. | نظم داشتن مهم‌تر از شدت تمرین است.
 der Personal Trainer | the personal trainer | مربی خصوصی
@@ -45,4 +37,9 @@ das Eiweißpulver | protein powder | پودر پروتئین
 die Gymnastikmatte | the exercise mat | تشک ورزشی
 der Trizeps | the triceps | عضله‌ی پشت بازو
 seine Grenzen austesten | to test your limits | حد توان خود را سنجیدن
-Trinkst du beim Sport genug? | Are you drinking enough while exercising? | موقع ورزش به‌اندازه‌ی کافی آب می‌خوری؟
+die Hantelscheibe | the weight plate | صفحه‌ی وزنه
+beim Heben den Rücken rund machen | to round your back while lifting | هنگام بلند کردن وزنه کمر را قوز کردن
+das Gewicht schrittweise steigern | to increase the weight gradually | وزنه را کم‌کم سنگین کردن
+Kannst du mich beim Bankdrücken absichern? | Can you spot me on the bench press? | موقع پرس سینه هوایم را داری؟
+Ich habe seit Wochen den inneren Schweinehund nicht überwunden. | I haven't managed to beat my inner couch potato for weeks. | چند هفته است نتوانسته‌ام بر تنبلی‌ام غلبه کنم.
+Wie viele Sätze hast du noch an diesem Gerät? | How many sets have you got left on this machine? | چند ست دیگر با این دستگاه داری؟

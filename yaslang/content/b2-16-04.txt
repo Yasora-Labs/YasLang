@@ -1,9 +1,7 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Versicherungen | Insurance
-die Krankenversicherung | the health insurance | بیمه‌ی درمانی
 die Haftpflichtversicherung | the liability insurance | بیمه‌ی مسئولیت مدنی
 die Hausratversicherung | the home contents insurance | بیمه‌ی لوازم منزل
-die Kfz-Versicherung | the car insurance | بیمه‌ی خودرو
 die Berufsunfähigkeitsversicherung | the disability insurance | بیمه‌ی ازکارافتادگی
 die Police | the policy | بیمه‌نامه
 die Selbstbeteiligung | the excess | فرانشیز
@@ -11,9 +9,7 @@ der Schadensfall | the insured event | مورد خسارت
 die Deckungssumme | the sum insured | سقف تعهد بیمه
 die Schadensmeldung | the claim report | گزارش خسارت
 der Versicherungsnehmer | the policyholder | بیمه‌گذار
-einen Schaden melden | to report damage | خسارت را اطلاع دادن
 für einen Schaden aufkommen | to pay for damage | خسارت را جبران کردن
-die Kosten übernehmen | to cover the costs | هزینه‌ها را تقبل کردن
 die Kosten erstatten | to reimburse the costs | هزینه‌ها را بازپرداخت کردن
 einen Beitrag abbuchen | to debit a premium | حق بیمه را برداشت کردن
 den Versicherungsschutz verlieren | to lose your cover | پوشش بیمه‌ای را از دست دادن
@@ -25,23 +21,19 @@ privat versichert sein | to have private insurance | بیمه‌ی خصوصی د
 Glück im Unglück haben | to be lucky in your misfortune | بدشانسی آوردن ولی به خیر گذشتن
 Das zahlt die Versicherung nie im Leben. | No way will the insurance pay for that. | محال است بیمه پولش را بدهد.
 Die wollen sich nur rauswinden. | They're just trying to wriggle out of it. | فقط می‌خواهند از زیرش در بروند.
-Halb so wild. | It's not that bad. | آن‌قدرها هم بد نیست.
 Da hast du dich ganz schön abzocken lassen. | You've really been ripped off there. | حسابی سرت کلاه رفته.
 Ist das mitversichert? | Is that covered as well? | این هم تحت پوشش است؟
-Wie hoch ist der Monatsbeitrag? | How much is the monthly premium? | حق بیمه‌ی ماهانه چقدر است؟
-Ich möchte einen Schaden melden. | I'd like to report a claim. | می‌خواهم خسارتی را گزارش کنم.
-Mein Fahrrad wurde aus dem Keller gestohlen. | My bike was stolen from the cellar. | دوچرخه‌ام از زیرزمین دزدیده شده.
 Ein Wasserrohr ist geplatzt. | A water pipe has burst. | یک لوله‌ی آب ترکیده.
-Bitte bewahren Sie alle Belege auf. | Please keep all the receipts. | لطفاً همه‌ی رسیدها را نگه دارید.
-Schicken Sie uns Fotos vom Schaden. | Send us photos of the damage. | عکس‌های خسارت را برایمان بفرستید.
 Übernimmt die Kasse die Zahnreinigung? | Does the health fund pay for teeth cleaning? | بیمه هزینه‌ی جرم‌گیری دندان را می‌دهد؟
 Die Behandlung muss vorher genehmigt werden. | The treatment has to be approved in advance. | درمان باید از قبل تأیید شود.
 Der Vertrag verlängert sich automatisch. | The contract renews automatically. | قرارداد خودبه‌خود تمدید می‌شود.
 Ab welchem Tag gilt der Schutz? | From which day does the cover apply? | پوشش از چه روزی شروع می‌شود؟
 Ohne Selbstbeteiligung wird es teurer. | Without an excess it gets more expensive. | بدون فرانشیز گران‌تر می‌شود.
-Der Unfallgegner ist schuld. | The other driver is at fault. | طرف مقابل تصادف مقصر است.
 Brauche ich eine Reiserücktrittsversicherung? | Do I need trip cancellation insurance? | بیمه‌ی لغو سفر لازم دارم؟
 Mein Antrag auf Erstattung wurde abgelehnt. | My reimbursement claim was turned down. | درخواست بازپرداختم رد شده.
-Könnten Sie mir ein Angebot machen? | Could you make me an offer? | می‌توانید یک پیشنهاد به من بدهید؟
-Ich habe aus Versehen seine Brille kaputt gemacht. | I broke his glasses by accident. | اتفاقی عینکش را شکستم.
-Die Versicherungskarte habe ich leider nicht dabei. | I'm afraid I haven't got my insurance card with me. | متأسفانه کارت بیمه‌ام همراهم نیست.
+Ist Glasbruch mitversichert? | Is glass breakage covered too? | شکستن شیشه هم تحت پوشش است؟
+Die Versicherung stellt sich quer. | The insurer is being difficult. | بیمه دارد کارشکنی می‌کند.
+die Versicherungspolice | the insurance policy | بیمه‌نامه
+der Gutachter schätzt den Schaden | the assessor estimates the damage | کارشناس خسارت را برآورد می‌کند
+die Wartezeit bis zum Versicherungsschutz | the waiting period before cover starts | دوره‌ی انتظار تا شروع پوشش بیمه
+einen Schadensfall dokumentieren | to document a claim incident | مستند کردن حادثه‌ی بیمه‌ای

@@ -1,0 +1,10 @@
+# Essen & Kochen | Food & Cooking
+## Gewürze & Zutaten | Spices & Ingredients
+der Zimt | the cinnamon | دارچین
+mit Salz und Pfeffer würzen | to season with salt and pepper | با نمک و فلفل مزه‌دار کردن
+eine Zutat weglassen | to leave out an ingredient | یک ماده را حذف کردن
+Hast du getrockneten Dill da? | Have you got any dried dill? | شوید خشک داری؟
+Die Zutaten sollten möglichst frisch sein. | The ingredients should be as fresh as possible. | مواد تا حد امکان باید تازه باشند.
+Ich mache meine Gewürzmischung selbst. | I make my own spice blend. | ادویه‌ام را خودم قاطی می‌کنم.
+Knoblauch darf bei mir nie fehlen. | I can never do without garlic. | سیر نباید هیچ‌وقت از آشپزی‌ام کم باشد.
+Wie heißt dieses Gewürz eigentlich? | What is this spice actually called? | اسم این ادویه چیست؟

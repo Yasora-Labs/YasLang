@@ -1,5 +1,6 @@
 # Umgangssprache | Colloquial Language
 ## Chat & Kurznachrichten | Chat & Texting
+jemanden in einer Nachricht markieren | to tag someone in a message | کسی را در پیام منشن کردن
 der Kettenbrief | chain message | پیامِ زنجیره‌ای
 etwas weiterleiten | to forward something | چیزی را فوروارد کردن
 jemanden stummschalten | to mute someone | کسی را بی‌صدا کردن
@@ -9,17 +10,9 @@ aus der Gruppe austreten | to leave the group | از گروه لفت دادن
 jemanden in die Gruppe aufnehmen | to add someone to the group | کسی را به گروه اضافه کردن
 etwas falsch auffassen | to take something the wrong way | برداشتِ اشتباه کردن
 eine Nachricht untergehen lassen | to let a message get buried | پیامی را لابه‌لای بقیه گم کردن
-das Handy auf lautlos stellen | to put the phone on silent | گوشی را روی سکوت گذاشتن
 Deine Nachricht ist mir durchgerutscht. | Your message slipped through the net. | پیامت از دستم در رفت.
 Bin gerade erst dazu gekommen. | Only just got round to it. | تازه الان وقت کردم.
 Ich melde mich, sobald ich Luft habe. | I'll get back to you once I get a breather. | سرم که خلوت شد خبر می‌دهم.
-Schick mir mal deinen Standort. | Send me your location. | لوکیشنت را بفرست.
 Kannst du das auch tippen? Ich kann gerade nichts abhören. | Can you type it? I can't listen right now. | می‌شود بنویسی؟ الان نمی‌توانم گوش کنم.
-War nicht für dich bestimmt. | That wasn't meant for you. | این برای تو نبود.
-Vertippt, sorry! | Typo, sorry! | دستم خورد، ببخشید!
-Bin in fünf Minuten da. | There in five. | پنج دقیقه‌ی دیگر می‌رسم.
-Alles klar, passt für mich. | All good, works for me. | باشد، برای من اوکی است.
-Melde dich, wenn du gut angekommen bist. | Let me know when you've got there safely. | رسیدی خبر بده.
 Ich klinke mich jetzt aus. | I'm signing off now. | من دیگر آفلاین می‌شوم.
-LG (Liebe Grüße) | best wishes | با مهر (مخفف)
 HDGDL (hab dich ganz doll lieb) | love you loads | خیلی دوستت دارم (مخفف)

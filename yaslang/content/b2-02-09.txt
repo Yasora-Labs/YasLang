@@ -8,44 +8,26 @@ das Siezen | using the formal "Sie" | «شما» خطاب کردن
 das Taktgefühl | tact | ظرافت رفتار
 die Unverblümtheit | bluntness | بی‌پردگی
 die Kritik | criticism | انتقاد
-die Rückmeldung | the feedback | بازخورد
-der Konjunktiv | the subjunctive | وجه التزامی
 die Zurückhaltung | reserve | خویشتن‌داری
-die Zumutung | the imposition | توقع بیجا
 Klartext reden | to speak plainly | بی‌تعارف حرف زدن
-jemandem das Du anbieten | to offer to use first names | پیشنهاد «تو» گفتن دادن
 eine Bitte höflich ablehnen | to decline a request politely | درخواستی را مؤدبانه رد کردن
-mit seiner Meinung nicht hinterm Berg halten | not to hold back your opinion | نظر خود را پنهان نکردن
-jemanden vor den Kopf stoßen | to offend someone by being abrupt | کسی را رنجاندن
-etwas durch die Blume sagen | to say something in a roundabout way | با کنایه و سربسته گفتن
 jemandem etwas schonend beibringen | to break something to someone gently | چیزی را آرام‌آرام به کسی حالی کردن
 sachlich bleiben | to stay objective | منطقی و بی‌طرف ماندن
 jemandem zu nahe treten | to overstep the mark with someone | پا را از گلیم خود درازتر کردن
-sich im Ton vergreifen | to strike the wrong tone | لحن نامناسب به کار بردن
 Rücksicht nehmen auf jemanden | to be considerate of someone | مراعات کسی را کردن
 um Verzeihung bitten | to ask for forgiveness | طلب بخشش کردن
 jemandem ins Gesicht sagen, was man denkt | to tell someone to their face | رودررو نظر خود را گفتن
-eine Grenze setzen | to set a boundary | حد و مرز گذاشتن
-Dürfte ich Sie kurz stören? | Might I trouble you for a moment? | می‌شود یک لحظه مزاحمتان شوم؟
 Ich wollte fragen, ob das möglich wäre. | I wanted to ask whether that would be possible. | می‌خواستم بپرسم امکانش هست یا نه.
 Das wäre wirklich sehr nett von Ihnen. | That would be really very kind of you. | واقعاً لطف می‌کنید.
-Ich bin ganz ehrlich zu dir: Das reicht nicht. | I'll be quite honest with you: it's not good enough. | رک و راست بهت بگویم: کافی نیست.
-Ich möchte nicht unhöflich sein, aber ich muss gehen. | I don't want to be rude, but I have to go. | قصد بی‌ادبی ندارم، ولی باید بروم.
 Ich überlege es mir noch. | I'll think about it. | باید بیشتر فکر کنم.
-Darf ich offen sein? | May I be frank? | اجازه هست بی‌پرده بگویم؟
 Was willst du eigentlich von mir? | What do you actually want from me? | اصلاً از من چه می‌خواهی؟
 Darüber möchte ich lieber nicht sprechen. | I'd rather not talk about that. | ترجیح می‌دهم درباره‌اش حرف نزنم.
-Bitte bleiben wir beim Sie. | Let's stick to "Sie", please. | لطفاً همان «شما» بماند.
-Hä? | Huh? | ها؟
-Gib mal das Salz rüber. | Pass the salt, will you. | نمک را بده این‌ور.
-Sie könnten ruhig etwas leiser sein. | You could perfectly well be a bit quieter. | می‌توانستید کمی آرام‌تر باشید.
 Ich will ehrlich sein, mir hat es nicht geschmeckt. | To be honest, I didn't like the food. | راستش از غذا خوشم نیامد.
 Da ist Ihnen ein Fehler unterlaufen. | I think a mistake has slipped past you. | فکر می‌کنم اشتباهی از دستتان در رفته.
 Das hättest du auch netter sagen können. | You could have put that more nicely. | می‌توانستی مهربان‌تر بگویی.
-Deutsche wirken auf viele sehr direkt. | Germans strike many people as very direct. | آلمانی‌ها به نظر خیلی‌ها بسیار رک‌اند.
-Nein danke heißt hier wirklich nein. | "No thanks" really means no here. | اینجا «نه ممنون» واقعاً یعنی نه.
 Du darfst mich ruhig kritisieren. | You're welcome to criticise me. | راحت از من انتقاد کن.
 Ich wäre Ihnen dankbar für eine kurze Rückmeldung. | I'd be grateful for a brief reply. | ممنون می‌شوم کوتاه خبر بدهید.
 Er sagt immer geradeheraus, was er denkt. | He always says bluntly what he thinks. | همیشه بی‌رودربایستی حرفش را می‌زند.
 Ich will dich nicht drängen, aber es eilt. | I don't want to rush you, but it's urgent. | نمی‌خواهم هولت کنم، ولی عجله دارم.
 Das war jetzt aber unhöflich. | Now that was rude. | این دیگر بی‌ادبی بود.
+Jetzt mal Klartext. | Let's be straight now. | حالا بی‌تعارف حرف بزنیم.

@@ -1,0 +1,10 @@
+# Tiere | Animals
+## Wildtiere | Wild Animals
+der Wolf | the wolf | گرگ
+der Fuchs | the fox | روباه
+das Eichhörnchen | the squirrel | سنجاب
+Im Wald haben wir ein Reh gesehen. | We saw a roe deer in the forest. | در جنگل یک آهو دیدیم.
+Bitte die Wildtiere nicht füttern. | Please don't feed the wildlife. | لطفاً به حیوانات وحشی غذا ندهید.
+Der Bär ist auf der Suche nach Futter. | The bear is looking for food. | خرس دنبال غذاست.
+Hast du schon einmal eine Safari gemacht? | Have you ever been on safari? | تا حالا سافاری رفته‌ای؟
+Ein Reh ist mir vors Auto gelaufen. | A deer ran in front of my car. | یک آهو پرید جلوی ماشینم.

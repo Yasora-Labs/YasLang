@@ -1,11 +1,12 @@
 # Gesundheit | Health
 ## Notfall & Erste Hilfe | Emergency & First Aid
+die Rettungsleitstelle | the emergency control centre | مرکز اعزام اورژانس
+die Mund-zu-Mund-Beatmung | mouth-to-mouth resuscitation | تنفس دهان‌به‌دهان
+unterlassene Hilfeleistung | failure to render assistance | خودداری از کمک به مصدوم
 der Rettungssanitäter | paramedic | امدادگرِ آمبولانس
 die Unfallstelle | accident scene | محلِ حادثه
 die Bewusstlosigkeit | unconsciousness | بیهوشی
 die Atemnot | breathing difficulty | دشواریِ تنفس
-die Verbrennung | burn | سوختگی
-die Verstauchung | sprain | رگ‌به‌رگ شدن
 der Knochenbruch | fracture | شکستگیِ استخوان
 die Gehirnerschütterung | concussion | ضربه‌ی مغزی
 die Vergiftung | poisoning | مسمومیت

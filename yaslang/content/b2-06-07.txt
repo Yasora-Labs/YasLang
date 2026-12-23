@@ -2,51 +2,26 @@
 ## Friseur & Kosmetik | Hairdresser & Beauty
 der Friseursalon | the hair salon | آرایشگاه
 das Kosmetikstudio | the beauty salon | سالن زیبایی
-die Stufen | the layers in a haircut | لایه‌های مو
 die Spitzen | the ends of the hair | نوک موها
 der Spliss | the split ends | موخوره
-der Ansatz | the roots | ریشه‌ی مو
 die Strähnchen | the highlights | مش و هایلایت
 die Dauerwelle | the perm | فر دائمی
-die Tönung | the semi-permanent colour | رنگ موقت مو
 die Haarspülung | the conditioner | نرم‌کننده‌ی مو
 der Vollbart | the full beard | ریش پُر
-die Koteletten | the sideburns | خط ریش
 die Wimpern | the eyelashes | مژه‌ها
-einen Termin vereinbaren | to make an appointment | وقت گرفتن
-sich die Haare färben lassen | to have your hair dyed | موها را به آرایشگر سپردن برای رنگ کردن
 sich den Bart stutzen lassen | to have your beard trimmed | ریش را به آرایشگر سپردن برای مرتب کردن
-sich schminken | to put on make-up | آرایش کردن
 sich abschminken | to take off your make-up | آرایش را پاک کردن
-sich eine neue Frisur verpassen lassen | to get a whole new hairstyle | مدل موی تازه زدن
 Wachs auftragen | to apply wax | موم انداختن
-zum Friseur gehen | to go to the hairdresser's | رفتن به آرایشگاه
-einen Termin verschieben | to move an appointment | وقت را جابه‌جا کردن
 ohne Voranmeldung vorbeikommen | to drop in without an appointment | بدون وقت قبلی سر زدن
-sich verwöhnen lassen | to treat yourself to some pampering | حسابی به خود رسیدن
-Ich sehe aus wie ein gerupftes Huhn. | I look like a plucked chicken. | شکل مرغ پرکنده شده‌ام.
 Meine Haare stehen in alle Richtungen ab. | My hair is sticking out all over the place. | موهایم هر کدام یک طرف سیخ شده.
 Die Frisur sitzt. | The hair is holding perfectly. | مدل مو حرف ندارد.
 Ich brauche dringend eine Typveränderung. | I badly need a change of look. | بدجور لازم دارم تیپم را عوض کنم.
-Das hat sie mir verschnitten. | She botched my haircut. | موهایم را خراب کرد.
 Er hat sich eine Glatze geschoren. | He's shaved his head. | سرش را از ته تراشیده.
 Du siehst aus wie neugeboren. | You look like a new person. | انگار از نو متولد شده‌ای.
 Weniger ist manchmal mehr. | Sometimes less is more. | گاهی کمتر، بهتر است.
-Meine Haare sind strohtrocken. | My hair is as dry as straw. | موهایم مثل کاه خشک شده.
-Ich lasse mir keine grauen Haare wachsen. | I'm not going to lose sleep over it. | غصه‌اش را نمی‌خورم.
-Ich habe um halb drei einen Termin. | I have an appointment at half past two. | ساعت دو و نیم وقت دارم.
-Nur die Spitzen, bitte. | Just the ends, please. | فقط نوک موها لطفاً.
 Ungefähr zwei Fingerbreit kürzer. | About two fingers shorter. | حدود دو بند انگشت کوتاه‌تر.
-An den Seiten bitte ganz kurz. | Very short at the sides, please. | دو طرف را خیلی کوتاه کنید.
-Schneiden Sie bitte nicht zu viel ab. | Please don't cut off too much. | لطفاً زیاد کوتاه نکنید.
-Was würden Sie mir empfehlen? | What would you recommend? | شما چه پیشنهاد می‌کنید؟
-Ist die Wassertemperatur angenehm? | Is the water temperature all right? | دمای آب خوب است؟
-Möchten Sie Gel oder Haarspray? | Would you like gel or hairspray? | ژل بزنم یا اسپری مو؟
-Die Farbe ist viel dunkler als gedacht. | The colour is much darker than I expected. | رنگش خیلی تیره‌تر از انتظارم شد.
 Ich vertrage keine parfümierten Produkte. | I can't tolerate scented products. | پوستم به محصولات عطردار حساس است.
 Die Creme spendet viel Feuchtigkeit. | The cream is very moisturising. | این کرم خیلی آبرسان است.
 Der Lack muss noch trocknen. | The polish still needs to dry. | لاک هنوز باید خشک شود.
-Was kostet Färben bei langen Haaren? | How much is colouring for long hair? | رنگ موی بلند چقدر می‌شود؟
-Könnten Sie das noch etwas ausbessern? | Could you fix that a bit? | می‌شود این را کمی درست کنید؟
 sich die Beine rasieren | to shave your legs | موهای پا را با تیغ زدن
 Halten Sie bitte kurz still. | Please keep still for a moment. | لطفاً یک لحظه تکان نخورید.

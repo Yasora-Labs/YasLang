@@ -14,7 +14,7 @@ import { readContent, readTopics } from "./content.ts";
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
 
-const VERSION = "3.7.0";
+const VERSION = "3.8.0";
 const MIN_APP = "1.4.7";
 // Voices need the app that has their engine.
 const VOICE_APP = "1.4.0";
@@ -79,6 +79,8 @@ for (const [i, l] of LANGUAGES.entries()) {
   }
 }
 
+// A card moved to another level keeps the id it was born with, so its review history stays.
+const born = JSON.parse(readFileSync(join(content, "..", "first-level.json"), "utf8")) as Record<string, string>;
 // One sentence in three languages serves both courses: each shows its own language first.
 const written = new Set<string>();
 for (const name of readdirSync(content).filter((f) => f.endsWith(".txt")).sort()) {
@@ -87,20 +89,20 @@ for (const name of readdirSync(content).filter((f) => f.endsWith(".txt")).sort()
     for (const [i, l] of LANGUAGES.entries()) {
       const [front, back] = i ? [en, de] : [de, en];
       // The learner's own card has examples and more; the written twin is left out.
-      if (taken.has(`${l.code} ${level} ${bare(front)}`)) continue;
-      const id = `ym-${level.toLowerCase()}-${l.code}-${createHash("sha256").update(`${topics[i]}|${front}`).digest("hex").slice(0, 12)}`;
+      const first = born[`${level.toLowerCase()}|${topics[0]}|${de}`] ?? level.toLowerCase();
+      if (taken.has(`${l.code} ${level} ${bare(front)}`) || taken.has(`${l.code} ${first.toUpperCase()} ${bare(front)}`)) continue;
+      const id = `ym-${first}-${l.code}-${createHash("sha256").update(`${topics[i]}|${front}`).digest("hex").slice(0, 12)}`;
       etude.upsertItem({ id, type: "basic", deck: `${l.deck} ${level}::${areas[i]}::${topics[i]}`, fields: { front, back, extra: fa } });
       if (!PACKS.some((p) => p.id === `${l.code}-${level.toLowerCase()}`)) PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
       written.add(`${l.code}-${level}`);
     }
   }
 }
-// A level with no written cards yet still gets its folders, to be filled later.
+// Every level carries the folders planned for it, also the ones without cards yet.
 const filled = new Set(PACKS.map((p) => p.level));
 /** An export leaves out decks without cards, so an empty level names its folders itself. */
 const folders = new Map<string, { name: string }[]>();
 for (const [i, l] of LANGUAGES.entries()) for (const [at, level] of LEVELS.entries()) {
-  if (filled.has(level)) continue;
   for (const { areas, topics, levels } of tree.values()) {
     const [from = "", to = from] = levels.split("-");
     if (at < LEVELS.indexOf(from) || at > LEVELS.indexOf(to)) continue;
@@ -109,7 +111,7 @@ for (const [i, l] of LANGUAGES.entries()) for (const [at, level] of LEVELS.entri
     const id = `${l.code}-${level.toLowerCase()}`;
     folders.set(id, [...(folders.get(id) ?? []), { name }]);
   }
-  PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
+  if (!filled.has(level)) PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
 }
 PACKS.sort((a, b) => a.id.localeCompare(b.id));
 
@@ -143,7 +145,7 @@ const packages = PACKS.map((p) => {
     p.deck,
   ).map((c) => [c.item_id, c.face]);
   const cards = etude.db.get<{ n: number }>("SELECT COUNT(*) AS n FROM cards WHERE item_id IN (SELECT i.id FROM items i JOIN decks d ON d.id = i.deck_id WHERE d.name = ? OR d.name LIKE ? || '::%')", p.deck, p.deck)!.n;
-  const text = { ...pack, decks: folders.get(p.id) ?? pack.decks, suspended, mediaFiles };
+  const text = { ...pack, decks: [...(pack.decks ?? []), ...(folders.get(p.id) ?? []).filter((f) => !(pack.decks as { name: string }[] | undefined)?.some((d) => d.name === f.name))], suspended, mediaFiles };
   return {
     ...p,
     version: VERSION,

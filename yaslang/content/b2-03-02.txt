@@ -1,52 +1,23 @@
 # Gefühle & Persönlichkeit | Feelings & Personality
 ## Charakter | Character
 die Zuverlässigkeit | reliability | قابل‌اعتماد بودن
-die Ehrlichkeit | honesty | صداقت
 die Großzügigkeit | generosity | دست‌ودل‌بازی
-die Hartnäckigkeit | persistence | سماجت
 die Sturheit | stubbornness | یک‌دندگی
-die Eitelkeit | vanity | خودپسندی
-der Geiz | stinginess | خساست
-die Geduld | patience | صبر و حوصله
-das Einfühlungsvermögen | empathy | قدرت همدلی
 das Selbstbewusstsein | self-confidence | اعتمادبه‌نفس
-die Schüchternheit | shyness | کم‌رویی
 die Aufgeschlossenheit | open-mindedness | روشن‌فکری و پذیرا بودن
 ein dickes Fell haben | to be thick-skinned | پوست‌کلفت بودن
 gut mit Menschen umgehen können | to be good with people | مردم‌دار بودن
-auf andere Rücksicht nehmen | to be considerate of others | ملاحظه‌ی دیگران را کردن
 zu seinem Wort stehen | to keep your word | سر قول خود ماندن
-Verantwortung übernehmen | to take responsibility | مسئولیت پذیرفتن
-sich in den Vordergrund drängen | to push yourself into the limelight | خود را جلو انداختن
 kein Blatt vor den Mund nehmen | to not mince your words | رک و بی‌پرده حرف زدن
-sein Licht unter den Scheffel stellen | to hide your light under a bushel | توانایی‌های خود را پنهان کردن
-mit beiden Beinen auf dem Boden stehen | to have your feet firmly on the ground | واقع‌بین بودن
-über seinen eigenen Schatten springen | to overcome your own inhibitions | پا روی عادت خود گذاشتن
 sich leicht beeinflussen lassen | to be easily influenced | زود تحت تأثیر قرار گرفتن
 andere vorschnell verurteilen | to judge others too quickly | زود درباره‌ی دیگران قضاوت کردن
-Fehler offen eingestehen | to admit mistakes openly | رک و راست اشتباه خود را پذیرفتن
 einen starken Willen besitzen | to be strong-willed | اراده‌ی قوی داشتن
-Er ist eine ehrliche Haut. | He's an honest soul. | آدم صاف و ساده‌ای است.
 Sie ist ein echtes Arbeitstier. | She's a real workhorse. | واقعاً خستگی‌ناپذیر کار می‌کند.
-Sie ist mit allen Wassern gewaschen. | She knows every trick in the book. | هزارتا چم‌وخم بلد است.
 Sie ist eine graue Maus. | She's a bit of a wallflower. | آدم بی‌رنگ‌وبو و سربه‌زیری است.
-Er hat eine lange Leitung. | He's slow on the uptake. | دوزاری‌اش دیر می‌افتد.
-Er ist ein Fähnchen im Wind. | He changes with every wind. | حزبِ باد است.
-Er ist ein Pfennigfuchser. | He's a penny-pincher. | آدم ناخن‌خشکی است.
-Sie hat Haare auf den Zähnen. | She's a tough customer. | زبانِ تندوتیزی دارد.
-Auf ihn ist immer Verlass. | You can always count on him. | همیشه می‌شود رویش حساب کرد.
-Was schätzt du an deinen Freunden am meisten? | What do you value most in your friends? | در دوستانت بیشتر از همه چه چیزی را قدر می‌دانی؟
 Ich neige dazu, alles zu zerdenken. | I tend to overthink everything. | عادت دارم همه‌چیز را زیادی سبک‌سنگین کنم.
-Geduld ist nicht gerade meine Stärke. | Patience isn't exactly my strong point. | صبر خیلی هم نقطه‌ی قوت من نیست.
 Sie drängt anderen nie ihre Meinung auf. | She never forces her opinion on others. | هیچ‌وقت نظرش را به دیگران تحمیل نمی‌کند.
-Hinter seiner rauen Schale steckt ein weicher Kern. | Underneath that rough exterior he's a softie. | پشت ظاهر خشنش دل نرمی دارد.
-Wer sie zum ersten Mal trifft, hält sie oft für arrogant. | People meeting her for the first time often think she's arrogant. | کسی که بار اول می‌بیندش، اغلب فکر می‌کند متکبر است.
 Sie sagt, was sie denkt, auch wenn es unbequem ist. | She says what she thinks, even when it's awkward. | حرف دلش را می‌زند، حتی اگر خوشایند نباشد.
-Er ist von Natur aus neugierig. | He's curious by nature. | ذاتاً کنجکاو است.
-Seine Unpünktlichkeit ist sprichwörtlich. | His lateness is proverbial. | دیر آمدنش زبانزد است.
 Ich halte mich für einen aufrichtigen Menschen. | I consider myself a sincere person. | خودم را آدم روراستی می‌دانم.
-Sie hat eine gewinnende Art. | She has a winning way about her. | رفتار دل‌نشینی دارد.
 Du bist viel zu nachgiebig mit ihm. | You give in to him far too easily. | زیادی در برابرش کوتاه می‌آیی.
-Ich mag Leute, die über sich selbst lachen können. | I like people who can laugh at themselves. | از آدم‌هایی خوشم می‌آید که می‌توانند به خودشان بخندند.
 Sie tut keiner Fliege etwas zuleide. | She wouldn't hurt a fly. | آزارش به مورچه هم نمی‌رسد.
 Welche Eigenschaft würdest du gern ablegen? | Which trait would you like to get rid of? | دوست داری کدام خصلتت را کنار بگذاری؟

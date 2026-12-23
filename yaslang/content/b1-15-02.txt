@@ -1,0 +1,25 @@
+# IT, KI & SAP | IT, AI & SAP
+## Internet & Konten | Internet & Accounts
+das Benutzerkonto | the user account | حساب کاربری
+der Browser | the browser | مرورگر
+die Suchmaschine | the search engine | موتور جست‌وجو
+das WLAN-Passwort | the Wi-Fi password | رمز وای‌فای
+ein Konto erstellen | to create an account | حساب ساختن
+sich einloggen | to log in | وارد حساب شدن
+sich abmelden | to log out | از حساب خارج شدن
+eine Datei hochladen | to upload a file | فایل آپلود کردن
+ein Dokument herunterladen | to download a document | یک سند را دانلود کردن
+im Internet surfen | to browse the internet | در اینترنت گشتن
+auf einen Link klicken | to click a link | روی لینک کلیک کردن
+etwas online bestellen | to order something online | چیزی را آنلاین سفارش دادن
+ein Konto löschen | to delete an account | حساب را حذف کردن
+Das steht im Netz. | It's on the internet. | توی اینترنت هست.
+Die Seite lädt ewig. | The page is taking forever to load. | صفحه خیلی دیر باز می‌شود.
+Wie lautet das WLAN-Passwort? | What's the Wi-Fi password? | رمز وای‌فای چیست؟
+Du bekommst gleich eine Bestätigungsmail. | You'll get a confirmation email shortly. | الان یک ایمیل تأیید برایت می‌آید.
+Schau mal in deinem Spam-Ordner nach. | Check your spam folder. | پوشه‌ی هرزنامه‌ات را نگاه کن.
+Der Download bricht ständig ab. | The download keeps failing. | دانلود مدام قطع می‌شود.
+Im Hotel ist die Verbindung sehr schwach. | The connection at the hotel is very weak. | اینترنت هتل خیلی ضعیف است.
+Die Seite lädt nicht richtig. | The page isn't loading properly. | صفحه درست بارگذاری نمی‌شود.
+der Posteingang | inbox | صندوق ورودی
+Die Seite lädt und lädt. | The page just keeps loading. | صفحه همین‌طور در حال بارگذاری است.

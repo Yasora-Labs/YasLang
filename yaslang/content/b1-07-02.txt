@@ -1,0 +1,24 @@
+# Reisen & Verkehr | Travel & Transport
+## Bus & Bahn | Bus & Train
+der Anschlusszug | the connecting train | قطار بعدی در مسیر
+der Bahnsteig | the station platform | سکوی ایستگاه
+der Fahrkartenautomat | the ticket machine | دستگاه فروش بلیت
+in die Straßenbahn einsteigen | to get on the tram | سوار تراموا شدن
+am Hauptbahnhof umsteigen | to change at the central station | در ایستگاه مرکزی خط عوض کردن
+den Anschluss verpassen | to miss the connection | به قطار بعدی نرسیدن
+den Zug gerade noch erwischen | to just catch the train | دقیقه‌ی آخر به قطار رسیدن
+Verspätung haben | to be running late | تأخیر داشتن
+jemandem den Sitzplatz anbieten | to offer someone your seat | جای خود را به کسی تعارف کردن
+Mir ist der Bus vor der Nase weggefahren. | The bus pulled off right in front of me. | اتوبوس جلوی چشمم رفت.
+Das läuft heute alles nach Plan. | Everything's running to plan today. | امروز همه‌چیز طبق برنامه پیش می‌رود.
+Gilt das Ticket auch in der U-Bahn? | Is the ticket valid on the underground too? | این بلیت در مترو هم اعتبار دارد؟
+Gibt es eine Ermäßigung für Studierende? | Is there a student discount? | برای دانشجوها تخفیف دارد؟
+Wie oft fährt die Linie fünf? | How often does route five run? | خط پنج هر چند وقت یک‌بار می‌آید؟
+Könnten Sie mir beim Koffer helfen? | Could you help me with my suitcase? | می‌شود در جابه‌جایی چمدان کمکم کنید؟
+Nächster Halt: Marktplatz. | Next stop: Market Square. | ایستگاه بعد: میدان بازار.
+Ich brauche eine einfache Fahrt nach Bremen. | I need a single to Bremen. | یک بلیت یک‌طرفه به برمن می‌خواهم.
+In der Bahn kann ich wenigstens lesen. | At least I can read on the train. | دست‌کم در قطار می‌توانم مطالعه کنم.
+Der Busfahrer hat extra auf mich gewartet. | The bus driver waited especially for me. | راننده‌ی اتوبوس مخصوصاً برایم صبر کرد.
+Ich schaffe es nicht mehr, nimm ruhig den früheren. | I won't make it, go ahead and take the earlier one. | من نمی‌رسم، تو با قطار زودتر برو.
+Die Rolltreppe ist kaputt, nehmen wir den Aufzug. | The escalator's broken, let's take the lift. | پله‌برقی خراب است، برویم با آسانسور.
+Wird der Anschlusszug auf uns warten? | Will the connecting train wait for us? | قطار بعدی منتظرمان می‌ماند؟

@@ -1,0 +1,17 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Versicherungen | Insurance
+die Krankenversicherung | the health insurance | بیمه‌ی درمانی
+die Kfz-Versicherung | the car insurance | بیمه‌ی خودرو
+einen Schaden melden | to report damage | خسارت را اطلاع دادن
+die Kosten übernehmen | to cover the costs | هزینه‌ها را تقبل کردن
+Halb so wild. | It's not that bad. | آن‌قدرها هم بد نیست.
+Wie hoch ist der Monatsbeitrag? | How much is the monthly premium? | حق بیمه‌ی ماهانه چقدر است؟
+Ich möchte einen Schaden melden. | I'd like to report a claim. | می‌خواهم خسارتی را گزارش کنم.
+Mein Fahrrad wurde aus dem Keller gestohlen. | My bike was stolen from the cellar. | دوچرخه‌ام از زیرزمین دزدیده شده.
+Bitte bewahren Sie alle Belege auf. | Please keep all the receipts. | لطفاً همه‌ی رسیدها را نگه دارید.
+Schicken Sie uns Fotos vom Schaden. | Send us photos of the damage. | عکس‌های خسارت را برایمان بفرستید.
+Der Unfallgegner ist schuld. | The other driver is at fault. | طرف مقابل تصادف مقصر است.
+Könnten Sie mir ein Angebot machen? | Could you make me an offer? | می‌توانید یک پیشنهاد به من بدهید؟
+Ich habe aus Versehen seine Brille kaputt gemacht. | I broke his glasses by accident. | اتفاقی عینکش را شکستم.
+Die Versicherungskarte habe ich leider nicht dabei. | I'm afraid I haven't got my insurance card with me. | متأسفانه کارت بیمه‌ام همراهم نیست.
+die gesetzliche Krankenkasse | statutory health insurer | صندوق بیمهٔ درمان دولتی

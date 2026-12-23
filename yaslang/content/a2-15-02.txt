@@ -1,0 +1,4 @@
+# IT, KI & SAP | IT, AI & SAP
+## Internet & Konten | Internet & Accounts
+der Benutzername | the username | نام کاربری
+Ich habe mein Passwort vergessen. | I've forgotten my password. | رمزم را فراموش کرده‌ام.

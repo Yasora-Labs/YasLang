@@ -1,0 +1,10 @@
+# Reisen & Verkehr | Travel & Transport
+## Hotel & Unterkunft | Hotel & Lodging
+die Unterkunft | the accommodation | محل اقامت
+die Rezeption | the reception desk | پذیرش
+das Doppelzimmer | the double room | اتاق دونفره
+das Einzelzimmer | the single room | اتاق یک‌نفره
+Ich habe auf meinen Namen reserviert. | I have a reservation under my name. | به اسم خودم رزرو کرده‌ام.
+Gibt es einen Parkplatz am Haus? | Is there parking on the premises? | خود هتل پارکینگ دارد؟
+Können Sie uns ein Taxi rufen? | Could you call us a taxi? | می‌شود برایمان تاکسی بگیرید؟
+Wir hätten gern ein Zimmer mit Balkon. | We'd like a room with a balcony. | یک اتاق بالکن‌دار می‌خواهیم.

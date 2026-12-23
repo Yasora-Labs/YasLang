@@ -1,5 +1,6 @@
 # Programmieren | Programming
 ## Debugging & Fehler | Debugging & Errors
+jemandem ein Licht aufgehen | for something to dawn on someone | تازه دوزاری کسی افتادن
 die Fehlerursache | root cause | علت اصلی خطا
 die Aufrufliste | call stack | پشتهٔ فراخوانی
 das Fehlerbild | error symptom pattern | الگوی بروز خطا

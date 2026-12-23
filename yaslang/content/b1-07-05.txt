@@ -1,0 +1,21 @@
+# Reisen & Verkehr | Travel & Transport
+## Flughafen & Fliegen | Airport & Flying
+die Bordkarte | the boarding pass | کارت پرواز
+die Sicherheitskontrolle | the security check | بازرسی امنیتی
+der Direktflug | the direct flight | پرواز مستقیم
+den Koffer aufgeben | to check in your suitcase | چمدان را تحویل دادن
+an Bord gehen | to board | سوار هواپیما شدن
+einen Flug annullieren | to cancel a flight | پرواز را لغو کردن
+Darf ich Ihren Pass und das Ticket sehen? | May I see your passport and ticket? | می‌شود گذرنامه و بلیتتان را ببینم؟
+Ihr Koffer ist drei Kilo zu schwer. | Your case is three kilos over. | چمدانتان سه کیلو اضافه دارد.
+Möchten Sie lieber Hähnchen oder Pasta? | Would you prefer chicken or pasta? | مرغ میل دارید یا پاستا؟
+Könnten wir die Plätze tauschen? | Could we swap seats? | می‌شود جایمان را عوض کنیم؟
+Wo muss ich für den Anschlussflug hin? | Where do I go for my connecting flight? | برای پرواز بعدی کجا بروم؟
+Mein Koffer ist nicht angekommen. | My suitcase hasn't arrived. | چمدانم نرسیده.
+Wohin schicken Sie den Koffer nach? | Where will you send the suitcase on to? | چمدان را کجا برایم می‌فرستید؟
+Ich habe meinen Anschluss verpasst, was nun? | I've missed my connection, what now? | پرواز بعدی‌ام را از دست دادم، حالا چه کنم؟
+Das Baby hat den ganzen Flug geschrien. | The baby screamed the whole flight. | بچه تمام مسیر گریه کرد.
+Am Flughafen kostet ein Wasser ein Vermögen. | A bottle of water costs a fortune at the airport. | در فرودگاه یک بطری آب کلی قیمت دارد.
+Ich mache mich lieber früh auf den Weg. | I'd rather set off early. | ترجیح می‌دهم زود راه بیفتم.
+Die Fluggesellschaft hat die Buchung storniert. | The airline cancelled the booking. | شرکت هواپیمایی رزرو را باطل کرده.
+Die Tickets sind gerade spottbillig. | Tickets are dirt cheap right now. | الان بلیت‌ها مفت است.

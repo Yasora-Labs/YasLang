@@ -1,11 +1,9 @@
 # Berufe & Branchen | Professions & Industries
 ## Handwerk | Skilled Trades
-der Handwerker | the tradesperson | استادکار
 der Schraubenschlüssel | the spanner | آچار
 die Anfahrt | the call-out journey | رفت‌وآمد تعمیرکار تا محل
 ein Rohr abdichten | to seal a pipe | درز لوله را گرفتن
 Holz abschleifen | to sand wood | چوب را سمباده زدن
-die Wand streichen | to paint the wall | دیوار را رنگ زدن
 Teile zusammenschweißen | to weld parts together | قطعات را به هم جوش دادن
 Möbel nach Maß anfertigen | to make furniture to measure | مبلمان سفارشی ساختن
 die Heizung entlüften | to bleed the radiators | هوای رادیاتور را گرفتن
@@ -16,21 +14,27 @@ Der pfuscht nur herum. | He just botches things. | فقط سرهم‌بندی م
 Ich habe den Dreh raus. | I've got the hang of it. | قلقش دستم آمده.
 Das kriegen wir schon hin. | We'll sort it out. | یک جوری درستش می‌کنیم.
 Er hat goldene Hände. | He's brilliant with his hands. | از هر انگشتش هنر می‌بارد.
-Das ist nach Schema F gemacht. | It's been done by rote. | قالبی و بی‌فکر انجام شده.
-Der Wasserhahn tropft seit Tagen. | The tap has been dripping for days. | شیر آب چند روز است چکه می‌کند.
-Die Toilette ist verstopft. | The toilet is blocked. | توالت گرفته است.
-Wann können Sie vorbeikommen? | When can you come round? | کی می‌توانید سر بزنید؟
-Was wird die Reparatur ungefähr kosten? | Roughly what will the repair cost? | تعمیرش تقریباً چقدر درمی‌آید؟
 Dafür muss ich ein Ersatzteil besorgen. | I'll need to get a replacement part for that. | برای این باید قطعه تهیه کنم.
 Der Schalter hat einen Wackelkontakt. | The switch has a loose connection. | کلید اتصالی دارد.
-Reich mir bitte den Hammer. | Pass me the hammer, please. | لطفاً چکش را بده.
 Die Tür klemmt beim Schließen. | The door sticks when you close it. | در موقع بسته شدن گیر می‌کند.
 Die Farbe muss über Nacht trocknen. | The paint has to dry overnight. | رنگ باید شب تا صبح خشک شود.
-Ich habe das Regal selbst gebaut. | I built the shelf myself. | قفسه را خودم ساخته‌ام.
 Gute Handwerker sind schwer zu bekommen. | Good tradespeople are hard to get hold of. | استادکار خوب سخت پیدا می‌شود.
 Die Arbeit ist fachgerecht ausgeführt. | The work has been done professionally. | کار اصولی انجام شده.
-Vorsicht, die Klinge ist scharf. | Careful, the blade is sharp. | مواظب باش، تیغه تیز است.
-Die Steckdose funktioniert nicht mehr. | The socket doesn't work any more. | پریز دیگر کار نمی‌کند.
 Er will sich nach der Lehre selbstständig machen. | He wants to set up on his own after the apprenticeship. | می‌خواهد بعد از شاگردی مغازه‌ی خودش را بزند.
 Haben Sie das Werkzeug im Wagen? | Do you have the tools in the van? | ابزار توی ماشین هست؟
 Rechnen Sie die Arbeitszeit nach Stunden ab? | Do you charge labour by the hour? | دستمزد را ساعتی حساب می‌کنید؟
+der Sicherungskasten | the fuse box | جعبه‌فیوز
+der Estrich | the screed | ملات کف‌سازی
+Fenster einbauen | to install windows | پنجره نصب کردن
+eine alte Tapete ablösen | to strip old wallpaper | کاغذ دیواری کهنه را کندن
+Das muss vom Fachmann gemacht werden. | That needs to be done by a professional. | این کار باید دست متخصص باشد.
+Die Heizung macht seit gestern komische Geräusche. | The heating has been making odd noises since yesterday. | شوفاژ از دیروز صداهای عجیبی می‌دهد.
+Stellen Sie bitte vorher den Haupthahn ab. | Please turn off the mains valve first. | لطفاً اول شیر اصلی را ببندید.
+Die Ersatzteile muss ich erst bestellen. | I'll have to order the spare parts first. | قطعات یدکی را باید اول سفارش بدهم.
+Ist die Anfahrt im Preis inbegriffen? | Is the call-out charge included in the price? | هزینه‌ی ایاب‌وذهاب در قیمت حساب شده؟
+Der Termin hat sich um eine Woche verschoben. | The appointment has been pushed back a week. | قرار یک هفته عقب افتاد.
+So, das sollte jetzt wieder dicht sein. | Right, that shouldn't leak now. | خب، دیگر نباید چکه کند.
+die Silikonfuge erneuern | to renew the silicone seal | درزگیر سیلیکونی را عوض کردن
+Das Parkett muss abgeschliffen werden. | The parquet needs sanding. | پارکت باید ساب بخورد.
+der Zimmermann | the carpenter for roof timbers | نجار اسکلت چوبی
+die Baustelle absperren | to cordon off the building site | محوطه‌ی کارگاه را بستن

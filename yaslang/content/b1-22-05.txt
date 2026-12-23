@@ -1,0 +1,5 @@
+# Tiere | Animals
+## Reptilien & Amphibien | Reptiles & Amphibians
+die Schlange | the snake | مار
+Vorsicht, die Schlange ist giftig! | Careful, that snake is venomous! | مواظب باش، مار سمی است!
+Ich habe panische Angst vor Schlangen. | I'm terrified of snakes. | از مار وحشت دارم.

@@ -1,0 +1,24 @@
+# Essen & Kochen | Food & Cooking
+## Restaurant | Restaurant
+der Hauptgang | the main course | غذای اصلی
+die Nachspeise | the dessert | دسر
+die Serviette | the napkin | دستمال سفره
+das Trinkgeld | the tip | انعام
+jemanden zum Essen einladen | to treat someone to a meal | کسی را مهمان کردن
+auswärts essen gehen | to eat out | بیرون غذا خوردن
+Essen zum Mitnehmen bestellen | to order takeaway | غذای بیرون‌بر سفارش دادن
+ein Gericht empfehlen | to recommend a dish | غذایی را پیشنهاد کردن
+auf der Terrasse sitzen | to sit on the terrace | روی تراس نشستن
+lange auf das Essen warten | to wait ages for the food | مدت زیادی منتظر غذا ماندن
+Ich bin pappsatt. | I'm absolutely stuffed. | دارم می‌ترکم از سیری.
+Die Rechnung geht auf mich. | This one's on me. | حساب با من.
+Gibt es das auch ohne Zwiebeln? | Is it available without onions? | بدون پیاز هم دارید؟
+Ist in der Suppe Fleischbrühe? | Is there meat stock in the soup? | در سوپ آب گوشت هست؟
+Wir warten schon seit einer halben Stunde. | We've been waiting for half an hour. | نیم ساعت است که منتظریم.
+Zusammen oder getrennt? | Together or separate? | یک‌جا حساب کنم یا جدا؟
+Darf ich den Stuhl dazunehmen? | May I take this chair? | اجازه هست این صندلی را ببرم؟
+Wir sind noch nicht so weit. | We're not quite ready yet. | هنوز انتخاب نکرده‌ایم.
+Darf es noch ein Nachtisch sein? | Would you like a dessert too? | دسر هم میل دارید؟
+Ohne Reservierung kommt man da kaum rein. | You can hardly get in there without booking. | بدون رزرو به‌سختی می‌شود آنجا رفت.
+Wir kommen eine Viertelstunde später. | We'll be a quarter of an hour late. | یک ربع دیرتر می‌رسیم.
+Da stimmt etwas mit der Rechnung nicht. | Something's wrong with the bill. | صورت‌حساب یک اشکالی دارد.

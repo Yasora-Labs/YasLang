@@ -1,5 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Landwirtschaft | Farming
+Das ist nicht auf meinem Mist gewachsen. | That wasn't my idea. | این فکر من نبود.
 die Monokultur | monoculture | تک‌کشتی
 der Ackerbau | arable farming | زراعت
 die Viehhaltung | livestock farming | دامداری
@@ -22,7 +23,6 @@ den Betrieb auf Bio umstellen | to convert the farm to organic | مزرعه را
 die Ernte ist verhagelt | the harvest has been ruined by hail | تگرگ محصول را نابود کرده است
 Das Wetter macht den Bauern einen Strich durch die Rechnung. | The weather is upsetting the farmers' plans. | هوا نقشه‌های کشاورزان را به هم می‌زند.
 Die Kosten fressen die Erlöse auf. | Costs are eating up the revenue. | هزینه‌ها درآمد را می‌بلعند.
-Immer mehr Höfe geben auf. | More and more farms are giving up. | مزرعه‌های بیشتری کار را رها می‌کنند.
 Die Böden sind durch Überdüngung belastet. | The soils are stressed by over-fertilisation. | خاک‌ها بر اثر کوددهی بیش از حد آسیب دیده‌اند.
 Ohne Nachfolger muss der Hof verpachtet werden. | Without a successor the farm has to be leased out. | بدون جانشین باید مزرعه را اجاره داد.
 Die Jahrhundertdürre hat die Existenz vieler Betriebe bedroht. | The once-in-a-century drought threatened many farms' survival. | خشکسالی کم‌سابقه بقای بسیاری از مزرعه‌ها را تهدید کرد.

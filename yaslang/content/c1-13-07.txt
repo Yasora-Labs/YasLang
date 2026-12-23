@@ -1,5 +1,8 @@
 # Berufe & Branchen | Professions & Industries
 ## Finanzen & Buchhaltung | Finance & Accounting
+die Rückstellung | the provision | ذخیره‌ی حسابداری
+Wir sitzen auf dem Trockenen. | We've run out of money. | دستمان خالی است.
+Da hat jemand in die eigene Tasche gewirtschaftet. | Someone has been lining their own pockets. | یک نفر جیب خودش را پر کرده.
 die Gewinn- und Verlustrechnung | profit and loss account | صورت سود و زیان
 die Rücklage | reserve funds | ذخیرهٔ مالی
 das Fremdkapital | borrowed capital | سرمایهٔ استقراضی
@@ -19,7 +22,6 @@ ein Loch in die Kasse reißen | to blow a hole in the budget | دخل را خا�
 die Bücher frisieren | to cook the books | دست بردن در حساب‌ها
 auf Pump leben | to live on credit | با قرض روزگار گذراندن
 Die Bilanz weist einen Überschuss aus. | The balance sheet shows a surplus. | ترازنامه مازاد نشان می‌دهد.
-Die Rechnung ist noch offen. | The invoice is still outstanding. | فاکتور هنوز تسویه نشده است.
 Wir müssen die Ausgaben drosseln. | We have to rein in spending. | باید جلوی خرج‌ها را بگیریم.
 Unterm Strich bleibt ein kleiner Gewinn. | The bottom line is a small profit. | ته حساب سود کمی می‌ماند.
 Ohne Beleg wird nichts gebucht. | Nothing is posted without a receipt. | بدون سند چیزی ثبت نمی‌شود.

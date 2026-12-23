@@ -1,0 +1,10 @@
+# Tiere | Animals
+## Vögel | Birds
+die Taube | the pigeon | کبوتر
+der Schnabel | the beak | منقار
+die Feder | the feather | پر
+ein Nest bauen | to build a nest | لانه ساختن
+Vögel beobachten | to watch birds | پرنده‌نگری کردن
+auf dem Ast sitzen | to sit on the branch | روی شاخه نشستن
+Die Vögel zwitschern schon um fünf Uhr. | The birds are already chirping at five. | پرنده‌ها از ساعت پنج جیک‌جیک می‌کنند.
+Was für ein Vogel ist das da drüben? | What kind of bird is that over there? | آن پرنده‌ی آن‌طرف چیست؟

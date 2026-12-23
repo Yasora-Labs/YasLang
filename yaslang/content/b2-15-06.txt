@@ -31,13 +31,11 @@ das schwächste Glied | the weakest link | ضعیف‌ترین حلقه
 die Hintertür | the back door | راه مخفی ورود
 sich in falscher Sicherheit wiegen | to be lulled into a false sense of security | دل خوش کردن به امنیتِ خیالی
 Öffnen Sie keine Anhänge von unbekannten Absendern. | Don't open attachments from unknown senders. | پیوستِ فرستنده‌های ناشناس را باز نکنید.
-Ich glaube, mein Konto wurde gehackt. | I think my account has been hacked. | فکر کنم حسابم هک شده.
 Die Mail sah täuschend echt aus. | The email looked deceptively genuine. | ایمیل به‌طرز فریبنده‌ای واقعی به نظر می‌رسید.
 Verwende für jeden Dienst ein anderes Passwort. | Use a different password for each service. | برای هر سرویس یک رمز جدا استفاده کن.
 Sperr den Bildschirm, wenn du den Platz verlässt. | Lock your screen when you leave your desk. | وقتی از پشت میز بلند می‌شوی صفحه را قفل کن.
 Die Hacker fordern Lösegeld in Kryptowährung. | The hackers are demanding a ransom in cryptocurrency. | هکرها باج به رمزارز می‌خواهند.
 Ohne aktuelle Sicherung wäre alles verloren gewesen. | Without a recent backup everything would have been lost. | بدون نسخه‌ی پشتیبان تازه همه‌چیز از دست رفته بود.
-Hast du auf den Link geklickt? | Did you click on the link? | روی آن لینک کلیک کردی؟
 Niemand aus der IT fragt Sie nach Ihrem Passwort. | Nobody from IT will ask you for your password. | هیچ‌کس از واحد IT رمزتان را نمی‌پرسد.
 Die Verbindung ist mit HTTPS verschlüsselt. | The connection is encrypted with HTTPS. | اتصال با HTTPS رمزنگاری شده است.
 Passwörter dürfen nie im Klartext gespeichert werden. | Passwords must never be stored in plain text. | رمزها هرگز نباید به‌صورت متن ساده ذخیره شوند.
@@ -48,4 +46,6 @@ Der Fingerabdruck ersetzt hier die PIN. | The fingerprint replaces the PIN here.
 Melden Sie verdächtige Nachrichten sofort. | Report suspicious messages immediately. | پیام‌های مشکوک را فوراً گزارش کنید.
 der Sicherheitsvorfall | the security incident | رخداد امنیتی
 eine Datei in Quarantäne verschieben | to quarantine a file | فایل را قرنطینه کردن
-Ändern Sie sofort Ihr Passwort. | Change your password immediately. | فوراً رمزتان را عوض کنید.
+auf eine Phishing-Mail hereinfallen | to fall for a phishing email | فریب ایمیل فیشینگ را خوردن
+die Zugriffsrechte einschränken | to restrict access rights | سطح دسترسی را محدود کردن
+Sperr deinen Bildschirm, wenn du weggehst. | Lock your screen when you step away. | وقتی از پشت میز بلند می‌شوی صفحه‌ات را قفل کن.

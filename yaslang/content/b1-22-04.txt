@@ -1,0 +1,10 @@
+# Tiere | Animals
+## Insekten & Spinnen | Insects & Spiders
+die Biene | the bee | زنبور عسل
+die Mücke | the mosquito | پشه
+die Ameise | the ant | مورچه
+der Schmetterling | the butterfly | پروانه
+Mich hat heute Nacht eine Mücke wachgehalten. | A mosquito kept me awake last night. | دیشب یک پشه نگذاشت بخوابم.
+Im Schlafzimmer sitzt eine riesige Spinne. | There's a huge spider in the bedroom. | یک عنکبوت گنده در اتاق‌خواب است.
+Kannst du sie bitte nach draußen bringen? | Can you take it outside, please? | می‌شود لطفاً ببریش بیرون؟
+Die Ameisen haben den Zucker entdeckt. | The ants have found the sugar. | مورچه‌ها شکر را پیدا کرده‌اند.

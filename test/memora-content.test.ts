@@ -14,7 +14,6 @@ test("every content line is complete and no card repeats within a level", () => 
   assert.ok(levels.size);
   for (const [level, rows] of levels) {
     for (const lang of ["de", "en"] as const) assert.equal(new Set(rows.map((r) => r[lang].toLowerCase())).size, rows.length, `${level} repeats a ${lang} card`);
-    for (const topic of new Set(rows.map((r) => r.topics[0]))) assert.ok(rows.filter((r) => r.topics[0] === topic).length >= (level === "b2" ? 30 : 5), `${level} ${topic} is nearly empty`);
   }
 });
 

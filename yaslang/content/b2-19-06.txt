@@ -1,31 +1,22 @@
 # Gesellschaft & Welt | Society & World
 ## Kultur & Traditionen | Culture & Traditions
 die Kultur | the culture | فرهنگ
-die Tradition | the tradition | سنت
 der Brauch | the custom | رسم
 die Sitte | the social convention | آداب
 die Tracht | the traditional costume | لباس محلی
 das Erbe | the heritage | میراث
-das Denkmal | the monument | بنای یادبود
 die Volksmusik | folk music | موسیقی محلی
 der Volkstanz | the folk dance | رقص محلی
 eine Tradition pflegen | to keep a tradition alive | سنتی را زنده نگه داشتن
 einen Brauch weitergeben | to pass on a custom | رسمی را به نسل بعد سپردن
 in Vergessenheit geraten | to fall into oblivion | به فراموشی سپرده شدن
 Gäste bewirten | to entertain guests | از مهمان پذیرایی کردن
-ein Museum besichtigen | to visit a museum | از موزه دیدن کردن
 sich an Sitten anpassen | to adapt to customs | خود را با آداب وفق دادن
-die Schuhe ausziehen | to take one's shoes off | کفش را درآوردن
-zur Begrüßung die Hand geben | to shake hands in greeting | برای سلام دست دادن
-ein Gastgeschenk mitbringen | to bring a gift for the host | برای میزبان هدیه بردن
-Trinkgeld geben | to leave a tip | انعام دادن
 mit etwas groß werden | to grow up with something | با چیزی بزرگ شدن
 Andere Länder, andere Sitten. | Other countries, other customs. | هر جا رسمی دارد.
 Das ist bei uns gang und gäbe. | That's common practice where we're from. | این پیش ما خیلی رایج است.
 von Generation zu Generation | from generation to generation | سینه به سینه
 Das gehört sich nicht. | That's not the done thing. | این کار زشت است.
-alte Zöpfe abschneiden | to do away with outdated habits | رسم‌های کهنه را کنار گذاشتن
-der Kulturbanause | the philistine | آدم بی‌ذوقِ هنرنشناس
 zum guten Ton gehören | to be considered good manners | جزو ادب به حساب آمدن
 In meiner Heimat wird der Gast zuerst bedient. | Where I come from, the guest is served first. | در وطن من اول از مهمان پذیرایی می‌شود.
 Welche Bräuche gibt es bei euch zur Hochzeit? | What wedding customs do you have? | در عروسی‌هایتان چه رسم‌هایی دارید؟
@@ -42,7 +33,9 @@ Im Stadttheater läuft gerade ein neues Stück. | There's a new play on at the m
 Dieses Handwerk stirbt allmählich aus. | This craft is gradually dying out. | این هنر دستی کم‌کم دارد از بین می‌رود.
 Ältere Menschen spricht man mit Sie an. | You address older people formally. | با بزرگ‌ترها با «شما» حرف می‌زنند.
 Karneval ist nicht jedermanns Sache. | Carnival isn't everyone's cup of tea. | کارناوال به مذاق هر کسی خوش نمی‌آید.
-Was ist typisch für deine Kultur? | What's typical of your culture? | چه چیزی نمونهٔ بارز فرهنگ توست؟
 Mir ist wichtig, dass meine Kinder unsere Sprache sprechen. | It matters to me that my children speak our language. | برایم مهم است که بچه‌هایم زبان ما را حرف بزنند.
 Manche Traditionen sollte man ruhig hinterfragen. | Some traditions are well worth questioning. | بعضی سنت‌ها را خوب است زیر سؤال برد.
 die Umgangsformen | manners | آداب معاشرت
+das Kulturerbe | the cultural heritage | میراث فرهنگی
+das Richtfest | the topping-out ceremony | جشن اتمام سقف ساختمان
+Scherben bringen Glück. | Broken crockery brings luck. | می‌گویند شکستن ظرف خوش‌یمن است.

@@ -9,7 +9,6 @@ der Bonus | the bonus | پاداش
 die Zusatzleistung | the fringe benefit | مزایای جانبی
 der Dienstwagen | the company car | خودروی شرکتی
 das Jobticket | the employee travel pass | کارت حمل‌ونقل سازمانی
-die Staffelung | the pay scale | پلکان حقوقی
 der Inflationsausgleich | the inflation adjustment | جبران تورم
 eine Gehaltserhöhung fordern | to demand a pay rise | خواستار افزایش حقوق شدن
 über das Gehalt verhandeln | to negotiate the salary | دربارهٔ حقوق مذاکره کردن
@@ -23,11 +22,7 @@ eine Stufe aufsteigen | to move up a pay grade | یک پایه بالا رفتن
 das Gehalt anpassen | to adjust the salary | حقوق را تعدیل کردن
 sich mit weniger zufriedengeben | to settle for less | به کمتر راضی شدن
 Argumente vorbringen | to put forward arguments | دلیل آوردن
-den richtigen Zeitpunkt abpassen | to wait for the right moment | منتظر وقت مناسب ماندن
 etwas in Aussicht stellen | to hold out the prospect of something | وعدهٔ احتمالی چیزی را دادن
-pokern | to play for high stakes | ریسک کردن و بلوف زدن
-noch eine Schippe drauflegen | to add a bit more | یک مقدار دیگر رویش گذاشتن
-mit einem Trostpflaster abgespeist werden | to be fobbed off with a consolation prize | با یک دلخوش‌کنک دست‌به‌سر شدن
 Peanuts sein | to be peanuts | پول خرد بودن
 jeden Cent umdrehen müssen | to have to count every penny | دخل‌وخرج را قران‌قران حساب کردن
 das große Los ziehen | to hit the jackpot | بلیتش بردن
@@ -42,13 +37,12 @@ Könnten wir über zusätzliche Urlaubstage sprechen? | Could we talk about extr
 Seit zwei Jahren hat sich mein Gehalt nicht verändert. | My salary hasn't changed for two years. | دو سال است حقوقم تغییری نکرده.
 Ich habe seither deutlich mehr Verantwortung übernommen. | I've taken on considerably more responsibility since then. | از آن موقع مسئولیت خیلی بیشتری پذیرفته‌ام.
 Wie setzt sich das Gehalt zusammen? | How is the salary made up? | حقوق از چه بخش‌هایی تشکیل شده است؟
-Ist das brutto oder netto? | Is that gross or net? | این ناخالص است یا خالص؟
 Nach der Probezeit können wir neu verhandeln. | We can renegotiate after probation. | بعد از دورهٔ آزمایشی می‌توانیم دوباره مذاکره کنیم.
 Ich hätte gern etwas Zeit zum Überlegen. | I'd like some time to think it over. | دوست دارم کمی فکر کنم.
 Unter diesen Umständen sage ich gern zu. | In that case I'm happy to accept. | با این شرایط با کمال میل قبول می‌کنم.
-Können Sie mir das schriftlich geben? | Can you give me that in writing? | می‌توانید این را کتبی به من بدهید؟
 Über Geld spricht man hier nicht gern. | People here don't like talking about money. | اینجا مردم خوش ندارند دربارهٔ پول حرف بزنند.
 Ein Zuschuss zur Kinderbetreuung wäre mir wichtig. | A childcare allowance would matter to me. | کمک‌هزینهٔ نگهداری بچه برایم مهم است.
 Mit welcher Entwicklung kann ich rechnen? | What progression can I expect? | انتظار چه پیشرفتی می‌توانم داشته باشم؟
 Ich komme Ihnen beim Gehalt gern etwas entgegen. | I'm willing to compromise a little on salary. | در مورد حقوق حاضرم کمی کوتاه بیایم.
 Das Gesamtpaket überzeugt mich. | The overall package convinces me. | مجموعهٔ مزایا به نظرم قانع‌کننده است.
+die Gehaltserhöhung | pay rise | افزایش حقوق

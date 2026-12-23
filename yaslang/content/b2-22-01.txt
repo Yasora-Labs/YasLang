@@ -1,43 +1,43 @@
-# Wohnen & Haushalt | Home & Household
-## Haustiere | Pets
-das Haustier | the pet | حیوان خانگی
-das Nutztier | the farm animal | حیوان اهلی پرورشی
-die Kuh | the cow | گاو ماده
-das Schaf | the sheep | گوسفند
-die Ziege | the goat | بز
-das Huhn | the hen | مرغ
-die Leine | the lead | بند قلاده
-die Katze füttern | to feed the cat | به گربه غذا دادن
-das Katzenklo reinigen | to clean the litter tray | خاک گربه را تمیز کردن
-ein Haustier halten | to keep a pet | حیوان خانگی نگه داشتن
-den Hund an die Leine nehmen | to put the dog on the lead | بند قلادهٔ سگ را بستن
-den Hund erziehen | to train the dog | سگ را تربیت کردن
-ein Tier impfen lassen | to have an animal vaccinated | به حیوان واکسن زدن
-eine Katze kastrieren lassen | to have a cat neutered | گربه را عقیم کردن
-Schafe scheren | to shear sheep | پشم گوسفند را چیدن
-Eier legen | to lay eggs | تخم گذاشتن
-Junge bekommen | to have young | بچه زاییدن
-Das ist alles für die Katz. | It's all for nothing. | همه‌اش بی‌فایده است.
-wie Hund und Katze sein | to fight like cat and dog | مثل سگ و گربه بودن
-das schwarze Schaf | the black sheep | وصله‌ی ناجور
-Die dümmsten Bauern ernten die dicksten Kartoffeln. | Fortune favours fools. | شانس درِ خانه‌ی نادان‌ها را می‌زند.
-Ist Ihr Hund bissig? | Does your dog bite? | سگتان گاز می‌گیرد؟
-Darf ich den Hund streicheln? | May I stroke the dog? | می‌توانم سگ را نوازش کنم؟
-Unser Kater schläft den ganzen Tag. | Our tomcat sleeps all day. | گربه‌ی نرمان تمام روز می‌خوابد.
-Sie haart gerade ganz furchtbar. | She's shedding terribly at the moment. | این روزها بدجوری مو می‌ریزد.
-Der Hund bellt, sobald es klingelt. | The dog barks as soon as the bell rings. | سگ تا زنگ می‌خورد پارس می‌کند.
-Die Katze hat mich gekratzt. | The cat scratched me. | گربه چنگم زد.
-Wer kümmert sich im Urlaub um die Tiere? | Who'll look after the animals while we're on holiday? | در سفر چه کسی از حیوان‌ها مراقبت می‌کند؟
-Sind Haustiere in der Wohnung erlaubt? | Are pets allowed in the flat? | نگه داشتن حیوان خانگی در آپارتمان مجاز است؟
-Er frisst seit gestern nichts mehr. | He hasn't eaten anything since yesterday. | از دیروز لب به غذا نزده.
-Ich glaube, sie hat Flöhe. | I think she's got fleas. | فکر کنم کک دارد.
-Wir müssen dringend zum Tierarzt. | We need to get to the vet urgently. | باید فوری ببریمش دامپزشک.
-Der Hund gehorcht aufs Wort. | The dog obeys every command. | سگ حرف‌شنوی کامل دارد.
-Ich bin gegen Katzenhaare allergisch. | I'm allergic to cat hair. | به موی گربه حساسیت دارم.
-Die Hühner laufen bei uns frei herum. | Our hens roam freely. | مرغ‌های ما آزاد می‌گردند.
-Der Hahn kräht schon vor Sonnenaufgang. | The cockerel crows before sunrise. | خروس پیش از طلوع آفتاب می‌خواند.
-Ist der Hund gechippt und versichert? | Is the dog microchipped and insured? | سگ میکروچیپ و بیمه دارد؟
-Ein Hund braucht viel Auslauf. | A dog needs plenty of exercise. | سگ به تحرک زیادی نیاز دارد.
-Das Pferd scheut vor lauten Geräuschen. | The horse shies at loud noises. | اسب از صدای بلند رم می‌کند.
-Wir haben den Hund einschläfern lassen müssen. | We had to have the dog put down. | مجبور شدیم سگ را خلاص کنیم.
-Sie ist ein richtiger Familienhund. | She's a real family dog. | سگ خانوادگی تمام‌عیاری است.
+# Tiere | Animals
+## Wildtiere | Wild Animals
+das Raubtier | the predator | حیوان درنده
+das Säugetier | the mammal | پستاندار
+der Hirsch | the stag | گوزن
+der Igel | the hedgehog | جوجه‌تیغی
+das Rudel | the pack | دسته‌ی گرگ‌ها
+die Wildnis | the wilderness | طبیعت بکر
+auf Beutejagd gehen | to go hunting for prey | به شکار طعمه رفتن
+einem Tier auflauern | to lie in wait for an animal | در کمین حیوانی نشستن
+die Zähne fletschen | to bare your teeth | دندان نشان دادن
+Winterschlaf halten | to hibernate | به خواب زمستانی رفتن
+in freier Wildbahn leben | to live in the wild | در طبیعت آزاد زندگی کردن
+Spuren hinterlassen | to leave tracks | ردپا به جا گذاشتن
+ein verletztes Tier melden | to report an injured animal | حیوان زخمی را گزارش دادن
+Wild aufschrecken | to startle game | حیوانات وحشی را رم دادن
+die Flucht ergreifen | to take flight | پا به فرار گذاشتن
+sich totstellen | to play dead | خود را به مردن زدن
+ein Revier verteidigen | to defend a territory | از قلمرو دفاع کردن
+Hunger wie ein Bär haben | to be hungry enough to eat a horse | مثل گرگ گرسنه بودن
+sich in die Höhle des Löwen wagen | to venture into the lion's den | پا در لانه‌ی شیر گذاشتن
+ein schlauer Fuchs | a sly old fox | آدم زرنگ و آب‌زیرکاه
+Mit den Wölfen heulen. | To run with the pack. | همرنگ جماعت شدن.
+wie ein Elefant im Porzellanladen | like a bull in a china shop | ناشیانه و خراب‌کارانه
+Nachts kommen die Füchse bis in die Vorstadt. | At night the foxes come right into the suburbs. | شب‌ها روباه‌ها تا حومه‌ی شهر می‌آیند.
+Giraffen fressen Blätter von hohen Bäumen. | Giraffes eat leaves from tall trees. | زرافه‌ها برگ درخت‌های بلند را می‌خورند.
+Der Gepard ist unglaublich schnell. | The cheetah is incredibly fast. | یوزپلنگ سرعت باورنکردنی دارد.
+Der Asiatische Gepard lebt fast nur noch im Iran. | The Asiatic cheetah now survives almost only in Iran. | یوزپلنگ آسیایی تقریباً فقط در ایران باقی مانده.
+Wilderer jagen Nashörner wegen ihres Horns. | Poachers hunt rhinos for their horns. | شکارچیان غیرمجاز کرگدن‌ها را به‌خاطر شاخشان شکار می‌کنند.
+Affen sind erstaunlich lernfähig. | Monkeys are amazingly quick to learn. | میمون‌ها توانایی یادگیری شگفت‌انگیزی دارند.
+Ein Eisbär kann stundenlang schwimmen. | A polar bear can swim for hours. | خرس قطبی می‌تواند ساعت‌ها شنا کند.
+Sind Wölfe für Menschen gefährlich? | Are wolves dangerous to people? | گرگ‌ها برای انسان خطرناک‌اند؟
+Das Kamel kommt tagelang ohne Wasser aus. | A camel can go for days without water. | شتر چند روز بدون آب دوام می‌آورد.
+Die Hirsche werfen jedes Jahr ihr Geweih ab. | Stags shed their antlers every year. | گوزن‌ها هر سال شاخشان را می‌اندازند.
+Ein Dachs hat unseren Garten umgegraben. | A badger has dug up our garden. | یک گورکن باغچه‌مان را زیرورو کرده.
+Am Straßenschild wird vor Wildwechsel gewarnt. | The road sign warns of animals crossing. | تابلوی جاده از عبور حیوانات وحشی هشدار می‌دهد.
+Waschbären plündern gern Mülltonnen. | Raccoons love raiding bins. | راکون‌ها عاشق زیرورو کردن سطل زباله‌اند.
+Die Jungtiere bleiben lange bei der Mutter. | The young stay with their mother for a long time. | بچه‌ها مدت زیادی پیش مادرشان می‌مانند.
+Känguru-Babys wachsen im Beutel heran. | Baby kangaroos grow up in the pouch. | بچه‌کانگوروها در کیسه بزرگ می‌شوند.
+Fledermäuse sind die einzigen Säugetiere, die aktiv fliegen. | Bats are the only mammals capable of true flight. | خفاش تنها پستانداری است که واقعاً پرواز می‌کند.
+der Dachs | the badger | گورکن
+der Waschbär | the raccoon | راکون
+die Fledermaus | the bat | خفاش

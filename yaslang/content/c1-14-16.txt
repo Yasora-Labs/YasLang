@@ -1,5 +1,6 @@
 # Programmieren | Programming
 ## Algorithmen & Datenstrukturen | Algorithms & Data Structures
+das Pferd von hinten aufzäumen | to put the cart before the horse | کار را از ته شروع کردن
 die Laufzeitkomplexität | time complexity | پیچیدگی زمانی
 das Sortierverfahren | sorting method | روش مرتب‌سازی
 die binäre Suche | binary search | جست‌وجوی دودویی
@@ -30,5 +31,4 @@ Die Rekursion läuft in einen Stapelüberlauf. | The recursion ends in a stack o
 Für dieses Problem gibt es keine effiziente Lösung. | There's no efficient solution for this problem. | برای این مسئله راه‌حل کارآمدی وجود ندارد.
 Wahrscheinlich reicht eine grobe Näherung. | A rough approximation will probably do. | احتمالاً یک تقریب کلی کافی است.
 der springende Punkt | the crux of the matter | نکتهٔ اصلی
-Schritt für Schritt vorgehen | to proceed step by step | قدم‌به‌قدم پیش رفتن
 eine harte Nuss knacken | to crack a tough nut | گره سختی را باز کردن

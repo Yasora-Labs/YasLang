@@ -1,52 +1,24 @@
 # Reisen & Verkehr | Travel & Transport
-## Flughafen & Fliegen | Airport & Flying
-die Bordkarte | the boarding pass | کارت پرواز
-das Handgepäck | hand luggage | بار دستی
-das Aufgabegepäck | checked luggage | بار تحویلی
-die Gepäckausgabe | baggage reclaim | محل تحویل بار
-das Förderband | the carousel | نوار نقاله
-die Sicherheitskontrolle | the security check | بازرسی امنیتی
-der Abflugsteig | the departure gate | گیت خروج
-die Abflughalle | the departure hall | سالن پرواز
-die Ankunftshalle | the arrivals hall | سالن ورود
-die Zwischenlandung | the stopover | توقف میان‌راهی
-der Direktflug | the direct flight | پرواز مستقیم
-der Flugbegleiter | the flight attendant | مهماندار
-online einchecken | to check in online | آنلاین کارت پرواز گرفتن
-den Koffer aufgeben | to check in your suitcase | چمدان را تحویل دادن
-durch die Sicherheitskontrolle gehen | to go through security | از بازرسی امنیتی رد شدن
-am Gate warten | to wait at the gate | دم گیت منتظر ماندن
-an Bord gehen | to board | سوار هواپیما شدن
-in den Flugmodus schalten | to switch to flight mode | گوشی را روی حالت پرواز گذاشتن
-pünktlich abheben | to take off on time | سر وقت بلند شدن
-sanft aufsetzen | to touch down gently | نرم روی باند نشستن
-den Start abbrechen | to abort the take-off | برخاستن را متوقف کردن
-in Turbulenzen geraten | to hit turbulence | گرفتار تکان‌های شدید شدن
-den Flug umbuchen | to rebook the flight | پرواز را تغییر دادن
-einen Flug annullieren | to cancel a flight | پرواز را لغو کردن
-für das Übergepäck zahlen | to pay for excess baggage | هزینه‌ی اضافه‌بار دادن
-den Anschlussflug erreichen | to make the connecting flight | به پرواز بعدی رسیدن
-Guten Flug! | Have a good flight! | سفر به‌خیر!
-Der Flug geht in aller Herrgottsfrühe. | The flight leaves at an ungodly hour. | پرواز کله‌ی سحر است.
-Darf ich Ihren Pass und das Ticket sehen? | May I see your passport and ticket? | می‌شود گذرنامه و بلیتتان را ببینم؟
-Bitte legen Sie den Laptop in eine separate Wanne. | Please put your laptop in a separate tray. | لطفاً لپ‌تاپ را در سینی جدا بگذارید.
-Ihr Koffer ist drei Kilo zu schwer. | Your case is three kilos over. | چمدانتان سه کیلو اضافه دارد.
-Letzter Aufruf für den Flug nach Lissabon. | Last call for the flight to Lisbon. | آخرین اعلان برای پرواز لیسبون.
-Wegen dichten Nebels kann nicht gelandet werden. | It's impossible to land because of thick fog. | به‌خاطر مه غلیظ امکان فرود نیست.
-Möchten Sie lieber Hähnchen oder Pasta? | Would you prefer chicken or pasta? | مرغ میل دارید یا پاستا؟
-Könnten wir die Plätze tauschen? | Could we swap seats? | می‌شود جایمان را عوض کنیم؟
-Wo muss ich für den Anschlussflug hin? | Where do I go for my connecting flight? | برای پرواز بعدی کجا بروم؟
-Mein Koffer ist nicht angekommen. | My suitcase hasn't arrived. | چمدانم نرسیده.
-Wohin schicken Sie den Koffer nach? | Where will you send the suitcase on to? | چمدان را کجا برایم می‌فرستید؟
-Ich habe meinen Anschluss verpasst, was nun? | I've missed my connection, what now? | پرواز بعدی‌ام را از دست دادم، حالا چه کنم؟
-Ich hätte gern einen Platz am Notausgang. | I'd like an emergency exit seat. | یک صندلی کنار درِ اضطراری می‌خواهم.
-Das Baby hat den ganzen Flug geschrien. | The baby screamed the whole flight. | بچه تمام مسیر گریه کرد.
-Wir kreisen noch, die Landebahn ist belegt. | We're still circling; the runway's occupied. | هنوز داریم دور می‌زنیم، باند اشغال است.
-Am Flughafen kostet ein Wasser ein Vermögen. | A bottle of water costs a fortune at the airport. | در فرودگاه یک بطری آب کلی قیمت دارد.
-Ich mache mich lieber früh auf den Weg. | I'd rather set off early. | ترجیح می‌دهم زود راه بیفتم.
-Die Fluggesellschaft hat die Buchung storniert. | The airline cancelled the booking. | شرکت هواپیمایی رزرو را باطل کرده.
-Ohne Sitzplatzreservierung sitzen wir womöglich getrennt. | Without seat reservations we may end up apart. | اگر صندلی رزرو نکنیم شاید جدا از هم بیفتیم.
-Nach der Landung klatschen manche immer noch. | Some people still clap after landing. | بعضی‌ها هنوز بعد از فرود دست می‌زنند.
-Der Zubringerbus bringt uns zum Flieger. | The shuttle bus takes us to the plane. | اتوبوس داخل فرودگاه ما را تا هواپیما می‌برد.
-Die Tickets sind gerade spottbillig. | Tickets are dirt cheap right now. | الان بلیت‌ها مفت است.
-Der Flieger war bis auf den letzten Platz besetzt. | The plane was full to the last seat. | هواپیما یک صندلی خالی هم نداشت.
+## Hotel & Unterkunft | Hotel & Lodging
+das Zweibettzimmer | the twin room | اتاق دوتخته‌ی جدا
+die Pension | the guesthouse | مهمان‌سرا
+der Mehrbettraum | the dormitory | اتاق چندتخته
+die Halbpension | half board | اقامت با دو وعده غذا
+die Vollpension | full board | اقامت با سه وعده غذا
+das Frühstücksbuffet | the breakfast buffet | بوفه‌ی صبحانه
+an der Rezeption einchecken | to check in at reception | در پذیرش ثبت ورود کردن
+sich beim Empfang beschweren | to complain at the front desk | در پذیرش شکایت کردن
+eine Nacht dranhängen | to add on a night | یک شب دیگر هم ماندن
+ein Upgrade bekommen | to get an upgrade | ارتقای اتاق گرفتن
+den Weckdienst bestellen | to request a wake-up call | سرویس بیدارباش خواستن
+kein Auge zutun | not to sleep a wink | پلک روی هم نگذاشتن
+wie ein Murmeltier schlafen | to sleep like a log | مثل خرس خوابیدن
+Hier lässt es sich aushalten. | One could get used to this. | اینجا بد نمی‌گذرد.
+Das Zimmer geht zur Straße raus. | The room faces the street. | اتاق رو به خیابان است.
+Die Wände sind dünn wie Papier. | The walls are paper-thin. | دیوارها مثل کاغذ نازک‌اند.
+Das Bett ist viel zu durchgelegen. | The mattress sags far too much. | تشک تخت حسابی فرو رفته.
+Es wurde zweimal abgebucht. | I've been charged twice. | دو بار از حسابم برداشت شده.
+Ich hätte gern eine Quittung für die Firma. | I'd like a receipt for my company. | یک رسید برای شرکت می‌خواهم.
+Die Endreinigung kostet extra. | The final cleaning costs extra. | نظافت پایانی هزینه‌ی جدا دارد.
+Die Gastgeberin hat uns herzlich empfangen. | Our host gave us a warm welcome. | میزبان با گرمی از ما استقبال کرد.
+Im Schrank fehlen Kleiderbügel. | There are no hangers in the wardrobe. | در کمد چوب‌لباسی نیست.

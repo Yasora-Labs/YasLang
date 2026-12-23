@@ -25,11 +25,9 @@ eine Gutschrift ausstellen | to issue a credit note | اعتبار خرید صا
 das Vertrauen zurückgewinnen | to win back trust | اعتماد را دوباره به دست آوردن
 Einwände entkräften | to overcome objections | ایرادهای مشتری را برطرف کردن
 Der Kunde ist König. | The customer is always right. | همیشه حق با مشتری است.
-jemandem etwas aufschwatzen | to talk someone into buying something | چیزی را به کسی قالب کردن
 den Nerv der Kunden treffen | to strike a chord with customers | دقیقاً دست روی خواستهٔ مشتری گذاشتن
 weggehen wie warme Semmeln | to sell like hot cakes | مثل نان داغ فروش رفتن
 ein Verkaufstalent sein | to be a born salesperson | ذاتاً فروشنده بودن
-Klinken putzen | to go from door to door | در به در دنبال مشتری رفتن
 jemanden um den Finger wickeln | to wrap someone round your little finger | کسی را رام خود کردن
 Verkaufen Sie mir diesen Kugelschreiber! | Sell me this pen! | این خودکار را به من بفروشید!
 Wozu brauchen Sie ihn denn vor allem? | What do you mainly need it for? | بیشتر برای چه کاری لازمش دارید؟
@@ -51,3 +49,4 @@ Stammkunden liegen mir besonders am Herzen. | Regular customers are especially i
 die Zielgruppe | the target group | گروه هدف
 die Kundenzufriedenheit | customer satisfaction | رضایت مشتری
 Kann ich sonst noch etwas für Sie tun? | Is there anything else I can do for you? | کار دیگری هست که برایتان انجام دهم؟
+Verkaufen Sie mir diesen Stift. | Sell me this pen. | این خودکار را به من بفروشید.

@@ -3,47 +3,21 @@
 die Zubereitung | the preparation | طرز تهیه
 die Garzeit | the cooking time | زمان پخت
 die Prise | the pinch | یک سرانگشت
-der Esslöffel | the tablespoon | قاشق غذاخوری
-der Teelöffel | the teaspoon | قاشق چای‌خوری
 die Messerspitze | the knife tip | سر چاقو
-die Einbrenne | the roux | رو (آرد تفت‌داده)
 der Sud | the cooking liquid | آب پخت
 die Marinade | the marinade | مواد مزه‌دار کردن
 die Füllung | the filling | مواد داخل غذا
-die Beilage | the side dish | مخلفات کنار غذا
-die Vorspeise | the starter | پیش‌غذا
 Wasser zum Kochen bringen | to bring water to the boil | آب را به جوش آوردن
 auf kleiner Flamme köcheln lassen | to let it simmer on a low heat | با شعلهٔ کم ملایم پختن
-mit Brühe ablöschen | to deglaze with stock | ته قابلمه را با آب گوشت حل کردن
-gut umrühren | to stir well | خوب هم زدن
 etwas abschmecken | to season to taste | چشیدن و مزه را تنظیم کردن
 etwas über Nacht ziehen lassen | to leave something to marinate overnight | چیزی را شب تا صبح خواباندن
 nach Gefühl kochen | to cook by instinct | چشمی آشپزی کردن
 ein Rezept abwandeln | to adapt a recipe | دستور پخت را تغییر دادن
 den Teller anrichten | to plate up | غذا را در بشقاب چیدن
 Das brennt gleich an! | That's about to burn! | الان ته می‌گیرد!
-Mir ist das Essen total missraten. | The meal turned out a total disaster. | غذایم حسابی خراب شد.
-Ich habe das aus dem Ärmel geschüttelt. | I just whipped that up. | سرپایی سرهمش کردم.
-Das schmeckt wie bei Muttern. | It tastes just like mum's cooking. | مزهٔ دستپخت مامان را می‌دهد.
-Das ist ein gefundenes Fressen. | That's a real gift. | عجب لقمهٔ چرب و نرمی!
-Jetzt haben wir die Suppe auszulöffeln. | Now we have to face the consequences. | حالا باید تاوانش را بدهیم.
-Wie lange muss das noch köcheln? | How much longer does this need to simmer? | این چقدر دیگر باید بجوشد؟
-Hast du schon Salz drangemacht? | Have you added salt yet? | نمک زدی؟
 Misch das Mehl erst mit etwas kaltem Wasser an. | Mix the flour with a little cold water first. | اول آرد را با کمی آب سرد حل کن.
-Rühr ständig um, damit nichts ansetzt. | Keep stirring so nothing sticks. | مدام هم بزن تا ته نگیرد.
 Stich mal rein, ob die Kartoffeln gar sind. | Poke them to see if the potatoes are done. | چنگال بزن ببین سیب‌زمینی پخته.
 Hast du die Menge nach Augenmaß genommen? | Did you just eyeball the amount? | مقدارش را چشمی ریختی؟
-Kochst du heute oder ich? | Are you cooking today, or am I? | امروز تو می‌پزی یا من؟
-Kannst du mir beim Schnippeln helfen? | Can you help me with the chopping? | کمکم می‌کنی خرد کنم؟
-Sonst wird der Knoblauch bitter. | Otherwise the garlic turns bitter. | وگرنه سیر تلخ می‌شود.
-Ich habe zu viel Chili erwischt. | I've put in too much chilli. | فلفلش زیادی شد.
-Man kann die Butter durch Öl ersetzen. | You can use oil instead of butter. | می‌شود به جای کره روغن ریخت.
-Am nächsten Tag schmeckt es sogar noch besser. | It tastes even better the next day. | روز بعد حتی خوشمزه‌تر هم می‌شود.
-Ich koche immer gleich für zwei Tage. | I always cook for two days at once. | همیشه یک‌جا برای دو روز می‌پزم.
-Die Anleitung war leider total ungenau. | Sadly the instructions were really vague. | متأسفانه دستورالعمل اصلاً دقیق نبود.
-Wo hast du so gut kochen gelernt? | Where did you learn to cook so well? | از کجا این‌قدر خوب آشپزی یاد گرفتی؟
-Ohne Frühstück bin ich zu nichts zu gebrauchen. | I'm useless without breakfast. | بدون صبحانه از من هیچ کاری برنمی‌آید.
-Sag Bescheid, wenn das Wasser kocht. | Let me know when the water boils. | آب که جوش آمد خبرم کن.
 Reis ausquellen lassen | to let the rice absorb the water | گذاشتن تا برنج دم بکشد
 den Fisch in Mehl wenden | to coat the fish in flour | ماهی را در آرد غلتاندن
 Teig dünn ausrollen für die Teigtaschen | to roll out thin dough for dumplings | خمیر نازک برای پیراشکی پهن کردن

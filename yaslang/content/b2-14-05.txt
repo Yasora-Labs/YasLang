@@ -25,12 +25,9 @@ asynchrone Methoden verwenden | to use asynchronous methods | از متدهای 
 eine Eigenschaft schreibschützen | to make a property read-only | یک ویژگی را فقط‌خواندنی کردن
 die Projektmappe neu erstellen | to rebuild the solution | سولوشن را دوباره بیلد کردن
 das A und O | the be-all and end-all | اصلِ کار
-aus einem Guss sein | to be all of a piece | یک‌دست و هماهنگ بودن
 Ordnung ist das halbe Leben. | Tidiness is half the battle. | نظم نصف کار است.
 im Handumdrehen | in no time | در یک چشم‌به‌هم‌زدن
-Das ist doch Jacke wie Hose. | It's six of one and half a dozen of the other. | چه فرقی می‌کند، هر دو یکی است.
 alles unter einem Dach haben | to have everything under one roof | همه‌چیز را یک‌جا داشتن
-Finger weg davon! | Hands off that! | به آن دست نزن!
 C# gehört zum .NET-Ökosystem von Microsoft. | C# is part of Microsoft's .NET ecosystem. | سی‌شارپ بخشی از اکوسیستم .NET مایکروسافت است.
 Modernes .NET läuft auch unter Linux und macOS. | Modern .NET also runs on Linux and macOS. | نسخه‌های جدید .NET روی لینوکس و مک هم اجرا می‌شوند.
 Visual Studio schlägt mir die Korrektur gleich vor. | Visual Studio suggests the fix straight away. | ویژوال استودیو همان‌جا اصلاحش را پیشنهاد می‌دهد.

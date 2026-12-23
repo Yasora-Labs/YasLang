@@ -1,54 +1,31 @@
 # Sport & Fitness | Sport & Fitness
 ## Sport schauen & Fans | Watching Sport & Fans
 der Anhänger | the supporter | هوادار
-das Stadion | the stadium | ورزشگاه
 die Fankurve | the fans' end | جایگاه هواداران پرشور
-die Eintrittskarte | the match ticket | بلیت ورودی
-das Trikot | the team shirt | پیراهن تیم
-die Liveübertragung | the live broadcast | پخش زنده
 der Kommentator | the commentator | گزارشگر
 die Zeitlupe | the slow-motion replay | صحنه‌ی آهسته
 der Erzrivale | the arch-rival | رقیب دیرینه
-die Siegesfeier | the victory celebration | جشن پیروزی
 der Fanschal | the supporter's scarf | شال هواداری
-eine Mannschaft anfeuern | to cheer a team on | تیم را تشویق کردن
 die Daumen drücken | to keep your fingers crossed | برای موفقیت کسی دعا کردن
-ein Spiel live verfolgen | to follow a match live | بازی را زنده دنبال کردن
-ins Stadion gehen | to go to the stadium | به ورزشگاه رفتن
 beim Public Viewing zuschauen | to watch at a public screening | بازی را روی پرده‌ی بزرگ عمومی تماشا کردن
 eine Wette abschließen | to place a bet | شرط بستن
 Fangesänge anstimmen | to strike up chants | شعار تیم را سر دادن
-die Fahne schwenken | to wave the flag | پرچم تکان دادن
 den Schiedsrichter auspfeifen | to boo the referee | داور را هو کردن
 vor dem Fernseher mitfiebern | to watch on edge in front of the TV | پای تلویزیون با هیجان تماشا کردن
-ausverkauft sein | to be sold out | تمام شدن همه‌ی بلیت‌ها
-einen Rekord aufstellen | to set a record | رکورد ثبت کردن
-eine Medaille holen | to win a medal | مدال آوردن
 Die Stimmung kocht. | The atmosphere is electric. | جو ورزشگاه داغ داغ است.
 aus dem Häuschen sein | to be beside yourself with excitement | از خوشحالی سر از پا نشناختن
 mit Leib und Seele Fan sein | to be a fan heart and soul | با جان و دل طرفدار بودن
-Das war der absolute Wahnsinn! | That was absolutely incredible! | اصلاً غوغا بود!
 Die haben total versagt. | They completely blew it. | افتضاح بازی کردند.
 ein Zitterspiel sein | to be a nail-biter | بازیِ نفس‌گیری بودن
 Totale Fehlentscheidung! | What a terrible call! | عجب اشتباه داوری‌ای!
 das Handtuch noch nicht werfen | to not give up hope yet | هنوز ناامید نشدن
 Wir haben Blut und Wasser geschwitzt. | We were sweating bullets. | جانمان به لب رسید.
-Welchen Verein unterstützt du? | Which club do you support? | طرفدار کدام باشگاهی؟
-Wann wird das Endspiel übertragen? | When is the final being broadcast? | فینال کی پخش می‌شود؟
 Auf welchem Sender läuft das Rennen? | Which channel is the race on? | مسابقه از کدام شبکه پخش می‌شود؟
-Hast du noch eine Karte für Samstag? | Have you got a spare ticket for Saturday? | برای شنبه بلیت اضافه داری؟
-Nach dem Sieg gab es ein Hupkonzert in der ganzen Stadt. | After the win, car horns sounded all over town. | بعد از برد، صدای بوق ماشین‌ها همه‌ی شهر را برداشت.
 Gewalt hat beim Sport nichts zu suchen. | Violence has no place in sport. | خشونت در ورزش جایی ندارد.
 Ich schaue mir lieber nur die Zusammenfassung an. | I'd rather just watch the highlights. | ترجیح می‌دهم فقط خلاصه‌ی بازی را ببینم.
-Verrat mir bloß nicht das Ergebnis! | Whatever you do, don't tell me the result! | مبادا نتیجه را لو بدهی!
 Die Ränge waren halb leer. | The stands were half empty. | سکوها نیمه‌خالی بودند.
 Gegen Doping wird inzwischen streng kontrolliert. | Testing for doping is now strict. | امروزه دوپینگ سخت‌گیرانه کنترل می‌شود.
 Wer ist dieses Jahr Favorit? | Who's the favourite this year? | امسال شانس اول قهرمانی کیست؟
 der Außenseiter | the underdog | تیم کم‌شانس
-der Pokal | the cup | جام
-die Weltmeisterschaft | the world championship | مسابقات قهرمانی جهان
-die Olympischen Spiele | the Olympic Games | بازی‌های المپیک
-das Autogramm | the autograph | امضای یادگاری
-mit der Niederlage hadern | to struggle to accept the defeat | با شکست کنار نیامدن
 La Ola machen | to do the Mexican wave | موج مکزیکی راه انداختن
 Egal wie es ausgeht, wir stehen hinter euch. | Whatever happens, we're behind you. | هر نتیجه‌ای که بشود، پشتتان هستیم.

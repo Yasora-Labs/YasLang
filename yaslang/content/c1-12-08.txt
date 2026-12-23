@@ -1,5 +1,7 @@
 # Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
 ## Interview: Ingenieurwesen | Interview: Engineering
+das Lastenheft | the customer requirements specification | سند خواسته‌های کارفرما
+Hand und Fuß haben | to make solid sense | اساس و منطق درست داشتن
 die Konstruktionszeichnung | engineering drawing | نقشهٔ فنی طراحی
 die Belastungsprüfung | load test | آزمون بارگذاری
 die Werkstoffkunde | materials science | علم مواد

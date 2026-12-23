@@ -1,20 +1,15 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Polizei | Police
 die Streife | the patrol | گشت پلیس
-der Diebstahl | the theft | سرقت
-der Einbruch | the break-in | دستبرد به خانه
 der Taschendieb | the pickpocket | جیب‌بر
-der Zeuge | the witness | شاهد
 der Verdächtige | the suspect | مظنون
 die Anzeige | the police report | شکایت‌نامه
 das Bußgeld | the fine | جریمه‌ی نقدی
 die Verkehrskontrolle | the traffic check | ایست بازرسی راهنمایی
 Anzeige erstatten | to report to the police | شکایت ثبت کردن
-die Polizei verständigen | to call the police | پلیس را خبر کردن
 eine Aussage machen | to give a statement | اظهارات خود را دادن
 den Täter beschreiben | to describe the offender | مشخصات مجرم را دادن
 die Personalien aufnehmen | to take down someone's details | مشخصات فردی را ثبت کردن
-jemanden festnehmen | to arrest someone | کسی را بازداشت کردن
 Spuren sichern | to secure evidence | آثار جرم را جمع‌آوری کردن
 nach jemandem fahnden | to search for a wanted person | در تعقیب کسی بودن
 ein Verbrechen aufklären | to solve a crime | پرده از جرمی برداشتن
@@ -22,25 +17,18 @@ einen Strafzettel bekommen | to get a ticket | برگه‌ی جریمه گرفت
 unter Alkoholeinfluss stehen | to be under the influence of alcohol | تحت تأثیر الکل بودن
 die Aussage verweigern | to refuse to testify | از دادن اظهارات خودداری کردن
 die Bullen | the cops | آژان‌ها
-Er hat Dreck am Stecken. | He has something to hide. | یک ریگی به کفشش است.
 Die haben ihn hopsgenommen. | They've nabbed him. | گرفتندش.
 Er hat sich aus dem Staub gemacht. | He made himself scarce. | زد به چاک.
 Lass die Finger davon. | Keep your hands off it. | دورش را خط بکش.
-Mir wurde die Geldbörse geklaut. | Someone nicked my purse. | کیف پولم را زدند.
-Haben Sie etwas Verdächtiges gesehen? | Did you see anything suspicious? | چیز مشکوکی دیدید؟
-Es ging alles blitzschnell. | It all happened in a flash. | همه چیز در یک چشم به هم زدن اتفاق افتاد.
-Er trug eine dunkle Jacke. | He was wearing a dark jacket. | کاپشن تیره پوشیده بود.
-Ihre Papiere, bitte. | Your papers, please. | مدارکتان لطفاً.
 Bin ich verpflichtet, das zu beantworten? | Am I obliged to answer that? | مجبورم به این جواب بدهم؟
 Ich möchte zuerst mit einem Anwalt sprechen. | I'd like to speak to a lawyer first. | اول می‌خواهم با وکیل صحبت کنم.
-Ich brauche einen Dolmetscher. | I need an interpreter. | مترجم لازم دارم.
-Bitte rufen Sie einen Krankenwagen. | Please call an ambulance. | لطفاً آمبولانس خبر کنید.
-Jemand folgt mir seit einer Weile. | Someone has been following me for a while. | مدتی است یکی دنبالم می‌آید.
 Die Tür wurde aufgebrochen. | The door was forced open. | در را شکسته‌اند.
-Ich habe den Unfall gesehen. | I saw the accident. | من تصادف را دیدم.
 Die Ermittlungen wurden eingestellt. | The investigation has been dropped. | تحقیقات متوقف شد.
 Für die Versicherung brauche ich das Aktenzeichen. | I need the case number for the insurance. | برای بیمه شماره‌ی پرونده لازم دارم.
 Nachts ist es hier nicht besonders sicher. | It's not particularly safe here at night. | اینجا شب‌ها چندان امن نیست.
-Jemand hat mein Auto zerkratzt. | Somebody has scratched my car. | یکی روی ماشینم خط انداخته.
-Die Nachbarn haben wegen Lärm die Polizei geholt. | The neighbours called the police about the noise. | همسایه‌ها به‌خاطر سروصدا پلیس آوردند.
-Wo ist das nächste Fundbüro? | Where's the nearest lost property office? | نزدیک‌ترین دفتر اشیای گمشده کجاست؟
+den Diebstahl zur Anzeige bringen | to report the theft | سرقت را به پلیس گزارش دادن
+jemanden auf frischer Tat ertappen | to catch someone red-handed | کسی را حین ارتکاب جرم گرفتن
+Können Sie den Täter beschreiben? | Can you describe the offender? | می‌توانید مشخصات مجرم را بگویید؟
+eine Vermisstenanzeige aufgeben | to file a missing person report | مفقود شدن کسی را به پلیس اطلاع دادن
+Die Aussagen der Zeugen widersprechen sich. | The witnesses' statements contradict each other. | اظهارات شاهدان با هم تناقض دارد.
+Der Vorfall wird derzeit untersucht. | The incident is currently under investigation. | ماجرا در حال بررسی است.

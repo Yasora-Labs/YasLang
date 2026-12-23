@@ -1,0 +1,7 @@
+# Programmieren | Programming
+## Android & Mobile | Android & Mobile
+kein Netz haben | to have no signal | آنتن نداشتن
+Kann man die App auch ohne Internet nutzen? | Can you use the app without an internet connection too? | بدون اینترنت هم می‌شود از اپ استفاده کرد؟
+Bitte aktualisiere die App auf die neueste Version. | Please update the app to the latest version. | لطفاً اپ را به آخرین نسخه به‌روز کن.
+den Bildschirm sperren | to lock the screen | صفحه‌ی گوشی را قفل کردن
+Mein Handy ist für diese App zu alt. | My phone is too old for this app. | گوشی من برای این اپ زیادی قدیمی است.

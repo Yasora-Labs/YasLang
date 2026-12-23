@@ -1,5 +1,7 @@
 # Berufe & Branchen | Professions & Industries
 ## Gastronomie & Hotellerie | Hospitality Work
+In der Küche brennt die Hütte. | The kitchen is under huge pressure. | آشپزخانه در هول‌وولای شدیدی است.
+Er hat die Zeche geprellt. | He left without paying. | پول نداده در رفت.
 das Gastgewerbe | hospitality industry | صنف هتل و رستوران
 die Küchenbrigade | kitchen brigade | تیم سلسله‌مراتبی آشپزخانه
 der Küchenchef | head chef | سرآشپز

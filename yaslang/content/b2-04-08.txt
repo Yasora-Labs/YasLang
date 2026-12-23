@@ -1,18 +1,10 @@
 # Wohnen & Haushalt | Home & Household
 ## Haustiere | Pets
-der Welpe | the puppy | توله‌سگ
-das Kätzchen | the kitten | بچه‌گربه
 der Mischling | the crossbreed | سگ دورگه
 der Stubentiger | the house cat | پیشیِ خانگی
 das Meerschweinchen | the guinea pig | خوکچه‌ی هندی
-der Hamster | the hamster | همستر
-das Kaninchen | the rabbit | خرگوش
 der Wellensittich | the budgie | مرغ عشق
-die Schildkröte | the tortoise | لاک‌پشت
-das Aquarium | the aquarium | آکواریوم
-der Tierarzt | the vet | دام‌پزشک
 das Tierheim | the animal shelter | پناهگاه حیوانات
-Gassi gehen | to take the dog for a walk | سگ را برای قدم زدن بیرون بردن
 den Napf auffüllen | to fill up the bowl | ظرف غذا را پر کردن
 den Käfig ausmisten | to muck out the cage | قفس را تمیز کردن
 den Hund anleinen | to put the dog on a lead | قلاده‌ی سگ را بستن
@@ -21,29 +13,43 @@ ein Tier aus dem Tierheim adoptieren | to adopt an animal from a shelter | حی�
 ein Tier einschläfern lassen | to have an animal put down | حیوان را با تزریق خلاص کردن
 den Hund chippen lassen | to have the dog microchipped | به سگ ریزتراشه زدن
 mit dem Schwanz wedeln | to wag its tail | دم تکان دادن
-auf Schritt und Tritt folgen | to follow everywhere | قدم‌به‌قدم دنبال آدم رفتن
 sich zusammenrollen | to curl up | گلوله شدن و خوابیدن
 sein Revier markieren | to mark its territory | قلمروش را علامت گذاشتن
 stubenrein werden | to become house-trained | یاد گرفتن که خانه را کثیف نکند
 Haare verlieren | to shed hair | موریزی داشتن
-Darf ich ihn streicheln? | May I stroke him? | می‌شود نازش کنم؟
-Welche Rasse ist das? | What breed is that? | چه نژادی است؟
-Wie alt ist Ihre Katze? | How old is your cat? | گربه‌تان چند سالش است؟
-Haben Sie meine Katze gesehen? | Have you seen my cat? | گربه‌ی من را ندیده‌اید؟
-Unser Kater ist seit gestern verschwunden. | Our tomcat has been missing since yesterday. | گربه‌ی نرمان از دیروز گم شده.
-Er frisst seit zwei Tagen nichts. | He hasn't eaten for two days. | دو روز است چیزی نخورده.
-Sie hat sich die Pfote verletzt. | She's hurt her paw. | پنجه‌اش زخمی شده.
-Er hat sich mehrmals übergeben. | He's been sick several times. | چند بار بالا آورده.
-Wann ist die nächste Impfung fällig? | When is the next jab due? | واکسن بعدی کی است؟
-Schokolade ist für Hunde giftig. | Chocolate is poisonous to dogs. | شکلات برای سگ سمی است.
-Lass den Hund nie im heißen Auto. | Never leave a dog in a hot car. | هیچ‌وقت سگ را در ماشین داغ نگذار.
-Er bellt jeden an, der klingelt. | He barks at anyone who rings the bell. | به هر کس زنگ بزند پارس می‌کند.
 Sie hat das Sofa zerkratzt. | She's scratched the sofa to bits. | کاناپه را چنگ انداخته و خراب کرده.
 Pfui, lass das liegen! | No, leave it! | نکن، ولش کن!
 Komm bei Fuß! | Heel! | بیا کنار پام!
-Er gehört einfach zur Familie. | He's simply one of the family. | دیگر عضو خانواده است.
-Ich habe eine Tierhaarallergie. | I'm allergic to animal hair. | به موی حیوانات حساسیت دارم.
 Er ist ein richtiger Angsthase. | He's a real scaredy-cat. | خیلی ترسوست.
-Mein Hund ist lammfromm. | My dog is as gentle as a lamb. | سگم مثل بره رام است.
-Bitte nicht füttern, er ist auf Diät. | Please don't feed him, he's on a diet. | لطفاً چیزی بهش ندهید، رژیم دارد.
 Die Katze hat uns als Personal eingestellt. | The cat has hired us as its staff. | گربه ما را خدمتکار خودش کرده.
+das Nutztier | the farm animal | حیوان اهلی پرورشی
+die Leine | the lead | بند قلاده
+das Katzenklo reinigen | to clean the litter tray | خاک گربه را تمیز کردن
+ein Haustier halten | to keep a pet | حیوان خانگی نگه داشتن
+den Hund an die Leine nehmen | to put the dog on the lead | بند قلادهٔ سگ را بستن
+den Hund erziehen | to train the dog | سگ را تربیت کردن
+ein Tier impfen lassen | to have an animal vaccinated | به حیوان واکسن زدن
+eine Katze kastrieren lassen | to have a cat neutered | گربه را عقیم کردن
+Schafe scheren | to shear sheep | پشم گوسفند را چیدن
+Junge bekommen | to have young | بچه زاییدن
+Das ist alles für die Katz. | It's all for nothing. | همه‌اش بی‌فایده است.
+wie Hund und Katze sein | to fight like cat and dog | مثل سگ و گربه بودن
+das schwarze Schaf | the black sheep | وصله‌ی ناجور
+Die dümmsten Bauern ernten die dicksten Kartoffeln. | Fortune favours fools. | شانس درِ خانه‌ی نادان‌ها را می‌زند.
+Ist Ihr Hund bissig? | Does your dog bite? | سگتان گاز می‌گیرد؟
+Sie haart gerade ganz furchtbar. | She's shedding terribly at the moment. | این روزها بدجوری مو می‌ریزد.
+Ich glaube, sie hat Flöhe. | I think she's got fleas. | فکر کنم کک دارد.
+Der Hund gehorcht aufs Wort. | The dog obeys every command. | سگ حرف‌شنوی کامل دارد.
+Die Hühner laufen bei uns frei herum. | Our hens roam freely. | مرغ‌های ما آزاد می‌گردند.
+Der Hahn kräht schon vor Sonnenaufgang. | The cockerel crows before sunrise. | خروس پیش از طلوع آفتاب می‌خواند.
+Ist der Hund gechippt und versichert? | Is the dog microchipped and insured? | سگ میکروچیپ و بیمه دارد؟
+Ein Hund braucht viel Auslauf. | A dog needs plenty of exercise. | سگ به تحرک زیادی نیاز دارد.
+Das Pferd scheut vor lauten Geräuschen. | The horse shies at loud noises. | اسب از صدای بلند رم می‌کند.
+Wir haben den Hund einschläfern lassen müssen. | We had to have the dog put down. | مجبور شدیم سگ را خلاص کنیم.
+Sie ist ein richtiger Familienhund. | She's a real family dog. | سگ خانوادگی تمام‌عیاری است.
+das Fohlen | the foal | کره‌اسب
+der Ziegenbock | the billy goat | بز نر
+das Küken | the chick | جوجه
+die Pute | the turkey hen | بوقلمون ماده
+Die Schafe weiden auf dem Deich. | The sheep are grazing on the dyke. | گوسفندها روی خاکریز می‌چرند.
+das Ferkel | the piglet | بچه‌خوک

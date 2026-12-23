@@ -1,0 +1,25 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Supermarkt | Supermarket
+das Verfallsdatum | the expiry date | تاریخ انقضا
+den Einkaufswagen zurückstellen | to return the trolley | چرخ خرید را سر جایش گذاشتن
+sich an der Kasse anstellen | to queue at the checkout | در صف صندوق ایستادن
+nach Feierabend einkaufen gehen | to go shopping after work | بعد از کار خرید رفتن
+schlecht werden | to go off | خراب شدن
+den Kassenzettel überprüfen | to check the receipt | قبض خرید را بررسی کردن
+auf Plastik verzichten | to avoid plastic | از پلاستیک استفاده نکردن
+ein Schnäppchen machen | to get a bargain | جنسی را مفت خریدن
+Das ist gerade im Sonderangebot. | That's on special offer right now. | این الان حراج خورده.
+Das kostet ja ein Vermögen. | That costs a fortune. | این که یک دنیا پول می‌شود.
+Das ist sein Geld nicht wert. | It isn't worth the money. | به پولش نمی‌ارزد.
+In welchem Gang stehen die Gewürze? | Which aisle are the spices in? | ادویه‌ها در کدام راهرو هستند؟
+Wann bekommen Sie die nächste Lieferung? | When is your next delivery? | محموله‌ی بعدی کی می‌رسد؟
+Darf ich kurz vor? Ich habe nur ein Teil. | May I go ahead? I've only got one item. | می‌شود جلو بروم؟ فقط یک قلم دارم.
+Sammeln Sie Treuepunkte? | Do you collect loyalty points? | امتیاز وفاداری جمع می‌کنید؟
+Die Packung ist leider aufgerissen. | I'm afraid the packet is torn open. | متأسفانه بسته پاره شده.
+Schneiden Sie mir das bitte in dünne Scheiben. | Please slice that thinly for me. | لطفاً این را نازک ببرید.
+Enthält das Nüsse? | Does this contain nuts? | این آجیل دارد؟
+Schreib bitte Spülmittel mit auf. | Please put washing-up liquid on the list too. | مایع ظرف‌شویی را هم بنویس.
+Bitte beachten Sie unsere geänderten Öffnungszeiten. | Please note our new opening hours. | لطفاً به تغییر ساعت کاری ما توجه کنید.
+Nimm den mit dem längsten Datum. | Take the one with the latest date. | آن را بردار که تاریخش دیرتر است.
+Kannst du beim Tragen mit anpacken? | Can you give me a hand carrying this? | در بردنشان کمکم می‌کنی؟
+Haben Sie noch Kartons zum Mitnehmen? | Do you have any boxes I could take? | کارتن اضافی دارید ببرم؟

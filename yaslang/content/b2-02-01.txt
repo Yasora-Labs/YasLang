@@ -1,13 +1,10 @@
 # Umgangssprache | Colloquial Language
 ## Alltagsfloskeln | Everyday Fillers
-das Füllwort | the filler word | تکیه‌کلام پرکننده
 die Redensart | the set expression | اصطلاح رایج
 der Tonfall | the tone of voice | لحن
 die Modalpartikel | the modal particle | ادات وجهی
-die Angewohnheit | the habit | عادت
 die Gesprächspause | the lull in the conversation | مکث در گفتگو
 das Kopfnicken | the nod | تکان دادن سر به نشانه‌ی تأیید
-die Höflichkeitsformel | the polite formula | عبارت مؤدبانه
 der Sprachgebrauch | usage | کاربرد زبان
 die Umschreibung | the roundabout way of saying it | بیان غیرمستقیم
 nach Worten suchen | to search for words | دنبال کلمه گشتن
@@ -17,34 +14,25 @@ etwas auf den Punkt bringen | to sum something up precisely | جان کلام ر
 sich kurz fassen | to keep it brief | خلاصه گفتن
 weit ausholen | to go into a long preamble | از سیر تا پیاز گفتن
 eine Bemerkung fallen lassen | to drop a remark | حرفی پراندن
-etwas beiläufig erwähnen | to mention something in passing | چیزی را گذرا گفتن
-einen Gedanken zu Ende führen | to finish a thought | فکری را تا آخر گفتن
 den Faden wieder aufnehmen | to pick up the thread again | رشته‌ی کلام را دوباره گرفتن
 auf etwas zurückkommen | to come back to something | به موضوعی برگشتن
 jemandem das Wort erteilen | to give someone the floor | به کسی نوبت صحبت دادن
 ein Gespräch abwürgen | to shut a conversation down | گفتگو را نیمه‌کاره قطع کردن
-sich räuspern | to clear your throat | سینه صاف کردن
 Na ja. | Oh well. | خب دیگر.
-Weißt du was? | You know what? | می‌دانی چیه؟
-Na, dann. | Right then. | خب پس.
 Ist halt so. | That's just how it is. | همین است که هست.
 Ach was! | Oh, come off it! | برو بابا!
-Na, siehst du! | There you go! | دیدی گفتم!
 Sei's drum. | Never mind. | بی‌خیالش.
-Es liegt mir auf der Zunge. | It's on the tip of my tongue. | نوک زبانم است.
-Wie soll ich das sagen? | How shall I put it? | چطور بگویم؟
 Stell dir das mal vor! | Just imagine that! | فکرش را بکن!
-Apropos Urlaub, habt ihr schon gebucht? | Speaking of holidays, have you booked yet? | حرف تعطیلات شد، جا رزرو کرده‌اید؟
-Kann man so oder so sehen. | You can see it either way. | هر دو جورش را می‌شود دید.
 Wenn du mich fragst, lohnt sich das nicht. | If you ask me, it's not worth it. | اگر از من بپرسی، نمی‌ارزد.
 Lange Rede, kurzer Sinn: Wir bleiben hier. | Long story short: we're staying here. | خلاصه‌ی کلام: ما همین‌جا می‌مانیم.
-Ach, du weißt schon. | Oh, you know. | خودت که می‌دانی.
 Man lebt. | Still alive and kicking. | ای، نفسی می‌آید.
 Nicht, dass ich wüsste. | Not that I know of. | تا جایی که من خبر دارم، نه.
 Gesagt, getan. | No sooner said than done. | گفتن همان و انجام دادن همان.
 Genau genommen war das gestern. | Strictly speaking, that was yesterday. | دقیقش را بخواهی دیروز بود.
-Jetzt mal im Ernst. | Seriously now. | حالا جدی.
-Ähm, wie war noch mal die Frage? | Um, what was the question again? | اِم، سؤال چی بود؟
-Das sagt man halt so. | It's just something people say. | همین‌طوری می‌گویند دیگر.
 Nun ja, das ist Ansichtssache. | Well, that's a matter of opinion. | خب، این سلیقه‌ای است.
-Moment mal. | Hang on a minute. | یک لحظه صبر کن.
+ohnehin | anyway, in any case | به هر صورت
+Wie soll ich sagen? | How shall I put it? | چطور بگویم؟
+Das versteht sich von selbst. | That goes without saying. | این که دیگر گفتن ندارد.
+Halt mal die Luft an! | Hold your horses! | دندان روی جگر بگذار!
+Ich meine ja nur. | I'm just saying. | همین‌طوری گفتم.
+Wie auch immer. | Whatever the case. | حالا هر چی.

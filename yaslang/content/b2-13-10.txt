@@ -12,30 +12,24 @@ Getränke nachschenken | to top up drinks | نوشیدنی دوباره ریخت
 eine Schicht tauschen | to swap a shift | شیفت را عوض کردن
 ein Büfett aufbauen | to set up a buffet | بوفه چیدن
 auf Sonderwünsche eingehen | to meet special requests | به درخواست‌های ویژه رسیدگی کردن
-das Geschirr spülen | to wash the dishes | ظرف شستن
-In der Küche brennt die Hütte. | The kitchen is under huge pressure. | آشپزخانه در هول‌وولای شدیدی است.
 Der Gast will Extrawurst. | The guest wants special treatment. | مهمان تافته‌ی جدابافته می‌خواهد.
 Ich habe mir die Füße platt gelaufen. | I've been run off my feet. | از بس راه رفتم پاهایم از کار افتاد.
 Der geht aufs Haus. | This one's on the house. | این یکی مهمان ما.
-Zahlen wir getrennt oder zusammen? | Are we paying separately or together? | جدا حساب کنیم یا با هم؟
-Er hat die Zeche geprellt. | He left without paying. | پول نداده در رفت.
 Heute war tote Hose. | It was dead today. | امروز پرنده پر نمی‌زد.
 Hals- und Beinbruch für die erste Schicht! | Good luck with your first shift! | برای اولین شیفتت موفق باشی!
-Haben Sie schon gewählt? | Are you ready to order? | انتخاب کرده‌اید؟
-Darf es noch etwas sein? | Would you like anything else? | چیز دیگری میل دارید؟
-Ich bringe Ihnen sofort die Karte. | I'll bring you the menu straight away. | همین الان منو را می‌آورم.
-Enthält das Gericht Nüsse? | Does the dish contain nuts? | این غذا آجیل دارد؟
-Der Tisch am Fenster ist leider schon vergeben. | I'm afraid the window table is already taken. | متأسفانه میز کنار پنجره رزرو شده.
-Auf welchen Namen haben Sie reserviert? | What name is the booking under? | به چه اسمی رزرو کرده‌اید؟
-Das Frühstück gibt es bis halb elf. | Breakfast is served until half past ten. | صبحانه تا ساعت ده و نیم سرو می‌شود.
-Bitte räumen Sie das Zimmer bis elf Uhr. | Please vacate the room by eleven. | لطفاً اتاق را تا ساعت یازده تحویل دهید.
-Soll ich Ihnen ein Taxi rufen? | Shall I call you a taxi? | برایتان تاکسی خبر کنم؟
-Die Suppe ist leider kalt. | I'm afraid the soup is cold. | متأسفانه سوپ سرد است.
 Wir sind bis auf das letzte Bett belegt. | We're completely booked up. | یک تخت خالی هم نداریم.
 Wann dürfen wir Ihr Zimmer reinigen? | When may we clean your room? | کی می‌توانیم اتاقتان را نظافت کنیم؟
-Der Koch ist krank geworden. | The chef has fallen ill. | سرآشپز مریض شده.
 Bitte vor Arbeitsbeginn die Hände desinfizieren. | Please disinfect your hands before starting work. | لطفاً قبل از شروع کار دست‌ها را ضدعفونی کنید.
-Am Wochenende arbeite ich in einer Bar. | At weekends I work in a bar. | آخر هفته‌ها در یک بار کار می‌کنم.
 Die Kasse stimmt heute nicht. | The till doesn't balance today. | امروز صندوق جور درنمی‌آید.
 Das Haus ist in der Hochsaison ausgebucht. | The hotel is fully booked in high season. | هتل در فصل شلوغ جا ندارد.
 Ich übernehme die Terrasse. | I'll take the terrace. | تراس با من.
+die Spätschicht | the late shift | شیفت عصر
+die Zimmerbelegung | the room occupancy | میزان اشغال اتاق‌ها
+die Vorbereitungsarbeiten in der Küche | the kitchen prep work | کارهای آماده‌سازی آشپزخانه
+eine Bestellung aufnehmen | to take an order | سفارش گرفتن
+Gäste einchecken | to check guests in | پذیرش مهمانان را انجام دادن
+das Zimmer herrichten | to make up the room | اتاق را آماده کردن
+Der Laden ist heute brechend voll. | The place is absolutely packed today. | امروز رستوران جای سوزن انداختن ندارد.
+Tisch sieben wartet schon ewig aufs Essen. | Table seven has been waiting ages for their food. | میز هفت خیلی وقت است منتظر غذاست.
+Wir sind für heute Abend restlos ausgebucht. | We're fully booked for this evening. | امشب همه‌ی جاها رزرو شده است.
+Hat jemand am Tisch eine Unverträglichkeit? | Does anyone at the table have a food intolerance? | کسی سر این میز به غذایی حساسیت دارد؟

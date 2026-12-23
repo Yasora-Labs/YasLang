@@ -27,7 +27,6 @@ regelmäßig Sicherungen anlegen | to take regular backups | مرتب پشتیب
 den Ausfall überbrücken | to fail over | هنگام قطعی روی سیستم جایگزین رفتن
 Umgebungen angleichen | to align environments | محیط‌ها را یکسان کردن
 Bereitschaft haben | to be on call | آماده‌باش بودن
-aus den Federn klingeln | to drag someone out of bed with a call | کسی را با زنگ از خواب بیدار کردن
 wie von Geisterhand | as if by magic | انگار خودبه‌خود
 in Rauch aufgehen | to go up in smoke | دود شدن و به هوا رفتن
 alle Eier in einen Korb legen | to put all your eggs in one basket | همه‌ی تخم‌مرغ‌ها را در یک سبد گذاشتن
@@ -52,3 +51,5 @@ Die Entwickler betreiben ihre Dienste selbst. | The developers run their own ser
 die Serverless-Funktion | the serverless function | تابع بدون‌سرور
 den Dienst hochverfügbar machen | to make the service highly available | سرویس را همیشه در دسترس کردن
 Die Nachtschicht hat den Ausfall sofort bemerkt. | The night shift noticed the outage straight away. | شیفت شب بلافاصله متوجه قطعی شد.
+Ein Alarm um drei Uhr nachts ist kein Spaß. | An alert at three in the morning is no fun. | هشدار ساعت سه بامداد شوخی نیست.
+rund um die Uhr | around the clock | شبانه‌روزی

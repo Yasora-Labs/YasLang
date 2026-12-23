@@ -1,5 +1,8 @@
 # IT, KI & SAP | IT, AI & SAP
 ## Künstliche Intelligenz | Artificial Intelligence
+Die Kirche sollte man im Dorf lassen. | Let's not get carried away. | نباید شلوغش کنیم.
+aus der Luft gegriffen sein | to be completely made up | از خود درآوردی بودن
+das Blaue vom Himmel versprechen | to promise the earth | وعده‌ی سرخرمن دادن
 die Trainingsdaten | training data | داده‌های آموزشی
 das Vortraining | pre-training | پیش‌آموزش
 die Feinabstimmung | fine-tuning | تنظیم دقیق
@@ -23,7 +26,6 @@ einen Menschen in der Schleife halten | to keep a human in the loop | انسان
 Die Antwort klingt überzeugend, ist aber frei erfunden. | The answer sounds convincing but is completely made up. | پاسخ قانع‌کننده است ولی کاملاً ساختگی.
 Das Modell ist nur so gut wie seine Daten. | The model is only as good as its data. | مدل فقط به خوبی داده‌هایش است.
 Manche befürchten den Verlust ganzer Berufsbilder. | Some fear the loss of entire professions. | بعضی‌ها از حذف کامل بعضی شغل‌ها نگرانند.
-Die Technik entwickelt sich rasant. | The technology is developing at breakneck speed. | این فناوری با سرعتی سرسام‌آور پیش می‌رود.
 Wer haftet, wenn die KI falsch liegt? | Who is liable if the AI is wrong? | اگر هوش مصنوعی اشتباه کند، مسئول کیست؟
 Der Mensch behält das letzte Wort. | Humans keep the final say. | حرف آخر با انسان است.
 Die Grenzen zwischen echt und künstlich verschwimmen. | The lines between real and artificial are blurring. | مرز واقعی و ساختگی دارد محو می‌شود.

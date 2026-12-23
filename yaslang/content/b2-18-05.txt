@@ -1,11 +1,8 @@
 # Diskutieren & Vortragen | Discussing & Presenting
 ## Satzbausteine | Sentence Patterns
 der Aspekt | the aspect | جنبه
-der Gesichtspunkt | the point of consideration | ملاحظه
-das Beispiel | the example | مثال
 der Gegensatz | the contrast | تضاد
 der Zweck | the purpose | هدف
-die Regel | the rule | قاعده
 der Zusammenhang | the context | ارتباط و زمینه
 die Hinsicht | the respect | لحاظ
 in Bezug auf | with regard to | در رابطه با
@@ -19,19 +16,12 @@ abgesehen von | apart from | صرف‌نظر از
 im Rahmen von | as part of | در چارچوبِ
 mithilfe von | with the help of | به کمکِ
 zum einen, zum anderen | firstly, and secondly | از یک طرف، از طرف دیگر
-einerseits, andererseits | on the one hand, on the other | از سویی، از سوی دیگر
 nicht nur, sondern auch | not only, but also | نه‌تنها، بلکه
 weder noch | neither nor | نه این و نه آن
 so gesehen | looked at that way | از این دید
-wie gesagt | as I said | همان‌طور که گفتم
-Wie dem auch sei. | Be that as it may. | هر چه که باشد.
 Von wegen! | No way! | عمراً!
-nach wie vor | still, as before | کماکان
-ab und zu | now and then | هرازگاهی
 Es liegt auf der Hand, dass wir sparen müssen. | It's obvious that we have to save money. | معلوم است که باید صرفه‌جویی کنیم.
 Es kommt darauf an, wie man es betrachtet. | It depends on how you look at it. | بستگی دارد چطور به آن نگاه کنی.
-Es geht nicht darum, wer recht hat. | It isn't about who's right. | مسئله این نیست که حق با کیست.
-Je mehr man übt, desto sicherer wird man. | The more you practise, the more confident you become. | هر چه بیشتر تمرین کنی، مسلط‌تر می‌شوی.
 Sowohl der Preis als auch die Qualität stimmen. | Both the price and the quality are right. | هم قیمتش خوب است و هم کیفیتش.
 Anstatt zu klagen, sollten wir handeln. | Instead of complaining, we should act. | به‌جای گله کردن، باید اقدام کنیم.
 Ohne dich zu fragen, hätte ich nie zugesagt. | I'd never have agreed without asking you. | بدون اینکه از تو بپرسم، هرگز قبول نمی‌کردم.
@@ -40,10 +30,10 @@ Ich habe nichts dagegen, dass ihr mitkommt. | I don't mind you coming along. | �
 Es ist höchste Zeit, dass sich etwas ändert. | It's high time something changed. | دیگر وقتش رسیده که چیزی عوض شود.
 Vorausgesetzt, das Wetter spielt mit, fahren wir ans Meer. | Provided the weather plays along, we'll drive to the sea. | به شرط اینکه هوا خوب باشد، می‌رویم دریا.
 Soviel ich weiß, ist das Büro geschlossen. | As far as I know, the office is closed. | تا جایی که می‌دانم، دفتر بسته است.
-Das heißt aber noch lange nicht, dass wir aufgeben. | That by no means implies we're giving up. | این اصلاً معنی‌اش این نیست که کنار می‌کشیم.
 Hätte ich das früher gewusst, wäre ich geblieben. | Had I known that sooner, I'd have stayed. | اگر زودتر این را می‌دانستم، می‌ماندم.
-Er kam, ohne sich anzumelden. | He came without letting anyone know. | بی‌خبر آمد.
 Statt dass er hilft, sitzt er nur herum. | Rather than helping, he just sits around. | به‌جای اینکه کمک کند، فقط بیکار می‌نشیند.
 Umso besser, dann sparen wir uns den Weg. | All the better, that saves us the trip. | چه بهتر، پس دیگر لازم نیست برویم.
-Damit du Bescheid weißt: Morgen komme ich später. | Just so you know, I'll be late tomorrow. | در جریان باشی: فردا دیرتر می‌آیم.
 Kaum waren wir draußen, fing es an zu regnen. | No sooner were we outside than it started to rain. | تا پایمان به بیرون رسید، باران گرفت.
+Es kommt ganz darauf an, ob er Zeit hat. | It all depends on whether he has time. | همه‌چیز بستگی دارد که وقت داشته باشد یا نه.
+Anstatt zu jammern, sollten wir handeln. | Instead of moaning, we should act. | به جای غر زدن باید کاری بکنیم.
+Kaum war ich draußen, fing es an zu regnen. | No sooner was I outside than it started to rain. | تا پایم را بیرون گذاشتم باران گرفت.

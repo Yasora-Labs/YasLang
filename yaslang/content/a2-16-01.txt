@@ -1,0 +1,11 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Anmeldung & Ämter | Registration & Public Offices
+das Formular | the form | فرم
+Ich möchte mich anmelden. | I'd like to register my address. | می‌خواهم نشانی‌ام را ثبت کنم.
+Wie lange dauert die Bearbeitung? | How long does processing take? | رسیدگی چقدر طول می‌کشد؟
+Wo muss ich unterschreiben? | Where do I have to sign? | کجا را باید امضا کنم؟
+Kann ich das auch online erledigen? | Can I do that online as well? | این کار را آنلاین هم می‌شود انجام داد؟
+Bitte ziehen Sie eine Nummer. | Please take a number. | لطفاً نوبت بگیرید.
+Könnten Sie mir das bitte erklären? | Could you please explain that to me? | می‌شود لطفاً این را برایم توضیح دهید؟
+Ich bin vor zwei Wochen umgezogen. | I moved two weeks ago. | دو هفته پیش اسباب‌کشی کردم.
+Ich brauche Hilfe beim Ausfüllen. | I need help filling this in. | برای پر کردنش کمک لازم دارم.

@@ -1,5 +1,10 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Verträge & Rechte | Contracts & Rights
+einen Vertrag anfechten | to contest a contract | اعتبار قرارداد را زیر سؤال بردن
+Das Urteil ist noch nicht rechtskräftig. | The ruling isn't final yet. | رأی هنوز قطعی نشده.
+Im Zweifel für den Angeklagten. | The accused gets the benefit of the doubt. | در موارد تردید به نفع متهم حکم می‌شود.
+Alle Änderungen bedürfen der Schriftform. | All amendments must be in writing. | هر تغییری باید کتبی باشد.
+Die Forderung ist längst verjährt. | The claim became time-barred long ago. | این طلب مدت‌هاست مشمول مرور زمان شده.
 die Sittenwidrigkeit | immorality under contract law | مغایرت با اخلاق حسنه
 die Nichtigkeit | nullity | بطلان
 die Anfechtung | contesting of a contract | درخواست ابطال
@@ -23,4 +28,3 @@ im Zweifel zugunsten des Verbrauchers | in case of doubt in the consumer's favou
 unter Vorbehalt | with reservation of rights | با حفظ حقوق
 Mündliche Absprachen sind ebenfalls bindend. | Verbal agreements are binding too. | توافق‌های شفاهی هم الزام‌آورند.
 Darauf hast du einen Rechtsanspruch. | You have a legal entitlement to that. | از نظر قانونی حقت است.
-Lies das lieber zweimal, bevor du unterschreibst. | Better read that twice before you sign. | قبل از امضا بهتر است دو بار بخوانی‌اش.

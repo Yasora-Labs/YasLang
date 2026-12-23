@@ -1,18 +1,11 @@
 # Einkaufen & Dienstleistungen | Shopping & Services
 ## Online-Shopping | Online Shopping
-der Warenkorb | the shopping basket | سبد خرید
 die Sendungsverfolgung | the parcel tracking | رهگیری مرسوله
 die Sendungsnummer | the tracking number | کد رهگیری مرسوله
-die Lieferadresse | the delivery address | نشانی تحویل
 die Rechnungsadresse | the billing address | نشانی صورت‌حساب
 der Versandhandel | the mail-order business | فروش پستی
-die Versandkosten | the shipping costs | هزینه‌ی ارسال
-die Lieferzeit | the delivery time | زمان تحویل
 die Paketstation | the parcel locker | صندوق خودکار دریافت بسته
-der Paketbote | the parcel courier | مأمور تحویل بسته
 das Kundenkonto | the customer account | حساب کاربری مشتری
-das Passwort | the password | رمز عبور
-eine Bestellung aufgeben | to place an order | سفارش ثبت کردن
 in den Warenkorb legen | to add to the basket | به سبد خرید اضافه کردن
 zur Kasse gehen | to go to checkout | به مرحله‌ی پرداخت رفتن
 als Gast bestellen | to order as a guest | به‌عنوان مهمان سفارش دادن
@@ -20,32 +13,15 @@ ein Konto anlegen | to set up an account | حساب کاربری ساختن
 sein Passwort zurücksetzen | to reset your password | رمز عبور را بازنشانی کردن
 den Newsletter abbestellen | to unsubscribe from the newsletter | اشتراک خبرنامه را لغو کردن
 nach Preis sortieren | to sort by price | بر اساس قیمت مرتب کردن
-eine Bewertung abgeben | to leave a review | نظر ثبت کردن
-auf die Lieferung warten | to wait for the delivery | منتظر رسیدن بسته ماندن
-ein Paket entgegennehmen | to accept a parcel | بسته را تحویل گرفتن
-auf den Kauf klicken | to click to buy | دکمه‌ی خرید را زدن
 sich die Lieferung sparen | to save on delivery | از هزینه‌ی ارسال خلاص شدن
 auf einen Betrug hereinfallen | to fall for a scam | گول کلاهبرداری را خوردن
 Die Seite ist schon wieder abgestürzt. | The site has crashed again. | سایت باز از کار افتاد.
-Da habe ich die Katze im Sack gekauft. | I bought a pig in a poke. | ندیده و نشناخته خریدم.
 Das sieht mir nach Abzocke aus. | That looks like a rip-off to me. | به نظرم کلاهبرداری است.
 Die Finger würde ich davon lassen. | I'd steer well clear of it. | من که دورش را خط می‌کشم.
-Das war ein Griff ins Klo. | That was a complete dud. | تیرمان بدجور به سنگ خورد.
 Die Bewertungen sind doch gekauft. | Those reviews are obviously paid for. | این نظرها که معلوم است پولی است.
 Jetzt heißt es abwarten und Tee trinken. | Now we just have to wait and see. | حالا باید صبر کرد و دید.
 Die lassen sich ewig Zeit. | They're taking forever. | عین خیالشان نیست، کلی طول می‌دهند.
 Das hat sich von selbst erledigt. | It sorted itself out. | خودبه‌خود حل شد.
-Wann kommt mein Paket an? | When will my parcel arrive? | بسته‌ام کی می‌رسد؟
-Laut App wurde es schon zugestellt. | According to the app it's already been delivered. | طبق اپلیکیشن، تحویل داده شده.
-Ihr Paket liegt beim Nachbarn. | Your parcel is with your neighbour. | بسته‌تان پیش همسایه است.
-Sie können das Paket ab morgen abholen. | You can collect the parcel from tomorrow. | از فردا می‌توانید بسته را تحویل بگیرید.
-In der Lieferung fehlt ein Teil. | One item is missing from the delivery. | یک قلم در بسته نیست.
 Der Artikel ist derzeit nicht lieferbar. | The item is currently unavailable. | این کالا فعلاً قابل ارسال نیست.
 Kunden, die das kauften, kauften auch Folgendes. | Customers who bought this also bought these. | خریداران این کالا این‌ها را هم خریده‌اند.
-Bitte bestätigen Sie Ihre E-Mail-Adresse. | Please confirm your email address. | لطفاً نشانی ایمیل خود را تأیید کنید.
-Bitte wählen Sie eine Zahlungsart. | Please choose a payment method. | لطفاً روش پرداخت را انتخاب کنید.
-Der Code funktioniert bei mir nicht. | The code doesn't work for me. | این کد تخفیف برای من کار نمی‌کند.
-Kann ich die Adresse noch ändern? | Can I still change the address? | هنوز می‌توانم نشانی را عوض کنم؟
 Mein Postfach quillt vor Werbung über. | My inbox is overflowing with adverts. | صندوق ایمیلم پر از تبلیغ شده.
-Hast du den Verkäufer überprüft? | Have you checked out the seller? | فروشنده را بررسی کرده‌ای؟
-Ich habe das Paket beim Kiosk abgeholt. | I picked the parcel up from the kiosk. | بسته را از دکه تحویل گرفتم.

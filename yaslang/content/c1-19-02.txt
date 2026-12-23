@@ -1,5 +1,8 @@
 # Gesellschaft & Welt | Society & World
 ## Politik | Politics
+auf Stimmenfang gehen | to go vote-catching | دنبال جمع کردن رأی رفتن
+ein politisches Tauziehen | a political tug-of-war | کشمکش سیاسی
+die Vetternwirtschaft | cronyism | پارتی‌بازی
 die Rechtsstaatlichkeit | rule of law | حاکمیت قانون
 das Koalitionsabkommen | coalition agreement | توافق‌نامهٔ ائتلاف
 die Sperrklausel | electoral threshold | حدنصاب ورود به مجلس
@@ -27,4 +30,3 @@ Der Vorschlag ist politisch nicht durchsetzbar. | The proposal cannot be pushed 
 Die Regierung steht unter Zugzwang. | The government is under pressure to act. | دولت ناچار است کاری بکند.
 Das war reine Wahlkampfrhetorik. | That was pure campaign rhetoric. | این فقط شعار انتخاباتی بود.
 Die Stimmung im Land ist gekippt. | The mood in the country has turned. | فضای کشور برگشته است.
-Niemand will die Verantwortung übernehmen. | No one wants to take responsibility. | هیچ‌کس نمی‌خواهد مسئولیت را گردن بگیرد.

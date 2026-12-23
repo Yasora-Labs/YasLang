@@ -1,5 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Ingenieurwesen & Fertigung | Engineering & Manufacturing
+Jetzt sind wir aus dem Schneider. | We're off the hook now. | حالا دیگر خیالمان راحت شد.
 die Werkzeugmaschine | machine tool | ماشین ابزار
 die Durchlaufzeit | throughput time | زمان گذر تولید
 der Fertigungsfehler | manufacturing defect | عیب تولیدی

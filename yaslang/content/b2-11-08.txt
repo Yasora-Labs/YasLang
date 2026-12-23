@@ -2,10 +2,7 @@
 ## Verhandeln | Negotiating
 die Verhandlung | the negotiation | مذاکره
 der Verhandlungspartner | the negotiating partner | طرف مذاکره
-das Angebot | the offer | پیشنهاد قیمت
 das Gegenangebot | the counter-offer | پیشنهاد متقابل
-der Spielraum | the room for manoeuvre | جای چانه‌زنی
-die Schmerzgrenze | the absolute limit | آخرین حد قابل‌تحمل
 der Mengenrabatt | the bulk discount | تخفیف عمده
 die Zahlungsfrist | the payment period | مهلت پرداخت
 Verhandlungen aufnehmen | to open negotiations | مذاکرات را آغاز کردن
@@ -17,18 +14,14 @@ auf etwas bestehen | to insist on something | بر چیزی پافشاری کر�
 den Preis drücken | to push the price down | قیمت را پایین کشیدن
 einen Vertrag aushandeln | to negotiate a contract | قراردادی را با مذاکره تنظیم کردن
 die Verhandlungen abbrechen | to break off negotiations | مذاکرات را قطع کردن
-sich Bedenkzeit erbitten | to ask for time to think it over | برای فکر کردن مهلت خواستن
 seine Interessen durchsetzen | to get your interests across | خواسته‌های خود را پیش بردن
 sich über den Tisch ziehen lassen | to get ripped off | کلاه سر کسی رفتن
 hart bleiben | to stand firm | کوتاه نیامدن
 am längeren Hebel sitzen | to have the upper hand | دست بالا را داشتن
-das Blatt wendet sich | the tide is turning | ورق برمی‌گردد
-die Katze im Sack kaufen | to buy a pig in a poke | چیزی را ندیده خریدن
 Hand drauf! | Let's shake on it! | دست بده، قبول!
 Lassen Sie uns eine Lösung finden, die für beide passt. | Let's find a solution that works for both of us. | بیایید راهی پیدا کنیم که برای هر دو طرف خوب باشد.
 Wie weit können Sie uns entgegenkommen? | How far can you meet us? | تا کجا می‌توانید با ما راه بیایید؟
 Das liegt leider über unserem Budget. | I'm afraid that's over our budget. | متأسفانه این از بودجهٔ ما بیشتر است.
-Ist der Preis noch verhandelbar? | Is the price still negotiable? | قیمت هنوز قابل مذاکره است؟
 Da ist noch etwas Luft nach unten. | There's still some room to come down. | هنوز کمی جای کم کردن دارد.
 Unter diesen Bedingungen wären wir einverstanden. | We would agree under these conditions. | با این شرایط موافقیم.
 Das kann ich nicht allein entscheiden. | I can't decide that on my own. | این تصمیم تنها با من نیست.
@@ -44,3 +37,10 @@ Bitte schicken Sie uns das schriftlich zu. | Please send us that in writing. | �
 Ich fürchte, so kommen wir nicht weiter. | I'm afraid we're getting nowhere like this. | متأسفانه این‌طور به جایی نمی‌رسیم.
 Schlafen wir eine Nacht darüber. | Let's sleep on it. | بگذاریم یک شب رویش فکر کنیم.
 Wir sind an einer langfristigen Partnerschaft interessiert. | We're interested in a long-term partnership. | ما به همکاری بلندمدت علاقه‌مندیم.
+der Verhandlungsspielraum | the room for negotiation | جای چانه‌زنی
+auf seiner Forderung beharren | to stick to your demand | روی خواسته‌ی خود پافشاری کردن
+Da ist bei uns die Schmerzgrenze erreicht. | That's as far as we can go. | این دیگر آخرین حدی است که می‌توانیم برویم.
+Unter diesen Bedingungen kommen wir nicht zusammen. | We can't reach agreement on these terms. | با این شرایط به توافق نمی‌رسیم.
+Was müssten wir tun, damit Sie zusagen? | What would it take for you to say yes? | چه کار کنیم که شما موافقت کنید؟
+das letzte Angebot | the final offer | آخرین پیشنهاد
+Beim Preis lässt sich noch etwas machen. | There's still some movement on the price. | روی قیمت هنوز می‌شود کاری کرد.

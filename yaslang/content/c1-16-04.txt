@@ -1,6 +1,5 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Versicherungen | Insurance
-die gesetzliche Krankenkasse | statutory health insurer | صندوق بیمهٔ درمان دولتی
 die Versicherungssumme | sum insured | مبلغ تعهد بیمه
 die Prämie | premium | حق بیمه
 der Selbstbehalt | deductible | فرانشیز

@@ -1,8 +1,6 @@
 # Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
 ## Stellenanzeigen | Job Ads
-die Stellenanzeige | the job advert | آگهی استخدام
 die Stellenbeschreibung | the job description | شرح شغل
-das Anforderungsprofil | the person specification | شرایط مورد نیاز متقاضی
 die Jobbörse | the job portal | سایت کاریابی
 die Vollzeitstelle | the full-time post | شغل تمام‌وقت
 der Minijob | the low-paid part-time job | کار پاره‌وقت کم‌درآمد
@@ -25,7 +23,6 @@ sich initiativ bewerben | to send a speculative application | بدون آگهی 
 sich im Netzwerk umhören | to ask around in your network | از آشنایان پرس‌وجو کردن
 ein attraktives Gesamtpaket bieten | to offer an attractive package | مجموعهٔ مزایای جذابی ارائه دادن
 auf Teamfähigkeit Wert legen | to value teamwork | به کار تیمی اهمیت دادن
-die eierlegende Wollmilchsau suchen | to be looking for a jack of all trades who can do everything | دنبال آدم همه‌فن‌حریف و بی‌نقص بودن
 wie die Faust aufs Auge passen | to be a perfect match | دقیقاً جور بودن
 genau mein Ding sein | to be right up my street | دقیقاً باب میل من بودن
 die Finger von etwas lassen | to steer clear of something | دور چیزی را خط کشیدن
@@ -38,12 +35,10 @@ Gute Deutschkenntnisse sind von Vorteil. | A good command of German is an advant
 Ein Führerschein ist zwingend erforderlich. | A driving licence is essential. | داشتن گواهینامه الزامی است.
 Wir bieten flexible Arbeitszeiten. | We offer flexible working hours. | ساعت کاری منعطف ارائه می‌کنیم.
 Bitte geben Sie Ihre Gehaltsvorstellung an. | Please state your salary expectations. | لطفاً حقوق مورد نظرتان را ذکر کنید.
-Ist die Stelle noch frei? | Is the position still open? | این موقعیت هنوز خالی است؟
 An wen kann ich mich bei Fragen wenden? | Who can I contact with questions? | برای پرسش‌ها به چه کسی مراجعه کنم؟
 Kann man die Stelle auch in Teilzeit ausüben? | Can the job also be done part-time? | این کار به‌صورت پاره‌وقت هم ممکن است؟
 Die Anzeige ist ziemlich vage formuliert. | The advert is rather vaguely worded. | آگهی خیلی مبهم نوشته شده است.
 Ich erfülle nicht alle Kriterien. | I don't meet all the criteria. | همهٔ معیارها را ندارم.
-Versuch es trotzdem! | Give it a try anyway! | با این حال امتحانش کن!
 Die Stelle ist wie für dich gemacht. | The job is tailor-made for you. | این کار انگار برای تو ساخته شده.
 Auf die Anzeige haben sich Hunderte gemeldet. | Hundreds of people responded to the advert. | صدها نفر به آگهی پاسخ داده‌اند.
 Berufseinsteiger sind ausdrücklich willkommen. | Applications from first-time job seekers are expressly welcome. | از تازه‌کارها صریحاً استقبال می‌شود.
@@ -52,3 +47,5 @@ Schick mir doch den Link zur Ausschreibung. | Do send me the link to the vacancy
 Wird Schichtarbeit verlangt? | Is shift work required? | کار شیفتی هم لازم است؟
 Die Firma ist mir noch kein Begriff. | I haven't heard of the company yet. | اسم این شرکت تا حالا به گوشم نخورده.
 Reisebereitschaft wird erwartet. | Willingness to travel is expected. | آمادگی برای سفر کاری انتظار می‌رود.
+die Festanstellung | permanent position | استخدام دائم
+die Teilzeitstelle | part-time post | شغل پاره‌وقت

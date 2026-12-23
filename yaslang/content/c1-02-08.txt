@@ -1,5 +1,14 @@
 # Umgangssprache | Colloquial Language
 ## Witze & Ironie | Jokes & Irony
+der Sarkasmus | sarcasm | طعنه‌ی گزنده
+sich das Lachen verkneifen | to stifle a laugh | جلوی خنده‌ی خود را گرفتن
+jemanden durch den Kakao ziehen | to make fun of someone | کسی را مسخره کردن
+zwischen den Zeilen lesen | to read between the lines | ناگفته‌ها را فهمیدن
+ins Lächerliche ziehen | to turn something into ridicule | چیزی را به سخره گرفتن
+Ihr Humor ist staubtrocken. | Her humour is bone dry. | طنزش خیلی خشک و جدی‌نماست.
+Wer's glaubt, wird selig. | Pull the other one. | آره جان خودت.
+Das war ein Schenkelklopfer. | That was a real knee-slapper. | از آن جوک‌های روده‌برکننده بود.
+Du und pünktlich? Das muss ich im Kalender notieren. | You, on time? I must make a note of that. | تو و سر وقت؟ باید این روز را ثبت کنم.
 der Kalauer | corny pun | جناسِ بی‌مزه
 die Stichelei | dig, teasing remark | متلک
 der Seitenhieb | side swipe | گوشه‌کنایه
@@ -18,7 +27,6 @@ Du hast wohl einen Clown gefrühstückt! | Someone's in a silly mood today! | ا
 Na, du bist mir ja ein Held. | Well, aren't you a fine one. | تو هم که دیگر آخرشی.
 Das hast du ja wieder prima hingekriegt. | Well, you've really outdone yourself. | باز هم گل کاشتی!
 Der Witz ging nach hinten los. | The joke backfired. | شوخی نتیجه‌ی عکس داد.
-Ich hab den Witz nicht kapiert. | I didn't get the joke. | جوک را نگرفتم.
 Ohne Witz jetzt. | No joking now. | جدی می‌گویم.
 Das war ein Schlag unter die Gürtellinie. | That was below the belt. | این دیگر نامردی بود.
 Der hat so einen Bart. | That one's as old as the hills. | این که خیلی قدیمی است.

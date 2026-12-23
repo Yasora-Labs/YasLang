@@ -24,10 +24,8 @@ Vor- und Nachteile abwägen | to weigh up the pros and cons | مزایا و مع
 ein Diagramm skizzieren | to sketch a diagram | یک نمودار طراحی کردن
 den Monolithen schrittweise ablösen | to replace the monolith step by step | معماری یکپارچه را مرحله‌به‌مرحله کنار گذاشتن
 für künftige Anforderungen vorsorgen | to plan for future requirements | برای نیازهای آینده پیش‌بینی کردن
-auf Sand gebaut sein | to be built on sand | پایه‌اش سست بودن
 Weniger ist mehr. | Less is more. | کم ولی باکیفیت بهتر است.
 ein Kartenhaus | a house of cards | خانه‌ی پوشالی
-über das Ziel hinausschießen | to overshoot the mark | زیاده‌روی کردن
 die eierlegende Wollmilchsau | the all-singing, all-dancing solution | چیزی که همه‌کاره باشد و همه‌چیز را یک‌جا داشته باشد
 Spaghetticode | spaghetti code | کد درهم‌وبرهم
 Das rächt sich später. | That'll come back to bite you. | بعداً تاوانش را می‌دهی.

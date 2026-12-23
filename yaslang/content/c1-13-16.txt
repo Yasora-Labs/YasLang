@@ -1,5 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Chemie & Pharma | Chemicals & Pharma
+Jetzt kommt die Nagelprobe. | Now comes the acid test. | حالا وقت امتحان اصلی است.
 der Hilfsstoff | excipient | مادهٔ کمکی
 die Verträglichkeit | tolerability | تحمل‌پذیری
 die Zulassungsbehörde | regulatory authority | سازمان صدور مجوز دارو
@@ -25,7 +26,5 @@ unter Verschluss aufbewahren | to keep under lock and key | در جای قفل�
 Die Studie hat die Erwartungen nicht erfüllt. | The trial did not meet expectations. | این کارآزمایی انتظارات را برآورده نکرد.
 Die Charge wurde wegen Verunreinigungen gesperrt. | The batch was blocked due to contamination. | این سری ساخت به‌خاطر آلودگی متوقف شد.
 Ein Zusammenhang lässt sich nicht ausschließen. | A link cannot be ruled out. | نمی‌توان وجود ارتباط را رد کرد.
-Das Medikament ist rezeptpflichtig. | The medicine is prescription-only. | این دارو فقط با نسخه فروخته می‌شود.
 Die Entwicklung eines neuen Wirkstoffs dauert oft über zehn Jahre. | Developing a new active ingredient often takes over ten years. | ساخت یک مادهٔ مؤثرهٔ جدید اغلب بیش از ده سال طول می‌کشد.
-Die Chemie zwischen den Kollegen stimmt. | The colleagues get on well together. | همکارها با هم خوب می‌جوشند.
 in großem Maßstab | on a large scale | در مقیاس بزرگ

@@ -20,7 +20,6 @@ Reibung im Ablauf verringern | to reduce friction in the flow | اصطکاک م�
 die Bedienung vereinfachen | to simplify operation | کار با آن را ساده کردن
 einen Entwurf überarbeiten | to revise a draft | طرح را بازنگری کردن
 das Augenmerk auf etwas richten | to focus attention on something | توجه را به چیزی معطوف کردن
-Der Nutzer weiß nicht, wo er klicken soll. | The user doesn't know where to click. | کاربر نمی‌داند کجا کلیک کند.
 Gutes Design fällt nicht auf. | Good design goes unnoticed. | طراحی خوب به چشم نمی‌آید.
 Die Befragten fanden den Bestellvorgang umständlich. | Respondents found the ordering process cumbersome. | پاسخ‌دهندگان روند سفارش را دست‌وپاگیر دانستند.
 Das wirkt altbacken. | That looks old-fashioned. | از مد افتاده به نظر می‌رسد.

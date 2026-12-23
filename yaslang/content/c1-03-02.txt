@@ -1,5 +1,21 @@
 # Gefühle & Persönlichkeit | Feelings & Personality
 ## Charakter | Character
+die Hartnäckigkeit | persistence | سماجت
+die Eitelkeit | vanity | خودپسندی
+das Einfühlungsvermögen | empathy | قدرت همدلی
+sich in den Vordergrund drängen | to push yourself into the limelight | خود را جلو انداختن
+sein Licht unter den Scheffel stellen | to hide your light under a bushel | توانایی‌های خود را پنهان کردن
+mit beiden Beinen auf dem Boden stehen | to have your feet firmly on the ground | واقع‌بین بودن
+über seinen eigenen Schatten springen | to overcome your own inhibitions | پا روی عادت خود گذاشتن
+Er ist eine ehrliche Haut. | He's an honest soul. | آدم صاف و ساده‌ای است.
+Sie ist mit allen Wassern gewaschen. | She knows every trick in the book. | هزارتا چم‌وخم بلد است.
+Er hat eine lange Leitung. | He's slow on the uptake. | دوزاری‌اش دیر می‌افتد.
+Er ist ein Fähnchen im Wind. | He changes with every wind. | حزبِ باد است.
+Er ist ein Pfennigfuchser. | He's a penny-pincher. | آدم ناخن‌خشکی است.
+Sie hat Haare auf den Zähnen. | She's a tough customer. | زبانِ تندوتیزی دارد.
+Hinter seiner rauen Schale steckt ein weicher Kern. | Underneath that rough exterior he's a softie. | پشت ظاهر خشنش دل نرمی دارد.
+Seine Unpünktlichkeit ist sprichwörtlich. | His lateness is proverbial. | دیر آمدنش زبانزد است.
+Sie hat eine gewinnende Art. | She has a winning way about her. | رفتار دل‌نشینی دارد.
 die Wesensart | disposition | سرشت
 die Aufrichtigkeit | sincerity | صداقت
 die Verschwiegenheit | discretion | رازداری

@@ -1,0 +1,3 @@
+# Programmieren | Programming
+## Debugging & Fehler | Debugging & Errors
+der Fehler | the error | خطا

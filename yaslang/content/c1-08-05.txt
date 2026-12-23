@@ -1,5 +1,12 @@
 # Gesundheit | Health
 ## Zahnarzt | Dentist
+die Zahnwurzel | the tooth root | ریشه‌ی دندان
+der Zahnnerv | the dental nerve | عصب دندان
+der Zahnbelag | dental plaque | پلاک دندان
+einen Abdruck nehmen | to take an impression | قالب گرفتن از دندان
+den Zahn provisorisch versorgen | to treat a tooth temporarily | دندان را موقت درست کردن
+Den Zahn muss ich dir leider ziehen. | I'm afraid I'll have to burst that bubble. | متأسفانه باید این خیال را از سرت بیرون کنم.
+Er zeigt endlich Zähne. | He's finally showing his teeth. | بالاخره دارد محکم برخورد می‌کند.
 das Zahnfleischbluten | bleeding gums | خونریزیِ لثه
 die Parodontitis | periodontitis | بیماریِ پیشرفته‌ی لثه
 die Zahnreinigung | dental cleaning | جرم‌گیری
@@ -23,7 +30,6 @@ sich die Zähne bleichen lassen | to have one's teeth whitened | دندان‌ه
 Mir ist eine Plombe herausgefallen. | A filling has fallen out. | پرکردگیِ دندانم افتاده.
 Beim Zubeißen zieht es höllisch. | It hurts like hell when I bite down. | وقتی گاز می‌زنم حسابی تیر می‌کشد.
 Meine Backe ist ganz dick. | My cheek is all swollen. | لپم حسابی باد کرده.
-Bitte weit aufmachen. | Open wide, please. | لطفاً دهانتان را کامل باز کنید.
 Einmal ausspülen, bitte. | Rinse, please. | لطفاً دهانتان را بشویید.
 Die Betäubung lässt langsam nach. | The anaesthetic is slowly wearing off. | بی‌حسی کم‌کم دارد می‌رود.
 Zwei Stunden lang bitte nichts essen. | Please don't eat anything for two hours. | تا دو ساعت چیزی نخورید.

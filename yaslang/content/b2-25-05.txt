@@ -17,7 +17,6 @@ sich zur Verfassung bekennen | to commit to the constitution | پایبندی ب
 die Regierung bilden | to form the government | دولت تشکیل دادن
 in die Opposition gehen | to go into opposition | به جناح مخالف پیوستن
 die Würde des Menschen achten | to respect human dignity | کرامت انسان را محترم شمردن
-Steuern zahlen | to pay taxes | مالیات دادن
 die Urkunde überreichen | to present the certificate | گواهی‌نامه را اهدا کردن
 ein Ehrenamt übernehmen | to take on voluntary work | کار داوطلبانه پذیرفتن
 sein Kreuzchen machen | to mark your ballot paper | رأی خود را دادن
@@ -32,10 +31,8 @@ Wer wählt den Bundeskanzler? | Who elects the Federal Chancellor? | چه کسی
 Der Bundestag wird in der Regel alle vier Jahre gewählt. | The Bundestag is normally elected every four years. | مجلس فدرال معمولاً هر چهار سال انتخاب می‌شود.
 Vor dem Gesetz sind alle Menschen gleich. | All people are equal before the law. | همه در برابر قانون برابرند.
 Männer und Frauen sind gleichberechtigt. | Men and women have equal rights. | زن و مرد حقوق برابر دارند.
-Hast du den Test schon bestanden? | Have you passed the test yet? | آزمون را قبول شدی؟
 Man muss mindestens die Hälfte richtig beantworten. | You have to get at least half the answers right. | باید دست‌کم نصف سؤال‌ها را درست جواب بدهی.
 Die Bearbeitung kann über ein Jahr dauern. | Processing can take more than a year. | رسیدگی ممکن است بیش از یک سال طول بکشد.
-Darf ich meinen alten Pass behalten? | Can I keep my old passport? | می‌توانم پاسپورت قبلی‌ام را نگه دارم؟
 Die Religionsausübung ist frei. | People are free to practise their religion. | انجام مناسک دینی آزاد است.
 Die Schulpolitik ist Sache der Länder. | Education policy is a matter for the states. | سیاست آموزشی در اختیار ایالت‌هاست.
 Wer entscheidet, ob ein Gesetz verfassungswidrig ist? | Who decides whether a law is unconstitutional? | چه کسی تشخیص می‌دهد قانونی خلاف قانون اساسی است؟
@@ -44,3 +41,8 @@ die Fünfprozenthürde | the five per cent threshold | حد نصاب پنج در
 der Stimmzettel | the ballot paper | برگه‌ی رأی
 die Loyalitätserklärung | the declaration of loyalty | اعلام وفاداری
 Die Pressefreiheit ist ein Grundrecht. | Freedom of the press is a basic right. | آزادی مطبوعات یک حق بنیادین است.
+die Wahlberechtigten | the electorate | واجدان شرایط رأی
+den Einbürgerungstest bestehen | to pass the citizenship test | در آزمون تابعیت قبول شدن
+Die Würde des Menschen ist unantastbar. | Human dignity is inviolable. | کرامت انسان تعرض‌ناپذیر است.
+Wer wählt den Bundespräsidenten? | Who elects the Federal President? | رئیس‌جمهور فدرال را چه کسی انتخاب می‌کند؟
+die Einbürgerungsurkunde | the certificate of naturalisation | سند تابعیت

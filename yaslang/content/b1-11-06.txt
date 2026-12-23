@@ -1,0 +1,17 @@
+# Arbeit & Büro | Work & Office
+## Videokonferenzen & Homeoffice | Video Calls & Remote Work
+die Videokonferenz | the video conference | ویدیوکنفرانس
+die Webcam | the webcam | وبکم
+die Internetverbindung | the internet connection | اتصال اینترنت
+von zu Hause aus arbeiten | to work from home | از خانه کار کردن
+die Kamera einschalten | to turn the camera on | دوربین را روشن کردن
+eine Einladung verschicken | to send out an invitation | دعوت‌نامه فرستادن
+Du bist noch stumm. | You're still on mute. | هنوز صدایت بسته است.
+Seht ihr meinen Bildschirm? | Can you see my screen? | صفحهٔ من را می‌بینید؟
+Mein WLAN ist heute miserabel. | My Wi-Fi is terrible today. | وای‌فای من امروز افتضاح است.
+Ich schalte die Kamera kurz aus. | I'll turn my camera off for a moment. | دوربین را چند لحظه خاموش می‌کنم.
+Die Firma stellt mir einen Laptop. | The company provides me with a laptop. | شرکت لپ‌تاپ در اختیارم می‌گذارد.
+Lasst uns die Kameras anmachen. | Let's all turn our cameras on. | همه دوربین‌ها را روشن کنیم.
+Siehst du meine Folien schon? | Can you see my slides yet? | اسلایدهایم را می‌بینی؟
+Ich schicke den Link gleich in den Chat. | I'll drop the link in the chat in a moment. | الان لینک را در چت می‌فرستم.
+Nach Feierabend bleibt der Laptop zu. | After work the laptop stays shut. | بعد از ساعت کاری لپ‌تاپ بسته می‌ماند.

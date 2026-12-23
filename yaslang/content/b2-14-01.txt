@@ -25,7 +25,6 @@ die Logik nachvollziehen | to follow the logic | منطق را دنبال کرد
 ein Problem in Teilschritte zerlegen | to break a problem into steps | مسئله را به چند مرحله شکستن
 sich in eine Sprache einarbeiten | to get up to speed with a language | با یک زبان برنامه‌نویسی راه افتادن
 den Wald vor lauter Bäumen nicht sehen | to not see the wood for the trees | آن‌قدر غرق جزئیات بودن که کلِ ماجرا را ندیدن
-Übung macht den Meister. | Practice makes perfect. | کار نیکو کردن از پر کردن است.
 bei null anfangen | to start from scratch | از صفر شروع کردن
 Das ist kein Hexenwerk. | It's not rocket science. | کار شاقی نیست.
 Das läuft wie am Schnürchen. | It's running like clockwork. | مثل ساعت کار می‌کند.
@@ -48,3 +47,7 @@ Schreib dir den Ablauf zuerst in Pseudocode auf. | Write the steps down in pseud
 Ohne die passende Bibliothek müsste man alles selbst schreiben. | Without the right library you'd have to write everything yourself. | بدون کتابخانه‌ی مناسب باید همه‌چیز را خودت بنویسی.
 die Syntax | the syntax | نحو (syntax)
 eine Bedingung verschachteln | to nest a condition | شرط تودرتو نوشتن
+die Endlosschleife | the infinite loop | حلقه‌ی بی‌پایان
+Code auskommentieren | to comment out code | کد را به کامنت تبدیل کردن
+Die Schleife läuft endlos. | The loop runs forever. | حلقه بی‌پایان اجرا می‌شود.
+Der Name der Funktion sagt nicht, was sie tut. | The function name doesn't say what it does. | اسم تابع نمی‌گوید چه کار می‌کند.

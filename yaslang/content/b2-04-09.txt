@@ -2,51 +2,28 @@
 ## Nebenkosten & Hausordnung | Utilities & House Rules
 die Nebenkostenabrechnung | the annual service charge statement | صورت‌حساب سالانه‌ی هزینه‌های جانبی
 die Nachzahlung | the back payment | مبلغ تسویه‌ی بدهی
-die Rückerstattung | the refund | بازپرداخت
 die Vorauszahlung | the advance payment | پیش‌پرداخت
-die Heizkosten | the heating costs | هزینه‌ی گرمایش
 der Stromverbrauch | the electricity consumption | مصرف برق
 die Müllgebühren | the refuse collection charges | عوارض زباله
 die Grundsteuer | the property tax | مالیات ملک
 der Winterdienst | the snow clearing service | خدمات برف‌روبی
 die Treppenhausreinigung | the stairwell cleaning | نظافت راه‌پله
-der Verteilerschlüssel | the apportionment formula | شیوه‌ی سرشکن کردن هزینه‌ها
-der Heizkostenverteiler | the heat cost allocator | کنتور سهم گرمایش
 Widerspruch einlegen | to lodge an objection | رسماً اعتراض کردن
 Belege einsehen | to inspect the receipts | اسناد هزینه را دیدن
 den Zähler ablesen | to read the meter | کنتور را خواندن
 den Anbieter wechseln | to switch supplier | شرکت ارائه‌دهنده را عوض کردن
 per Dauerauftrag zahlen | to pay by standing order | با دستور پرداخت ماهانه پرداختن
-eine Einzugsermächtigung erteilen | to set up a direct debit | مجوز برداشت خودکار دادن
 gegen die Hausordnung verstoßen | to break the house rules | قوانین ساختمان را زیر پا گذاشتن
 Rücksicht auf die Nachbarn nehmen | to be considerate towards the neighbours | مراعات همسایه‌ها را کردن
 sich beim Vermieter beschweren | to complain to the landlord | پیش صاحب‌خانه شکایت کردن
 eine Abmahnung bekommen | to receive a formal warning | اخطار رسمی گرفتن
 den Gehweg streuen | to grit the pavement | روی پیاده‌رو شن یا نمک پاشیدن
 den Hausflur freihalten | to keep the hallway clear | راهروی ساختمان را خالی نگه داشتن
-Strom sparen | to save electricity | در مصرف برق صرفه‌جویی کردن
-zu Buche schlagen | to make a dent in your budget | خرج قابل‌توجهی روی دست گذاشتن
 Das ist ja Wucher! | That's daylight robbery! | این که سر گردنه است!
 Die Kosten laufen uns davon. | Costs are running away with us. | خرج‌ها دارد از دستمان درمی‌رود.
 Wir müssen den Gürtel enger schnallen. | We have to tighten our belts. | باید کمربندها را سفت کنیم.
-Kann man hier nicht mal in Ruhe schlafen? | Can't a person get any sleep around here? | یعنی نمی‌شود این‌جا یک خواب راحت داشت؟
-Könnten Sie bitte etwas leiser sein? | Could you please be a bit quieter? | می‌شود لطفاً یک کم آرام‌تر باشید؟
-Wir feiern am Samstag, es könnte lauter werden. | We're having a party on Saturday, so it might get noisy. | شنبه مهمانی داریم، شاید یک کم سروصدا شود.
-Sonntags wird nicht gebohrt. | No drilling on Sundays. | یکشنبه‌ها دریل‌کاری ممنوع است.
-Bitte keine Fahrräder im Treppenhaus abstellen. | Please don't leave bikes in the stairwell. | لطفاً دوچرخه در راه‌پله نگذارید.
-Das Rauchen im Treppenhaus ist untersagt. | Smoking in the stairwell is prohibited. | سیگار کشیدن در راه‌پله ممنوع است.
 Laut Hausordnung ist das nicht gestattet. | That isn't permitted under the house rules. | طبق قوانین ساختمان این مجاز نیست.
 Wohin kommt der Biomüll? | Where does the food waste go? | زباله‌ی تر را کجا باید انداخت؟
 Die Papiertonne quillt über. | The paper bin is overflowing. | سطل کاغذ سرریز شده.
-Ich muss dieses Jahr kräftig nachzahlen. | I've got a hefty back payment this year. | امسال باید کلی پول تسویه بدهم.
-Wir bekommen zweihundert Euro zurück. | We're getting two hundred euros back. | دویست یورو پس می‌گیریم.
-Warum sind die Heizkosten so gestiegen? | Why have the heating costs gone up so much? | چرا هزینه‌ی گرمایش این‌قدر بالا رفته؟
-Ist das Wasser in der Miete inbegriffen? | Is water included in the rent? | پول آب جزو اجاره است؟
-Diese Position darf nicht umgelegt werden. | This item can't be passed on to tenants. | این قلم را نمی‌شود پای مستأجر نوشت.
-Bitte überweisen Sie den Betrag bis zum Monatsende. | Please transfer the amount by the end of the month. | لطفاً مبلغ را تا آخر ماه واریز کنید.
-Kann ich das in Raten abstottern? | Can I pay it off bit by bit? | می‌شود کم‌کم و قسطی بدهم؟
-Am Freitag wird das Wasser abgestellt. | The water is being turned off on Friday. | جمعه آب را قطع می‌کنند.
-Bei uns im Haus kennt jeder jeden. | Everyone knows everyone in our building. | در ساختمان ما همه همدیگر را می‌شناسند.
-Reden hilft meistens mehr als ein Anwalt. | Talking usually helps more than a lawyer. | حرف زدن معمولاً بیشتر از وکیل کار راه می‌اندازد.
 Das geht mir gehörig auf den Keks. | That really gets on my nerves. | این حسابی روی اعصابم است.
 Hängen Sie bitte nichts aus dem Fenster. | Please don't hang anything out of the window. | لطفاً چیزی از پنجره آویزان نکنید.

@@ -1,52 +1,52 @@
 # Tiere | Animals
-## Reptilien & Amphibien | Reptiles & Amphibians
-das Reptil | the reptile | خزنده
-die Amphibie | the amphibian | دوزیست
-die Schlange | the snake | مار
-die Eidechse | the lizard | مارمولک
-das Krokodil | the crocodile | کروکودیل
-der Frosch | the frog | قورباغه
-die Kröte | the toad | وزغ
-der Salamander | the salamander | سمندر
-die Kaulquappe | the tadpole | بچه‌قورباغه
-der Panzer | the shell | لاک
-das Terrarium | the terrarium | تراریوم
-sich häuten | to shed its skin | پوست انداختن
-in der Sonne liegen | to lie in the sun | در آفتاب لم دادن
-den Schwanz abwerfen | to shed its tail | دم خود را انداختن
-die Farbe wechseln | to change colour | تغییر رنگ دادن
-Gift verspritzen | to spray venom | زهر پاشیدن
-seine Beute verschlingen | to swallow its prey whole | طعمه را بلعیدن
-sich unter Steinen verstecken | to hide under stones | زیر سنگ‌ها پنهان شدن
-sich im Schlamm eingraben | to burrow into the mud | خود را در گل فرو کردن
-in Kältestarre verfallen | to become torpid from cold | از سرما کرخت و بی‌حرکت شدن
-von einer Schlange gebissen werden | to be bitten by a snake | مار کسی را گزیدن
-ein Gegengift verabreichen | to administer antivenom | پادزهر تزریق کردن
-Kröten über die Straße tragen | to carry toads across the road | وزغ‌ها را از جاده رد کردن
-die Körpertemperatur regulieren | to regulate body temperature | دمای بدن را تنظیم کردن
-im Wasser und an Land leben | to live in water and on land | هم در آب و هم در خشکی زندگی کردن
-Krokodilstränen weinen | to shed crocodile tears | اشک تمساح ریختن
-eine Kröte schlucken | to swallow a bitter pill | ناچار چیز ناخوشایندی را پذیرفتن
-Sei kein Frosch! | Don't be a chicken! | ترسو نباش!
-einen Frosch im Hals haben | to have a frog in your throat | صدای کسی گرفتن
-eine falsche Schlange | a snake in the grass | مار خوش‌خط‌وخال
-die paar Kröten | those few quid | همان چندرغاز
-Vorsicht, die Schlange ist giftig! | Careful, that snake is venomous! | مواظب باش، مار سمی است!
-Ich habe panische Angst vor Schlangen. | I'm terrified of snakes. | از مار وحشت دارم.
-Die meisten Schlangen greifen nur an, wenn sie sich bedroht fühlen. | Most snakes attack only when they feel threatened. | بیشتر مارها فقط وقتی احساس خطر کنند حمله می‌کنند.
-Am Abend quaken die Frösche am See. | In the evening the frogs croak by the lake. | غروب قورباغه‌ها کنار دریاچه قورقور می‌کنند.
-Aus Kaulquappen werden Frösche. | Tadpoles turn into frogs. | بچه‌قورباغه‌ها تبدیل به قورباغه می‌شوند.
-An der Wand klebt ein Gecko. | There's a gecko clinging to the wall. | یک مارمولک گکو به دیوار چسبیده.
-Ein Chamäleon wechselt je nach Stimmung die Farbe. | A chameleon changes colour with its mood. | آفتاب‌پرست با حال‌وهوایش رنگ عوض می‌کند.
-Manche Schildkröten werden über hundert Jahre alt. | Some tortoises live for more than a hundred years. | بعضی لاک‌پشت‌ها بیش از صد سال عمر می‌کنند.
-Die Kobra richtet sich auf. | The cobra rears up. | کبرا سرش را بالا می‌آورد.
-Eine Python erwürgt ihre Opfer. | A python strangles its victims. | مار پیتون طعمه‌اش را خفه می‌کند.
-Krokodile gab es schon zur Zeit der Dinosaurier. | Crocodiles existed back in the age of the dinosaurs. | کروکودیل‌ها از زمان دایناسورها وجود داشته‌اند.
-Braucht man für dieses Tier eine Genehmigung? | Do you need a permit for this animal? | برای نگهداری این حیوان مجوز لازم است؟
-Im Frühling wandern die Kröten zum Laichen. | In spring the toads migrate to spawn. | بهار وزغ‌ها برای تخم‌ریزی کوچ می‌کنند.
-Rühr den Salamander lieber nicht an. | Better not touch the salamander. | بهتر است به سمندر دست نزنی.
-Die Blindschleiche ist eigentlich eine Echse. | The slow worm is actually a lizard. | کرم‌مار در واقع نوعی مارمولک است.
-Ruf sofort den Notarzt, sie wurde gebissen! | Call an emergency doctor now, she's been bitten! | فوراً اورژانس خبر کن، نیشش زده!
-Der Waran ist eine besonders große Echse. | The monitor lizard is a particularly large lizard. | بزمجه مارمولک بسیار بزرگی است.
-Ein Leguan frisst vor allem Pflanzen. | An iguana mainly eats plants. | ایگوانا بیشتر گیاه می‌خورد.
-Die Haut eines Frosches muss feucht bleiben. | A frog's skin has to stay moist. | پوست قورباغه باید مرطوب بماند.
+## Tierverhalten & Lebensräume | Animal Behaviour & Habitats
+der Lebensraum | the habitat | زیستگاه
+das Verhalten | the behaviour | رفتار
+der Instinkt | the instinct | غریزه
+die Herde | the herd | گله
+die Höhle | the cave | غار
+der Bau | the burrow | لانه‌ی زیرزمینی
+die Nahrungskette | the food chain | زنجیره‌ی غذایی
+die Artenvielfalt | the biodiversity | تنوع زیستی
+die Paarungszeit | the mating season | فصل جفت‌گیری
+die Tarnung | the camouflage | استتار
+das Schutzgebiet | the protected area | منطقه‌ی حفاظت‌شده
+ein Revier markieren | to mark a territory | قلمرو را علامت‌گذاری کردن
+um ein Weibchen werben | to court a female | برای جلب ماده خودنمایی کردن
+sich fortpflanzen | to reproduce | تولیدمثل کردن
+sich an die Umgebung anpassen | to adapt to the environment | با محیط سازگار شدن
+in Gruppen zusammenleben | to live together in groups | گروهی زندگی کردن
+Beute erlegen | to kill prey | طعمه شکار کردن
+Lebensräume zerstören | to destroy habitats | زیستگاه‌ها را نابود کردن
+eine Art auswildern | to release a species into the wild | گونه‌ای را به طبیعت برگرداندن
+den Bestand erfassen | to survey the population | جمعیت گونه را سرشماری کردن
+sich rasant vermehren | to multiply rapidly | به‌سرعت زیاد شدن
+nachtaktiv sein | to be nocturnal | شب‌فعال بودن
+das Fell pflegen | to groom the fur | خز خود را تمیز کردن
+Fressen oder gefressen werden. | Eat or be eaten. | یا بخور یا خورده می‌شوی.
+der Herdentrieb | the herd instinct | روحیه‌ی گله‌ای
+das Alphatier | the alpha animal | رئیس گروه
+sein Revier abstecken | to stake out your turf | حدوحدود خود را مشخص کردن
+die Krallen ausfahren | to show your claws | چنگ و دندان نشان دادن
+sich in sein Schneckenhaus zurückziehen | to withdraw into your shell | در لاک خود فرو رفتن
+der Platzhirsch | the top dog | یکه‌تاز میدان
+Die Katze lässt das Mausen nicht. | A leopard can't change its spots. | ترک عادت موجب مرض است.
+Mit angelegten Ohren zeigt das Pferd Unmut. | A horse shows displeasure by pinning back its ears. | اسب با خواباندن گوش‌ها ناراحتی‌اش را نشان می‌دهد.
+Wenn die Katze schnurrt, fühlt sie sich meist wohl. | When a cat purrs, it usually feels content. | وقتی گربه خرخر می‌کند معمولاً حالش خوب است.
+Der Hund wedelt freudig mit dem Schwanz. | The dog is wagging its tail happily. | سگ با خوشحالی دم تکان می‌دهد.
+Wölfe jagen gemeinsam im Rudel. | Wolves hunt together in packs. | گرگ‌ها گله‌ای و با هم شکار می‌کنند.
+Der Regenwald beherbergt unzählige Arten. | The rainforest is home to countless species. | جنگل بارانی گونه‌های بی‌شماری را در خود جا داده.
+Durch Rodung verlieren viele Tiere ihr Zuhause. | Deforestation robs many animals of their homes. | با قطع جنگل‌ها خیلی از حیوانات خانه‌شان را از دست می‌دهند.
+Manche Arten sind für immer verschwunden. | Some species have vanished for ever. | بعضی گونه‌ها برای همیشه از بین رفته‌اند.
+Der Kuckuck legt seine Eier in fremde Nester. | The cuckoo lays its eggs in other birds' nests. | کوکو در لانه‌ی پرندگان دیگر تخم می‌گذارد.
+Die Mutter verteidigt ihre Jungen energisch. | The mother fiercely defends her young. | مادر با تمام توان از بچه‌هایش دفاع می‌کند.
+Welche Tiere halten hier Winterruhe? | Which animals go dormant here in winter? | کدام حیوانات اینجا زمستان را در استراحت می‌گذرانند؟
+Zootiere zeigen manchmal gestörtes Verhalten. | Zoo animals sometimes show disturbed behaviour. | حیوانات باغ‌وحش گاهی رفتار غیرعادی نشان می‌دهند.
+Elefanten erinnern sich erstaunlich lange. | Elephants have remarkably long memories. | فیل‌ها حافظه‌ی شگفت‌آوری دارند.
+Die Feuchtgebiete trocknen allmählich aus. | The wetlands are gradually drying out. | تالاب‌ها کم‌کم دارند خشک می‌شوند.
+Eingeschleppte Arten verdrängen die heimischen. | Introduced species crowd out native ones. | گونه‌های غیربومی جای گونه‌های بومی را می‌گیرند.
+Ameisen organisieren sich in Staaten. | Ants organise themselves into colonies. | مورچه‌ها در کلنی‌های منظم زندگی می‌کنند.
+Stress macht Tiere oft aggressiv. | Stress often makes animals aggressive. | استرس اغلب حیوانات را پرخاشگر می‌کند.
+Zugvögel orientieren sich am Magnetfeld der Erde. | Migratory birds navigate by the earth's magnetic field. | پرندگان مهاجر با میدان مغناطیسی زمین جهت‌یابی می‌کنند.
+die Brutzeit | the breeding season | فصل جوجه‌آوری
+Die Stute verteidigt ihr Junges. | The mare defends her young. | مادیان از بچه‌اش دفاع می‌کند.

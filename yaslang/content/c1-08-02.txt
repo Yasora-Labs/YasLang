@@ -1,5 +1,9 @@
 # Gesundheit | Health
 ## Arztbesuch | Seeing the Doctor
+über Risiken aufklären | to explain the risks | درباره‌ی خطرها توضیح دادن
+Da muss ich erst mal in den sauren Apfel beißen. | I'll just have to bite the bullet. | چاره‌ای نیست، باید تحمل کنم.
+Der Arzt redet Fachchinesisch. | The doctor talks in medical gobbledygook. | دکتر قلمبه‌سلمبه حرف می‌زند.
+Mir wird beim Anblick von Spritzen ganz anders. | I come over all funny at the sight of needles. | آمپول که می‌بینم حالم بد می‌شود.
 die Anamnese | medical history taking | شرح‌حال
 die Verdachtsdiagnose | suspected diagnosis | تشخیصِ احتمالی
 die Sprechstundenhilfe | doctor's receptionist | منشیِ مطب

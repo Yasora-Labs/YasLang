@@ -1,12 +1,7 @@
 # Natur, Zeit & Zahlen | Nature, Time & Numbers
 ## Zahlen & Mengen | Numbers & Quantities
-die Zahl | the number | عدد
 die Ziffer | the digit | رقم
-die Menge | the quantity | مقدار
-die Summe | the total | جمع کل
 das Drittel | the third | یک‌سوم
-das Viertel | the quarter | یک‌چهارم
-das Dutzend | the dozen | دوجین
 die Dezimalstelle | the decimal place | رقم اعشار
 die Mehrheit | the majority | اکثریت
 zwei und zwei zusammenzählen | to add two and two | دو و دو را جمع کردن
@@ -21,16 +16,11 @@ zehn Prozent ausmachen | to account for ten per cent | ده درصد را تشک
 im zweistelligen Bereich | in double figures | دو رقمی
 in null Komma nichts | in no time at all | در یک چشم به هم زدن
 jede Menge | loads of | یک عالمه
-fünfe gerade sein lassen | to turn a blind eye now and then | سخت نگرفتن
 eine Handvoll | a handful | یک مشت
 halbe-halbe machen | to go halves | دانگی و نصف‌نصف کردن
-Wie viel macht das insgesamt? | How much does that come to altogether? | روی هم چقدر می‌شود؟
 Ungefähr ein Drittel der Befragten ist dagegen. | Roughly a third of those surveyed are against it. | حدود یک‌سوم پاسخ‌دهندگان مخالف‌اند.
 Die Zahl der Teilnehmer hat sich verdreifacht. | The number of participants has tripled. | تعداد شرکت‌کننده‌ها سه برابر شده.
 Es waren weit über tausend Leute da. | There were well over a thousand people there. | خیلی بیشتر از هزار نفر آنجا بودند.
-Ich brauche anderthalb Kilo Mehl. | I need one and a half kilos of flour. | یک کیلو و نیم آرد لازم دارم.
-Das kostet nicht mehr als zwanzig Euro. | It costs no more than twenty euros. | بیشتر از بیست یورو نمی‌شود.
-Mindestens die Hälfte fehlt noch. | At least half is still missing. | دست‌کم نصفش هنوز کم است.
 Rund neunzig Prozent haben bestanden. | Around ninety per cent passed. | حدود نود درصد قبول شدند.
 Jeder dritte Haushalt hat einen Hund. | One household in three has a dog. | از هر سه خانوار یکی سگ دارد.
 Die Temperatur liegt knapp unter null. | The temperature is just below zero. | دما کمی زیر صفر است.
@@ -38,8 +28,9 @@ Können Sie mir die Nummer Ziffer für Ziffer diktieren? | Can you read me the n
 Sieben ist eine ungerade Zahl. | Seven is an odd number. | هفت عدد فرد است.
 Das Zimmer misst drei mal vier Meter. | The room measures three by four metres. | اتاق سه در چهار متر است.
 Zwei Komma fünf Liter reichen völlig. | Two point five litres is plenty. | دو و نیم لیتر کاملاً کافی است.
-Es sind nur noch wenige Plätze frei. | There are only a few places left. | فقط چند جای خالی مانده.
 Die Anzahl der Fehler hält sich in Grenzen. | The number of mistakes is within reason. | تعداد اشتباه‌ها زیاد نیست.
-Nimm ruhig ein bisschen mehr. | Go on, take a bit more. | راحت باش، کمی بیشتر بردار.
 Ich habe die Rechnung zweimal nachgerechnet. | I've checked the sums twice. | صورت‌حساب را دو بار دوباره حساب کردم.
 Kopfrechnen war nie meine Stärke. | Mental arithmetic was never my strong point. | حساب ذهنی هیچ‌وقت نقطه‌قوت من نبود.
+die Zahl aufrunden | to round the figure up | عدد را رو به بالا گرد کردن
+sich mehr als verdoppeln | to more than double | بیش از دو برابر شدن
+Unzählige Male habe ich das erklärt. | I've explained that countless times. | هزار بار این را توضیح داده‌ام.

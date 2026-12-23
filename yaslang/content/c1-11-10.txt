@@ -1,5 +1,8 @@
 # Arbeit & Büro | Work & Office
 ## Vertrag, Gehalt, Urlaub | Contract, Salary, Leave
+ein Hungerlohn | a pittance | حقوق بخورونمیر
+sich eine goldene Nase verdienen | to make a fortune | پول پارو کردن
+Die Überstunden sind mit dem Gehalt abgegolten. | Overtime is covered by the salary. | اضافه‌کاری در همان حقوق لحاظ شده است.
 die Vertragsklausel | contract clause | بند قرارداد
 der Tarifvertrag | collective agreement | پیمان جمعی کار
 die Abzüge | deductions | کسورات
@@ -9,7 +12,6 @@ das Wettbewerbsverbot | non-compete clause | منع رقابت
 die Nebentätigkeit | secondary employment | شغل جانبی
 der Resturlaub | remaining leave | مرخصی باقی‌مانده
 die Urlaubssperre | leave ban | ممنوعیت موقت مرخصی
-der Sonderurlaub | special leave | مرخصی ویژه
 ein Gehalt überweisen | to transfer a salary | واریز کردن حقوق
 Überstunden vergüten | to pay for overtime | اضافه‌کاری را پرداخت کردن
 unter Vorbehalt unterschreiben | to sign with reservations | با حفظ حق اعتراض امضا کردن

@@ -1,51 +1,25 @@
 # Essen & Kochen | Food & Cooking
 ## Fleisch & Fisch | Meat & Fish
-das Rindfleisch | the beef | گوشت گاو
-das Schweinefleisch | the pork | گوشت خوک
-das Lammfleisch | the lamb | گوشت بره
-das Geflügel | the poultry | گوشت ماکیان
-die Hähnchenbrust | the chicken breast | سینهٔ مرغ
 die Hähnchenkeule | the chicken leg | ران مرغ
-das Hackfleisch | the minced meat | گوشت چرخ‌کرده
 das Kotelett | the chop | دنده (برش گوشت با استخوان)
 das Filet | the fillet | فیله
-die Haxe | the knuckle | ماهیچه
 die Leber | the liver | جگر
 die Niere | the kidney | قلوه
-der Speck | the bacon | بیکن
 ein Steak medium braten | to cook a steak medium | استیک را نیم‌پز پختن
 den Fisch ausnehmen | to gut the fish | شکم ماهی را خالی کردن
 Frikadellen formen | to shape meatballs | کوفته‌قلقلی درست کردن
 rohes Fleisch getrennt lagern | to store raw meat separately | گوشت خام را جدا نگه داشتن
 Fleisch auftauen lassen | to let the meat defrost | گذاشتن تا یخ گوشت باز شود
 den Fisch räuchern | to smoke fish | ماهی را دودی کردن
-artgerecht gehalten werden | to be raised in species-appropriate conditions | در شرایطی سازگار با طبیعت حیوان نگهداری شدن
 aus Wildfang stammen | to be wild-caught | صید طبیعی بودن
-aus Zuchtbetrieben kommen | to come from fish farms | پرورشی بودن
-ein Tier schächten | to slaughter an animal ritually | دام را ذبح شرعی کردن
 zart wie Butter sein | to be as tender as butter | مثل حلوا نرم بودن
 Das Fleisch ist zäh wie Leder. | The meat is as tough as old boots. | گوشت مثل لاستیک سفت است.
-Da ist er wie ein Fisch im Wasser. | He's in his element there. | آنجا مثل ماهی در آب است.
-Sie ist stumm wie ein Fisch. | She won't say a word. | لام تا کام حرف نمی‌زند.
-kleine Fische sein | to be small fry | خرده‌پا بودن
 Ich habe Schwein gehabt. | I got lucky. | شانس آوردم.
 Geflügel muss immer ganz durchgegart sein. | Poultry must always be cooked right through. | گوشت مرغ باید همیشه کاملاً بپزد.
 Hackfleisch sollte am selben Tag verbraucht werden. | Mince should be used the same day. | گوشت چرخ‌کرده را باید همان روز مصرف کرد.
 Frischer Fisch hat klare Augen. | Fresh fish has clear eyes. | ماهی تازه چشم‌های شفافی دارد.
 Wie möchten Sie Ihr Steak? | How would you like your steak? | استیکتان چقدر پخته باشد؟
-Gut durch, bitte. | Well done, please. | کاملاً پخته، لطفاً.
-Ein halbes Kilo Gulasch vom Rind, bitte. | Half a kilo of beef for goulash, please. | نیم کیلو گوشت خورشتی گاو لطفاً.
-Drehen Sie mir das Fleisch bitte durch den Wolf? | Could you mince the meat for me, please? | گوشت را برایم چرخ می‌کنید؟
-Ist das Fleisch halal? | Is the meat halal? | این گوشت حلال است؟
-Ist in der Wurst Schwein drin? | Is there pork in the sausage? | در این سوسیس گوشت خوک هست؟
 Das Lamm war butterzart. | The lamb was beautifully tender. | گوشت بره خیلی لطیف بود.
-Vom Grill schmeckt es einfach am besten. | It just tastes best off the grill. | کبابی‌اش چیز دیگری است.
-Leg noch ein paar Würstchen auf. | Put a few more sausages on. | چند تا سوسیس دیگر بگذار.
-Freitags gibt es bei uns oft Fisch. | We often have fish on Fridays. | جمعه‌ها اغلب ماهی داریم.
-Gutes Fleisch hat eben seinen Preis. | Good meat has its price. | گوشت خوب قیمت خودش را دارد.
-Die Überfischung der Meere ist ein großes Problem. | Overfishing of the seas is a big problem. | صید بی‌رویهٔ دریاها مشکل بزرگی است.
 Der Metzger hat mir die Knochen für die Brühe mitgegeben. | The butcher gave me the bones for stock. | قصاب استخوان‌ها را برای آب‌گوشت به من داد.
-Dafür braucht man eine richtig heiße Pfanne. | You need a really hot pan for that. | برای این کار تابهٔ حسابی داغ لازم است.
 Beim Fisch löst sich die Panade ab. | The breadcrumbs are coming off the fish. | روکش سوخاری ماهی دارد کنده می‌شود.
-den Braten mit Bratensaft übergießen | to baste the roast | آب گوشت را روی کباب ریختن
 Der Braten fällt fast vom Knochen. | The meat is almost falling off the bone. | گوشت دارد از استخوان جدا می‌شود.

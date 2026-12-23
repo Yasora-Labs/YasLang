@@ -4,8 +4,6 @@ die Entspannung | relaxation | آرامش و رهایی از تنش
 die Atemübung | the breathing exercise | تمرین تنفس
 die Yogamatte | the yoga mat | زیرانداز یوگا
 das Gleichgewicht | balance | تعادل
-die Sauna | the sauna | سونا
-die Massage | the massage | ماساژ
 das Dampfbad | the steam bath | حمام بخار
 die Beweglichkeit | flexibility | انعطاف‌پذیری
 der Ruheraum | the relaxation room | اتاق استراحت
@@ -13,30 +11,22 @@ die Schultern lockern | to loosen your shoulders | شانه‌ها را شل ک�
 eine Stellung halten | to hold a pose | در یک حالت ماندن
 regelmäßig meditieren | to meditate regularly | مرتب مراقبه کردن
 sich massieren lassen | to have a massage | ماساژ گرفتن
-in die Sauna gehen | to go to the sauna | سونا رفتن
 auf seinen Körper hören | to listen to your body | به ندای بدن خود توجه کردن
-die Augen schließen | to close your eyes | چشم‌ها را بستن
-sich Zeit für sich nehmen | to make time for yourself | برای خود وقت گذاشتن
 das innere Gleichgewicht finden | to find inner balance | به تعادل درونی رسیدن
 die Seele baumeln lassen | to unwind completely | خود را به آرامش سپردن
 mal abschalten | to switch off for a bit | کمی از فکر و خیال بیرون آمدن
-sich etwas gönnen | to treat yourself | به خود حال دادن
 die Ruhe selbst sein | to be calmness itself | خونسردیِ محض بودن
 runterkommen | to calm down | از جوش افتادن
 auf hundertachtzig sein | to be absolutely livid | خون خون کسی را خوردن
 steif wie ein Brett sein | to be as stiff as a board | مثل چوب خشک بودن
-Das tut richtig gut. | That feels really good. | چقدر می‌چسبد.
 Atme langsam durch die Nase ein. | Breathe in slowly through your nose. | آهسته از راه بینی نفس بکش.
 Lass beim Ausatmen alle Anspannung los. | Let go of all tension as you breathe out. | با بازدم همه‌ی تنش را رها کن.
-Spür in deinen Körper hinein. | Tune in to your body. | حواست را به درون بدنت ببر.
 Komm langsam wieder ins Sitzen. | Slowly come back up to sitting. | آرام‌آرام دوباره بنشین.
-Seit ich Yoga mache, schlafe ich besser. | I've been sleeping better since I started yoga. | از وقتی یوگا می‌کنم بهتر می‌خوابم.
 Ich komme mit den Händen nicht bis zum Boden. | I can't reach the floor with my hands. | دستم به زمین نمی‌رسد.
 Bei Schmerzen solltest du die Übung abbrechen. | If it hurts, you should stop the exercise. | اگر درد داشتی باید حرکت را قطع کنی.
 Mein Nacken ist völlig verspannt. | My neck is completely tense. | گردنم کاملاً گرفته است.
 Dürfte es etwas weniger Druck sein? | Could you press a little less hard? | می‌شود کمی ملایم‌تر فشار بدهید؟
 Haben Sie nächste Woche noch einen Termin für eine Rückenmassage? | Do you have an appointment for a back massage next week? | هفته‌ی بعد برای ماساژ کمر وقت دارید؟
-In der Sauna sollte man nicht zu lange bleiben. | You shouldn't stay in the sauna too long. | نباید زیاد در سونا ماند.
 Nach dem Saunagang dusche ich eiskalt. | After the sauna I take an ice-cold shower. | بعد از سونا دوش آب یخ می‌گیرم.
 Ein Wochenende im Wellnesshotel wäre jetzt genau das Richtige. | A weekend at a spa hotel would be just the thing right now. | الان یک آخر هفته در هتل اسپا خیلی می‌چسبد.
 das ätherische Öl | the essential oil | روغن معطر گیاهی
@@ -44,3 +34,10 @@ der Bademantel | the bathrobe | حوله‌ی تن‌پوش
 die Meditation | meditation | مراقبه
 die Muskeln dehnen | to stretch your muscles | عضله‌ها را کش دادن
 im Hier und Jetzt sein | to be in the here and now | در لحظه‌ی حال بودن
+die Yogamatte ausrollen | to roll out the yoga mat | تشک یوگا را پهن کردن
+die Verspannung im Nacken | the tension in the neck | گرفتگی گردن
+die Gedanken ziehen lassen | to let your thoughts drift by | گذاشتن که فکرها رد شوند و بروند
+sich eine Auszeit gönnen | to treat yourself to some time out | برای خود وقت استراحت قائل شدن
+in die Dehnung hineinatmen | to breathe into the stretch | همراه با بازدم در کشش فرو رفتن
+Gehen Sie nur so weit, wie es sich angenehm anfühlt. | Only go as far as feels comfortable. | فقط تا جایی بروید که راحت هستید.
+Nach dem Saunagang fühle ich mich wie neugeboren. | After the sauna I feel like a new person. | بعد از سونا انگار دوباره متولد شده‌ام.

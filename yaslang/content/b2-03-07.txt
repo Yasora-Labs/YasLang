@@ -1,51 +1,26 @@
 # Gefühle & Persönlichkeit | Feelings & Personality
 ## Trösten & Ermutigen | Comforting & Encouraging
 der Trost | comfort | تسلی
-der Zuspruch | words of encouragement | دلگرمی دادن
 die Ermutigung | encouragement | تشویق و قوت قلب
 der Beistand | support in need | یاری در سختی
 das Beileid | condolences | تسلیت
 der Kummer | sorrow | غصه
 die Verzweiflung | despair | ناامیدی
 die Zuversicht | confidence in the future | امیدواری و خوش‌بینی
-der Lichtblick | ray of hope | روزنه‌ی امید
 die Schulter zum Ausweinen | shoulder to cry on | آغوشی برای درددل
-der Rückhalt | backing | پشتوانه
-jemandem Mut zusprechen | to give someone courage with words | به کسی دلداری دادن
-jemanden in den Arm nehmen | to give someone a hug | کسی را در آغوش گرفتن
 jemandem gut zureden | to talk someone round gently | با کسی به زبان خوش حرف زدن
-jemandem die Daumen drücken | to keep your fingers crossed for someone | برای کسی آرزوی موفقیت کردن
 ein offenes Ohr für jemanden haben | to be ready to listen to someone | گوش شنوا برای کسی داشتن
-neuen Mut fassen | to take fresh heart | دوباره دل‌وجرئت پیدا کردن
 über etwas hinwegkommen | to get over something | با چیزی کنار آمدن و گذشتن
 den Kopf hängen lassen | to be downhearted | زانوی غم بغل گرفتن
 jemandem sein Mitgefühl aussprechen | to express your sympathy to someone | به کسی ابراز همدردی کردن
 Trost spenden | to offer comfort | مایه‌ی آرامش بودن
 eine schwere Zeit durchmachen | to go through a hard time | دوران سختی را گذراندن
-sich Hilfe holen | to get help | از کسی کمک گرفتن
 jemanden auf andere Gedanken bringen | to take someone's mind off things | فکر کسی را مشغول چیز دیگری کردن
-an jemanden glauben | to believe in someone | به کسی ایمان داشتن
-Kopf hoch! | Chin up! | سرت را بالا بگیر!
-Das wird schon wieder. | It'll work out. | درست می‌شود.
 Lass dich nicht hängen! | Don't let yourself go! | خودت را نباز!
 Du packst das! | You've got this! | از پسش برمی‌آیی!
-Nimm dir die Zeit, die du brauchst. | Take all the time you need. | هر چقدر وقت لازم داری، بگذار.
-Du bist nicht allein damit. | You're not alone in this. | در این ماجرا تنها نیستی.
-Es ist nicht deine Schuld. | It's not your fault. | تقصیر تو نیست.
-Es tut mir unendlich leid für euch. | I'm so terribly sorry for you all. | از ته دل برایتان متأسفم.
-Kann ich irgendetwas für dich tun? | Is there anything I can do for you? | کاری از دستم برمی‌آید؟
 Du hast schon ganz anderes überstanden. | You've come through far worse. | سخت‌تر از این‌ها را هم پشت سر گذاشته‌ای.
-Sei nicht so streng mit dir. | Don't be so hard on yourself. | این‌قدر به خودت سخت نگیر.
-Ich bin stolz auf dich, egal wie es ausgeht. | I'm proud of you, however it turns out. | هر نتیجه‌ای داشته باشد، به تو افتخار می‌کنم.
 Was hast du schon zu verlieren? | What have you got to lose? | مگر چه چیزی از دست می‌دهی؟
 Die Zeit heilt viele Wunden. | Time heals many wounds. | گذر زمان خیلی از زخم‌ها را التیام می‌دهد.
 Ein Versuch ist es allemal wert. | It's certainly worth a try. | امتحانش حتماً می‌ارزد.
-Ich glaube fest an dich. | I firmly believe in you. | من کاملاً به تو باور دارم.
-Du musst da nicht allein hin, ich komme mit. | You don't have to go alone, I'll come with you. | لازم نیست تنها بروی، من هم می‌آیم.
-Du hast dein Bestes gegeben, mehr geht nicht. | You did your best; you can't do more. | تو تمام تلاشت را کردی، بیشتر از این نمی‌شد.
 Lass dich von dem Gerede nicht runterziehen. | Don't let the talk get you down. | نگذار حرف مردم حالت را خراب کند.
 Dein Anruf hat mir unglaublich gutgetan. | Your call did me so much good. | تلفنت حالم را خیلی خوب کرد.
-Danke fürs Zuhören. | Thanks for listening. | ممنون که گوش دادی.
-Unkraut vergeht nicht. | You can't keep a tough one down. | بادمجان بم آفت ندارد.
-Das hätte jedem passieren können. | It could have happened to anyone. | برای هر کسی ممکن بود پیش بیاید.
-Du musst jetzt nicht stark sein. | You don't have to be strong right now. | الان لازم نیست خودت را قوی نشان بدهی.

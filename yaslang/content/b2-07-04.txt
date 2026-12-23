@@ -7,46 +7,24 @@ die Warnweste | the high-visibility vest | جلیقه‌ی شب‌رنگ
 der Verbandskasten | the first-aid kit | جعبه‌ی کمک‌های اولیه
 der Pannendienst | the breakdown service | امداد خودرو
 der Abschleppwagen | the tow truck | ماشین یدک‌کش
-die Werkstatt | the garage | تعمیرگاه
 das Ersatzrad | the spare wheel | زاپاس
 der Blechschaden | the bodywork damage | خسارت بدنه
 der Auffahrunfall | the rear-end collision | تصادف از پشت
-die Massenkarambolage | the multiple pile-up | تصادف زنجیره‌ای
-eine Panne haben | to break down | خراب شدن ماشین
 den Notruf wählen | to dial the emergency number | شماره‌ی اورژانس را گرفتن
 Erste Hilfe leisten | to give first aid | کمک‌های اولیه انجام دادن
 auf dem Seitenstreifen halten | to stop on the hard shoulder | در شانه‌ی راه توقف کردن
 den Warnblinker einschalten | to switch on the hazard lights | فلاشر را روشن کردن
-einen Reifen wechseln | to change a tyre | لاستیک عوض کردن
 Starthilfe geben | to give a jump start | باتری‌به‌باتری کردن
 ein Auto abschleppen | to tow a car | ماشین را بکسل کردن
-ins Schleudern geraten | to go into a skid | لیز خوردن و کنترل را از دست دادن
-von der Fahrbahn abkommen | to leave the road | از جاده منحرف شدن
-gegen die Leitplanke prallen | to crash into the guard rail | به گاردریل خوردن
-sich überschlagen | to roll over | چپ کردن
 einen Unfallbericht ausfüllen | to fill in an accident report | فرم گزارش تصادف را پر کردن
 einen Kostenvoranschlag einholen | to get a repair estimate | برآورد هزینه گرفتن
 Da haben wir den Salat. | Now we're in a fine mess. | این هم از این، بدبخت شدیم.
 Die Batterie ist mausetot. | The battery is stone dead. | باتری کاملاً خوابیده.
 Das ist gerade noch mal gut gegangen. | That was a close call. | به خیر گذشت.
 Er hat mir die Vorfahrt geschnitten. | He cut right across me. | پیچید جلویم و حق تقدمم را گرفت.
-Können Sie sich bewegen? | Can you move? | می‌توانید تکان بخورید؟
-Haben Sie den Unfall gesehen? | Did you see the accident? | تصادف را دیدید؟
-Wie lange dauert die Reparatur ungefähr? | Roughly how long will the repair take? | تعمیر تقریباً چقدر طول می‌کشد؟
 Bekomme ich solange einen Leihwagen? | Can I have a courtesy car in the meantime? | تا آن موقع ماشین امانی به من می‌دهند؟
-Wir stehen auf der A7 kurz vor der Ausfahrt. | We're on the A7 just before the exit. | در آزادراه آ۷ کمی مانده به خروجی ایستاده‌ایم.
 Unter der Haube qualmt es. | There's smoke coming from under the bonnet. | از زیر کاپوت دود بلند می‌شود.
-Uns ist das Benzin ausgegangen. | We've run out of petrol. | بنزینمان تمام شده.
-Ich konnte nicht mehr rechtzeitig bremsen. | I couldn't brake in time. | دیگر به‌موقع نتوانستم ترمز کنم.
-Zum Glück hatten wir beide den Gurt an. | Luckily we were both wearing seatbelts. | خوشبختانه هر دو کمربند بسته بودیم.
-Bitte bleiben Sie ruhig, Hilfe ist unterwegs. | Please stay calm, help is on the way. | لطفاً آرام باشید، کمک در راه است.
 Stellen Sie sich hinter die Leitplanke. | Stand behind the crash barrier. | پشت گاردریل بایستید.
-Geben Sie mir bitte Ihre Versicherungsnummer. | Please give me your insurance number. | لطفاً شماره‌ی بیمه‌تان را بدهید.
-Der Gutachter kommt morgen Vormittag. | The assessor is coming tomorrow morning. | کارشناس خسارت فردا پیش از ظهر می‌آید.
 Am Kotflügel ist eine dicke Beule. | There's a big dent in the wing. | گلگیر حسابی قُر شده.
 Die Reparatur lohnt sich bei dem Alter nicht mehr. | At that age it's not worth repairing. | با این سن‌وسال دیگر تعمیرش نمی‌ارزد.
-Der Keilriemen ist gerissen. | The fan belt has snapped. | تسمه پاره شده.
-Ich habe mich aus dem Auto ausgesperrt. | I've locked myself out of the car. | سوییچ توی ماشین ماند و در قفل شد.
 Laut Zeugen ist er bei Rot gefahren. | According to witnesses, he went through a red light. | طبق گفته‌ی شاهدان از چراغ قرمز رد شده.
-Gaffer behindern die Rettungskräfte. | Rubberneckers get in the way of the rescuers. | تماشاچی‌ها مزاحم امدادگران می‌شوند.
-Wir bleiben hier, bis die Polizei kommt. | We'll stay here until the police arrive. | تا آمدن پلیس همین‌جا می‌مانیم.

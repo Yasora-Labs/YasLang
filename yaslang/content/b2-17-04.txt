@@ -5,19 +5,15 @@ die mündliche Prüfung | the oral exam | امتحان شفاهی
 die Zwischenprüfung | the midterm exam | امتحان میان‌ترم
 die Aufnahmeprüfung | the entrance exam | آزمون ورودی
 der Prüfungstermin | the exam date | تاریخ امتحان
-die Note | the grade | نمره
 die Aufgabenstellung | the task wording | صورت سؤال
 der Prüfer | the examiner | ممتحن
 die Musterlösung | the model answer | پاسخ تشریحی نمونه
 der Spickzettel | the crib sheet | برگه‌ی تقلب
 die Prüfungsangst | the exam nerves | اضطراب امتحان
 sich auf eine Prüfung vorbereiten | to prepare for an exam | برای امتحان آماده شدن
-eine Prüfung ablegen | to sit an exam | امتحان دادن
-eine Prüfung bestehen | to pass an exam | در امتحان قبول شدن
 eine Prüfung nachholen | to sit an exam at a later date | امتحان جامانده را دادن
 sich von der Prüfung abmelden | to withdraw from the exam | امتحان را حذف کردن
 Lernstoff wiederholen | to revise the material | درس‌ها را مرور کردن
-eine Frage beantworten | to answer a question | به سؤال جواب دادن
 eine Aufgabe überspringen | to skip a question | از سؤالی رد شدن
 die Zeit einteilen | to budget your time | وقت را تقسیم‌بندی کردن
 beim Spicken erwischt werden | to be caught cheating | موقع تقلب گیر افتادن
@@ -30,23 +26,15 @@ auf Lücke lernen | to gamble on only some topics | گزینشی درس خوان
 Ich hab's vergeigt. | I messed it up. | گند زدم.
 Das lief wie am Schnürchen. | It went like clockwork. | همه چیز عین ساعت پیش رفت.
 Mir geht die Muffe. | I've got the jitters. | دلم دارد می‌ریزد.
-Das war eine harte Nuss. | That was a tough nut to crack. | سؤال سختی بود.
 Ich bin auf den letzten Drücker fertig geworden. | I finished at the very last minute. | دقیقه‌ی نود تمامش کردم.
 Wann ist die Nachprüfung? | When is the resit? | امتحان مجدد کی است؟
 Welche Hilfsmittel sind erlaubt? | What aids are allowed? | چه وسایل کمکی مجاز است؟
-Was kommt in der Prüfung dran? | What's going to be in the exam? | چه چیزهایی در امتحان می‌آید؟
-Ihr habt noch zehn Minuten. | You have ten minutes left. | ده دقیقه‌ی دیگر وقت دارید.
 Bitte drehen Sie die Blätter erst jetzt um. | Please turn over your papers now. | حالا برگه‌ها را برگردانید.
-Ich habe die Frage falsch verstanden. | I misunderstood the question. | سؤال را اشتباه فهمیدم.
-Die Prüfung war leichter als erwartet. | The exam was easier than expected. | امتحان از آنچه فکر می‌کردم آسان‌تر بود.
-Wie viele Punkte braucht man zum Bestehen? | How many points do you need to pass? | برای قبولی چند امتیاز لازم است؟
-Ich habe die ganze Nacht nicht geschlafen. | I didn't sleep all night. | تمام شب نخوابیدم.
 Darf ich meine Klausur einsehen? | May I look at my marked exam? | می‌توانم برگه‌ی امتحانم را ببینم؟
 Ich finde die Bewertung ungerecht. | I think the marking is unfair. | به نظرم نمره‌دهی ناعادلانه است.
 Ich hatte mit einer besseren Note gerechnet. | I'd expected a better grade. | انتظار نمره‌ی بهتری داشتم.
 Man hat nur drei Versuche. | You only get three attempts. | فقط سه بار فرصت هست.
 Ich habe ein ärztliches Attest vorgelegt. | I handed in a doctor's note. | گواهی پزشک ارائه دادم.
-Lies dir die Fragen genau durch. | Read the questions carefully. | سؤال‌ها را با دقت بخوان.
-Endlich sind alle Klausuren vorbei! | All the exams are over at last! | بالاخره امتحان‌ها تمام شد!
 Die Zeit hat vorne und hinten nicht gereicht. | There was nowhere near enough time. | وقت اصلاً کفاف نداد.
 Das Zertifikat wird per Post zugeschickt. | The certificate will be sent by post. | گواهی‌نامه با پست فرستاده می‌شود.
+Das Ergebnis steht noch aus. | The result is still pending. | نتیجه هنوز نیامده.

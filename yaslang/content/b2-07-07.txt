@@ -1,52 +1,21 @@
 # Reisen & Verkehr | Travel & Transport
-## Hotel & Unterkunft | Hotel & Lodging
-die Unterkunft | the accommodation | محل اقامت
-die Rezeption | the reception desk | پذیرش
-das Doppelzimmer | the double room | اتاق دونفره
-das Einzelzimmer | the single room | اتاق یک‌نفره
-das Zweibettzimmer | the twin room | اتاق دوتخته‌ی جدا
-die Ferienwohnung | the holiday flat | آپارتمان اقامتی
-die Pension | the guesthouse | مهمان‌سرا
-die Jugendherberge | the youth hostel | خوابگاه جوانان
-der Mehrbettraum | the dormitory | اتاق چندتخته
-die Halbpension | half board | اقامت با دو وعده غذا
-die Vollpension | full board | اقامت با سه وعده غذا
-das Frühstücksbuffet | the breakfast buffet | بوفه‌ی صبحانه
-ein Zimmer reservieren | to reserve a room | اتاق رزرو کردن
-an der Rezeption einchecken | to check in at reception | در پذیرش ثبت ورود کردن
-den Meldeschein ausfüllen | to fill in the registration form | فرم ثبت مشخصات را پر کردن
-kostenlos stornieren | to cancel free of charge | بدون هزینه لغو کردن
-um eine Woche verlängern | to extend by a week | یک هفته تمدید کردن
-sich beim Empfang beschweren | to complain at the front desk | در پذیرش شکایت کردن
-eine Nacht dranhängen | to add on a night | یک شب دیگر هم ماندن
-ein Upgrade bekommen | to get an upgrade | ارتقای اتاق گرفتن
-den Weckdienst bestellen | to request a wake-up call | سرویس بیدارباش خواستن
-privat vermieten | to rent out privately | خصوصی اجاره دادن
-bei Freunden unterkommen | to stay with friends | پیش دوستان ماندن
-kein Auge zutun | not to sleep a wink | پلک روی هم نگذاشتن
-wie ein Murmeltier schlafen | to sleep like a log | مثل خرس خوابیدن
-ab vom Trubel liegen | to be away from the hustle and bustle | دور از شلوغی بودن
-Hier lässt es sich aushalten. | One could get used to this. | اینجا بد نمی‌گذرد.
-Das war sein Geld nicht wert. | It wasn't worth the money. | ارزش پولش را نداشت.
-Ich habe auf meinen Namen reserviert. | I have a reservation under my name. | به اسم خودم رزرو کرده‌ام.
-Ist das Frühstück im Preis inbegriffen? | Is breakfast included in the price? | صبحانه در قیمت حساب شده؟
-Ab wann können wir ins Zimmer? | From what time can we get into the room? | از چه ساعتی می‌توانیم وارد اتاق شویم؟
-Gibt es einen Parkplatz am Haus? | Is there parking on the premises? | خود هتل پارکینگ دارد؟
-Können Sie uns ein Taxi rufen? | Could you call us a taxi? | می‌شود برایمان تاکسی بگیرید؟
-Wann wird das Frühstück serviert? | What time is breakfast served? | صبحانه چه ساعتی سرو می‌شود؟
-Das Zimmer geht zur Straße raus. | The room faces the street. | اتاق رو به خیابان است.
-Im Bad schimmelt es. | There's mould in the bathroom. | حمام کپک زده.
-Die Wände sind dünn wie Papier. | The walls are paper-thin. | دیوارها مثل کاغذ نازک‌اند.
-Das Bett ist viel zu durchgelegen. | The mattress sags far too much. | تشک تخت حسابی فرو رفته.
-Es wurde zweimal abgebucht. | I've been charged twice. | دو بار از حسابم برداشت شده.
-Ich hätte gern eine Quittung für die Firma. | I'd like a receipt for my company. | یک رسید برای شرکت می‌خواهم.
-Bitte nicht stören! | Please do not disturb! | لطفاً مزاحم نشوید!
-Rauchen ist in allen Räumen untersagt. | Smoking is prohibited in all rooms. | کشیدن سیگار در تمام اتاق‌ها ممنوع است.
-Die Endreinigung kostet extra. | The final cleaning costs extra. | نظافت پایانی هزینه‌ی جدا دارد.
-Die Gastgeberin hat uns herzlich empfangen. | Our host gave us a warm welcome. | میزبان با گرمی از ما استقبال کرد.
-Zum Strand sind es nur ein paar Schritte. | It's only a few steps to the beach. | تا ساحل چند قدم بیشتر نیست.
-Wir hätten gern ein Zimmer mit Balkon. | We'd like a room with a balcony. | یک اتاق بالکن‌دار می‌خواهیم.
-Außerhalb der Saison bekommt man Rabatt. | You get a discount out of season. | خارج از فصل تخفیف می‌دهند.
-Im Schrank fehlen Kleiderbügel. | There are no hangers in the wardrobe. | در کمد چوب‌لباسی نیست.
-Der Safe im Zimmer lässt sich nicht öffnen. | The safe in the room won't open. | گاوصندوق اتاق باز نمی‌شود.
-Könnten wir noch ein Handtuch bekommen? | Could we get another towel? | می‌شود یک حوله‌ی دیگر بدهید؟
+## Urlaub & Sehenswürdigkeiten | Holidays & Sightseeing
+das Wahrzeichen | the landmark | نماد شهر
+die Stadtführung | the guided city tour | تور شهرگردی با راهنما
+die Pauschalreise | the package holiday | تور با همه‌ی خدمات
+der Kurztrip | the short break | سفر کوتاه
+die Städtereise | the city break | سفر شهرگردی
+das Weltkulturerbe | the World Heritage Site | میراث جهانی
+die Ausgrabungsstätte | the archaeological site | محوطه‌ی باستانی
+die Burgruine | the castle ruins | خرابه‌های قلعه
+der Aussichtsturm | the observation tower | برج دیدبانی
+in der Sonne faulenzen | to laze in the sun | زیر آفتاب لم دادن
+sich eincremen | to put on sun cream | کرم ضدآفتاب زدن
+Geld umtauschen | to exchange money | پول تبدیل کردن
+Fotos knipsen | to snap pictures | عکس گرفتن
+Uns zieht es immer wieder ans Meer. | The sea keeps drawing us back. | دلمان همیشه ما را به دریا می‌کشد.
+Vom Gipfel hat man eine herrliche Fernsicht. | There's a glorious view from the summit. | از قله چشم‌انداز فوق‌العاده‌ای دیده می‌شود.
+Unser Führer hatte zu allem eine Anekdote parat. | Our guide had an anecdote for everything. | راهنما برای هر چیزی یک خاطره‌ی بامزه داشت.
+Abseits der Touristenpfade ist es traumhaft. | Off the beaten track it's gorgeous. | دور از مسیرهای شلوغ واقعاً رؤیایی است.
+Plant für die Galerie mindestens drei Stunden ein. | Allow at least three hours for the gallery. | برای گالری دست‌کم سه ساعت وقت بگذارید.
+Beim Handeln sollte man freundlich bleiben. | You should stay friendly while haggling. | موقع چانه‌زنی باید خوش‌برخورد ماند.

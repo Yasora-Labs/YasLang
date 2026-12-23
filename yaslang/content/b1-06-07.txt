@@ -1,0 +1,14 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Friseur & Kosmetik | Hairdresser & Beauty
+einen Termin vereinbaren | to make an appointment | وقت گرفتن
+sich die Haare färben lassen | to have your hair dyed | موها را به آرایشگر سپردن برای رنگ کردن
+sich schminken | to put on make-up | آرایش کردن
+einen Termin verschieben | to move an appointment | وقت را جابه‌جا کردن
+Meine Haare sind strohtrocken. | My hair is as dry as straw. | موهایم مثل کاه خشک شده.
+Schneiden Sie bitte nicht zu viel ab. | Please don't cut off too much. | لطفاً زیاد کوتاه نکنید.
+Was würden Sie mir empfehlen? | What would you recommend? | شما چه پیشنهاد می‌کنید؟
+Ist die Wassertemperatur angenehm? | Is the water temperature all right? | دمای آب خوب است؟
+Möchten Sie Gel oder Haarspray? | Would you like gel or hairspray? | ژل بزنم یا اسپری مو؟
+Die Farbe ist viel dunkler als gedacht. | The colour is much darker than I expected. | رنگش خیلی تیره‌تر از انتظارم شد.
+Was kostet Färben bei langen Haaren? | How much is colouring for long hair? | رنگ موی بلند چقدر می‌شود؟
+Könnten Sie das noch etwas ausbessern? | Could you fix that a bit? | می‌شود این را کمی درست کنید؟

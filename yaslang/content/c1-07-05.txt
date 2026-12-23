@@ -1,0 +1,6 @@
+# Reisen & Verkehr | Travel & Transport
+## Flughafen & Fliegen | Airport & Flying
+den Start abbrechen | to abort the take-off | برخاستن را متوقف کردن
+Der Flug geht in aller Herrgottsfrühe. | The flight leaves at an ungodly hour. | پرواز کله‌ی سحر است.
+Ohne Sitzplatzreservierung sitzen wir womöglich getrennt. | Without seat reservations we may end up apart. | اگر صندلی رزرو نکنیم شاید جدا از هم بیفتیم.
+Der Zubringerbus bringt uns zum Flieger. | The shuttle bus takes us to the plane. | اتوبوس داخل فرودگاه ما را تا هواپیما می‌برد.

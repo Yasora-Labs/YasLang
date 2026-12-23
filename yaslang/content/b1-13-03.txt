@@ -1,0 +1,11 @@
+# Berufe & Branchen | Professions & Industries
+## Medizin & Pflege | Medicine & Nursing
+der Verband | the dressing | پانسمان
+Wie fühlen Sie sich heute Morgen? | How are you feeling this morning? | امروز صبح حالتان چطور است؟
+Wo genau haben Sie Schmerzen? | Where exactly does it hurt? | دقیقاً کجایتان درد می‌کند؟
+Haben Sie Allergien gegen bestimmte Medikamente? | Are you allergic to any medication? | به داروی خاصی حساسیت دارید؟
+Ich messe kurz Ihre Temperatur. | I'll just take your temperature. | یک لحظه تبتان را اندازه می‌گیرم.
+Drücken Sie den Knopf, wenn Sie Hilfe brauchen. | Press the button if you need help. | اگر کمک خواستید دکمه را بزنید.
+Der Arzt kommt gleich zu Ihnen. | The doctor will be with you shortly. | دکتر الان می‌آید پیشتان.
+Ich helfe Ihnen beim Aufstehen. | I'll help you get up. | کمکتان می‌کنم بلند شوید.
+Ich habe diese Woche Nachtdienst. | I'm on nights this week. | این هفته شیفت شب دارم.

@@ -1,47 +1,21 @@
 # Lernen & Wissenschaft | Study & Science
 ## Schule | School
-das Klassenzimmer | the classroom | کلاس درس
-die Hausaufgabe | the homework | تکلیف خانه
-das Schulfach | the school subject | درس مدرسه
-die Grundschule | the primary school | دبستان
-das Gymnasium | the grammar school | دبیرستان نظری
-die Klassenfahrt | the class trip | اردوی کلاسی
-der Schulranzen | the school bag | کیف مدرسه
 die Versetzung | the promotion to the next year | قبولی به پایه‌ی بالاتر
-die Schule schwänzen | to skip school | از مدرسه جیم زدن
-eine Klasse wiederholen | to repeat a year | مردود شدن و یک سال تکرار کردن
 sich im Unterricht melden | to put your hand up in class | سر کلاس دست بلند کردن
-dem Unterricht folgen | to follow the lesson | درس را دنبال کردن
 den Unterricht stören | to disrupt the lesson | نظم کلاس را به هم زدن
-gute Noten bekommen | to get good marks | نمره‌ی خوب گرفتن
 die Hausaufgaben abschreiben | to copy the homework | از روی تکلیف کسی رونویسی کردن
-in der Pause spielen | to play at break time | زنگ تفریح بازی کردن
-eingeschult werden | to start school | مدرسه رفتن را شروع کردن
-die Schule abschließen | to finish school | مدرسه را تمام کردن
 gemobbt werden | to be bullied | مورد قلدری قرار گرفتن
 ein Kind fördern | to support a child's development | به پیشرفت بچه کمک کردن
 der Streber | the swot | خرخوان
-die Pauker | the teachers | معلم‌ها
 Ich habe nur Bahnhof verstanden. | It was all Greek to me. | یک کلمه هم نفهمیدم.
-Der Test war ein Kinderspiel. | The test was child's play. | امتحان مثل آب خوردن بود.
 Er hat eine Ehrenrunde gedreht. | He had to do the year again. | یک سال درجا زد.
 Ich bin in Mathe eine Niete. | I'm useless at maths. | توی ریاضی صفرم.
 Hitzefrei! | School's out because of the heat! | به‌خاطر گرما تعطیلیم!
-In welche Klasse gehst du? | What year are you in? | کلاس چندمی؟
-Die Schule fängt um acht an. | School starts at eight. | مدرسه ساعت هشت شروع می‌شود.
-Die letzte Stunde fällt aus. | The last lesson is cancelled. | زنگ آخر تشکیل نمی‌شود.
-Hat jemand eine Frage dazu? | Does anyone have a question about that? | کسی در این باره سؤالی دارد؟
-Schlagt das Buch auf Seite zehn auf. | Open your books at page ten. | کتاب را صفحه‌ی ده باز کنید.
-Könnten Sie das bitte wiederholen? | Could you repeat that, please? | می‌شود لطفاً دوباره بگویید؟
 Mein Sohn kommt im Unterricht nicht mit. | My son can't keep up in class. | پسرم در کلاس عقب می‌ماند.
-Wie war es heute in der Schule? | How was school today? | امروز مدرسه چطور بود؟
-Sie ist die Beste in ihrer Klasse. | She's top of her class. | شاگرد اول کلاسش است.
-Die Sommerferien dauern sechs Wochen. | The summer holidays last six weeks. | تعطیلات تابستان شش هفته است.
-Ich muss das Zeugnis unterschreiben. | I have to sign the report. | باید کارنامه را امضا کنم.
-Die Klasse ist viel zu groß. | The class is far too big. | کلاس زیادی شلوغ است.
-Wir schreiben morgen eine Klassenarbeit. | We've got a class test tomorrow. | فردا امتحان کلاسی داریم.
-Ruhe bitte, es geht los! | Quiet please, we're starting! | لطفاً ساکت، شروع می‌کنیم!
 Die Lehrerin erklärt sehr anschaulich. | The teacher explains things very clearly. | خانم معلم خیلی روشن توضیح می‌دهد.
-Er geht nicht gern zur Schule. | He doesn't like going to school. | از مدرسه رفتن خوشش نمی‌آید.
-Vergiss dein Pausenbrot nicht. | Don't forget your packed snack. | ساندویچ زنگ تفریحت یادت نرود.
 Die Schule bietet viele Arbeitsgemeinschaften an. | The school offers lots of after-school clubs. | مدرسه کلاس‌های فوق‌برنامه‌ی زیادی دارد.
+der Vertretungsunterricht | the cover lesson | کلاس با معلم جایگزین
+beim Abschreiben erwischt werden | to get caught copying | موقع تقلب گیر افتادن
+Die Arbeit ist mir gründlich danebengegangen. | I made a complete mess of the test. | امتحان را حسابی خراب کردم.
+Wer hat in Mathe aufgepasst? | Who was paying attention in maths? | کی سر کلاس ریاضی حواسش بود؟
+Er büffelt gerade fürs Abitur. | He's cramming for his school-leaving exams. | دارد برای امتحان نهایی خرخوانی می‌کند.

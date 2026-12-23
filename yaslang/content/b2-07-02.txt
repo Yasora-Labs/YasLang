@@ -1,52 +1,15 @@
 # Reisen & Verkehr | Travel & Transport
 ## Bus & Bahn | Bus & Train
-der Fahrplan | the timetable | برنامه‌ی حرکت
-die Verspätung | the delay | تأخیر
-der Anschlusszug | the connecting train | قطار بعدی در مسیر
-das Gleis | the platform | سکو
-der Bahnsteig | the station platform | سکوی ایستگاه
-der Fahrkartenautomat | the ticket machine | دستگاه فروش بلیت
 die Zeitkarte | the season ticket | بلیت دوره‌ای
 die Sitzplatzreservierung | the seat reservation | رزرو صندلی
-der Schienenersatzverkehr | the rail replacement service | اتوبوس جایگزین قطار
-die Zugbindung | the restriction to a specific train | محدودیت بلیت به یک قطار مشخص
 der Zugbegleiter | the train conductor | مأمور قطار
 die Fahrkartenkontrolle | the ticket inspection | کنترل بلیت
 eine Fahrkarte lösen | to buy a ticket | بلیت خریدن
-in die Straßenbahn einsteigen | to get on the tram | سوار تراموا شدن
-am Hauptbahnhof umsteigen | to change at the central station | در ایستگاه مرکزی خط عوض کردن
-den Anschluss verpassen | to miss the connection | به قطار بعدی نرسیدن
-den Zug gerade noch erwischen | to just catch the train | دقیقه‌ی آخر به قطار رسیدن
-Verspätung haben | to be running late | تأخیر داشتن
 ersatzlos ausfallen | to be cancelled with no replacement | بدون جایگزین لغو شدن
-auf offener Strecke stehen bleiben | to stop in the middle of the line | وسط راه متوقف شدن
-außerplanmäßig halten | to make an unscheduled stop | توقف خارج از برنامه کردن
-in umgekehrter Wagenreihung einfahren | to arrive with the coaches in reverse order | با ترتیب واگن برعکس وارد شدن
 eine Entschädigung beantragen | to claim compensation | درخواست غرامت کردن
 den Halteknopf drücken | to press the stop button | دکمه‌ی توقف را زدن
-sich an der Halteschlaufe festhalten | to hold on to the strap | دستگیره‌ی آویز را گرفتن
-jemandem den Sitzplatz anbieten | to offer someone your seat | جای خود را به کسی تعارف کردن
-Der Zug ist abgefahren. | That ship has sailed. | دیگر کار از کار گذشته است.
-Mir ist der Bus vor der Nase weggefahren. | The bus pulled off right in front of me. | اتوبوس جلوی چشمم رفت.
-Das läuft heute alles nach Plan. | Everything's running to plan today. | امروز همه‌چیز طبق برنامه پیش می‌رود.
 Ich bin beim Schwarzfahren erwischt worden. | I got caught without a ticket. | بدون بلیت گیر افتادم.
-Von welchem Gleis fährt der Zug nach Hamburg? | Which platform does the Hamburg train leave from? | قطار هامبورگ از کدام سکو حرکت می‌کند؟
-Gilt das Ticket auch in der U-Bahn? | Is the ticket valid on the underground too? | این بلیت در مترو هم اعتبار دارد؟
-Gibt es eine Ermäßigung für Studierende? | Is there a student discount? | برای دانشجوها تخفیف دارد؟
-Wie oft fährt die Linie fünf? | How often does route five run? | خط پنج هر چند وقت یک‌بار می‌آید؟
-Könnten Sie mir beim Koffer helfen? | Could you help me with my suitcase? | می‌شود در جابه‌جایی چمدان کمکم کنید؟
-Die Fahrkarten, bitte! | Tickets, please! | بلیت‌ها، لطفاً!
 Vorsicht an der Bahnsteigkante! | Mind the edge of the platform! | مراقب لبه‌ی سکو باشید!
-Nächster Halt: Marktplatz. | Next stop: Market Square. | ایستگاه بعد: میدان بازار.
-Grund dafür ist eine Signalstörung. | This is due to a signal failure. | علتش خرابی علائم راه‌آهن است.
-Der Zug wird heute auf Gleis acht bereitgestellt. | The train will depart from platform eight today. | قطار امروز روی سکوی هشت قرار می‌گیرد.
 Mein Handy mit dem Ticket ist gerade ausgegangen. | My phone with the ticket has just died. | گوشی‌ام که بلیت تویش بود همین الان خاموش شد.
-Ich brauche eine einfache Fahrt nach Bremen. | I need a single to Bremen. | یک بلیت یک‌طرفه به برمن می‌خواهم.
 Mit dem Frühbucherrabatt zahlst du fast nur die Hälfte. | With the early-booking discount you pay barely half. | با تخفیف خرید زودهنگام تقریباً نصف قیمت می‌دهی.
-In der Bahn kann ich wenigstens lesen. | At least I can read on the train. | دست‌کم در قطار می‌توانم مطالعه کنم.
-Der Busfahrer hat extra auf mich gewartet. | The bus driver waited especially for me. | راننده‌ی اتوبوس مخصوصاً برایم صبر کرد.
 Die Anschlüsse in Frankfurt werden nicht garantiert. | Connections in Frankfurt are not guaranteed. | رسیدن به قطارهای بعدی در فرانکفورت تضمین نمی‌شود.
-Ich schaffe es nicht mehr, nimm ruhig den früheren. | I won't make it, go ahead and take the earlier one. | من نمی‌رسم، تو با قطار زودتر برو.
-Die Rolltreppe ist kaputt, nehmen wir den Aufzug. | The escalator's broken, let's take the lift. | پله‌برقی خراب است، برویم با آسانسور.
-Ich sitze auf heißen Kohlen. | I'm on tenterhooks. | دل توی دلم نیست.
-Wird der Anschlusszug auf uns warten? | Will the connecting train wait for us? | قطار بعدی منتظرمان می‌ماند؟

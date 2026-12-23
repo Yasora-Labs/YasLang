@@ -1,0 +1,15 @@
+# Gesundheit | Health
+## Krankenhaus | Hospital
+Auf welcher Station liegt Herr Becker? | Which ward is Mr Becker on? | آقای بکر در کدام بخش بستری است؟
+Ich habe meine Tasche schon gepackt. | I've already packed my bag. | ساکم را از قبل بسته‌ام.
+Bringen Sie bitte Ihre Unterlagen mit. | Please bring your paperwork with you. | لطفاً مدارکتان را همراه بیاورید.
+Wie lange dauert der Eingriff ungefähr? | Roughly how long will the procedure take? | عمل حدوداً چقدر طول می‌کشد؟
+Wer operiert mich denn? | Who will be operating on me? | چه کسی مرا عمل می‌کند؟
+Die Operation ist gut verlaufen. | The operation went well. | عمل با موفقیت انجام شد.
+Klingeln Sie, wenn Sie etwas brauchen. | Ring if you need anything. | اگر چیزی لازم داشتید زنگ بزنید.
+Darf ich schon aufstehen? | Am I allowed to get up yet? | اجازه دارم از تخت بلند شوم؟
+Wir behalten Sie über Nacht hier. | We're going to keep you in overnight. | امشب نگهتان می‌داریم.
+Ich teile mir das Zimmer mit zwei anderen. | I'm sharing the room with two others. | با دو نفر دیگر هم‌اتاقم.
+Mein Nachbar schnarcht die ganze Nacht. | The man in the next bed snores all night. | هم‌تختی‌ام تمام شب خروپف می‌کند.
+Wann darf ich wieder nach Hause? | When can I go home? | کِی مرخص می‌شوم؟
+Die Besuchszeit ist gleich vorbei. | Visiting hours are nearly over. | ساعتِ ملاقات دارد تمام می‌شود.

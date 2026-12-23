@@ -1,5 +1,18 @@
 # Einkaufen & Dienstleistungen | Shopping & Services
 ## Umtausch & Reklamation | Returns & Complaints
+das Widerrufsrecht | the right of withdrawal | حق انصراف از خرید
+die Kulanz | the goodwill gesture | ارفاق و همراهی فروشنده
+die Fehllieferung | the wrong delivery | ارسال اشتباه
+vom Kaufvertrag zurücktreten | to withdraw from the purchase contract | معامله را فسخ کردن
+jemanden abwimmeln | to fob someone off | کسی را دست‌به‌سر کردن
+Ich fühle mich für dumm verkauft. | I feel I'm being taken for a fool. | حس می‌کنم مرا احمق فرض کرده‌اند.
+Die stellen sich quer. | They're being difficult. | دارند سنگ می‌اندازند.
+Ich werde von Pontius zu Pilatus geschickt. | I'm being sent from pillar to post. | مرا از این‌جا به آن‌جا پاس می‌دهند.
+Die reden sich nur raus. | They're just making excuses. | فقط دارند بهانه می‌آورند.
+Sie haben sich sehr kulant gezeigt. | They were very accommodating. | خیلی با ما راه آمدند.
+Irgendwo ist der Wurm drin. | Something's gone wrong somewhere. | یک جای کار می‌لنگد.
+Andernfalls werde ich rechtliche Schritte einleiten. | Otherwise I will take legal action. | در غیر این صورت اقدام قانونی خواهم کرد.
+Geöffnete Hygieneartikel nehmen wir nicht zurück. | We don't take back opened hygiene products. | کالای بهداشتیِ بازشده را پس نمی‌گیریم.
 die Mängelrüge | formal notice of defects | اعلامِ کتبیِ عیب
 der Sachmangel | material defect | عیبِ کالا
 die Nachbesserung | remedial repair | رفعِ عیب

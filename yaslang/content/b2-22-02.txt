@@ -1,49 +1,46 @@
 # Tiere | Animals
-## Wildtiere | Wild Animals
-das Raubtier | the predator | حیوان درنده
-das Säugetier | the mammal | پستاندار
-der Löwe | the lion | شیر
-der Elefant | the elephant | فیل
-der Wolf | the wolf | گرگ
-der Fuchs | the fox | روباه
-der Hirsch | the stag | گوزن
-der Igel | the hedgehog | جوجه‌تیغی
-das Eichhörnchen | the squirrel | سنجاب
-das Rudel | the pack | دسته‌ی گرگ‌ها
-die Wildnis | the wilderness | طبیعت بکر
-auf Beutejagd gehen | to go hunting for prey | به شکار طعمه رفتن
-einem Tier auflauern | to lie in wait for an animal | در کمین حیوانی نشستن
-die Zähne fletschen | to bare your teeth | دندان نشان دادن
-Winterschlaf halten | to hibernate | به خواب زمستانی رفتن
-in freier Wildbahn leben | to live in the wild | در طبیعت آزاد زندگی کردن
-Spuren hinterlassen | to leave tracks | ردپا به جا گذاشتن
-ein verletztes Tier melden | to report an injured animal | حیوان زخمی را گزارش دادن
-Wild aufschrecken | to startle game | حیوانات وحشی را رم دادن
-die Flucht ergreifen | to take flight | پا به فرار گذاشتن
-sich totstellen | to play dead | خود را به مردن زدن
-ein Revier verteidigen | to defend a territory | از قلمرو دفاع کردن
-Hunger wie ein Bär haben | to be hungry enough to eat a horse | مثل گرگ گرسنه بودن
-sich in die Höhle des Löwen wagen | to venture into the lion's den | پا در لانه‌ی شیر گذاشتن
-ein schlauer Fuchs | a sly old fox | آدم زرنگ و آب‌زیرکاه
-Mit den Wölfen heulen. | To run with the pack. | همرنگ جماعت شدن.
-wie ein Elefant im Porzellanladen | like a bull in a china shop | ناشیانه و خراب‌کارانه
-Im Wald haben wir ein Reh gesehen. | We saw a roe deer in the forest. | در جنگل یک آهو دیدیم.
-Bitte die Wildtiere nicht füttern. | Please don't feed the wildlife. | لطفاً به حیوانات وحشی غذا ندهید.
-Der Bär ist auf der Suche nach Futter. | The bear is looking for food. | خرس دنبال غذاست.
-Nachts kommen die Füchse bis in die Vorstadt. | At night the foxes come right into the suburbs. | شب‌ها روباه‌ها تا حومه‌ی شهر می‌آیند.
-Giraffen fressen Blätter von hohen Bäumen. | Giraffes eat leaves from tall trees. | زرافه‌ها برگ درخت‌های بلند را می‌خورند.
-Der Gepard ist unglaublich schnell. | The cheetah is incredibly fast. | یوزپلنگ سرعت باورنکردنی دارد.
-Der Asiatische Gepard lebt fast nur noch im Iran. | The Asiatic cheetah now survives almost only in Iran. | یوزپلنگ آسیایی تقریباً فقط در ایران باقی مانده.
-Wilderer jagen Nashörner wegen ihres Horns. | Poachers hunt rhinos for their horns. | شکارچیان غیرمجاز کرگدن‌ها را به‌خاطر شاخشان شکار می‌کنند.
-Affen sind erstaunlich lernfähig. | Monkeys are amazingly quick to learn. | میمون‌ها توانایی یادگیری شگفت‌انگیزی دارند.
-Ein Eisbär kann stundenlang schwimmen. | A polar bear can swim for hours. | خرس قطبی می‌تواند ساعت‌ها شنا کند.
-Sind Wölfe für Menschen gefährlich? | Are wolves dangerous to people? | گرگ‌ها برای انسان خطرناک‌اند؟
-Hast du schon einmal eine Safari gemacht? | Have you ever been on safari? | تا حالا سافاری رفته‌ای؟
-Das Kamel kommt tagelang ohne Wasser aus. | A camel can go for days without water. | شتر چند روز بدون آب دوام می‌آورد.
-Die Hirsche werfen jedes Jahr ihr Geweih ab. | Stags shed their antlers every year. | گوزن‌ها هر سال شاخشان را می‌اندازند.
-Ein Dachs hat unseren Garten umgegraben. | A badger has dug up our garden. | یک گورکن باغچه‌مان را زیرورو کرده.
-Am Straßenschild wird vor Wildwechsel gewarnt. | The road sign warns of animals crossing. | تابلوی جاده از عبور حیوانات وحشی هشدار می‌دهد.
-Waschbären plündern gern Mülltonnen. | Raccoons love raiding bins. | راکون‌ها عاشق زیرورو کردن سطل زباله‌اند.
-Die Jungtiere bleiben lange bei der Mutter. | The young stay with their mother for a long time. | بچه‌ها مدت زیادی پیش مادرشان می‌مانند.
-Känguru-Babys wachsen im Beutel heran. | Baby kangaroos grow up in the pouch. | بچه‌کانگوروها در کیسه بزرگ می‌شوند.
-Fledermäuse sind die einzigen Säugetiere, die aktiv fliegen. | Bats are the only mammals capable of true flight. | خفاش تنها پستانداری است که واقعاً پرواز می‌کند.
+## Vögel | Birds
+der Spatz | the sparrow | گنجشک
+die Amsel | the blackbird | توکا
+die Krähe | the crow | کلاغ
+der Adler | the eagle | عقاب
+die Eule | the owl | جغد
+der Storch | the stork | لک‌لک
+die Schwalbe | the swallow | پرستو
+die Nachtigall | the nightingale | بلبل
+der Zugvogel | the migratory bird | پرنده‌ی مهاجر
+Eier ausbrüten | to hatch eggs | روی تخم خوابیدن و جوجه درآوردن
+in den Süden ziehen | to migrate south | به جنوب کوچ کردن
+die Flügel ausbreiten | to spread your wings | بال گشودن
+mit den Flügeln schlagen | to flap your wings | بال زدن
+im Winter Vogelfutter aufhängen | to put out bird food in winter | زمستان برای پرنده‌ها دانه آویزان کردن
+nach Würmern picken | to peck for worms | دنبال کرم نوک زدن
+im Käfig halten | to keep in a cage | در قفس نگه داشتن
+die Küken aufziehen | to rear the chicks | جوجه‌ها را بزرگ کردن
+gegen die Scheibe fliegen | to fly into the window pane | به شیشه خوردن
+in Schwärmen auftreten | to appear in flocks | دسته‌دسته دیده شدن
+im Sturzflug herabschießen | to swoop down | شیرجه زدن به پایین
+Eine Schwalbe macht noch keinen Sommer. | One swallow doesn't make a summer. | با یک گل بهار نمی‌شود.
+zwei Fliegen mit einer Klappe schlagen | to kill two birds with one stone | با یک تیر دو نشان زدن
+der frühe Vogel | the early bird | آدم سحرخیز
+ein komischer Kauz | an odd character | آدم عجیب‌وغریب
+Reden, wie einem der Schnabel gewachsen ist. | To speak just as you please. | راحت و بی‌تکلف حرف زدن.
+Die Spatzen pfeifen es von den Dächern. | It's an open secret. | همه‌ی عالم خبر دارند.
+schimpfen wie ein Rohrspatz | to curse like a trooper | مدام بدوبیراه گفتن
+sich mit fremden Federn schmücken | to take credit for others' work | کار دیگران را به نام خود زدن
+Hörst du den Kuckuck rufen? | Can you hear the cuckoo calling? | صدای کوکو را می‌شنوی؟
+Unter dem Dach nisten Schwalben. | Swallows are nesting under the roof. | زیر سقف پرستوها لانه کرده‌اند.
+Ein Vogel ist aus dem Nest gefallen. | A bird has fallen out of the nest. | یک پرنده از لانه افتاده.
+Pinguine können nicht fliegen. | Penguins can't fly. | پنگوئن‌ها نمی‌توانند پرواز کنند.
+Der Papagei plappert alles nach. | The parrot repeats everything. | طوطی هر چه بشنود تکرار می‌کند.
+Die Möwe hat mir das Brötchen geklaut. | The seagull pinched my roll. | مرغ دریایی نانم را قاپید.
+Ein Specht hämmert gegen den Baumstamm. | A woodpecker is hammering at the tree trunk. | دارکوب دارد به تنه‌ی درخت نوک می‌کوبد.
+Am Teich schwimmen Enten und ein Schwan. | There are ducks and a swan swimming on the pond. | در برکه چند اردک و یک قو شنا می‌کنند.
+Flamingos sind wegen ihrer Nahrung rosa. | Flamingos are pink because of their food. | فلامینگوها به‌خاطر غذایشان صورتی‌اند.
+Der Falke wird oft zur Jagd abgerichtet. | Falcons are often trained for hunting. | شاهین را اغلب برای شکار تربیت می‌کنند.
+Ein Pfau schlägt ein Rad. | A peacock fans out its tail. | طاووس چتر می‌زند.
+Geier ernähren sich von Aas. | Vultures feed on carrion. | کرکس‌ها لاشه‌خوارند.
+Die Kraniche ziehen in Keilform. | Cranes fly in a V formation. | درناها به شکل هفت پرواز می‌کنند.
+Der Kanarienvogel singt den ganzen Morgen. | The canary sings all morning. | قناری تمام صبح آواز می‌خواند.
+Die Elster stiehlt angeblich glänzende Dinge. | Magpies supposedly steal shiny things. | می‌گویند زاغی چیزهای براق می‌دزدد.
+Störche kehren oft zum selben Nest zurück. | Storks often return to the same nest. | لک‌لک‌ها اغلب به همان لانه برمی‌گردند.

@@ -25,7 +25,6 @@ ein Wartungsfenster ankündigen | to announce a maintenance window | زمان ت
 ein neues Gerät einrichten | to set up a new device | دستگاه تازه را راه انداختن
 Schritt für Schritt anleiten | to talk someone through step by step | کسی را قدم‌به‌قدم راهنمایی کردن
 Feuer löschen | to firefight | مدام مشغول رفع بحران بودن
-auf den Schlips getreten sein | to feel put out | دلخور شدن
 kurz angebunden sein | to be curt | سرد و کوتاه جواب دادن
 Das haben wir gleich. | We'll have that sorted in a jiffy. | الان درستش می‌کنیم.
 Da muss ich passen. | I'll have to pass on that one. | این یکی از دستم برنمی‌آید.
@@ -36,7 +35,6 @@ Seit wann tritt die Störung auf? | When did the fault first occur? | اختلا
 Welche Meldung wird genau angezeigt? | What exactly does the message say? | دقیقاً چه پیامی نمایش داده می‌شود؟
 Darf ich kurz auf Ihren Rechner zugreifen? | May I access your computer for a moment? | اجازه هست یک لحظه به سیستم‌تان وصل شوم؟
 Bitte speichern Sie Ihre Arbeit, ich starte gleich neu. | Please save your work, I'm about to restart. | لطفاً کارتان را ذخیره کنید، الان ری‌استارت می‌کنم.
-Ich melde mich, sobald ich mehr weiß. | I'll get back to you as soon as I know more. | به محض این‌که اطلاعات بیشتری داشتم خبر می‌دهم.
 Sind die Kollegen auch davon betroffen? | Are your colleagues affected too? | همکاران هم همین مشکل را دارند؟
 Ich leite das an den zweiten Support weiter. | I'll pass this on to second-line support. | این را به پشتیبانی سطح دو ارجاع می‌دهم.
 Die VPN-Verbindung lässt sich nicht aufbauen. | The VPN connection can't be established. | اتصال VPN برقرار نمی‌شود.
@@ -45,8 +43,9 @@ Outlook synchronisiert seit heute Morgen nicht mehr. | Outlook hasn't been synci
 Die Arbeit steht komplett still, es ist dringend. | Work has ground to a halt, it's urgent. | کار کاملاً خوابیده، فوری است.
 Lässt sich das Problem nachstellen? | Can the problem be reproduced? | می‌شود مشکل را دوباره ایجاد کرد؟
 Das Problem sollte jetzt behoben sein. | The problem should be fixed now. | مشکل الان باید برطرف شده باشد.
-Probieren Sie es bitte noch einmal. | Please try again. | لطفاً یک بار دیگر امتحان کنید.
 Heute Abend werden die Server gewartet. | The servers are being serviced this evening. | امشب سرورها سرویس می‌شوند.
 Geben Sie mir bitte niemals Ihr Passwort am Telefon. | Please never give me your password over the phone. | لطفاً هیچ‌وقت رمزتان را پشت تلفن به من نگویید.
 die Warteschlange der offenen Tickets | the backlog of open tickets | صف تیکت‌های باز
 Haben Sie zwischenzeitlich etwas installiert? | Have you installed anything in the meantime? | در این فاصله چیزی نصب کرده‌اید؟
+Können Sie mir die genaue Fehlermeldung vorlesen? | Can you read me the exact error message? | می‌توانید متن دقیق پیام خطا را برایم بخوانید؟
+Ich kümmere mich darum und melde mich bis heute Nachmittag. | I'll take care of it and get back to you by this afternoon. | پیگیری می‌کنم و تا امروز بعدازظهر خبر می‌دهم.

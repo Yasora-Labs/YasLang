@@ -1,9 +1,7 @@
 # Natur, Zeit & Zahlen | Nature, Time & Numbers
 ## Naturkatastrophen | Natural Disasters
 die Naturkatastrophe | the natural disaster | بلای طبیعی
-das Erdbeben | the earthquake | زلزله
 das Nachbeben | the aftershock | پس‌لرزه
-die Überschwemmung | the flood | سیل
 der Waldbrand | the forest fire | آتش‌سوزی جنگل
 der Vulkanausbruch | the volcanic eruption | فوران آتشفشان
 der Erdrutsch | the landslide | رانش زمین
@@ -39,11 +37,9 @@ Tausende Haushalte sind ohne Strom. | Thousands of households are without power.
 Das Hochwasser geht langsam zurück. | The flood water is slowly receding. | آب سیل کم‌کم دارد فروکش می‌کند.
 Die Feuerwehr hat den Brand inzwischen unter Kontrolle. | The fire brigade now has the blaze under control. | آتش‌نشانی دیگر آتش را مهار کرده.
 Ganze Dörfer wurden von den Schlammmassen begraben. | Entire villages were buried under the mud. | روستاهای کامل زیر گل‌ولای مدفون شدند.
-Geht es deiner Familie gut? | Is your family all right? | خانواده‌ات حالشان خوب است؟
 Die Straße ist wegen Lawinengefahr gesperrt. | The road is closed due to the risk of avalanches. | جاده به خاطر خطر بهمن بسته است.
 Nach dem Tsunami fehlte es an Trinkwasser. | After the tsunami there was a shortage of drinking water. | بعد از سونامی آب آشامیدنی کم بود.
 Die Hilfsorganisationen verteilen Zelte und Decken. | Aid organisations are handing out tents and blankets. | سازمان‌های امدادی چادر و پتو پخش می‌کنند.
-Bleiben Sie ruhig und folgen Sie den Anweisungen. | Stay calm and follow the instructions. | آرامش خود را حفظ کنید و به دستورها عمل کنید.
 Die Zahl der Vermissten ist noch unklar. | The number of missing is still unclear. | تعداد مفقودشدگان هنوز معلوم نیست.
 Die Ernte wurde durch den Hagel vernichtet. | The hail destroyed the harvest. | تگرگ محصول را نابود کرد.
 Der Wiederaufbau wird Jahre dauern. | Reconstruction will take years. | بازسازی سال‌ها طول می‌کشد.

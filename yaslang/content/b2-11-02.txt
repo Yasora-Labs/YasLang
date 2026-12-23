@@ -7,47 +7,33 @@ die Belegschaft | the workforce | کارکنان
 das Betriebsklima | the working atmosphere | جو محیط کار
 der Betriebsrat | the works council | شورای کارکنان
 der Azubi | the apprentice | کارآموز
-die Praktikantin | the female intern | کارورز (خانم)
 der Flurfunk | the office grapevine | شایعه‌های راهرویی
 die Zusammenarbeit | the collaboration | همکاری
 die Betriebsfeier | the company party | جشن شرکت
 die Rangordnung | the pecking order | سلسله‌مراتب
-mit jemandem gut auskommen | to get on well with someone | با کسی کنار آمدن
 sich mit jemandem anlegen | to pick a fight with someone | با کسی درافتادن
 Aufgaben an jemanden delegieren | to delegate tasks to someone | کارها را به کسی سپردن
 eine Kollegin einarbeiten | to train a new colleague | همکار تازه را با کار آشنا کردن
-jemandem Bescheid geben | to let someone know | به کسی خبر دادن
-sich beim Chef beschweren | to complain to the boss | پیش رئیس شکایت کردن
-die Lorbeeren einheimsen | to take all the credit | همهٔ افتخار را به نام خود زدن
 jemanden übergehen | to pass someone over | کسی را نادیده گرفتن
 jemanden vor anderen bloßstellen | to show someone up in front of others | کسی را جلوی دیگران خراب کردن
 sich aus Büropolitik heraushalten | to stay out of office politics | خود را از حاشیه‌های اداره دور نگه داشتن
 mit jemandem an einem Strang ziehen | to pull together with someone | با کسی همدل و هم‌جهت بودن
 jemandem in den Rücken fallen | to stab someone in the back | از پشت به کسی خنجر زدن
-beim Chef einen Stein im Brett haben | to be in the boss's good books | پیش رئیس عزیز بودن
-die Kastanien aus dem Feuer holen | to pull someone's chestnuts out of the fire | کار سخت دیگران را به‌جایشان راست‌وریس کردن
 ein Schleimer | a creep who sucks up | آدم پاچه‌خوار
 sich beim Chef einschleimen | to suck up to the boss | برای رئیس پاچه‌خواری کردن
-jemanden auf dem Kieker haben | to have it in for someone | به کسی گیر دادن
 Der tanzt allen auf der Nase herum. | He walks all over everyone. | او همه را بازی می‌دهد و حرف کسی را گوش نمی‌کند.
 Die Chemie stimmt einfach. | We just click. | آبمان توی یک جوی می‌رود.
 Unser Chef hat immer ein offenes Ohr. | Our boss is always ready to listen. | رئیسمان همیشه آمادهٔ شنیدن حرف‌هاست.
-Ich verstehe mich prima mit dem Team. | I get on brilliantly with the team. | رابطه‌ام با تیم عالی است.
 Wer ist hier der Ansprechpartner? | Who's the contact person here? | مسئول پاسخ‌گویی اینجا کیست؟
 Sie ist seit drei Jahren meine Vorgesetzte. | She has been my manager for three years. | او سه سال است که مدیر من است.
-Der Chef hat heute schlechte Laune. | The boss is in a bad mood today. | رئیس امروز بداخلاق است.
 Kann ich Sie kurz unter vier Augen sprechen? | Could I have a quick word with you in private? | می‌توانم چند لحظه خصوصی با شما صحبت کنم؟
 Wir sind alle per Du. | We're all on first-name terms. | همه با هم خودمانی صحبت می‌کنیم.
 Er mischt sich ständig in alles ein. | He's always sticking his nose into everything. | او مدام در همه‌چیز دخالت می‌کند.
-Ohne dich hätte ich das nicht geschafft. | I couldn't have done it without you. | بدون تو از پسش برنمی‌آمدم.
-Darf ich dir unseren neuen Kollegen vorstellen? | May I introduce our new colleague? | اجازه می‌دهی همکار تازه‌مان را معرفی کنم؟
 Sie nimmt sich für jeden Zeit. | She makes time for everyone. | او برای همه وقت می‌گذارد.
 Ich will niemanden anschwärzen. | I don't want to tell on anyone. | نمی‌خواهم زیرآب کسی را بزنم.
 Die Stimmung im Team ist gerade angespannt. | Things are tense in the team at the moment. | فعلاً فضای تیم متشنج است.
 Wir sollten das offen ansprechen. | We ought to raise this openly. | باید این موضوع را رک مطرح کنیم.
-Auf sie ist immer Verlass. | You can always rely on her. | همیشه می‌شود رویش حساب کرد.
 Er lässt nie jemanden ausreden. | He never lets anyone finish. | او هیچ‌وقت نمی‌گذارد کسی حرفش را تمام کند.
-Gehen wir zusammen in die Kantine? | Shall we go to the canteen together? | با هم برویم غذاخوری؟
 Ich sammle für das Geschenk zum Geburtstag. | I'm collecting money for the birthday present. | دارم برای کادوی تولد پول جمع می‌کنم.
 Unsere neue Chefin krempelt alles um. | Our new boss is turning everything upside down. | رئیس جدیدمان همه‌چیز را زیرورو می‌کند.
-Man hat mich vor vollendete Tatsachen gestellt. | I was presented with a fait accompli. | مرا در برابر کار انجام‌شده گذاشتند.
+das Mobbing | workplace bullying | قلدری در محل کار

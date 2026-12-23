@@ -1,0 +1,12 @@
+# Reisen & Verkehr | Travel & Transport
+## Schiff & Kreuzfahrt | Ships & Cruises
+das Kreuzfahrtschiff | the cruise ship | کشتی تفریحی
+die Kabine | the cabin | کابین
+der Kapitän | the captain | ناخدا
+eine Kreuzfahrt buchen | to book a cruise | سفر دریایی رزرو کردن
+Wann legt die nächste Fähre ab? | When does the next ferry leave? | کشتی بعدی کی حرکت می‌کند؟
+Hat die Innenkabine ein Fenster? | Does the inside cabin have a window? | کابین داخلی پنجره دارد؟
+Haben Sie etwas gegen Übelkeit? | Do you have anything for nausea? | دارویی برای تهوع دارید؟
+Das Schiff schaukelt gewaltig. | The ship is rolling badly. | کشتی حسابی تکان می‌خورد.
+Vom Sonnendeck hat man den besten Blick. | The sun deck has the best view. | بهترین منظره از عرشه‌ی آفتاب‌گیر است.
+Jeden Morgen wachen wir in einer anderen Stadt auf. | We wake up in a different city every morning. | هر صبح در شهر دیگری از خواب بیدار می‌شویم.

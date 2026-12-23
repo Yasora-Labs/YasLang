@@ -1,8 +1,5 @@
 # Essen & Kochen | Food & Cooking
 ## Obst & Gemüse | Fruit & Vegetables
-die Aprikose | the apricot | زردآلو
-der Pfirsich | the peach | هلو
-die Pflaume | the plum | آلو
 die Quitte | the quince | به
 die Feige | the fig | انجیر
 der Granatapfel | the pomegranate | انار
@@ -13,39 +10,21 @@ die Stachelbeere | the gooseberry | انگور فرنگی خاردار
 die Zuckerrübe | the sugar beet | چغندر قند
 die Rote Bete | the beetroot | چغندر لبویی
 den Stein entfernen | to remove the stone | هسته را درآوردن
-in Saison sein | to be in season | در فصل خودش بودن
 frisch vom Feld kommen | to come fresh from the field | تازه از مزرعه رسیدن
 Gemüse aus eigenem Anbau | home-grown vegetables | سبزی دست‌کاشت خودمان
 eine Druckstelle haben | to be bruised | لک ضربه داشتن
 faule Stellen wegschneiden | to cut away the rotten bits | قسمت‌های خراب را بریدن
 grün geerntet werden | to be picked unripe | کال چیده شدن
 Kräuter fein hacken | to chop herbs finely | سبزی را ریز خرد کردن
-Beeren pflücken | to pick berries | توت چیدن
 Obst einkochen | to preserve fruit | کمپوت درست کردن
 Gemüse sauer einlegen | to pickle vegetables | ترشی انداختن
 ein Kilo Tomaten abwiegen lassen | to have a kilo of tomatoes weighed | دادن تا یک کیلو گوجه بکشند
 Obst in mundgerechte Stücke schneiden | to cut fruit into bite-sized pieces | میوه را لقمه‌ای خرد کردن
-Die Banane ist schon ganz braun. | The banana has gone completely brown. | موز کاملاً قهوه‌ای شده.
 Die Avocado ist noch steinhart. | The avocado is still rock hard. | آووکادو هنوز مثل سنگ سفت است.
-Er hat mich ausgepresst wie eine Zitrone. | He squeezed me dry. | تا قطرهٔ آخر شیره‌ام را کشید.
 Das habe ich für einen Apfel und ein Ei bekommen. | I got it for next to nothing. | این را تقریباً مفت خریدم.
-Mit dem ist nicht gut Kirschen essen. | You don't want to get on the wrong side of him. | با او نمی‌شود کنار آمد.
 Äpfel mit Birnen vergleichen | to compare apples and oranges | مقایسهٔ دو چیز بی‌ربط
 Die Erdbeeren schmecken dieses Jahr nach nichts. | The strawberries taste of nothing this year. | توت‌فرنگی امسال هیچ مزه‌ای ندارد.
 Die Kirschen sind zuckersüß. | The cherries are sweet as sugar. | گیلاس‌ها مثل قند شیرین‌اند.
-Wann gibt es wieder deutschen Spargel? | When will there be German asparagus again? | مارچوبهٔ آلمانی دوباره کی می‌آید؟
-Spargel gibt es nur von April bis Juni. | Asparagus is only available from April to June. | مارچوبه فقط از آوریل تا ژوئن پیدا می‌شود.
-Kartoffeln bitte dunkel lagern. | Please store potatoes in the dark. | سیب‌زمینی را لطفاً در جای تاریک نگه دارید.
-Wäschst du den Salat oder soll ich? | Are you washing the lettuce, or shall I? | کاهو را تو می‌شویی یا من بشویم؟
-Bananen sollte man getrennt von Äpfeln aufbewahren. | Bananas should be kept apart from apples. | موز را بهتر است جدا از سیب نگه داشت.
 Zitrusfrüchte sind reich an Vitamin C. | Citrus fruit is rich in vitamin C. | مرکبات سرشار از ویتامین سی هستند.
-Ich esse Paprika am liebsten roh. | I like peppers best raw. | فلفل دلمه‌ای را خام بیشتر دوست دارم.
-Kann man die Schale mitessen? | Can you eat the skin too? | پوستش را هم می‌شود خورد؟
 Der Apfel ist von innen wurmstichig. | The apple has a worm in it. | سیب از تو کرم‌خورده است.
-Nimm lieber die festen Tomaten. | Take the firm tomatoes rather. | بهتر است گوجه‌های سفت را برداری.
-Auf dem Wochenmarkt ist das Obst oft günstiger. | Fruit is often cheaper at the weekly market. | میوه در بازار هفتگی اغلب ارزان‌تر است.
-Wir haben so viele Zucchini, dass wir sie verschenken. | We've got so many courgettes we're giving them away. | آن‌قدر کدو داریم که داریم خیرات می‌کنیم.
-Aus überreifen Früchten wird gute Marmelade. | Overripe fruit makes good jam. | از میوه‌های زیادی‌رسیده مربای خوبی درمی‌آید.
-Kinder mögen Gemüse oft nur, wenn es lustig aussieht. | Children often only like vegetables if they look fun. | بچه‌ها اغلب فقط وقتی سبزی بامزه باشد دوستش دارند.
-Schälst du mir bitte eine Orange? | Could you peel me an orange, please? | لطفاً یک پرتقال برایم پوست می‌کنی؟
 Iss den Apfel, bevor er schrumpelig wird. | Eat the apple before it goes wrinkly. | سیب را تا چروک نشده بخور.

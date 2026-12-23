@@ -1,0 +1,20 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Anmeldung & Ämter | Registration & Public Offices
+die Geburtsurkunde | the birth certificate | گواهی تولد
+der Sachbearbeiter | the case officer | کارشناس پرونده
+die Gebühr | the fee | هزینه‌ی اداری
+die Wartenummer | the queue number | شماره‌ی نوبت
+Unterlagen einreichen | to hand in documents | مدارک تحویل دادن
+eine Gebühr entrichten | to pay a fee | هزینه را پرداخت کردن
+der Papierkram | the paperwork | کاغذبازی
+Endlich habe ich das hinter mir. | I've finally got that out of the way. | بالاخره از شرش خلاص شدم.
+Welche Unterlagen muss ich mitbringen? | Which documents do I need to bring? | چه مدارکی باید بیاورم؟
+Ich habe keinen Termin bekommen. | I couldn't get an appointment. | نتوانستم وقت بگیرم.
+Dafür ist eine andere Abteilung zuständig. | A different department is responsible for that. | این کار به بخش دیگری مربوط است.
+Sie werden schriftlich benachrichtigt. | You'll be notified in writing. | به‌صورت کتبی به شما اطلاع می‌دهند.
+Mein Ausweis läuft nächsten Monat ab. | My ID card expires next month. | کارت شناسایی‌ام ماه بعد منقضی می‌شود.
+Ich warte seit Wochen auf eine Antwort. | I've been waiting for a reply for weeks. | هفته‌هاست منتظر جوابم.
+Können Sie mir den Eingang bestätigen? | Could you confirm that you've received it? | می‌شود دریافتش را تأیید کنید؟
+Das Amt hat heute geschlossen. | The office is closed today. | اداره امروز تعطیل است.
+An wen kann ich mich wenden? | Who can I turn to? | به چه کسی می‌توانم مراجعه کنم؟
+Bitte füllen Sie das Formular vollständig und leserlich aus. | Please fill in the form completely and legibly. | لطفاً فرم را کامل و خوانا پر کنید.

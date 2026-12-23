@@ -2,12 +2,9 @@
 ## Kulturunterschiede & Heimweh | Culture Shock & Homesickness
 der Kulturschock | the culture shock | شوک فرهنگی
 das Fernweh | the longing for faraway places | هوای سفر به دوردست
-die Pünktlichkeit | punctuality | وقت‌شناسی
-die Einsamkeit | loneliness | تنهایی
 die Zugehörigkeit | the sense of belonging | احساس تعلق
 das Fettnäpfchen | the potential blunder | موقعیت سوتی دادن
 die Anpassung | the adjustment | سازگاری
-die Familie vermissen | to miss your family | دلتنگ خانواده بودن
 sich fremd fühlen | to feel like a stranger | احساس غریبی کردن
 sich einleben | to settle in | به محیط تازه خو گرفتن
 sich an fremde Bräuche anpassen | to adapt to unfamiliar customs | با رسوم ناآشنا کنار آمدن
@@ -22,7 +19,6 @@ das heulende Elend kriegen | to get a fit of the blues | یک‌دفعه بغض 
 nah dran sein, alles hinzuschmeißen | to be close to chucking it all in | در آستانهٔ ول کردن همه‌چیز بودن
 über den eigenen Tellerrand schauen | to see beyond your own little world | از دایره‌ی تنگ خود بیرون را دیدن
 Da beißt die Maus keinen Faden ab. | There's no getting round it. | هیچ کاریش هم نمی‌شود کرد.
-Am meisten fehlt mir das Essen von zu Hause. | What I miss most is food from home. | بیشتر از همه دلم برای غذای خانگی وطن تنگ شده.
 An Feiertagen überkommt mich die Wehmut. | On holidays a wave of melancholy comes over me. | روزهای عید دلم می‌گیرد.
 Hier klingelt man nicht unangemeldet bei Freunden. | Here you don't drop in on friends unannounced. | اینجا سرزده در خانه‌ی دوستان نمی‌روند.
 Die Direktheit hat mich anfangs vor den Kopf gestoßen. | At first the bluntness really put me out. | رک‌گویی‌شان اولش خیلی توی ذوقم زد.
@@ -31,7 +27,6 @@ Wie lange hat es gedauert, bis du angekommen bist? | How long did it take you to
 Am Anfang kam mir alles so kühl vor. | At first everything seemed so cold to me. | اولش همه چیز به نظرم خیلی سرد می‌آمد.
 Manchmal weiß ich nicht mehr, wo ich hingehöre. | Sometimes I no longer know where I belong. | گاهی دیگر نمی‌دانم مال کجا هستم.
 Videoanrufe lindern das Heimweh ein bisschen. | Video calls ease the homesickness a little. | تماس تصویری کمی از دلتنگی کم می‌کند.
-Such dir einen Verein, dann lernst du Leute kennen. | Join a club and you'll get to know people. | برو عضو یک انجمن شو تا با آدم‌ها آشنا شوی.
 Zu Besuch fühlt sich die alte Heimat auch fremd an. | On visits, the old country feels strange too. | وقتی برای دیدن برمی‌گردی، وطن هم غریبه به نظر می‌رسد.
 Lass dich davon nicht entmutigen. | Don't let it discourage you. | نگذار این دلسردت کند.
 Humor funktioniert hier ganz anders. | Humour works quite differently here. | شوخ‌طبعی اینجا کاملاً جور دیگری است.
@@ -39,4 +34,9 @@ die Fremde | foreign parts | دیار غربت
 der Neuanfang | the fresh start | شروع دوباره
 die Umgangsform | the social etiquette | آداب معاشرت
 der Höflichkeitsabstand | the polite physical distance | فاصله‌ی مؤدبانه
-Mit der Zeit wird es leichter, glaub mir. | It gets easier with time, believe me. | باور کن با گذشت زمان راحت‌تر می‌شود.
+zwischen zwei Stühlen sitzen | to be caught between two worlds | از اینجا مانده و از آنجا رانده بودن
+die Zelte abbrechen | to pull up stakes | بار و بنه را جمع کردن و رفتن
+Hier meldet man sich an, bevor man zu Besuch kommt. | Here you give notice before dropping round. | اینجا قبل از مهمانی رفتن خبر می‌دهند.
+Mit der Zeit legt sich das Gefühl. | The feeling fades with time. | این احساس با گذشت زمان فروکش می‌کند.
+der Einzelkämpfer | the lone fighter | آدم تک‌رو و دست‌تنها
+Ich pendle innerlich zwischen zwei Welten. | Inwardly I move back and forth between two worlds. | دلم مدام بین دو دنیا در رفت‌وآمد است.

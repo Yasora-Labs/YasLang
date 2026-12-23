@@ -1,49 +1,24 @@
 # Wohnen & Haushalt | Home & Household
 ## Möbel & Geräte | Furniture & Appliances
-der Kleiderschrank | the wardrobe | کمد لباس
-die Kommode | the chest of drawers | دراور
-das Regal | the shelving unit | قفسه
-der Sessel | the armchair | مبل تک‌نفره
 das Schlafsofa | the sofa bed | مبل تختخواب‌شو
 der Lattenrost | the slatted bed base | کفی تخت
-die Matratze | the mattress | تشک
 das Etagenbett | the bunk bed | تخت دوطبقه
 der Beistelltisch | the side table | میز عسلی
-die Garderobe | the coat stand | جالباسی
 die Stehlampe | the floor lamp | آباژور ایستاده
 ein Möbelstück zusammenschrauben | to screw a piece of furniture together | قطعات مبلمان را با پیچ سر هم کردن
-ein Regal an die Wand dübeln | to anchor a shelf to the wall | قفسه را با رول‌پلاک به دیوار وصل کردن
 den Tisch ausklappen | to fold out the table | میز تاشو را باز کردن
-ein Gerät an den Strom anschließen | to plug in an appliance | دستگاه را به برق زدن
-den Stecker ziehen | to pull the plug | دوشاخه را کشیدن
 den Ofen vorheizen | to preheat the oven | فر را از قبل گرم کردن
 im Stand-by-Modus sein | to be on standby | در حالت آماده‌به‌کار بودن
 Strom fressen | to guzzle electricity | برق زیادی خوردن
-den Geist aufgeben | to give up the ghost | از کار افتادن
 auf Raten kaufen | to buy in instalments | قسطی خریدن
-etwas gebraucht erstehen | to pick something up second-hand | چیزی را دست‌دوم خریدن
 ein Sofa probesitzen | to try out a sofa before buying | قبل از خرید روی کاناپه نشستن و امتحانش کردن
 eine Garantie in Anspruch nehmen | to claim under warranty | از ضمانت استفاده کردن
-gut zur Einrichtung passen | to go well with the decor | به دکوراسیون خوردن
-Das Teil pfeift auf dem letzten Loch. | That thing is on its last legs. | این دستگاه نفس‌های آخرش را می‌کشد.
 Der Fernseher hat keinen Saft. | The TV has no power. | تلویزیون برق ندارد.
-Wir haben es für einen Appel und ein Ei bekommen. | We got it for next to nothing. | مفت خریدیمش.
-Ohne Kaffeemaschine läuft bei mir nichts. | I can't function without the coffee machine. | بدون قهوه‌ساز کارم راه نمی‌افتد.
-Es fehlt eine Schraube. | There's a screw missing. | یک پیچ کم است.
-Der Stuhl wackelt. | The chair is wobbly. | صندلی لق می‌زند.
 Die Schublade klemmt. | The drawer is stuck. | کشو گیر کرده.
 Der Kühlschrank brummt die ganze Nacht. | The fridge hums all night. | یخچال تمام شب وزوز می‌کند.
 Die Couch ist total durchgesessen. | The sofa has completely sagged. | کاناپه کاملاً گود افتاده.
 Das Regal biegt sich unter den Büchern. | The shelf is bending under the books. | قفسه زیر سنگینی کتاب‌ها خم شده.
-Lässt sich die Höhe verstellen? | Is the height adjustable? | ارتفاعش قابل تنظیم است؟
-Wie lange ist die Lieferzeit? | How long is the delivery time? | تحویلش چقدر طول می‌کشد؟
-Wird bis in die Wohnung geliefert? | Is it delivered right into the flat? | تا داخل خانه تحویل می‌دهید؟
-Gibt es den Bezug auch in Grau? | Does the cover come in grey too? | روکشش رنگ طوسی هم دارد؟
-Wie laut ist der Geschirrspüler im Betrieb? | How loud is the dishwasher when it's running? | ماشین ظرف‌شویی موقع کار چقدر صدا دارد؟
-Könntest du mir beim Aufbauen helfen? | Could you help me put it together? | کمکم می‌کنی سرهمش کنم؟
 Wo ist denn der Inbusschlüssel? | Where on earth is the Allen key? | آچار آلن کجاست؟
 Lass das Bügeleisen nie unbeaufsichtigt. | Never leave the iron unattended. | هیچ‌وقت اتو را به حال خود رها نکن.
 Das Gerät zeigt eine Fehlermeldung an. | The appliance is showing an error message. | دستگاه پیغام خطا نشان می‌دهد.
-Die Reparatur lohnt sich nicht mehr. | It's not worth repairing any more. | دیگر تعمیرش نمی‌صرفد.
-Die Lampe gibt ein warmes Licht. | The lamp gives off a warm light. | چراغ نور گرمی می‌دهد.
 Das Sofa ist ein Erbstück von meiner Oma. | The sofa is an heirloom from my gran. | این کاناپه یادگار مادربزرگم است.

@@ -26,7 +26,6 @@ eine Heuristik anwenden | to apply a heuristic | از یک روش ابتکاری
 alle Möglichkeiten durchprobieren | to try every possibility | همه‌ی حالت‌ها را امتحان کردن
 eine harte Nuss | a tough nut to crack | مسئله‌ی سخت
 mit roher Gewalt | by brute force | با زور و امتحان کردن همه‌چیز
-das Pferd von hinten aufzäumen | to put the cart before the horse | کار را از ته شروع کردن
 Teile und herrsche. | Divide and conquer. | تقسیم و حل (مسئله را خرد کن و حل کن).
 Die binäre Suche setzt sortierte Daten voraus. | Binary search requires sorted data. | جست‌وجوی دودویی به داده‌ی مرتب نیاز دارد.
 Der Zugriff auf die Hashtabelle ist im Schnitt konstant. | Access to a hash table is constant on average. | دسترسی به جدول درهم‌سازی به‌طور متوسط زمان ثابت دارد.

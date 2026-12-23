@@ -1,0 +1,21 @@
+# Wohnen & Haushalt | Home & Household
+## Wohnung & Zimmer | Flat & Rooms
+die Speisekammer | the pantry | انبار خوراکی
+der Altbau | the period building | ساختمان قدیمی‌ساز
+der Neubau | the new build | ساختمان نوساز
+das Dachgeschoss | the top floor under the roof | طبقه‌ی زیر شیروانی
+offen gestaltet sein | to be open-plan | طراحی باز داشتن
+ein Zimmer unterteilen | to partition a room | اتاقی را تقسیم کردن
+Hier kann man sich kaum umdrehen. | There's hardly room to swing a cat here. | این‌جا جای سوزن انداختن نیست.
+Das Zimmer wirkt viel größer, als es ist. | The room feels much bigger than it is. | اتاق خیلی بزرگ‌تر از اندازه‌اش به نظر می‌رسد.
+Das Bad hat leider kein Fenster. | Unfortunately the bathroom has no window. | متأسفانه حمام پنجره ندارد.
+Wir haben die Wand zwischen Küche und Esszimmer entfernt. | We've taken out the wall between the kitchen and dining room. | دیوار بین آشپزخانه و ناهارخوری را برداشته‌ایم.
+Von hier aus sieht man bis zu den Bergen. | From here you can see all the way to the mountains. | از این‌جا تا کوه‌ها پیداست.
+Im Winter ist der Fußboden eiskalt. | In winter the floor is freezing. | زمستان‌ها کف خانه مثل یخ است.
+Wir könnten hier ein Kinderzimmer einrichten. | We could turn this into a child's room. | می‌توانیم این‌جا را اتاق بچه کنیم.
+Ist das Gäste-WC separat? | Is the guest toilet separate? | دستشویی مهمان جداست؟
+Passt ein Esstisch in die Küche? | Will a dining table fit in the kitchen? | میز ناهارخوری توی آشپزخانه جا می‌شود؟
+Wie viele Stufen sind es bis nach oben? | How many steps are there to the top? | تا بالا چند پله است؟
+Am liebsten sitze ich auf der Fensterbank. | I like sitting on the windowsill best. | بیشتر از همه دوست دارم لب پنجره بنشینم.
+Zieh bitte die Schuhe im Flur aus. | Please take your shoes off in the hall. | لطفاً کفش‌هایت را در راهرو دربیاور.
+Vom Wohnzimmer kommt man direkt auf die Terrasse. | You can step straight from the living room onto the patio. | از پذیرایی مستقیم می‌شود رفت روی تراس.

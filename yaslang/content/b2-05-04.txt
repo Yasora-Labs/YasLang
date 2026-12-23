@@ -12,7 +12,6 @@ der Vanillezucker | the vanilla sugar | شکر وانیلی
 die Kuvertüre | the cooking chocolate | شکلات روکش
 der Zuckerguss | the icing | روکش شکری
 die Streusel | the crumble topping | خرده‌خمیر ترد روی کیک
-den Teig kneten | to knead the dough | خمیر را ورز دادن
 den Teig gehen lassen | to let the dough rise | گذاشتن تا خمیر ور بیاید
 Mehl sieben | to sieve flour | آرد الک کردن
 Butter schaumig rühren | to cream the butter | کره را زدن تا پوک شود
@@ -25,27 +24,11 @@ auf der mittleren Schiene | on the middle shelf | در طبقهٔ وسط فر
 den Teig dritteln | to divide the dough into three | خمیر را سه قسمت کردن
 Zimt darüberstreuen | to sprinkle cinnamon over it | رویش دارچین پاشیدن
 im Ofen zusammenfallen | to collapse in the oven | در فر خوابیدن
-Der Kuchen ist in der Mitte noch roh. | The cake is still raw in the middle. | وسط کیک هنوز خام است.
 Der Teig klebt an den Fingern. | The dough is sticking to my fingers. | خمیر به انگشت‌ها می‌چسبد.
-Die gehen weg wie warme Semmeln. | They're selling like hot cakes. | مثل نان داغ می‌فروشند.
-Er hat kleine Brötchen gebacken. | He had to climb down and be modest. | کوتاه آمد و دست‌وپایش را جمع کرد.
-Das ist das Sahnehäubchen obendrauf. | That's the icing on the cake. | این دیگر آخرِ خوشی است.
-Er will ein Stück vom Kuchen abhaben. | He wants a slice of the pie. | او هم سهمی از این سفره می‌خواهد.
 Das Rezept ist idiotensicher. | The recipe is foolproof. | این دستور ردخور ندارد.
 Ich bin eine totale Backniete. | I'm totally hopeless at baking. | در شیرینی‌پزی پاک بی‌استعدادم.
-Das ganze Haus duftet nach Zimt. | The whole house smells of cinnamon. | تمام خانه بوی دارچین گرفته.
-Wann muss der Kuchen aus dem Ofen? | When does the cake need to come out? | کیک کی باید از فر دربیاید؟
-Stell dir den Wecker, sonst verbrennt er. | Set a timer or it'll burn. | ساعت بگذار وگرنه می‌سوزد.
-Die Zutaten sollten Zimmertemperatur haben. | The ingredients should be at room temperature. | مواد باید هم‌دمای محیط باشند.
-Die Plätzchen sind zu dunkel geworden. | The biscuits have gone too dark. | شیرینی‌ها زیادی برشته شدند.
 Der Boden ist steinhart geworden. | The base has gone rock hard. | کف کیک مثل سنگ شده.
-Kann man den Teig auch einfrieren? | Can the dough be frozen too? | خمیر را هم می‌شود فریز کرد؟
-Ich nehme weniger Zucker, als im Rezept steht. | I use less sugar than the recipe says. | کمتر از مقدار دستور شکر می‌ریزم.
-Zum Geburtstag backe ich dir eine Torte. | I'll bake you a cake for your birthday. | برای تولدت کیک می‌پزم.
-Darf ich die Schüssel auslecken? | Can I lick the bowl? | می‌شود کاسه را لیس بزنم؟
-Ein Stück Kuchen geht immer. | There's always room for a slice of cake. | برای یک تکه کیک همیشه جا هست.
 Der Bäcker nimmt noch echten Sauerteig. | The baker still uses real sourdough. | نانوا هنوز خمیرترش واقعی استفاده می‌کند.
 Die Teigmenge reicht für zwei Bleche. | There's enough dough for two trays. | این مقدار خمیر برای دو سینی کافی است.
 Am Ende kommt ein Klecks Sahne drauf. | A dollop of cream goes on at the end. | آخر سر یک قاشق خامه رویش می‌گذاریم.
 Muster in den Teig ritzen | to score patterns into the dough | روی خمیر طرح انداختن
-Hast du den Kuchen selbst gemacht? | Did you make the cake yourself? | کیک را خودت درست کردی؟

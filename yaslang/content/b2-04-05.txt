@@ -1,51 +1,25 @@
 # Wohnen & Haushalt | Home & Household
 ## Putzen & Wäsche | Cleaning & Laundry
 der Wischmopp | the mop | تی
-der Besen | the broom | جاروی دسته‌بلند
 das Kehrblech | the dustpan | خاک‌انداز
 der Putzlappen | the cleaning cloth | دستمال نظافت
 der Scheuerschwamm | the scouring sponge | اسکاچ
-das Spülmittel | the washing-up liquid | مایع ظرف‌شویی
 der Allzweckreiniger | the all-purpose cleaner | پاک‌کننده‌ی همه‌کاره
 der Entkalker | the descaler | رسوب‌زدا
-das Waschmittel | the laundry detergent | پودر یا مایع لباس‌شویی
 der Weichspüler | the fabric softener | نرم‌کننده‌ی لباس
 das Bleichmittel | the bleach | سفیدکننده
 die Buntwäsche | the coloureds | لباس‌های رنگی
-Staub wischen | to dust | گردگیری کردن
-den Boden feucht wischen | to mop the floor | کف زمین را تی کشیدن
-Staub saugen | to vacuum | جاروبرقی کشیدن
 eine Maschine Wäsche anstellen | to put a load of washing on | یک دور ماشین لباس‌شویی روشن کردن
-den Müll runterbringen | to take the rubbish down | آشغال‌ها را بیرون بردن
 den Abfluss reinigen | to clean the drain | چاه فاضلاب را تمیز کردن
 einen Fleck vorbehandeln | to pretreat a stain | لکه را قبل از شستن تمیز کردن
 etwas in Essigwasser einweichen | to soak something in vinegar water | چیزی را در آب و سرکه خیساندن
 beim Waschen einlaufen | to shrink in the wash | در شست‌وشو آب رفتن
 auf andere Wäsche abfärben | to run onto other clothes | به لباس‌های دیگر رنگ دادن
 im Haushalt mit anpacken | to do your share of the housework | در کار خانه کمک کردن
-klar Schiff machen | to get everything shipshape | همه‌جا را جمع‌وجور کردن
-alles auf Vordermann bringen | to get everything into shape | همه‌چیز را مرتب و روبه‌راه کردن
 unter den Teppich kehren | to sweep under the carpet | زیرسبیلی رد کردن
-Hier sieht's aus wie bei Hempels unterm Sofa. | This place is a complete tip. | این‌جا انگار بازار شام است.
 Bei ihr kann man vom Boden essen. | You could eat off her floor. | خانه‌اش از تمیزی برق می‌زند.
-Ich komme zu nichts. | I can't get anything done. | به هیچ کاری نمی‌رسم.
-Die Wäsche türmt sich. | The washing is piling up. | لباس‌های نشسته تلنبار شده.
-Du bist heute mit Abwaschen dran. | It's your turn to wash up today. | امروز نوبت ظرف شستن توست.
-Immer bleibt alles an mir hängen. | I always end up doing everything. | همیشه همه‌ی کارها می‌افتد گردن من.
-Räum bitte deine Klamotten weg. | Please put your clothes away. | لطفاً لباس‌هایت را جمع کن.
-Vorsicht, der Boden ist noch nass. | Careful, the floor's still wet. | مواظب باش، زمین هنوز خیس است.
-Mein weißes T-Shirt ist jetzt rosa. | My white T-shirt is pink now. | تی‌شرت سفیدم حالا صورتی شده.
 Der Pullover ist total verfilzt. | The jumper has gone all matted. | پلیور حسابی نمدی شده.
-Bei wie viel Grad soll ich das waschen? | What temperature should I wash this at? | این را با چند درجه بشویم؟
-Ist die Wäsche schon trocken? | Is the washing dry yet? | لباس‌ها خشک شده‌اند؟
-Ist noch Waschpulver da? | Is there any washing powder left? | پودر لباس‌شویی مانده؟
-Lüfte nach dem Duschen ordentlich. | Air the room properly after showering. | بعد از دوش حسابی هوا بده.
 Essig wirkt super gegen Kalk. | Vinegar works brilliantly on limescale. | سرکه برای رسوب عالی است.
 Misch niemals Chlorreiniger mit Säure. | Never mix chlorine cleaner with acid. | هیچ‌وقت پاک‌کننده‌ی کلردار را با اسید قاطی نکن.
 Unter dem Bett liegen Wollmäuse. | There are dust bunnies under the bed. | زیر تخت گلوله‌های پرز جمع شده.
-Der Staubsauger saugt kaum noch. | The vacuum cleaner has hardly any suction. | جاروبرقی دیگر تقریباً مکش ندارد.
-Ich bringe den Anzug in die Reinigung. | I'm taking the suit to the dry cleaner's. | کت‌وشلوار را می‌برم خشک‌شویی.
 Wir haben eine Putzhilfe für zwei Stunden. | We have a cleaner for two hours. | یک نظافتچی برای دو ساعت داریم.
-Am Wochenende will ich einfach nicht putzen. | I just don't want to clean at the weekend. | آخر هفته اصلاً حوصله‌ی نظافت ندارم.
-Wer Ordnung hält, ist nur zu faul zum Suchen. | Tidy people are just too lazy to look for things. | آدم مرتب فقط حال گشتن ندارد.
-Ich habe den ganzen Vormittag geschrubbt. | I spent the whole morning scrubbing. | تمام صبح را مشغول سابیدن بودم.

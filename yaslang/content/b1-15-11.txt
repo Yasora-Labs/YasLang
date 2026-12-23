@@ -1,0 +1,11 @@
+# IT, KI & SAP | IT, AI & SAP
+## SAP Grundlagen | SAP Basics
+ins kalte Wasser geworfen werden | to be thrown in at the deep end | بی‌مقدمه وسط کار انداخته شدن
+Learning by Doing | learning by doing | یادگیری ضمن کار
+Alles hängt mit allem zusammen. | Everything is connected. | همه‌چیز به هم گره خورده است.
+Änderungen werden erst im Testsystem geprüft. | Changes are checked in the test system first. | تغییرات اول در سیستم آزمایشی بررسی می‌شوند.
+Die Einführung hat über ein Jahr gedauert. | The implementation took over a year. | پیاده‌سازی سیستم بیش از یک سال طول کشید.
+Arbeitest du als Berater oder als Key-User? | Do you work as a consultant or a key user? | به‌عنوان مشاور کار می‌کنی یا کاربر کلیدی؟
+Der Standard reicht in den meisten Fällen aus. | The standard version is enough in most cases. | در بیشتر موارد همان نسخه‌ی استاندارد کافی است.
+Kannst du mir zeigen, wo ich das nachschlagen kann? | Can you show me where to look that up? | می‌توانی نشانم بدهی کجا می‌توانم این را پیدا کنم؟
+das Testsystem | the test system | سیستم آزمایشی SAP

@@ -1,6 +1,5 @@
 # Essen & Kochen | Food & Cooking
 ## Café & Bar | Café & Bar
-der Milchkaffee | the milky coffee | قهوه با شیر
 der Milchschaum | the milk froth | فوم شیر
 die Hafermilch | the oat milk | شیر جو دوسر
 der Filterkaffee | the filter coffee | قهوهٔ دمی
@@ -12,41 +11,14 @@ die Theke | the counter | پیشخوان
 der Barhocker | the bar stool | چهارپایهٔ بار
 das Stehcafé | the stand-up café | کافهٔ سرپایی
 die Eisdiele | the ice-cream parlour | بستنی‌فروشی
-sich auf einen Kaffee treffen | to meet for a coffee | برای قهوه قرار گذاشتن
 den Kaffee to go nehmen | to take the coffee to go | قهوهٔ بیرون‌بر گرفتن
-in Ruhe einen Kaffee trinken | to drink a coffee in peace | با خیال راحت قهوه خوردن
 am Fenster sitzen und Leute beobachten | to sit by the window watching people | کنار پنجره نشستن و مردم را تماشا کردن
 eine Runde ausgeben | to buy a round | همه را مهمان کردن
-auf etwas anstoßen | to drink a toast to something | به سلامتی چیزی لیوان زدن
 den Tisch freimachen | to vacate the table | میز را خالی کردن
-stundenlang quatschen | to chat for hours | ساعت‌ها گپ زدن
 durch die Kneipen ziehen | to go on a pub crawl | از این بار به آن بار رفتن
-an einem Stammtisch sitzen | to sit at the regulars' table | سر میز همیشگی نشستن
-den Feierabend ausklingen lassen | to wind down after work | خستگی روز کاری را درکردن
 einen über den Durst trinken | to have one too many | زیاده‌روی کردن در نوشیدن
-einen Kater haben | to have a hangover | خمار بودن
-ein Eis mit drei Kugeln | an ice cream with three scoops | بستنی سه‌اسکوپ
-Lust auf einen Kaffee? | Fancy a coffee? | یک قهوه بزنیم؟
-Ich brauche dringend Koffein. | I urgently need some caffeine. | بدنم کافئین لازم دارد.
-Komm, wir gehen noch auf einen Absacker. | Come on, let's have a nightcap. | بیا آخر شب یک لیوان دیگر بزنیم.
-Jetzt mal Butter bei die Fische. | Let's get down to brass tacks. | بیا رک و پوست‌کنده حرف بزنیم.
 Bei Kaffee und Kuchen redet es sich leichter. | It's easier to talk over coffee and cake. | با قهوه و کیک حرف زدن راحت‌تر است.
-Lass uns die Kurve kratzen. | Let's make a move. | بیا بزنیم به چاک.
 Prost, auf uns! | Cheers, here's to us! | به سلامتی خودمان!
-Für mich einen doppelten Espresso, bitte. | A double espresso for me, please. | برای من یک اسپرسوی دوبل لطفاً.
-Zum Hiertrinken oder zum Mitnehmen? | To drink in or take away? | همین‌جا می‌خورید یا می‌برید؟
-Könnte ich noch etwas Zucker haben? | Could I have a bit more sugar? | کمی شکر دیگر می‌دهید؟
 Machen Sie mir den bitte etwas milder. | Could you make it a bit milder? | لطفاً کمی ملایم‌ترش کنید.
-Gibt es hier eine Steckdose? | Is there a socket here? | اینجا پریز برق هست؟
-Draußen ist kein Platz mehr frei. | There are no free seats outside. | بیرون دیگر جا نیست.
-Ich trinke heute nichts, ich fahre noch. | I'm not drinking tonight, I'm driving. | امشب نمی‌نوشم، رانندگی دارم.
-Die Musik ist so laut, dass man nichts versteht. | The music's so loud you can't hear a thing. | موسیقی آن‌قدر بلند است که هیچ‌چیز شنیده نمی‌شود.
-Was kostet ein kleines Wasser? | How much is a small water? | یک آب کوچک چند است؟
-Die haben den besten Apfelstrudel der Stadt. | They have the best apple strudel in town. | بهترین اشترودل سیب شهر را دارند.
 Den Zucker können Sie ruhig wieder mitnehmen. | You can take the sugar away again. | شکر را می‌توانید ببرید.
-Nachmittags ist es hier proppenvoll. | It's packed in the afternoons. | بعدازظهرها اینجا غلغله است.
-Er hat sich beim Barkeeper ausgeweint. | He poured his heart out to the bartender. | پیش متصدی بار درد دل کرد.
 Wir haben noch eine Karaffe Wasser bestellt. | We've ordered another jug of water. | یک پارچ آب دیگر سفارش دادیم.
-Mein Tee ist nur noch lauwarm. | My tea is only lukewarm now. | چایم دیگر ولرم شده.
-Treffen wir uns um vier beim Italiener? | Shall we meet at the Italian place at four? | ساعت چهار در رستوران ایتالیایی همدیگر را ببینیم؟
-Wir wollten gerade schließen. | We were just about to close. | داشتیم تعطیل می‌کردیم.

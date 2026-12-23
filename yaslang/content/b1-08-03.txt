@@ -1,0 +1,17 @@
+# Gesundheit | Health
+## Symptome & Krankheiten | Symptoms & Illnesses
+die Übelkeit | nausea | حالت تهوع
+der Durchfall | diarrhoea | اسهال
+eine Erkältung ausbrüten | to be coming down with a cold | در حال سرما خوردن بودن
+Fieber bekommen | to develop a fever | تب کردن
+sich übergeben | to throw up | بالا آوردن
+über Kopfschmerzen klagen | to complain of headaches | از سردرد نالیدن
+Mich hat es ganz schön erwischt. | I've really come down with something. | بدجور افتاده‌ام.
+Ich bin wieder auf dem Damm. | I'm back on my feet. | دوباره سر پا شده‌ام.
+Nachts wird der Husten schlimmer. | The cough gets worse at night. | شب‌ها سرفه‌ام بدتر می‌شود.
+Die Beschwerden kommen und gehen. | The symptoms come and go. | ناراحتی می‌آید و می‌رود.
+Meine Nase ist völlig zu. | My nose is completely blocked. | بینی‌ام کاملاً کیپ شده.
+Nach dem Essen habe ich Bauchkrämpfe. | I get stomach cramps after eating. | بعد از غذا دل‌پیچه می‌گیرم.
+Ist das ansteckend? | Is it catching? | واگیر دارد؟
+Seit wann geht das schon so? | How long has this been going on? | از کی این‌طور شده‌ای؟
+Bleib lieber zu Hause, bevor du alle ansteckst. | You'd better stay home before you infect everyone. | بهتر است خانه بمانی تا همه را مریض نکنی.

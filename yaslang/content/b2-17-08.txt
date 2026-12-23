@@ -41,3 +41,11 @@ Dieser Aspekt wurde bisher vernachlässigt. | This aspect has been neglected so 
 Die Aussage ist zu pauschal formuliert. | The statement is too sweeping. | این گزاره بیش از حد کلی بیان شده است.
 das Plagiat | the plagiarism | سرقت علمی
 die Versuchsreihe | the series of experiments | مجموعهٔ آزمایش‌ها
+die Forschungslücke | the research gap | خلأ پژوهشی
+einen Befund einordnen | to put a finding into context | جایگاه یک یافته را مشخص کردن
+Quellen sauber zitieren | to cite sources properly | ارجاع دقیق به منابع دادن
+Die Ergebnisse sind nur bedingt übertragbar. | The results can only be generalised to a limited extent. | نتایج فقط تا حدی قابل تعمیم‌اند.
+Der Aufsatz wurde noch nicht begutachtet. | The paper hasn't been peer-reviewed yet. | مقاله هنوز داوری نشده است.
+Im Folgenden wird die Methodik erläutert. | The methodology is explained below. | در ادامه روش‌شناسی توضیح داده می‌شود.
+die Versuchsanordnung | the experimental setup | چیدمان آزمایش
+die Doktorandenstelle | the doctoral position | موقعیت پژوهشی دکترا

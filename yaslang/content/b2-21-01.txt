@@ -13,12 +13,8 @@ eine Entscheidung treffen | to make a decision | تصمیم گرفتن
 in Anspruch nehmen | to make use of | از چیزی استفاده کردن
 zur Verfügung stellen | to make available | در اختیار گذاشتن
 sich Mühe geben | to make an effort | زحمت کشیدن
-etwas erledigen | to get something done | کاری را انجام دادن
-etwas vermeiden | to avoid something | از چیزی پرهیز کردن
-etwas erreichen | to achieve something | به چیزی دست یافتن
 etwas verursachen | to cause something | باعث چیزی شدن
 etwas ermöglichen | to make something possible | چیزی را ممکن کردن
-sich etwas leisten | to afford something | از عهده‌ی خرید چیزی برآمدن
 jemandem etwas zumuten | to expect something of someone | چیز سختی را از کسی توقع داشتن
 etwas unternehmen | to take action | اقدامی کردن
 etwas auf die Reihe kriegen | to get something sorted | از پس کاری برآمدن
@@ -26,22 +22,20 @@ jemanden hängen lassen | to leave someone in the lurch | کسی را قال گ�
 sich aus dem Staub machen | to make yourself scarce | جیم شدن
 etwas in den Griff bekommen | to get something under control | مهار کاری را به دست گرفتن
 Schwein haben | to get lucky | شانس آوردن
-Könntest du das bitte übernehmen? | Could you take this on, please? | می‌شود این را تو به عهده بگیری؟
-Ich habe den Termin leider verpasst. | I'm afraid I missed the appointment. | متأسفانه قرارم را از دست دادم.
 Das lässt sich bestimmt einrichten. | I'm sure that can be arranged. | حتماً می‌شود جورش کرد.
-Wir müssen die Sitzung verschieben. | We have to postpone the meeting. | باید جلسه را عقب بیندازیم.
-Ich verlasse mich auf dich. | I'm relying on you. | روی تو حساب می‌کنم.
 Er hat mir davon abgeraten. | He advised me against it. | به من توصیه کرد این کار را نکنم.
 Das hat sich inzwischen erledigt. | That's been taken care of in the meantime. | آن موضوع دیگر حل شده.
 Ich traue mir das nicht zu. | I don't think I'm up to it. | فکر نمی‌کنم از عهده‌اش بربیایم.
 Wie kommst du darauf? | What makes you think that? | از کجا به این فکر رسیدی؟
 Das gehört sich einfach nicht. | That's just not done. | این کار اصلاً درست نیست.
-Lass dir ruhig Zeit. | Take your time. | عجله نکن، راحت باش.
-Ich habe mich anders entschieden. | I've changed my mind. | نظرم عوض شد.
 Die Preise sind spürbar gestiegen. | Prices have risen noticeably. | قیمت‌ها به‌طور محسوسی بالا رفته.
 Er behauptet, nichts davon gewusst zu haben. | He claims not to have known anything about it. | ادعا می‌کند از آن خبر نداشته.
-Sie hat sich um die Stelle beworben. | She applied for the job. | برای آن شغل درخواست داد.
 Das überlasse ich dir. | I'll leave that up to you. | آن را به خودت می‌سپارم.
 Es lohnt sich, früh anzufangen. | It's worth starting early. | می‌ارزد که زود شروع کنی.
-Darf ich kurz unterbrechen? | May I interrupt for a moment? | می‌شود یک لحظه حرفتان را قطع کنم؟
 Woran liegt das eigentlich? | What's actually causing that? | اصلاً دلیلش چیست؟
+sich weigern | to refuse | امتناع کردن
+etwas versäumen | to miss out on something | چیزی را از دست دادن
+sich etwas einbilden | to imagine something that isn't so | خیالاتی شدن
+etwas bewältigen | to cope with something | از پس چیزی برآمدن
+jemandem etwas gönnen | not to begrudge someone something | چیزی را برای کسی روا دانستن
+zögern | to hesitate | درنگ کردن

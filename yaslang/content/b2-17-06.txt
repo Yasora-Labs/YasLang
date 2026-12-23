@@ -6,7 +6,6 @@ das Atom | the atom | اتم
 die Zelle | the cell | سلول
 das Gen | the gene | ژن
 die Schwerkraft | the gravity | نیروی گرانش
-die Energie | the energy | انرژی
 die Lichtgeschwindigkeit | the speed of light | سرعت نور
 die Evolution | the evolution | تکامل
 die chemische Verbindung | the chemical compound | ترکیب شیمیایی
@@ -14,7 +13,6 @@ ein Experiment durchführen | to carry out an experiment | آزمایش انجا
 eine Theorie widerlegen | to disprove a theory | نظریه‌ای را رد کردن
 Daten auswerten | to analyse data | داده‌ها را تحلیل کردن
 eine Probe entnehmen | to take a sample | نمونه برداشتن
-die Temperatur messen | to measure the temperature | دما را اندازه گرفتن
 unter dem Mikroskop betrachten | to look at under a microscope | زیر میکروسکوپ بررسی کردن
 in Wasser lösen | to dissolve in water | در آب حل کردن
 zum Sieden bringen | to bring to the boil | به جوش آوردن
@@ -27,8 +25,6 @@ auf der gleichen Wellenlänge liegen | to be on the same wavelength | هم‌ف�
 ein Versuchskaninchen sein | to be a guinea pig | موش آزمایشگاهی بودن
 Probieren geht über Studieren. | The proof of the pudding is in the eating. | تجربه کردن بهتر از خواندن است.
 Wasser besteht aus Wasserstoff und Sauerstoff. | Water consists of hydrogen and oxygen. | آب از هیدروژن و اکسیژن تشکیل شده.
-Wasser gefriert bei null Grad. | Water freezes at zero degrees. | آب در صفر درجه یخ می‌زند.
-Die Erde kreist um die Sonne. | The Earth orbits the Sun. | زمین به دور خورشید می‌چرخد.
 Pflanzen erzeugen durch Fotosynthese Sauerstoff. | Plants produce oxygen through photosynthesis. | گیاهان با فتوسنتز اکسیژن تولید می‌کنند.
 Schall breitet sich im Vakuum nicht aus. | Sound doesn't travel through a vacuum. | صدا در خلأ منتشر نمی‌شود.
 Metalle dehnen sich bei Hitze aus. | Metals expand when heated. | فلزها در اثر گرما منبسط می‌شوند.
@@ -38,10 +34,12 @@ Diese Säure ist stark ätzend. | This acid is highly corrosive. | این اسی
 Im Labor muss man eine Schutzbrille tragen. | You have to wear safety goggles in the lab. | در آزمایشگاه باید عینک ایمنی زد.
 Das Ergebnis lässt sich nicht reproduzieren. | The result can't be reproduced. | نتیجه قابل تکرار نیست.
 Die Ursache ist noch nicht geklärt. | The cause hasn't been established yet. | علتش هنوز روشن نشده.
-Wie funktioniert das eigentlich? | How does that actually work? | این اصلاً چطور کار می‌کند؟
 Laut einer neuen Studie stimmt das nicht. | According to a new study, that isn't true. | طبق یک پژوهش تازه این درست نیست.
-Forscher haben eine neue Art entdeckt. | Researchers have discovered a new species. | پژوهشگران گونه‌ی تازه‌ای کشف کرده‌اند.
 Masse und Gewicht werden oft verwechselt. | Mass and weight are often confused. | جرم و وزن را خیلی وقت‌ها با هم اشتباه می‌گیرند.
 Energie kann weder erzeugt noch vernichtet werden. | Energy can be neither created nor destroyed. | انرژی نه به وجود می‌آید و نه از بین می‌رود.
 Das Weltall dehnt sich immer weiter aus. | The universe is still expanding. | جهان همچنان در حال انبساط است.
 Das Gehirn verbraucht erstaunlich viel Energie. | The brain uses a surprising amount of energy. | مغز به‌طرز عجیبی انرژی زیادی مصرف می‌کند.
+der Aggregatzustand | the state of matter | حالت ماده
+die Zellteilung | the cell division | تقسیم سلولی
+ein Versuch unter Laborbedingungen | an experiment under laboratory conditions | آزمایش در شرایط آزمایشگاهی
+Wasser dehnt sich beim Gefrieren aus. | Water expands as it freezes. | آب هنگام یخ زدن منبسط می‌شود.

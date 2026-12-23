@@ -1,14 +1,9 @@
 # Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
 ## Interview: allgemeine Fragen | Interview: General Questions
 Erzählen Sie etwas über sich. | Tell me about yourself. | کمی از خودتان بگویید.
-Warum haben Sie sich bei uns beworben? | Why did you apply to us? | چرا برای شرکت ما درخواست دادید؟
 Was wissen Sie über unser Unternehmen? | What do you know about our company? | درباره‌ی شرکت ما چه می‌دانید؟
 Und woran müssen Sie noch arbeiten? | And what do you still need to work on? | و روی چه چیزی هنوز باید کار کنید؟
-Ab wann könnten Sie anfangen? | When could you start? | از چه زمانی می‌توانید شروع کنید؟
-Haben Sie noch Fragen an uns? | Do you have any questions for us? | سؤالی از ما دارید؟
-Ich freue mich, heute hier zu sein. | I'm glad to be here today. | خوشحالم که امروز اینجا هستم.
 Ja, die Wegbeschreibung war sehr hilfreich. | Yes, the directions were very helpful. | بله، راهنمای مسیر خیلی کمک کرد.
-Darf ich Ihnen etwas zu trinken anbieten? | Can I offer you something to drink? | چیزی برای نوشیدن میل دارید؟
 Nach dem Studium bin ich direkt ins Berufsleben eingestiegen. | After university I went straight into work. | بعد از دانشگاه مستقیم وارد بازار کار شدم.
 Ich habe mehrere Jahre Erfahrung in diesem Bereich. | I have several years' experience in this field. | چند سال در این زمینه سابقه دارم.
 Ihre Stellenausschreibung hat mich sofort angesprochen. | Your job ad appealed to me straight away. | آگهی شغلی شما فوراً توجهم را جلب کرد.
@@ -17,28 +12,25 @@ Ich behalte auch unter Druck den Überblick. | I keep on top of things even unde
 Ich arbeite mich schnell in neue Themen ein. | I get up to speed with new topics quickly. | زود با موضوعات جدید راه می‌افتم.
 Früher fiel es mir schwer, Aufgaben abzugeben. | I used to find it hard to delegate. | قبلاً سپردن کارها به دیگران برایم سخت بود.
 Ich habe eine Kündigungsfrist von drei Monaten. | I have a three-month notice period. | مهلت استعفای من سه ماه است.
-Wie sieht ein typischer Arbeitstag aus? | What does a typical working day look like? | یک روز کاری معمولی چطور است؟
 Wie läuft die Einarbeitung ab? | What does the onboarding look like? | دوره‌ی آشنایی با کار چطور برگزار می‌شود؟
-Wie geht es jetzt weiter? | What are the next steps? | مرحله‌ی بعد چیست؟
-Wann kann ich mit einer Rückmeldung rechnen? | When can I expect to hear from you? | کی می‌توانم منتظر جواب باشم؟
-Vielen Dank für das angenehme Gespräch. | Thank you for the pleasant conversation. | ممنون بابت گفت‌وگوی دلپذیر.
-das Vorstellungsgespräch | the job interview | مصاحبه‌ی شغلی
 die Stellenausschreibung | the job advertisement | آگهی استخدام
 die Gehaltsvorstellung | the salary expectation | حقوق مورد انتظار
 die Einarbeitung | the onboarding | آموزش بدو ورود
-der Arbeitgeber | the employer | کارفرما
 der Bewerber | the applicant | متقاضی کار
 die Personalabteilung | the HR department | بخش منابع انسانی
-einen guten Eindruck machen | to make a good impression | تأثیر خوبی گذاشتن
 sich um eine Stelle bewerben | to apply for a position | برای شغلی درخواست دادن
 Erfahrung sammeln | to gain experience | تجربه کسب کردن
 Ziele erreichen | to achieve goals | به هدف‌ها رسیدن
 Fristen einhalten | to meet deadlines | مهلت‌ها را رعایت کردن
 sich weiterbilden | to continue your training | دانش خود را ارتقا دادن
-Darf ich kurz überlegen? | May I think about that for a moment? | اجازه می‌دهید کمی فکر کنم؟
 Lassen Sie mich ein Beispiel nennen. | Let me give you an example. | بگذارید مثالی بزنم.
 Unterm Strich war das Projekt ein Erfolg. | All in all, the project was a success. | در مجموع پروژه موفق بود.
 Da bin ich in meinem Element. | That's where I'm in my element. | آنجا کاملاً در حوزه‌ی خودم هستم.
 Die Chemie hat einfach gestimmt. | We just clicked. | خیلی خوب با هم جور شدیم.
 Ich würde mich über eine Zusage sehr freuen. | I'd be delighted to get an offer. | از گرفتن جواب مثبت خیلی خوشحال می‌شوم.
 Könnten Sie mir das Angebot schriftlich schicken? | Could you send me the offer in writing? | می‌شود پیشنهاد را کتبی برایم بفرستید؟
+sich beruflich neu orientieren | to change professional direction | مسیر شغلی خود را تغییر دادن
+Was hat Sie auf unsere Stellenausschreibung aufmerksam gemacht? | What drew your attention to our job advert? | آگهی استخدام ما از کجا توجهتان را جلب کرد؟
+Ich suche eine Aufgabe, an der ich wachsen kann. | I'm looking for a role I can grow into. | دنبال کاری هستم که در آن رشد کنم.
+Darf ich fragen, wie das Team aufgebaut ist? | May I ask how the team is structured? | می‌توانم بپرسم تیم چه ساختاری دارد؟
+Bis wann kann ich mit einer Rückmeldung rechnen? | When can I expect to hear back? | تا کی می‌توانم منتظر جواب باشم؟

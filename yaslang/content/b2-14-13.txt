@@ -1,6 +1,5 @@
 # Programmieren | Programming
 ## Debugging & Fehler | Debugging & Errors
-der Fehler | the error | خطا
 der Bug | the bug | باگ
 der Absturz | the crash | کرش
 der Haltepunkt | the breakpoint | نقطه‌ی توقف
@@ -26,20 +25,16 @@ Fehler abfangen | to trap errors | خطاها را مهار کردن
 einen Hotfix einspielen | to apply a hotfix | یک اصلاح فوری نصب کردن
 den Fehler umgehen | to work around the bug | باگ را دور زدن
 im Dunkeln tappen | to be in the dark | سر درنیاوردن و کورکورانه گشتن
-jemandem ein Licht aufgehen | for something to dawn on someone | تازه دوزاری کسی افتادن
 Ich werd noch wahnsinnig! | This is driving me round the bend! | دارم دیوانه می‌شوم!
 Das hat mich den ganzen Nachmittag gekostet. | That cost me the whole afternoon. | کل بعدازظهرم را گرفت.
 ein Schnellschuss | a rush job | کار عجولانه
 Bei mir tritt der Fehler nicht auf. | I don't get the error on my machine. | روی سیستم من این خطا پیش نمی‌آید.
-Seit wann besteht das Problem? | Since when has the problem been occurring? | از کی این مشکل وجود دارد؟
-Was hast du zuletzt geändert? | What did you change last? | آخرین بار چه چیزی را تغییر دادی؟
 Der Fehler taucht nur sporadisch auf. | The bug only shows up sporadically. | خطا فقط گهگاه پیدایش می‌شود.
 Ich habe den Übeltäter gefunden. | I've found the culprit. | مقصر را پیدا کردم.
 Ein einziges Zeichen war falsch. | A single character was wrong. | فقط یک نویسه اشتباه بود.
 Erklär das Problem mal deiner Gummiente. | Try explaining the problem to your rubber duck. | مشکل را یک بار برای اردک پلاستیکی‌ات توضیح بده.
 Die Meldung führt völlig in die Irre. | The message is completely misleading. | این پیام کاملاً آدم را گمراه می‌کند.
 Kannst du mir die genauen Schritte beschreiben? | Can you describe the exact steps? | می‌توانی مراحل دقیقش را برایم بگویی؟
-Nach dem Neustart war alles wieder in Ordnung. | After a restart everything was fine again. | بعد از راه‌اندازی دوباره همه‌چیز درست شد.
 Das ist kein Bug, sondern so gewollt. | That's not a bug, it's intended. | این باگ نیست، عمدی است.
 Häng bitte einen Screenshot an das Ticket an. | Please attach a screenshot to the ticket. | لطفاً یک اسکرین‌شات به تیکت پیوست کن.
 Der Fix hat an anderer Stelle etwas kaputt gemacht. | The fix broke something somewhere else. | این اصلاح یک جای دیگر را خراب کرد.
@@ -49,3 +44,6 @@ Ich komme hier nicht weiter, schaust du mal drüber? | I'm stuck, would you have
 Die Eingabe ist leer, damit hat niemand gerechnet. | The input is empty, which nobody expected. | ورودی خالی است و هیچ‌کس فکرش را نکرده بود.
 die Warnung ignorieren | to ignore the warning | هشدار را نادیده گرفتن
 Jetzt geht es plötzlich, ohne dass ich etwas getan habe. | It suddenly works now, though I didn't do anything. | حالا یکهو درست شد، بدون این‌که کاری کرده باشم.
+Der Fehler lässt sich nicht reproduzieren. | The bug can't be reproduced. | خطا را نمی‌شود دوباره ایجاد کرد.
+den Stacktrace durchgehen | to go through the stack trace | استک‌تریس را مرحله‌به‌مرحله بررسی کردن
+Ich tappe noch völlig im Dunkeln. | I'm still completely in the dark. | هنوز اصلاً سر درنیاورده‌ام.

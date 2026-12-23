@@ -1,0 +1,6 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Bank & Konto | Banking
+Ich würde gern ein Konto eröffnen. | I'd like to open an account. | می‌خواهم حساب باز کنم.
+Ist das Geld schon angekommen? | Has the money arrived yet? | پول رسیده؟
+Ich habe meine PIN vergessen. | I've forgotten my PIN. | رمزم را فراموش کرده‌ام.
+Geld vom Automaten abheben | to withdraw cash from a machine | از خودپرداز پول گرفتن

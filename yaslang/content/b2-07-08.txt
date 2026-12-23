@@ -1,52 +1,25 @@
 # Reisen & Verkehr | Travel & Transport
-## Urlaub & Sehenswürdigkeiten | Holidays & Sightseeing
-die Sehenswürdigkeit | the sight | دیدنی گردشگری
-das Wahrzeichen | the landmark | نماد شهر
-die Stadtführung | the guided city tour | تور شهرگردی با راهنما
-der Reiseleiter | the tour guide | راهنمای تور
-die Pauschalreise | the package holiday | تور با همه‌ی خدمات
-das Reiseziel | the destination | مقصد سفر
-der Kurztrip | the short break | سفر کوتاه
-die Städtereise | the city break | سفر شهرگردی
-das Weltkulturerbe | the World Heritage Site | میراث جهانی
-die Ausgrabungsstätte | the archaeological site | محوطه‌ی باستانی
-die Burgruine | the castle ruins | خرابه‌های قلعه
-der Aussichtsturm | the observation tower | برج دیدبانی
-Urlaub beantragen | to request time off | مرخصی خواستن
-eine Reise buchen | to book a trip | سفر رزرو کردن
-den Koffer packen | to pack your suitcase | چمدان بستن
-ins Ausland verreisen | to travel abroad | به خارج سفر کردن
-an einer Führung teilnehmen | to join a guided tour | در تور راهنما شرکت کردن
-eine Kirche besichtigen | to visit a church | از کلیسا بازدید کردن
-Sehenswürdigkeiten abklappern | to tick off the sights | یکی‌یکی همه‌ی دیدنی‌ها را رفتن
-in der Sonne faulenzen | to laze in the sun | زیر آفتاب لم دادن
-im Meer baden | to bathe in the sea | در دریا آب‌تنی کردن
-sich eincremen | to put on sun cream | کرم ضدآفتاب زدن
-Geld umtauschen | to exchange money | پول تبدیل کردن
-Fotos knipsen | to snap pictures | عکس گرفتن
-ein Andenken mitnehmen | to take home a keepsake | یادگاری بردن
-sich die Stadt ansehen | to have a look round the city | شهر را گشتن
-Das hat mich vom Hocker gehauen. | It completely blew me away. | حسابی شگفت‌زده‌ام کرد.
-Das muss man gesehen haben. | It's a must-see. | این را باید حتماً دید.
-Uns zieht es immer wieder ans Meer. | The sea keeps drawing us back. | دلمان همیشه ما را به دریا می‌کشد.
-Fahrt ihr dieses Jahr weg? | Are you going away this year? | امسال مسافرت می‌روید؟
-Was gibt es hier Sehenswertes? | What is worth seeing here? | اینجا چه چیزهای دیدنی‌ای هست؟
-Was kostet der Eintritt für zwei Erwachsene? | How much is admission for two adults? | ورودی دو بزرگ‌سال چقدر است؟
-Darf man hier fotografieren? | Is photography allowed here? | اینجا عکس گرفتن مجاز است؟
-Wo kann man hier gut und günstig essen? | Where can you eat well and cheaply round here? | کجا می‌شود اینجا غذای خوب و ارزان خورد؟
-Wir bleiben vierzehn Tage. | We're staying a fortnight. | دو هفته می‌مانیم.
-Die Warteschlange reichte bis auf die Straße. | The queue stretched out into the street. | صف تا وسط خیابان کشیده بود.
-Am ersten Sonntag im Monat ist der Eintritt frei. | Admission is free on the first Sunday of the month. | اولین یکشنبه‌ی هر ماه ورود رایگان است.
-Vom Gipfel hat man eine herrliche Fernsicht. | There's a glorious view from the summit. | از قله چشم‌انداز فوق‌العاده‌ای دیده می‌شود.
-Unser Führer hatte zu allem eine Anekdote parat. | Our guide had an anecdote for everything. | راهنما برای هر چیزی یک خاطره‌ی بامزه داشت.
-Abseits der Touristenpfade ist es traumhaft. | Off the beaten track it's gorgeous. | دور از مسیرهای شلوغ واقعاً رؤیایی است.
-Ich habe gar nicht an die Arbeit gedacht. | I didn't think about work at all. | اصلاً یاد کار نیفتادم.
-Heute machen wir einen Ausflug an den See. | We're taking a trip to the lake today. | امروز می‌رویم لب دریاچه.
-Schöne Ferien und erholt euch gut! | Have a great holiday and get a good rest! | تعطیلات خوش بگذرد و خوب استراحت کنید!
-Die Hitze war kaum auszuhalten. | The heat was almost unbearable. | گرما تقریباً غیرقابل‌تحمل بود.
-Der Alltag hat mich wieder. | I'm back to the daily grind. | دوباره افتادم توی روزمرگی.
-Wir haben ein Häuschen mit Garten gemietet. | We've rented a little house with a garden. | یک خانه‌ی کوچک حیاط‌دار اجاره کرده‌ایم.
-Plant für die Galerie mindestens drei Stunden ein. | Allow at least three hours for the gallery. | برای گالری دست‌کم سه ساعت وقت بگذارید.
-Beim Handeln sollte man freundlich bleiben. | You should stay friendly while haggling. | موقع چانه‌زنی باید خوش‌برخورد ماند.
-Hier sollte man auf Taschendiebe achten. | Watch out for pickpockets here. | اینجا باید حواستان به جیب‌برها باشد.
-Habt ihr schon Pläne für den Sommer? | Have you made plans for the summer yet? | برای تابستان برنامه‌ای دارید؟
+## Stadt & Orientierung | City & Places
+der Vorort | the suburb | حومه‌ی شهر
+das Stadtviertel | the district | محله
+der Stadtrand | the outskirts | حاشیه‌ی شهر
+die Stadtbücherei | the public library | کتابخانه‌ی شهر
+das Fundbüro | the lost property office | دفتر اشیای پیداشده
+die Polizeiwache | the police station | کلانتری
+die Einkaufspassage | the shopping arcade | پاساژ
+durch die Gassen schlendern | to stroll through the alleys | در کوچه‌ها قدم زدن
+einen Schaufensterbummel machen | to go window-shopping | ویترین تماشا کردن
+Besorgungen erledigen | to run errands | خریدها و کارها را انجام دادن
+sich behördlich anmelden | to register with the authorities | نشانی خود را رسمی ثبت کردن
+zentral gelegen sein | to be centrally located | در مرکز بودن
+den Stadtplan lesen | to read the street map | نقشه‌ی شهر را خواندن
+einen Parkschein ziehen | to get a parking ticket from the machine | از دستگاه قبض پارک گرفتن
+Die Gegend hat ihren eigenen Charme. | The area has a charm of its own. | این منطقه حال‌وهوای خاص خودش را دارد.
+Die Stadt schläft nie. | The city never sleeps. | این شهر هیچ‌وقت نمی‌خوابد.
+Im Gegensatz zum Zentrum ist es hier ruhig. | Unlike the centre, it's quiet here. | برخلاف مرکز شهر اینجا آرام است.
+Hier fehlt es an Grünflächen. | There's a lack of green space here. | اینجا فضای سبز کم است.
+Nach dem Umzug musste ich mich erst zurechtfinden. | After moving I had to find my feet first. | بعد از اسباب‌کشی تازه باید جا می‌افتادم.
+In der Gasse hinter dem Dom gibt es ein nettes Café. | There's a nice café in the lane behind the cathedral. | در کوچه‌ی پشت کلیسای جامع یک کافه‌ی دنج هست.
+Die Straße wurde nach einer Dichterin benannt. | The street was named after a woman poet. | خیابان را به نام یک بانوی شاعر نام‌گذاری کرده‌اند.
+Bei schönem Wetter sitzt halb München an der Isar. | In fine weather half of Munich sits by the Isar. | وقتی هوا خوب است نصف مونیخ کنار رودخانه‌ی ایزار می‌نشیند.
+Die Ampel an der Schule wurde endlich aufgestellt. | The lights by the school have finally been installed. | بالاخره کنار مدرسه چراغ راهنما نصب کردند.

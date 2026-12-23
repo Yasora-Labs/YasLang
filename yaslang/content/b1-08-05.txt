@@ -1,0 +1,14 @@
+# Gesundheit | Health
+## Zahnarzt | Dentist
+der Weisheitszahn | the wisdom tooth | دندان عقل
+einen Zahn ziehen | to pull a tooth | دندان کشیدن
+den Mund weit aufmachen | to open your mouth wide | دهان را کاملاً باز کردن
+Ich habe tierische Zahnschmerzen. | I've got a terrible toothache. | دندان‌دردِ وحشتناکی دارم.
+Hinten links tut es beim Kauen weh. | It hurts at the back on the left when I chew. | عقب، سمت چپ، موقع جویدن درد می‌گیرد.
+Mir ist ein Stück vom Zahn abgebrochen. | A bit of my tooth has broken off. | یک تکه از دندانم شکسته.
+Können Sie mir bitte eine Spritze geben? | Could you give me an injection, please? | می‌شود لطفاً بی‌حسی بزنید؟
+Heben Sie die Hand, wenn es wehtut. | Raise your hand if it hurts. | اگر درد داشت دستتان را بالا بیاورید.
+Sie sollten zwei Stunden nichts essen. | You shouldn't eat anything for two hours. | تا دو ساعت چیزی نخورید.
+Ich brauche einen Schmerztermin noch heute. | I need an emergency appointment today. | به‌خاطر درد همین امروز وقت لازم دارم.
+Wann darf ich wieder Kaffee trinken? | When can I drink coffee again? | کی می‌توانم دوباره قهوه بخورم؟
+Bitte weit aufmachen. | Open wide, please. | لطفاً دهانتان را کامل باز کنید.

@@ -1,0 +1,18 @@
+# Berufe & Branchen | Professions & Industries
+## Kundenservice | Customer Service
+die Beschwerde | the complaint | شکایت
+die Kundennummer | the customer number | شماره‌ی مشتری
+Womit kann ich Ihnen weiterhelfen? | How can I help you? | چه کمکی از دستم برمی‌آید؟
+Könnten Sie mir Ihre Bestellnummer nennen? | Could you give me your order number? | می‌شود شماره‌ی سفارشتان را بفرمایید؟
+Einen Augenblick, ich schaue kurz nach. | One moment, I'll just check. | یک لحظه، الان نگاه می‌کنم.
+Das tut mir aufrichtig leid. | I'm truly sorry about that. | واقعاً متأسفم.
+Die Lieferung ist beschädigt angekommen. | The delivery arrived damaged. | بسته آسیب‌دیده به دستم رسید.
+Ich warte seit zwei Wochen auf eine Antwort. | I've been waiting two weeks for a reply. | دو هفته است منتظر جواب هستم.
+Haben Sie den Kaufbeleg noch? | Do you still have the receipt? | رسید خرید را هنوز دارید؟
+Ich möchte mit Ihrem Vorgesetzten sprechen. | I'd like to speak to your supervisor. | می‌خواهم با مسئولتان صحبت کنم.
+Haben Sie schon versucht, das Gerät neu zu starten? | Have you tried restarting the device? | دستگاه را یک بار خاموش و روشن کرده‌اید؟
+Vielen Dank für Ihre Geduld. | Thank you very much for your patience. | از صبوری شما بسیار ممنونیم.
+Ich schildere Ihnen kurz mein Problem. | Let me briefly describe my problem. | مشکلم را کوتاه برایتان توضیح می‌دهم.
+Ich verstehe, dass Sie verärgert sind. | I understand that you're annoyed. | می‌فهمم که عصبانی هستید.
+Das werde ich sofort für Sie prüfen. | I'll check that for you right away. | همین الان برایتان بررسی می‌کنم.
+Entschuldigen Sie die lange Wartezeit. | Sorry to have kept you waiting so long. | ببخشید که این‌قدر منتظر ماندید.

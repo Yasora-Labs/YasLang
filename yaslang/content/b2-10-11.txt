@@ -1,43 +1,32 @@
 # Unterhaltung & Hobbys | Entertainment & Hobbies
 ## Basteln & Heimwerken | Crafts & DIY
-der Hammer | the hammer | چکش
-der Schraubenzieher | the screwdriver | پیچ‌گوشتی
 die Bohrmaschine | the drill | دریل
 die Säge | the saw | اره
-die Schraube | the screw | پیچ
 der Dübel | the wall plug | رول‌پلاک
 der Zollstock | the folding rule | متر تاشو
 das Schleifpapier | sandpaper | کاغذ سمباده
 die Zange | the pliers | انبردست
 der Kleister | wallpaper paste | چسب کاغذدیواری
 die Heißklebepistole | the hot glue gun | تفنگ چسب حرارتی
-der Baumarkt | the DIY store | فروشگاه ابزار و مصالح
 einen Nagel einschlagen | to hammer in a nail | میخ کوبیدن
 eine Schraube festziehen | to tighten a screw | پیچ را سفت کردن
-die Wände streichen | to paint the walls | دیوارها را رنگ زدن
 ein Regal anbringen | to put up a shelf | قفسه‌ی دیواری نصب کردن
 die Kanten abschleifen | to sand down the edges | لبه‌ها را سمباده زدن
 den Boden abkleben | to mask off the floor | کف را با چسب کاغذی پوشاندن
 ein Möbelstück zusammenbauen | to assemble a piece of furniture | مبلمان را سرهم کردن
 Maß nehmen | to take measurements | اندازه گرفتن
-etwas selbst reparieren | to fix something yourself | خودت چیزی را تعمیر کردن
 Papier falten | to fold paper | کاغذ تا کردن
 die Figur ausschneiden | to cut out the shape | شکل را بریدن
 die Sicherung herausdrehen | to remove the fuse | فیوز را درآوردن
 Tapeten ablösen | to strip wallpaper | کاغذدیواری را کندن
 Das ist Pfusch. | That's a botched job. | سرهم‌بندی است.
-etwas in Eigenregie machen | to do something off your own bat | کاری را خودسرانه و تنهایی انجام دادن
 ein Bastler sein | to be a tinkerer | اهل ور رفتن و ساختن بودن
-Nach fest kommt ab. | Overtighten it and it snaps. | زیادی سفتش کنی می‌بُرد.
 wie am Schnürchen klappen | to go like clockwork | مثل ساعت پیش رفتن
-Kannst du mir mal die Leiter halten? | Can you hold the ladder for me? | می‌شود نردبان را برایم نگه داری؟
 Die Schranktür klemmt. | The cupboard door is stuck. | در کمد گیر می‌کند.
-Der Wasserhahn tropft schon wieder. | The tap is dripping again. | شیر آب دوباره دارد چکه می‌کند.
 Wo finde ich hier passende Schrauben? | Where can I find matching screws here? | پیچ مناسبش را اینجا کجا پیدا کنم؟
 Lass die Farbe über Nacht trocknen. | Let the paint dry overnight. | بگذار رنگ شب تا صبح خشک شود.
 Stell vorher unbedingt den Strom ab. | Be sure to switch off the power first. | حتماً اول برق را قطع کن.
 Pass auf, dass du dich nicht schneidest. | Be careful not to cut yourself. | مواظب باش دستت را نبری.
-Die Anleitung ist völlig unverständlich. | The instructions make no sense at all. | دستورالعملش اصلاً مفهوم نیست.
 Am Ende waren zwei Schrauben übrig. | There were two screws left over at the end. | آخر کار دو تا پیچ اضافه آمد.
 Mit den Kindern basteln wir Laternen. | We're making lanterns with the children. | با بچه‌ها فانوس درست می‌کنیم.
 Das lohnt sich nicht, lass lieber den Fachmann ran. | It's not worth it; better get a professional in. | ارزشش را ندارد، بهتر است بسپاری به استادکار.
@@ -49,3 +38,6 @@ die Farbrolle | the paint roller | غلتک رنگ
 der Leim | wood glue | چسب چوب
 die Schutzbrille | safety goggles | عینک ایمنی
 ein Vogelhäuschen bauen | to build a bird box | لانه‌ی پرنده ساختن
+die Stichsäge | the jigsaw | اره‌ی عمودبر
+den Dübel in die Wand setzen | to fit a wall plug | رول‌پلاک در دیوار کار گذاشتن
+Das Regal hängt leider total schief. | Unfortunately the shelf is completely crooked. | متأسفانه قفسه کاملاً کج است.

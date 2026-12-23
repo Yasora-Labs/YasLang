@@ -1,0 +1,18 @@
+# Reisen & Verkehr | Travel & Transport
+## Zoll & Grenze | Customs & Border
+der Zollbeamte | the customs officer | مأمور گمرک
+die Passkontrolle | passport control | کنترل گذرنامه
+der Personalausweis | the identity card | کارت ملی
+das Visum | the visa | روادید
+den Ausweis vorzeigen | to show your ID | مدرک شناسایی نشان دادن
+ein Visum beantragen | to apply for a visa | درخواست ویزا دادن
+Ich habe nichts zu verbergen. | I've nothing to hide. | چیزی برای پنهان کردن ندارم.
+Wie lange beabsichtigen Sie zu bleiben? | How long do you intend to stay? | چه مدت قصد دارید بمانید؟
+Haben Sie etwas zu verzollen? | Do you have anything to declare? | کالایی برای اظهار دارید؟
+Öffnen Sie bitte diese Tasche. | Please open this bag. | لطفاً این کیف را باز کنید.
+Kennen Sie jemanden in diesem Land? | Do you know anyone in this country? | در این کشور کسی را می‌شناسید؟
+Schauen Sie bitte in die Kamera. | Please look at the camera. | لطفاً به دوربین نگاه کنید.
+Muss ich das anmelden? | Do I need to declare this? | باید این را اظهار کنم؟
+Welche Unterlagen brauche ich für die Einreise? | What documents do I need to enter? | برای ورود چه مدارکی لازم است؟
+Das Visum ist abgelaufen. | The visa has expired. | مهلت ویزا تمام شده.
+Bitte warten Sie hinter der gelben Linie. | Please wait behind the yellow line. | لطفاً پشت خط زرد منتظر بمانید.

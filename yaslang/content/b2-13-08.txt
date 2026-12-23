@@ -21,7 +21,6 @@ Er macht nur Dienst nach Vorschrift. | He only does the bare minimum. | فقط �
 Das ist ein Schleudersitz. | That job is a hot seat. | این پست صندلی داغ است.
 Sie sägt an meinem Stuhl. | She's trying to get my job. | دارد زیرآبم را می‌زند.
 Wir haben Ihre Unterlagen erhalten. | We've received your documents. | مدارکتان به دست ما رسید.
-Wann könnten Sie frühestens anfangen? | When is the earliest you could start? | زودترین زمانی که می‌توانید شروع کنید کی است؟
 Welche Gehaltsvorstellung haben Sie? | What salary are you expecting? | حقوق مدنظرتان چقدر است؟
 Wir müssen Ihnen leider absagen. | Unfortunately we have to turn you down. | متأسفانه باید به شما جواب رد بدهیم.
 Die Stelle ist zunächst auf ein Jahr befristet. | The post is initially limited to one year. | این شغل فعلاً یک‌ساله است.
@@ -38,3 +37,17 @@ Homeoffice ist an zwei Tagen möglich. | Working from home is possible two days 
 Die Zusage kommt per E-Mail. | The offer will arrive by email. | خبر پذیرفته شدن با ایمیل می‌رسد.
 Ich möchte meine Stunden reduzieren. | I'd like to reduce my hours. | می‌خواهم ساعت کاری‌ام را کم کنم.
 Das steht so in der Betriebsvereinbarung. | That's what the works agreement says. | در توافق‌نامه‌ی داخلی شرکت همین آمده.
+jemanden fristlos entlassen | to dismiss someone without notice | کسی را بدون مهلت قبلی اخراج کردن
+eine Fortbildung bewilligen | to approve a training course | با دوره‌ی آموزشی موافقت کردن
+Die Stelle wurde intern besetzt. | The position was filled internally. | این سمت با نیروی داخلی پر شد.
+Ihr Gehalt wird zum Monatsende überwiesen. | Your salary is paid at the end of the month. | حقوقتان آخر ماه واریز می‌شود.
+Uns fehlen händeringend Fachkräfte. | We're desperately short of skilled staff. | به‌شدت کمبود نیروی متخصص داریم.
+jemanden befördern | to promote someone | کسی را ترفیع دادن
+die Bewerberin zu einem Gespräch einladen | to invite the applicant to an interview | متقاضی را به مصاحبه دعوت کردن
+das Vorstellungsverfahren | the selection procedure | فرایند گزینش
+die Mitarbeiterbindung | employee retention | نگه‌داشت کارکنان
+der Krankenstand | the sickness rate | نرخ غیبت به‌خاطر بیماری
+die Weiterbeschäftigung zusichern | to guarantee continued employment | ادامه‌ی همکاری را تضمین کردن
+die Lohnfortzahlung | continued pay during sickness | ادامه‌ی پرداخت حقوق در بیماری
+eine Vertretung organisieren | to arrange cover | جایگزین هماهنگ کردن
+jemanden einstellen | to hire someone | کسی را استخدام کردن

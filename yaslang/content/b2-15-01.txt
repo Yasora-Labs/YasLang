@@ -1,10 +1,7 @@
 # IT, KI & SAP | IT, AI & SAP
 ## Computer & Geräte | Computers & Devices
-der Rechner | the computer | کامپیوتر
-die Festplatte | the hard drive | هارد دیسک
 der Prozessor | the processor | پردازنده
 die Dockingstation | the docking station | داک
-der Drucker | the printer | چاپگر
 der Lüfter | the fan | فن
 das Betriebssystem | the operating system | سیستم‌عامل
 die externe Festplatte | the external drive | هارد اکسترنال
@@ -27,21 +24,16 @@ Saft haben | to have juice left | شارژ داشتن
 Der Rechner ist platt. | The computer's had it. | کامپیوتر دیگر به رحمت خدا رفته.
 auf dem neuesten Stand sein | to be up to date | به‌روز بودن
 Das ist rausgeschmissenes Geld. | That's money down the drain. | پول دور ریختن است.
-Mein Laptop wird ziemlich heiß. | My laptop gets quite hot. | لپ‌تاپم خیلی داغ می‌شود.
 Der Drucker wird nicht erkannt. | The printer isn't being detected. | چاپگر شناسایی نمی‌شود.
-Hast du schon versucht, ihn neu zu starten? | Have you tried restarting it? | امتحان کرده‌ای یک بار ری‌استارتش کنی؟
-Die Maus reagiert nicht mehr. | The mouse has stopped responding. | موس دیگر کار نمی‌کند.
 Wie viel Arbeitsspeicher hat das Gerät? | How much RAM does the machine have? | این دستگاه چقدر رم دارد؟
-Ich brauche einen zweiten Monitor. | I need a second monitor. | یک مانیتور دوم لازم دارم.
-Der Akku hält keine zwei Stunden mehr. | The battery doesn't even last two hours any more. | باتری دیگر دو ساعت هم دوام نمی‌آورد.
-Ich habe Kaffee über die Tastatur geschüttet. | I spilled coffee over the keyboard. | قهوه را روی کیبورد ریختم.
-Kannst du mir dein Ladegerät leihen? | Can you lend me your charger? | شارژرت را به من قرض می‌دهی؟
 Eine SSD ist deutlich schneller als eine herkömmliche Festplatte. | An SSD is much faster than a conventional hard drive. | ‏SSD خیلی سریع‌تر از هارد معمولی است.
 Das Kabel hat einen Wackelkontakt. | The cable has a loose connection. | کابل اتصالی دارد.
 Lohnt sich die Reparatur noch? | Is it still worth repairing? | هنوز تعمیرش می‌ارزد؟
 Das Gerät hat noch ein Jahr Garantie. | The device is still under warranty for a year. | دستگاه هنوز یک سال گارانتی دارد.
-Der Bildschirm bleibt schwarz. | The screen stays black. | صفحه سیاه می‌ماند.
 Sichere deine Daten, bevor du etwas änderst. | Back up your data before you change anything. | قبل از هر تغییری از اطلاعاتت پشتیبان بگیر.
 Welche Schnittstellen braucht dein neues Notebook? | Which ports does your new laptop need? | لپ‌تاپ جدیدت باید چه درگاه‌هایی داشته باشد؟
 Die Kamera funktioniert in der Videokonferenz nicht. | The camera isn't working in the video call. | دوربین در جلسه‌ی ویدیویی کار نمی‌کند.
-Das Update läuft schon seit einer Stunde. | The update has been running for an hour. | آپدیت یک ساعت است که دارد اجرا می‌شود.
+den Treiber aktualisieren | to update the driver | درایور را به‌روز کردن
+das Gerät auf Werkseinstellungen zurücksetzen | to factory reset the device | دستگاه را به تنظیمات کارخانه برگرداندن
+das Betriebssystem neu aufsetzen | to reinstall the operating system | سیستم‌عامل را از نو نصب کردن
+der USB-Anschluss | the USB port | درگاه یواس‌بی

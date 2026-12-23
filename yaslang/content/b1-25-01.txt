@@ -1,0 +1,12 @@
+# Länder, Sprachen & Leben im Ausland | Countries & Living Abroad
+## Länder & Nationalitäten | Countries & Nationalities
+die Niederlande | the Netherlands | هلند
+die Vereinigten Staaten | the United States | ایالات متحده
+aus dem Iran stammen | to come from Iran | اهل ایران بودن
+in die Schweiz reisen | to travel to Switzerland | به سوئیس سفر کردن
+ins Ausland ziehen | to move abroad | به خارج از کشور کوچ کردن
+einen Akzent haben | to have an accent | لهجه داشتن
+Ich bin in Teheran geboren und in Köln aufgewachsen. | I was born in Tehran and grew up in Cologne. | در تهران به دنیا آمده‌ام و در کلن بزرگ شده‌ام.
+Mein Kollege ist Grieche, seine Frau Schwedin. | My colleague is Greek, his wife Swedish. | همکارم یونانی است و همسرش سوئدی.
+Er hat einen deutschen und einen iranischen Pass. | He has a German and an Iranian passport. | هم پاسپورت آلمانی دارد هم ایرانی.
+Ägypten liegt größtenteils in Afrika. | Most of Egypt is in Africa. | بیشتر خاک مصر در آفریقاست.

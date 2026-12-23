@@ -1,33 +1,33 @@
 # Dinge & Gegenstände | Everyday Objects
-## Werkzeug | Tools
-die Leiter | the ladder | نردبان
-eine Schraube lösen | to loosen a screw | پیچ را شل کردن
-die Länge ausmessen | to measure the length | طول را اندازه گرفتن
-ein Brett zurechtsägen | to saw a board to size | تخته را به اندازه بریدن
-die Oberfläche abschleifen | to sand down the surface | سطح را سنباده زدن
-die Bohrmaschine ansetzen | to position the drill | دریل را روی نقطه گذاشتن
-die Leiter sicher aufstellen | to set the ladder up safely | نردبان را محکم گذاشتن
-den Boden mit Folie abdecken | to cover the floor with plastic sheeting | کف را با نایلون پوشاندن
-zwei Teile zusammenleimen | to glue two parts together | دو قطعه را به هم چسباندن
-Hand anlegen | to lend a hand with the work | دست به کار شدن
-etwas hinbiegen | to sort something out somehow | یک‌جوری ردیفش کردن
-an etwas herumbasteln | to tinker with something | با چیزی ور رفتن
-die Holzhammermethode | the sledgehammer approach | روش زمخت و زورکی
-Reich mir mal den Kreuzschlitz. | Pass me the Phillips screwdriver. | آن چهارسو را بده.
-Die Schraube ist total ausgeleiert. | The screw is completely stripped. | پیچ کاملاً هرز شده.
-Hier passt ein Sechser-Dübel. | A six-millimetre wall plug fits here. | اینجا رول‌پلاک شش می‌خورد.
-Hängt das Regal gerade? | Is the shelf level? | قفسه صاف است؟
-Halt bitte die Leiter gut fest. | Please hold the ladder steady. | لطفاً نردبان را محکم نگه دار.
-Dafür brauchst du einen Holzbohrer. | You need a wood drill bit for that. | برای این کار مته‌ی چوب لازم داری.
-Pass auf, dass du kein Stromkabel anbohrst. | Be careful not to drill into a power cable. | مواظب باش با دریل به سیم برق نزنی.
-Kannst du mir deinen Werkzeugkasten leihen? | Could you lend me your toolbox? | می‌شود جعبه‌ابزارت را قرض بدهی؟
-Ich habe mir mit dem Hammer auf den Daumen gehauen. | I've hit my thumb with the hammer. | با چکش زدم روی شستم.
-Am Ende bleiben immer ein paar Teile übrig. | There are always a few parts left over. | آخرش همیشه چند تا قطعه اضافه می‌ماند.
-Vor dem Arbeiten drehen wir die Sicherung raus. | Before we start, we'll take the fuse out. | قبل از کار فیوز را قطع می‌کنیم.
-Das Sägeblatt ist stumpf geworden. | The saw blade has gone blunt. | تیغه‌ی اره کند شده.
-die Mutter | the nut | مهره
-die Schraubzwinge | the clamp | گیره‌ی نجاری
-der Spachtel | the filling knife | کاردک
-das Teppichmesser | the utility knife | کاتر
-Der Akku reicht gerade noch für zwei Löcher. | The battery has just enough left for two holes. | باتری فقط برای دو تا سوراخ دیگر جان دارد.
-Lass uns erst alles bereitlegen. | Let's get everything laid out first. | اول همه چیز را آماده بگذاریم.
+## Spielzeug | Toys
+der Bauklotz | the building block | مکعب خانه‌سازی
+das Puppenhaus | the doll's house | خانه‌ی عروسکی
+die Murmel | the marble | تیله
+der Kreisel | the spinning top | فرفره‌ی چرخان
+das Schaukelpferd | the rocking horse | اسب چوبی گهواره‌ای
+die Wasserpistole | the water pistol | تفنگ آب‌پاش
+würfeln und vorrücken | to roll and move forward | تاس انداختن و جلو رفتن
+einen Drachen steigen lassen | to fly a kite | بادبادک هوا کردن
+sich um ein Spielzeug streiten | to squabble over a toy | سر اسباب‌بازی دعوا کردن
+mit der Eisenbahn spielen | to play with the train set | با قطار اسباب‌بازی بازی کردن
+ein Spielzeug aufziehen | to wind up a toy | اسباب‌بازی را کوک کردن
+etwas in Einzelteile zerlegen | to take something to pieces | چیزی را تکه‌تکه باز کردن
+sich stundenlang beschäftigen | to keep yourself busy for hours | ساعت‌ها سرگرم بودن
+kein Kinderspiel sein | to be no child's play | کار هر کسی نبودن
+ein falsches Spiel treiben | to play a double game | دورویی و دغل‌بازی کردن
+gute Miene zum bösen Spiel machen | to put on a brave face | به روی خود نیاوردن و لبخند زدن
+wie eine Marionette sein | to be like a puppet | مثل عروسک خیمه‌شب‌بازی بودن
+mit dem Feuer spielen | to play with fire | با دم شیر بازی کردن
+In dieser Packung sind verschluckbare Kleinteile. | This pack contains small parts that could be swallowed. | در این بسته قطعات ریز بلعیدنی هست.
+Das ferngesteuerte Boot braucht neue Batterien. | The remote-controlled boat needs new batteries. | قایق کنترلی باتری نو می‌خواهد.
+Wir sollten ausgemustertes Spielzeug spenden. | We should donate the toys they've outgrown. | باید اسباب‌بازی‌های بلااستفاده را ببخشیم.
+Holzspielzeug hält meistens länger. | Wooden toys usually last longer. | اسباب‌بازی چوبی معمولاً بیشتر دوام می‌آورد.
+Wer nicht verlieren kann, sollte nicht spielen. | If you can't bear losing, don't play. | کسی که طاقت باختن ندارد بهتر است بازی نکند.
+Die Kinder haben sich aus Kartons eine Burg gebaut. | The children built themselves a castle out of boxes. | بچه‌ها با کارتن برای خودشان قلعه ساختند.
+die Knete | the play dough | خمیر بازی
+das Planschbecken | the paddling pool | استخر بادی
+das Springseil | the skipping rope | طناب ورزشی
+der Sandeimer | the sand bucket | سطل شن‌بازی
+Nach dem Essen spielen wir noch eine Partie. | We'll play one more round after dinner. | بعد از غذا یک دست دیگر بازی می‌کنیم.
+die Seifenblasen | soap bubbles | حباب صابون
+der Kaufmannsladen | the toy shop set | مغازه‌ی اسباب‌بازی

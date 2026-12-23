@@ -1,9 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Landwirtschaft | Farming
-der Bauernhof | the farm | مزرعه
 der Acker | the arable field | زمین زراعی
-die Ernte | the harvest | برداشت محصول
-der Traktor | the tractor | تراکتور
 das Pflanzenschutzmittel | the pesticide | سم دفع آفات
 die Viehzucht | livestock farming | دامداری
 der Stall | the barn, stable | اصطبل
@@ -12,19 +9,15 @@ die Weide | the pasture | چراگاه
 der Mähdrescher | the combine harvester | کمباین
 das Feld bestellen | to cultivate the field | زمین را کشت کردن
 Getreide anbauen | to grow cereals | غله کاشتن
-Kühe melken | to milk cows | گاو دوشیدن
 das Vieh füttern | to feed the livestock | به دام‌ها غذا دادن
 die Felder bewässern | to irrigate the fields | مزارع را آبیاری کردن
 den Boden pflügen | to plough the soil | زمین را شخم زدن
 Obstbäume beschneiden | to prune fruit trees | درختان میوه را هرس کردن
-Hühner halten | to keep chickens | مرغ نگه داشتن
 auf Bio umstellen | to switch to organic | به کشت ارگانیک روی آوردن
 Heu wenden | to turn the hay | علوفه‌ی خشک را زیرورو کردن
 den Stall ausmisten | to muck out the stable | اصطبل را تمیز کردن
 Fördergelder beantragen | to apply for subsidies | درخواست یارانه دادن
-Auf dem Hof gibt es immer etwas zu tun. | There's always something to do on a farm. | در مزرعه همیشه کاری برای انجام دادن هست.
 Er steht mit den Hühnern auf. | He gets up with the lark. | کله‌ی سحر بیدار می‌شود.
-Das ist nicht auf meinem Mist gewachsen. | That wasn't my idea. | این فکر من نبود.
 Jetzt ernten wir die Früchte unserer Arbeit. | Now we're reaping the rewards of our work. | حالا داریم حاصل زحمتمان را می‌چینیم.
 Der Hagel hat die halbe Ernte vernichtet. | The hail destroyed half the harvest. | تگرگ نصف محصول را از بین برد.
 Die Kartoffeln sind reif zur Ernte. | The potatoes are ready for harvesting. | سیب‌زمینی‌ها آماده‌ی برداشت‌اند.
@@ -43,3 +36,11 @@ Der Hof ist seit drei Generationen in Familienbesitz. | The farm has been in the
 Die Erträge sind dieses Jahr gering. | Yields are low this year. | امسال بازده محصول کم است.
 Gegen Frost decken wir die Pflanzen ab. | We cover the plants against frost. | برای محافظت در برابر سرمازدگی روی گیاهان را می‌پوشانیم.
 Morgen früh holen wir die Schafe von der Weide. | Tomorrow morning we'll bring the sheep in from the pasture. | فردا صبح گوسفندها را از چراگاه برمی‌گردانیم.
+Die Kühe werden zweimal täglich gemolken. | The cows are milked twice a day. | گاوها روزی دو بار دوشیده می‌شوند.
+den Boden düngen | to fertilise the soil | به خاک کود دادن
+die ökologische Tierhaltung | organic livestock farming | دامداری ارگانیک
+der Pflug | the plough | گاوآهن
+die Aussaat | the sowing | بذرپاشی
+die Weinlese | the grape harvest | برداشت انگور
+das Gewächshaus beheizen | to heat the greenhouse | گلخانه را گرم کردن
+Immer mehr Höfe geben auf. | More and more farms are giving up. | مزرعه‌های بیشتری کار را رها می‌کنند.

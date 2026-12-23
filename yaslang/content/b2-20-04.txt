@@ -3,25 +3,18 @@
 die Landschaft | the landscape | چشم‌انداز طبیعی
 das Tal | the valley | دره
 die Ebene | the plain | دشت
-die Wiese | the meadow | چمنزار
-das Feld | the field | مزرعه
 der Bach | the stream | جویبار
 die Wüste | the desert | بیابان
 das Moor | the bog | باتلاق
 der Strauch | the shrub | بوته
-Gemüse anbauen | to grow vegetables | سبزیجات کاشتن
 Pilze sammeln | to pick mushrooms | قارچ چیدن
 im Grünen wohnen | to live in leafy surroundings | جای سرسبز زندگی کردن
 ins Freie gehen | to get out into the open air | به هوای آزاد رفتن
 den Berg besteigen | to climb the mountain | از کوه بالا رفتن
-brach liegen | to lie fallow | بایر ماندن
-über Stock und Stein | over hill and dale | از کوه و کمر
 Das ist noch ein weites Feld. | That's a whole big subject in itself. | این خودش بحث مفصلی است.
-auf keinen grünen Zweig kommen | to get nowhere in life | به جایی نرسیدن
 Hinter dem Haus erstreckt sich ein weites Rapsfeld. | A vast field of rapeseed stretches behind the house. | پشت خانه مزرعهٔ پهناور کلزا گسترده است.
 Im Norden ist das Land flach wie ein Brett. | In the north the land is as flat as a pancake. | در شمال زمین مثل کف دست صاف است.
 Der Wanderweg führt am Flussufer entlang. | The hiking trail runs along the riverbank. | مسیر پیاده‌روی در امتداد ساحل رودخانه است.
-Von hier oben hat man einen herrlichen Blick. | There's a glorious view from up here. | از این بالا منظره محشر است.
 Diese Beeren sind giftig, finger weg! | These berries are poisonous, don't touch! | این توت‌ها سمی‌اند، دست نزن!
 Die Zimmerpflanze lässt die Blätter hängen. | The house plant is drooping. | برگ‌های گلدان آویزان شده.
 Der Rasen müsste mal wieder gemäht werden. | The lawn could do with mowing again. | چمن دیگر احتیاج به کوتاه کردن دارد.
@@ -32,8 +25,19 @@ Der See liegt mitten zwischen bewaldeten Hügeln. | The lake lies among wooded h
 Nach dem Regen sprießt überall frisches Grün. | Fresh green sprouts everywhere after the rain. | بعد از باران همه‌جا سبزه می‌روید.
 Der Boden hier ist sehr fruchtbar. | The soil here is very fertile. | خاک اینجا خیلی حاصلخیز است.
 Kakteen kommen wochenlang ohne Wasser aus. | Cacti can go for weeks without water. | کاکتوس هفته‌ها بدون آب دوام می‌آورد.
-Sollen wir lieber ans Meer oder in die Berge? | Shall we go to the sea or the mountains? | برویم دریا یا کوه؟
 Die Schlucht ist an manchen Stellen sehr eng. | The gorge is very narrow in places. | تنگه بعضی جاها خیلی باریک است.
 Auf dem Balkon ziehe ich Basilikum und Minze. | I grow basil and mint on the balcony. | در بالکن ریحان و نعناع می‌کارم.
 der Wasserfall | the waterfall | آبشار
 die Lichtung | the clearing | محوطهٔ باز وسط جنگل
+die Böschung | the embankment | شیب کناره
+die Düne | the sand dune | تپه‌ی شنی
+der Farn | the fern | سرخس
+das Moos | the moss | خزه
+das Schilf | the reeds | نیزار
+die Steppe | the steppe | استپ
+das Dickicht | the thicket | بیشه‌ی انبوه
+die Quelle des Flusses | the source of the river | سرچشمه‌ی رود
+sich durch das Tal schlängeln | to wind through the valley | مارپیچ از میان دره گذشتن
+Die Wiese steht in voller Blüte. | The meadow is in full bloom. | چمنزار غرق گل است.
+Der Boden hier ist sehr karg. | The soil here is very barren. | خاک اینجا خیلی بی‌حاصل است.
+Die Klippen fallen steil zum Meer ab. | The cliffs drop steeply to the sea. | صخره‌ها با شیب تند به دریا می‌رسند.

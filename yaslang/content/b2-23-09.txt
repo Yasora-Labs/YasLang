@@ -1,35 +1,43 @@
 # Dinge & Gegenstände | Everyday Objects
-## Fahrzeuge | Vehicles
-der Lieferwagen | the delivery van | وانت بار
-das Lastenrad | the cargo bike | دوچرخه‌ی باربر
-das Motorrad | the motorbike | موتورسیکلت
-der Hubschrauber | the helicopter | بالگرد
-der Krankenwagen | the ambulance | آمبولانس
-die Straßenbahn | the tram | تراموا
-der Gebrauchtwagen | the used car | خودروی دست‌دوم
-ein Auto anmelden | to register a car | خودرو را شماره‌گذاری کردن
-eine Probefahrt machen | to go for a test drive | ماشین را برای امتحان راندن
-die Winterreifen aufziehen | to put on winter tyres | لاستیک زمستانی انداختن
-ein Fahrzeug abschleppen | to tow away a vehicle | خودرو را بکسل کردن
-in die Werkstatt bringen | to take to the garage | به تعمیرگاه بردن
-den Wagen mieten | to hire the car | ماشین کرایه کردن
-den Gang einlegen | to put it into gear | دنده را جا انداختن
-eine alte Klapperkiste | an old banger | ابوقراضه
-ein fahrbarer Untersatz | a set of wheels | وسیله‌ای زیر پا
-das fünfte Rad am Wagen sein | to feel like a third wheel | وصلهٔ ناجور بودن
-in die Eisen steigen | to slam on the brakes | محکم زدن روی ترمز
-Mein Wagen springt nicht an. | My car won't start. | ماشینم روشن نمی‌شود.
-Die Bremsen quietschen seit gestern. | The brakes have been squealing since yesterday. | ترمزها از دیروز جیرجیر می‌کنند.
-Ich habe einen Platten. | I've got a flat tyre. | پنچر کرده‌ام.
-Wie viel verbraucht das Auto auf hundert Kilometer? | How much fuel does the car use per hundred kilometres? | مصرف ماشین در صد کیلومتر چقدر است؟
-Lohnt sich ein Elektroauto für kurze Strecken? | Is an electric car worth it for short journeys? | خودروی برقی برای مسیرهای کوتاه می‌ارزد؟
-Die nächste Ladesäule ist ziemlich weit weg. | The nearest charging point is quite far off. | نزدیک‌ترین ایستگاه شارژ نسبتاً دور است.
-Der Kofferraum ist erstaunlich geräumig. | The boot is surprisingly roomy. | صندوق‌عقب به طرز عجیبی جادار است.
-Der Wagen hat erst wenige Kilometer auf dem Tacho. | The car has very little on the clock. | ماشین کارکرد کمی دارد.
-Wegen eines Motorschadens mussten wir liegen bleiben. | We broke down because of engine failure. | به خاطر خرابی موتور در راه ماندیم.
-Bitte lassen Sie die Rettungsgasse frei. | Please keep the emergency lane clear. | لطفاً مسیر امدادرسانی را باز بگذارید.
-Seit ich Carsharing nutze, vermisse ich kein eigenes Auto. | Since joining a car-sharing scheme, I haven't missed having my own car. | از وقتی از خودروی اشتراکی استفاده می‌کنم، دلم ماشین شخصی نمی‌خواهد.
-die Windschutzscheibe | the windscreen | شیشه‌ی جلو
-das Kennzeichen | the number plate | پلاک
-Die Fahrradkette ist schon wieder abgesprungen. | The bike chain has come off again. | زنجیر دوچرخه دوباره درآمده.
-Könnten Sie mir Starthilfe geben? | Could you give me a jump start? | می‌شود باتری به باتری کنید؟
+## Materialien & Eigenschaften | Materials & Properties
+die Seide | the silk | ابریشم
+das Porzellan | the porcelain | چینی
+der Ton | the clay | خاک رس
+das Messing | the brass | برنج (فلز)
+die Legierung | the alloy | آلیاژ
+sich glatt anfühlen | to feel smooth | به لمس صاف بودن
+schnell Rost ansetzen | to rust quickly | زود زنگ زدن
+Wasser abweisen | to repel water | آب را پس زدن
+Wärme gut leiten | to conduct heat well | گرما را خوب رساندن
+in tausend Stücke zerspringen | to shatter into a thousand pieces | هزار تکه شدن
+sich leicht verformen | to lose its shape easily | زود تغییر شکل دادن
+ein altes Möbelstück aufarbeiten | to restore an old piece of furniture | وسیله‌ی چوبی قدیمی را نو کردن
+dem Druck standhalten | to withstand the pressure | فشار را تاب آوردن
+wiederverwertbar sein | to be recyclable | قابل بازیافت بودن
+sich mit Wasser vollsaugen | to soak up water | آب به خود کشیدن
+hart wie Stein | rock hard | مثل سنگ سفت
+federleicht | as light as a feather | مثل پر سبک
+aus anderem Holz geschnitzt sein | to be cut from a different cloth | از قماش دیگری بودن
+nicht aus Zucker sein | not to be made of sugar | با دو قطره باران آب نشدن
+Der Stoff kratzt auf der Haut. | The fabric is itchy against the skin. | پارچه پوست را می‌خاراند.
+Diese Tasse ist praktisch unzerbrechlich. | This mug is practically unbreakable. | این لیوان تقریباً نشکن است.
+Vorsicht, die Dämpfe sind leicht entzündlich. | Careful, the fumes are highly flammable. | مواظب باش، بخارش زود آتش می‌گیرد.
+Das Material ist robust und zugleich leicht. | The material is both tough and light. | این جنس هم محکم است هم سبک.
+Die Oberfläche ist pflegeleicht. | The surface is easy to look after. | سطحش نگهداری آسانی دارد.
+Die Verpackung besteht größtenteils aus Altpapier. | The packaging is mostly recycled paper. | بسته‌بندی بیشتر از کاغذ بازیافتی است.
+Massivholz ist deutlich teurer als Spanplatte. | Solid wood is far more expensive than chipboard. | چوب توپر خیلی گران‌تر از نئوپان است.
+Ist das Glas hitzebeständig? | Is the glass heatproof? | این شیشه نسوز است؟
+Der Teller ist durchsichtig und hauchdünn. | The plate is transparent and wafer-thin. | بشقاب شفاف و بسیار نازک است.
+Nach dem Regen war alles klitschnass. | After the rain everything was soaking wet. | بعد از باران همه چیز خیس آب بود.
+Das Metall ist an einigen Stellen angelaufen. | The metal has tarnished in places. | فلز بعضی جاها کدر شده.
+biegsam | flexible | انعطاف‌پذیر
+rostfrei | rust-resistant | زنگ‌نزن
+Der Schaumstoff dämpft den Lärm ganz gut. | The foam muffles the noise quite well. | اسفنج سروصدا را خوب می‌گیرد.
+der Filz | felt | نمد
+wasserabweisend | water-repellent | آب‌گریز
+hitzebeständig | heat-resistant | مقاوم در برابر حرارت
+Leinen knittert sehr leicht. | Linen creases very easily. | کتان خیلی زود چروک می‌شود.
+Das Material fühlt sich rau an. | The material feels rough. | این جنس زبر است.
+biegsam, aber bruchfest | flexible but unbreakable | انعطاف‌پذیر ولی نشکن
+der Schaumstoff | foam rubber | اسفنج فشرده
+lichtdurchlässig | translucent | نیمه‌شفاف

@@ -1,8 +1,6 @@
 # Arbeit & Büro | Work & Office
 ## E-Mails schreiben | Writing Emails
 der Betreff | the subject line | موضوع ایمیل
-der Anhang | the attachment | پیوست
-der Empfänger | the recipient | گیرنده
 der Absender | the sender | فرستنده
 der Verteiler | the mailing list | فهرست گیرندگان
 die Grußformel | the sign-off | عبارت پایانی نامه
@@ -13,7 +11,6 @@ die Signatur | the email signature | امضای ایمیل
 die Empfangsbestätigung | the acknowledgement of receipt | رسید دریافت
 eine Datei anhängen | to attach a file | فایلی را پیوست کردن
 jemanden in Kopie setzen | to copy someone in | کسی را در رونوشت گذاشتن
-eine E-Mail weiterleiten | to forward an email | ایمیلی را فوروارد کردن
 allen antworten | to reply to all | به همه پاسخ دادن
 einen Termin bestätigen | to confirm an appointment | قرار را تأیید کردن
 um Rückmeldung bitten | to ask for a response | خواستن که جواب بدهند
@@ -24,23 +21,13 @@ eine Nachricht verfassen | to compose a message | پیامی نوشتن
 im Spam-Ordner landen | to end up in the spam folder | در پوشهٔ هرزنامه افتادن
 auf eine E-Mail zurückkommen | to get back to an email | دوباره به ایمیلی پرداختن
 Sehr geehrte Damen und Herren, | Dear Sir or Madam, | با سلام و احترام خدمت خانم‌ها و آقایان،
-Mit freundlichen Grüßen | Yours sincerely | با احترام
-Viele Grüße | Best regards | با سلام و آرزوی خوبی
-Ich hoffe, es geht Ihnen gut. | I hope you are well. | امیدوارم حالتان خوب باشد.
-vielen Dank für Ihre schnelle Antwort | thank you for your prompt reply | از پاسخ سریعتان بسیار سپاسگزارم
 Anbei finden Sie die gewünschten Unterlagen. | Please find the requested documents attached. | مدارک درخواستی به پیوست تقدیم می‌شود.
 Ich melde mich bezüglich Ihrer Anfrage. | I'm getting in touch about your enquiry. | دربارهٔ درخواست شما پیام می‌دهم.
-Könnten Sie mir bitte bis Freitag antworten? | Could you please reply by Friday? | ممکن است لطفاً تا جمعه پاسخ دهید؟
 Für Rückfragen stehe ich gern zur Verfügung. | I'm happy to answer any questions. | برای هر پرسشی در خدمتم.
-Ich freue mich auf Ihre Antwort. | I look forward to your reply. | منتظر پاسخ شما هستم.
-Entschuldigen Sie bitte die späte Antwort. | Please excuse my late reply. | بابت دیر پاسخ دادن عذر می‌خواهم.
 Wie telefonisch besprochen, sende ich Ihnen den Vertrag. | As discussed on the phone, I'm sending you the contract. | طبق گفت‌وگوی تلفنی، قرارداد را برایتان می‌فرستم.
-Leider muss ich den Termin absagen. | Unfortunately I have to cancel the appointment. | متأسفانه باید قرار را لغو کنم.
-Würde Ihnen Dienstagvormittag passen? | Would Tuesday morning suit you? | سه‌شنبه پیش از ظهر برایتان مناسب است؟
 Ich wollte kurz nachhaken. | I just wanted to follow up. | خواستم کوتاه پیگیری کنم.
 Bitte bestätigen Sie den Eingang dieser E-Mail. | Please confirm receipt of this email. | لطفاً دریافت این ایمیل را تأیید کنید.
 Der Anhang lässt sich nicht öffnen. | The attachment won't open. | فایل پیوست باز نمی‌شود.
-Oh, ich habe den Anhang vergessen. | Oops, I forgot the attachment. | ای وای، پیوست را یادم رفت.
 Ich leite das an die zuständige Stelle weiter. | I'll pass this on to the department responsible. | این را به بخش مربوط ارجاع می‌دهم.
 Meine Mailbox quillt über. | My inbox is overflowing. | صندوق ایمیلم دارد می‌ترکد.
 Ich schick dir das gleich rüber. | I'll send it over to you in a sec. | الان برایت می‌فرستمش.
@@ -49,4 +36,5 @@ die Mail ist untergegangen | the email got lost in the pile | ایمیل لاب�
 etwas schwarz auf weiß haben | to have something in black and white | چیزی را مکتوب داشتن
 eine E-Mail zurückrufen | to recall an email | ایمیل فرستاده‌شده را پس گرفتن
 Ich habe Sie versehentlich nicht in Kopie gesetzt. | I accidentally left you off the copy list. | سهواً شما را در رونوشت نگذاشتم.
-Schreib mir das bitte noch mal per Mail. | Please send me that again by email. | لطفاً این را دوباره برایم ایمیل کن.
+Wir bitten um Ihr Verständnis. | We ask for your understanding. | از شکیبایی و درک شما متشکریم.
+Vorab schon einmal vielen Dank. | Many thanks in advance. | پیشاپیش سپاسگزارم.

@@ -1,14 +1,8 @@
 # Unterhaltung & Hobbys | Entertainment & Hobbies
 ## Serien & Streaming | Series & Streaming
-die Staffel | the season | فصل سریال
-die Folge | the episode | قسمت
-der Streamingdienst | the streaming service | سرویس پخش آنلاین
-das Abonnement | the subscription | اشتراک
 die Mediathek | the on-demand library | آرشیو آنلاین برنامه‌ها
 der Cliffhanger | the cliffhanger | پایان معلق و هیجان‌انگیز
 der Spoiler | the spoiler | لو دادن داستان
-die Fernbedienung | the remote control | کنترل تلویزیون
-die Empfehlung | the recommendation | پیشنهاد
 das Nutzerprofil | the user profile | پروفایل کاربری
 die Bildqualität | the picture quality | کیفیت تصویر
 die Wiedergabeliste | the watch list | فهرست پخش
@@ -17,7 +11,6 @@ ein Abo abschließen | to take out a subscription | اشتراک خریدن
 ein Konto teilen | to share an account | حساب را با کسی شریک شدن
 eine Folge herunterladen | to download an episode | قسمتی را دانلود کردن
 den Vorspann überspringen | to skip the intro | تیتراژ را رد کردن
-auf Pause drücken | to press pause | توقف را زدن
 zurückspulen | to rewind | به عقب برگرداندن
 die Sprache umstellen | to change the audio language | زبان صدا را عوض کردن
 Untertitel einblenden | to turn on subtitles | زیرنویس را فعال کردن
@@ -29,26 +22,17 @@ die Werbung wegklicken | to click the ad away | تبلیغ را رد کردن
 süchtig nach einer Serie sein | to be hooked on a series | معتاد یک سریال شدن
 Die Serie hat mich total gepackt. | The series has really got me hooked. | سریال حسابی مرا گرفته.
 auf dem Sofa versacken | to veg out on the sofa | روی مبل ولو شدن و همان‌جا ماندن
-in die Röhre gucken | to miss out | دست کسی خالی ماندن
 Die Luft ist raus. | It's lost its spark. | دیگر آن شور و حال را ندارد.
 Ich komm nicht mehr mit. | I can't keep up any more. | دیگر سر درنمی‌آورم.
 ein echter Geheimtipp sein | to be a real hidden gem | گنج کمترشناخته‌شده‌ای بودن
-Welche Serie schaust du gerade? | What series are you watching at the moment? | الان چه سریالی می‌بینی؟
 Ich habe die letzte Staffel an einem Wochenende durchgesuchtet. | I binged the last season in one weekend. | فصل آخر را یک آخر هفته‌ای تمام کردم.
 Noch eine Folge, dann gehe ich wirklich ins Bett. | One more episode and then I really am going to bed. | یک قسمت دیگر و بعد واقعاً می‌روم بخوابم.
-Bitte spoiler mir nichts! | Please don't spoil anything for me! | لطفاً هیچ‌چیز را برایم لو نده!
 Die ersten Folgen sind etwas zäh. | The first few episodes are a bit slow. | قسمت‌های اول کمی کند است.
 Ab der dritten Folge wird es richtig spannend. | It gets really exciting from episode three. | از قسمت سوم به بعد حسابی هیجانی می‌شود.
-Das Bild bleibt ständig hängen. | The picture keeps freezing. | تصویر مدام گیر می‌کند.
-Unsere Internetverbindung ist zu langsam. | Our internet connection is too slow. | سرعت اینترنتمان کم است.
-Ich habe das Abo wieder gekündigt. | I've cancelled the subscription again. | اشتراک را دوباره لغو کردم.
 Die Serie gibt es nur mit kostenpflichtigem Zugang. | The series is only available with a paid account. | این سریال فقط با حساب پولی در دسترس است.
-Kannst du mir etwas Leichtes empfehlen? | Can you recommend something light? | می‌توانی چیز سبکی پیشنهاد بدهی؟
 die Zuschauerquote | the viewing figures | آمار بینندگان
 der Serienheld | the series hero | قهرمان سریال
 die Pilotfolge | the pilot episode | قسمت آزمایشی
 der Rückblick | the flashback | بازگشت به گذشته
-der Krimi | the crime series | سریال پلیسی
 die Seifenoper | the soap opera | سریال آبکی خانوادگی
 das Fernsehprogramm durchzappen | to zap through the channels | کانال‌ها را بالا و پایین کردن
-Wollen wir heute einen gemütlichen Fernsehabend machen? | Shall we have a cosy night in front of the TV tonight? | امشب یک شب راحت پای تلویزیون بنشینیم؟

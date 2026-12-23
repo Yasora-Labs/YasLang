@@ -10,12 +10,8 @@ die Potenz | the power | توان
 die Ableitung | the derivative | مشتق
 das Integral | the integral | انتگرال
 die Wahrscheinlichkeit | the probability | احتمال
-der Durchschnitt | the average | میانگین
 der Umfang | the circumference | محیط
-zwei Zahlen addieren | to add two numbers | دو عدد را جمع کردن
 eine Zahl subtrahieren | to subtract a number | عددی را کم کردن
-mit drei multiplizieren | to multiply by three | در سه ضرب کردن
-durch vier teilen | to divide by four | بر چهار تقسیم کردن
 eine Gleichung lösen | to solve an equation | معادله حل کردن
 nach x auflösen | to solve for x | بر حسب x حل کردن
 einen Bruch kürzen | to reduce a fraction | کسر را ساده کردن
@@ -25,19 +21,15 @@ den Flächeninhalt berechnen | to calculate the area | مساحت را حساب 
 einen Beweis führen | to carry out a proof | اثبات کردن
 eine Funktion zeichnen | to plot a function | نمودار تابع را رسم کردن
 einen Wert einsetzen | to substitute a value | مقداری را جایگذاری کردن
-im Kopf rechnen | to do mental arithmetic | ذهنی حساب کردن
 sich verrechnen | to miscalculate | در محاسبه اشتباه کردن
 eins und eins zusammenzählen | to put two and two together | دوزاری افتادن و نتیجه گرفتن
 Das kann ich mir an fünf Fingern abzählen. | That's as plain as day. | از روز هم روشن‌تر است.
 Er ist ein Rechengenie. | He's a whizz with numbers. | توی حساب نابغه است.
 In null Komma nichts hatte sie es. | She had it in no time at all. | در یک چشم به هم زدن حلش کرد.
-Wie viel ist sieben mal acht? | What's seven times eight? | هفت هشت تا چند می‌شود؟
-Zwölf geteilt durch drei ergibt vier. | Twelve divided by three makes four. | دوازده تقسیم بر سه می‌شود چهار.
 Fünf hoch zwei ist fünfundzwanzig. | Five squared is twenty-five. | پنج به توان دو می‌شود بیست‌وپنج.
 Die Wurzel aus neun ist drei. | The square root of nine is three. | جذر نه می‌شود سه.
 Ein Dreieck hat eine Winkelsumme von 180 Grad. | The angles of a triangle add up to 180 degrees. | مجموع زاویه‌های مثلث ۱۸۰ درجه است.
 Primzahlen sind nur durch eins und sich selbst teilbar. | Prime numbers are divisible only by one and themselves. | عدد اول فقط بر یک و خودش بخش‌پذیر است.
-Durch null darf man nicht teilen. | You can't divide by zero. | تقسیم بر صفر مجاز نیست.
 Minus mal minus ergibt plus. | A minus times a minus gives a plus. | منفی در منفی مثبت می‌شود.
 Der Prozentsatz ist um die Hälfte gesunken. | The percentage has dropped by half. | درصدش نصف شده است.
 Die Gerade schneidet die x-Achse. | The straight line crosses the x-axis. | خط راست محور x را قطع می‌کند.
@@ -49,3 +41,7 @@ Die Werte wachsen exponentiell. | The values grow exponentially. | مقادیر 
 Daraus folgt, dass die Annahme falsch war. | It follows that the assumption was wrong. | نتیجه می‌شود که فرض غلط بوده است.
 Wie kommst du auf dieses Ergebnis? | How did you arrive at that result? | این جواب را از کجا آوردی؟
 Statistik lässt sich leicht missbrauchen. | Statistics are easy to misuse. | از آمار راحت می‌شود سوءاستفاده کرد.
+eine Gleichung nach x auflösen | to solve an equation for x | معادله را برای x حل کردن
+die Primzahl | prime number | عدد اول
+Ich bin in Mathe eine absolute Niete. | I'm completely hopeless at maths. | در ریاضی پاک بی‌استعدادم.
+Rechne das bitte noch mal nach. | Please check that calculation again. | لطفاً این حساب را دوباره چک کن.

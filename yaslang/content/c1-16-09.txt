@@ -1,5 +1,6 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Polizei | Police
+Er hat Dreck am Stecken. | He has something to hide. | یک ریگی به کفشش است.
 die Strafanzeige | criminal complaint | شکواییهٔ کیفری
 der Tatverdacht | suspicion of an offence | ظن ارتکاب جرم
 der Tathergang | sequence of events of the crime | چگونگی وقوع جرم
@@ -30,5 +31,3 @@ sich der Festnahme widersetzen | to resist arrest | در برابر دستگیر
 Sie sind nicht verpflichtet, sich selbst zu belasten. | You are not obliged to incriminate yourself. | مجبور نیستید علیه خودتان حرف بزنید.
 Die Polizei tappt noch im Dunkeln. | The police are still in the dark. | پلیس هنوز سرنخی ندارد.
 Von dem Täter fehlt jede Spur. | There is no trace of the perpetrator. | هیچ ردی از مجرم نیست.
-Die Aussagen der Zeugen widersprechen sich. | The witnesses' statements contradict each other. | اظهارات شاهدان با هم تناقض دارد.
-Der Vorfall wird derzeit untersucht. | The incident is currently under investigation. | ماجرا در حال بررسی است.

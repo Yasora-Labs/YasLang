@@ -3,46 +3,31 @@
 das Sprichwort | the proverb | ضرب‌المثل
 die Volksweisheit | folk wisdom | حکمت عامیانه
 die Lebensweisheit | the piece of life wisdom | پند زندگی
-die Moral der Geschichte | the moral of the story | نتیجه‌ی اخلاقی داستان
 die Überlieferung | the tradition handed down | سنت سینه‌به‌سینه
-die Binsenweisheit | the truism | حرف بدیهی
-das Zitat | the quotation | نقل‌قول
-der Leitspruch | the motto | شعار زندگی
-die Weisheit | wisdom | خرد
 der Volksmund | popular parlance | زبان مردم
 ein Sprichwort zitieren | to quote a proverb | ضرب‌المثلی نقل کردن
 eine Lehre aus etwas ziehen | to learn a lesson from something | از چیزی درس گرفتن
 sich etwas zu Herzen nehmen | to take something to heart | چیزی را آویزه‌ی گوش کردن
 aus Erfahrung klug werden | to learn from experience | با تجربه پخته شدن
 einen guten Rat befolgen | to follow good advice | به نصیحت خوب عمل کردن
-einen Rat in den Wind schlagen | to ignore advice | نصیحتی را پشت گوش انداختن
 sich bewahrheiten | to prove true | درست از آب درآمدن
-ins Blaue hinein raten | to guess blindly | تیر در تاریکی انداختن
 seinen eigenen Weg gehen | to go your own way | راه خود را رفتن
 Geduld aufbringen | to muster patience | صبر به خرج دادن
-den ersten Schritt wagen | to dare the first step | قدم اول را برداشتن
 sich nicht unterkriegen lassen | not to let things get you down | کم نیاوردن
 aus Fehlern lernen | to learn from mistakes | از اشتباه درس گرفتن
 Morgenstund hat Gold im Mund. | The early bird catches the worm. | سحرخیز باش تا کامروا باشی.
 Ohne Fleiß kein Preis. | No pain, no gain. | نابرده رنج گنج میسر نمی‌شود.
 Aller Anfang ist schwer. | Every beginning is hard. | هر کاری اولش سخت است.
 Es ist nicht alles Gold, was glänzt. | All that glitters is not gold. | هر گردی گردو نیست.
-Was du heute kannst besorgen, das verschiebe nicht auf morgen. | Never put off till tomorrow what you can do today. | کار امروز را به فردا مینداز.
 Wer anderen eine Grube gräbt, fällt selbst hinein. | He who digs a pit for others falls into it. | چاه‌کن همیشه ته چاه است.
 Ende gut, alles gut. | All's well that ends well. | پایان خوش همه‌چیز را جبران می‌کند.
-Gut Ding will Weile haben. | Good things take time. | هر چیز خوب زمان می‌خواهد.
 Geteiltes Leid ist halbes Leid. | A trouble shared is a trouble halved. | غم که تقسیم شود نصف می‌شود.
 Einem geschenkten Gaul schaut man nicht ins Maul. | Don't look a gift horse in the mouth. | دندان اسب پیشکشی را نمی‌شمارند.
 Der Klügere gibt nach. | The wiser one gives in. | آدم عاقل کوتاه می‌آید.
-Ein Unglück kommt selten allein. | Misfortunes never come singly. | بدبختی که می‌آید تنها نمی‌آید.
 Wer rastet, der rostet. | If you rest, you rust. | آبی که بماند می‌گندد.
-Vorsicht ist die Mutter der Porzellankiste. | Better safe than sorry. | احتیاط شرط عقل است.
 Man lernt nie aus. | You never stop learning. | آدمی تا زنده است می‌آموزد.
-Wie man in den Wald hineinruft, so schallt es heraus. | What goes around comes around. | از هر دست بدهی از همان دست می‌گیری.
 Besser spät als nie. | Better late than never. | دیر رسیدن بهتر از هرگز نرسیدن است.
-Hochmut kommt vor dem Fall. | Pride comes before a fall. | غرور آدم را زمین می‌زند.
-Irren ist menschlich. | To err is human. | انسان جایزالخطاست.
-Den Letzten beißen die Hunde. | The devil take the hindmost. | آخرین نفر چوبش را می‌خورد.
 Ehrlich währt am längsten. | Honesty is the best policy. | راستی مایه‌ی رستگاری است.
 Gibt es dieses Sprichwort auch auf Persisch? | Is there a Persian version of this proverb? | این ضرب‌المثل در فارسی هم هست؟
 Lieber ein Ende mit Schrecken als ein Schrecken ohne Ende. | Better a painful end than endless pain. | مرگ یک بار، شیون یک بار.
+Wo ein Wille ist, ist auch ein Weg. | Where there's a will there's a way. | خواستن توانستن است.

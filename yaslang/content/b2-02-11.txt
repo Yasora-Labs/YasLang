@@ -1,43 +1,20 @@
 # Umgangssprache | Colloquial Language
 ## Abkürzungen | Abbreviations
-die Abkürzung | the abbreviation | کوته‌نوشت
 das Akronym | the acronym | سرواژه
-die Langform | the full form | شکل کامل
-z. B. (zum Beispiel) | e.g. (for example) | مثلاً
-d. h. (das heißt) | i.e. (that is) | یعنی
-usw. (und so weiter) | etc. (and so on) | و غیره
 bzw. (beziehungsweise) | or rather, respectively | یا به عبارتی، به ترتیب
 ggf. (gegebenenfalls) | if applicable | در صورت لزوم
 evtl. (eventuell) | possibly | شاید
 ca. (circa) | approx. (approximately) | تقریباً
-inkl. (inklusive) | incl. (including) | شاملِ
 exkl. (exklusive) | excl. (excluding) | بدون احتساب
 zzgl. (zuzüglich) | plus, in addition | به‌علاوه‌ی
-MwSt. (Mehrwertsteuer) | VAT | مالیات بر ارزش افزوده
-Nr. (Nummer) | no. (number) | شماره
-Str. (Straße) | St. (street) | خیابان
-Tel. (Telefon) | tel. (telephone) | تلفن
-die PLZ (Postleitzahl) | the postcode | کد پستی
-das EG (Erdgeschoss) | the ground floor (abbr. EG) | طبقه‌ی همکف
-das OG (Obergeschoss) | the upper floor (abbr. OG) | طبقه‌ی بالا
-die WG (Wohngemeinschaft) | the flatshare | خانه‌ی اشتراکی
 die AGB (Allgemeine Geschäftsbedingungen) | the terms and conditions | شرایط و ضوابط عمومی
-der Pkw (Personenkraftwagen) | the passenger car | خودرو سواری
-der Lkw (Lastkraftwagen) | the lorry | کامیون
-Was heißt diese Abkürzung? | What does this abbreviation mean? | این مخفف یعنی چه؟
 Wofür steht „ggf.“? | What does "ggf." stand for? | «ggf.» مخفف چیست؟
 Könnten Sie das bitte ausschreiben? | Could you write that out, please? | می‌شود لطفاً کاملش را بنویسید؟
-Die Miete ist inkl. Nebenkosten. | The rent includes the service charges. | هزینه‌های جانبی توی اجاره حساب شده.
 Bitte z. Hd. Frau Weber schicken. | Please send it for the attention of Ms Weber. | لطفاً به دست خانم وبر بفرستید.
-Das Büro ist im 2. OG. | The office is on the second floor. | دفتر در طبقه‌ی دوم است.
-Die Fahrt dauert ca. drei Std. | The journey takes approx. three hours. | سفر تقریباً سه ساعت طول می‌کشد.
-In der Anzeige steht „m/w/d“. | The advert says "m/f/d". | در آگهی نوشته «مرد/زن/متنوع».
-„u. A. w. g.“ heißt „um Antwort wird gebeten“. | "u. A. w. g." means "RSVP". | «u. A. w. g.» یعنی «لطفاً پاسخ دهید».
 Kalt- und Warmmiete werden oft als KM und WM abgekürzt. | Rent without and with charges is often shortened to KM and WM. | اجاره‌ی خالص و با هزینه‌ها اغلب به‌صورت KM و WM نوشته می‌شود.
 In Wohnungsanzeigen heißt NK Nebenkosten. | In flat ads, NK means service charges. | در آگهی خانه، NK یعنی هزینه‌های جانبی.
 „EBK“ steht für Einbauküche. | "EBK" stands for fitted kitchen. | «EBK» یعنی آشپزخانه‌ی توکار.
 „KV“ kann Krankenversicherung bedeuten. | "KV" can mean health insurance. | «KV» می‌تواند به معنی بیمه‌ی درمانی باشد.
-„Stk.“ steht für Stück. | "Stk." stands for item or piece. | «Stk.» یعنی عدد.
 Er schreibt am Ende immer nur „MfG“. | He always just signs off with "MfG". | آخر پیامش همیشه فقط «MfG» می‌نویسد.
 In offiziellen Briefen sollte man MfG ausschreiben. | In formal letters you should write "MfG" out in full. | در نامه‌ی رسمی باید عبارت احترام را کامل نوشت.
 Ohne Legende versteht das kein Mensch. | Nobody can understand that without a key. | بدون راهنما هیچ‌کس از آن سر در نمی‌آورد.
@@ -48,3 +25,4 @@ Wie spricht man das aus, Buchstabe für Buchstabe? | How do you say it, letter b
 „i. A.“ vor der Unterschrift heißt, jemand unterschreibt im Auftrag. | "i. A." before a signature means someone signs on another's behalf. | «i. A.» قبل از امضا یعنی کسی از طرف دیگری امضا می‌کند.
 „Stv.“ steht für stellvertretend. | "Stv." stands for deputy. | «Stv.» یعنی جانشین یا معاون.
 „Mo–Fr“ heißt montags bis freitags. | "Mo–Fr" means Monday to Friday. | «Mo–Fr» یعنی دوشنبه تا جمعه.
+z. Hd. (zu Händen) | attn. (for the attention of) | به دستِ، برای تحویل به

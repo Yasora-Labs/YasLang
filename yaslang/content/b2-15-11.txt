@@ -24,29 +24,17 @@ auf S/4HANA umstellen | to move to S/4HANA | به S/4HANA مهاجرت کردن
 einen Transportauftrag freigeben | to release a transport request | درخواست انتقال را آزاد کردن
 eine Eigenentwicklung in ABAP schreiben | to write a custom development in ABAP | توسعه‌ی اختصاصی به زبان ABAP نوشتن
 die Anwender im neuen System schulen | to train users on the new system | کاربران را برای سیستم تازه آموزش دادن
-ins kalte Wasser geworfen werden | to be thrown in at the deep end | بی‌مقدمه وسط کار انداخته شدن
-sich durchwursteln | to muddle through | هرطور شده سر کردن
-ein Buch mit sieben Siegeln | a closed book | چیزی که اصلاً از آن سر درنمی‌آوری
 Das sitzt. | I've got that down now. | حالا دیگر ملکه‌ی ذهنم شده.
-Learning by Doing | learning by doing | یادگیری ضمن کار
-Alles hängt mit allem zusammen. | Everything is connected. | همه‌چیز به هم گره خورده است.
-eine Wissenschaft für sich | a science in itself | خودش یک علم جداست
 Welchen Transaktionscode muss ich dafür eingeben? | Which transaction code do I need to enter for that? | برای این کار باید کدام کد تراکنش را وارد کنم؟
 Mir fehlt die Berechtigung für diese Transaktion. | I don't have authorisation for this transaction. | من مجوز دسترسی به این تراکنش را ندارم.
 Mit einem Schrägstrich und n wechselst du direkt. | A slash followed by n takes you straight there. | با اسلش و n مستقیم جابه‌جا می‌شوی.
 Die Fehlermeldung erscheint unten in der Statusleiste. | The error message appears at the bottom in the status bar. | پیام خطا پایین صفحه در نوار وضعیت ظاهر می‌شود.
 Drück F1 für Hilfe zum Feld. | Press F1 for help on the field. | برای راهنمای فیلد F1 را بزن.
 Alle Module greifen auf dieselbe Datenbasis zu. | All modules access the same data. | همه‌ی ماژول‌ها از یک پایگاه داده‌ی مشترک استفاده می‌کنند.
-Änderungen werden erst im Testsystem geprüft. | Changes are checked in the test system first. | تغییرات اول در سیستم آزمایشی بررسی می‌شوند.
 Gebuchte Belege kann man nicht einfach löschen. | Posted documents can't simply be deleted. | سندِ ثبت‌شده را نمی‌شود همین‌طوری حذف کرد.
 Fiori bietet eine modernere Oberfläche im Browser. | Fiori offers a more modern browser-based interface. | ‏Fiori رابط کاربری مدرن‌تری در مرورگر ارائه می‌دهد.
-Die Einführung hat über ein Jahr gedauert. | The implementation took over a year. | پیاده‌سازی سیستم بیش از یک سال طول کشید.
-Arbeitest du als Berater oder als Key-User? | Do you work as a consultant or a key user? | به‌عنوان مشاور کار می‌کنی یا کاربر کلیدی؟
 Die Organisationseinheiten legt man ganz am Anfang fest. | Organisational units are defined right at the start. | واحدهای سازمانی را همان ابتدا تعریف می‌کنند.
 Trag bei Werk bitte die richtige Nummer ein. | Please enter the right number in the plant field. | لطفاً در فیلد پلنت شماره‌ی درست را وارد کن.
-Der Standard reicht in den meisten Fällen aus. | The standard version is enough in most cases. | در بیشتر موارد همان نسخه‌ی استاندارد کافی است.
 SAP ist am Anfang ganz schön gewöhnungsbedürftig. | SAP takes quite some getting used to at first. | اولش عادت کردن به SAP خیلی کار دارد.
-Kannst du mir zeigen, wo ich das nachschlagen kann? | Can you show me where to look that up? | می‌توانی نشانم بدهی کجا می‌توانم این را پیدا کنم؟
-das Testsystem | the test system | سیستم آزمایشی SAP
 die Suchhilfe verwenden | to use the search help | از راهنمای جست‌وجو استفاده کردن
 Warum ist dieses Feld ausgegraut? | Why is this field greyed out? | چرا این فیلد خاکستری و غیرفعال است؟

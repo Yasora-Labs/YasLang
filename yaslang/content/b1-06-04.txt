@@ -1,0 +1,23 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Bezahlen & Preise | Paying & Prices
+das Bargeld | the cash | پول نقد
+die Quittung | the receipt | رسید
+der Rabatt | the discount | تخفیف
+der Gutschein | the voucher | کوپن هدیه
+die Überweisung | the bank transfer | حواله‌ی بانکی
+Geld abheben | to withdraw money | از حساب پول برداشتن
+einen Rabatt gewähren | to grant a discount | تخفیف دادن
+Schulden machen | to run into debt | قرض بالا آوردن
+Geld zurückerstatten | to refund money | پول را پس دادن
+passend bezahlen | to pay the exact amount | پول دقیق و بدون باقی دادن
+Über Geld spricht man nicht. | One doesn't talk about money. | از پول حرف نمی‌زنند.
+Haben Sie es vielleicht kleiner? | Do you have anything smaller? | پول خردتر ندارید؟
+Sie haben mir zu wenig zurückgegeben. | You've given me too little change. | باقی پولم را کم دادید.
+Meine Karte wird nicht angenommen. | My card is being declined. | کارتم قبول نمی‌شود.
+Kartenzahlung erst ab zehn Euro. | Card payments only from ten euros. | پرداخت با کارت فقط از ده یورو به بالا.
+Ist die Lieferung im Preis inbegriffen? | Is delivery included in the price? | هزینه‌ی ارسال در قیمت حساب شده؟
+Ich überweise dir das Geld heute Abend. | I'll transfer you the money this evening. | امشب پول را برایت واریز می‌کنم.
+Du kriegst noch fünf Euro von mir. | I still owe you five euros. | هنوز پنج یورو از من طلب داری.
+Ab nächstem Monat wird alles teurer. | Everything gets more expensive from next month. | از ماه بعد همه‌چیز گران‌تر می‌شود.
+Das ist mir schlicht zu teuer. | That's simply too expensive for me. | راستش برای من زیادی گران است.
+Hast du mal eben zehn Euro? | Have you got ten euros for a sec? | یک ده یورویی دم دستت هست؟

@@ -1,5 +1,7 @@
 # Programmieren | Programming
 ## C# & .NET | C# & .NET
+aus einem Guss sein | to be all of a piece | یک‌دست و هماهنگ بودن
+Das ist doch Jacke wie Hose. | It's six of one and half a dozen of the other. | چه فرقی می‌کند، هر دو یکی است.
 die verwaltete Umgebung | managed environment | محیط مدیریت‌شده
 die Assembly | assembly | اسمبلی (فایل کامپایل‌شده)
 die LINQ-Abfrage | LINQ query | پرس‌وجوی لینک
@@ -23,7 +25,6 @@ Die Ausnahme wird weiter oben behandelt. | The exception is handled further up. 
 Wir sind noch auf einer veralteten Framework-Version. | We're still on an outdated framework version. | هنوز روی نسخهٔ قدیمی چارچوب هستیم.
 Nachträglich Typen zu ändern, zieht einen Rattenschwanz nach sich. | Changing types afterwards drags a whole chain of work behind it. | تغییر نوع‌ها بعداً کلی کار دنباله‌دار به همراه دارد.
 Die IDE schlägt automatisch Vereinfachungen vor. | The IDE suggests simplifications automatically. | محیط توسعه خودکار ساده‌سازی پیشنهاد می‌دهد.
-Vergiss nicht, die Verbindung zu schließen. | Don't forget to close the connection. | یادت نرود اتصال را ببندی.
 Das Problem tritt nur in der Produktionsumgebung auf. | The problem only occurs in production. | مشکل فقط در محیط عملیاتی پیش می‌آید.
 Die Dokumentation lässt zu wünschen übrig. | The documentation leaves something to be desired. | مستندات آن‌طور که باید نیست.
 unter der Haube | under the hood | در پشت صحنه و درون سیستم

@@ -1,41 +1,28 @@
-# Essen & Kochen | Food & Cooking
-## Küchengeräte | Kitchen Tools
-das Schneidebrett | the chopping board | تخته‌ی خردکن
-das Backblech | the baking tray | سینی فر
-der Messbecher | the measuring jug | پیمانه‌ی مدرج
-die Frischhaltefolie | the cling film | سلفون
-das Messer schärfen | to sharpen the knife | چاقو را تیز کردن
-den Tisch decken | to lay the table | سفره را چیدن
-die Spülmaschine ausräumen | to empty the dishwasher | ظرف‌ها را از ماشین ظرف‌شویی درآوردن
-das Geschirr abtrocknen | to dry the dishes | ظرف‌ها را خشک کردن
-den Deckel abnehmen | to take off the lid | در قابلمه را برداشتن
-Teig ausrollen | to roll out dough | خمیر را پهن کردن
-Eiweiß steif schlagen | to beat egg whites until stiff | سفیده را آن‌قدر زدن که سفت شود
-die Herdplatte ausschalten | to switch off the hob | اجاق را خاموش کردن
-die Nudeln abgießen | to drain the pasta | آب ماکارونی را خالی کردن
-etwas luftdicht verschließen | to seal something airtight | در چیزی را کاملاً کیپ بستن
-Gemüse klein schneiden | to cut vegetables into small pieces | سبزیجات را ریز خرد کردن
-die Pfanne einfetten | to grease the pan | ماهیتابه را چرب کردن
-die Scherben aufkehren | to sweep up the broken pieces | خرده‌شیشه‌ها را جارو کردن
-etwas warm halten | to keep something warm | چیزی را گرم نگه داشتن
-Da hast du dir ja was eingebrockt. | You've got yourself into a fine mess. | خودت برای خودت آش پختی.
-Viele Köche verderben den Brei. | Too many cooks spoil the broth. | آشپز که دو تا شد آش یا شور می‌شود یا بی‌نمک.
-Gibt es irgendwo noch eine saubere Gabel? | Is there a clean fork anywhere? | جایی یک چنگال تمیز پیدا می‌شود؟
-In der Pfanne brennt immer alles an. | Everything always sticks and burns in this pan. | در این ماهیتابه همیشه همه چیز ته می‌گیرد.
-Die Griffe vom Topf werden sehr heiß. | The pot handles get very hot. | دسته‌های قابلمه خیلی داغ می‌شوند.
-Nimm lieber die Topflappen. | Better use the oven cloths. | بهتر است دستگیره برداری.
-Darf diese Schüssel in die Mikrowelle? | Is this bowl microwave-safe? | این کاسه را می‌شود در مایکروفر گذاشت؟
-Das Holzbrett sollte nicht in die Spülmaschine. | The wooden board shouldn't go in the dishwasher. | تخته‌ی چوبی نباید در ماشین ظرف‌شویی برود.
-Der Kühlschrank kühlt nicht mehr richtig. | The fridge isn't keeping things cold any more. | یخچال دیگر خوب خنک نمی‌کند.
-Wie viel Mehl passt in diese Tasse? | How much flour does this cup hold? | این فنجان چقدر آرد جا می‌گیرد؟
-Könntest du mir die Küchenwaage reichen? | Could you pass me the kitchen scales? | می‌شود ترازوی آشپزخانه را بدهی؟
-Ein Teller ist mir aus der Hand gerutscht. | A plate slipped out of my hand. | بشقاب از دستم سر خورد.
-Die Kaffeemaschine muss entkalkt werden. | The coffee machine needs descaling. | قهوه‌ساز باید رسوب‌زدایی شود.
-Deck den Topf zu und lass alles köcheln. | Cover the pot and let it all simmer. | در قابلمه را بگذار تا آرام بجوشد.
-Der Wasserkocher ist schon voller Kalk. | The kettle is already full of limescale. | کتری برقی پر از رسوب شده.
-das Besteck | the cutlery | قاشق و چنگال
-der Topfdeckel | the saucepan lid | در قابلمه
-das Nudelholz | the rolling pin | وردنه
-die Küchenrolle | the kitchen roll | دستمال حوله‌ای
-Lass das Fett erst abkühlen, bevor du es wegschüttest. | Let the fat cool before you throw it out. | اول بگذار روغن خنک شود، بعد دورش بریز.
-Die Tupperdose hat keinen passenden Deckel mehr. | The plastic tub no longer has a matching lid. | ظرف پلاستیکی دیگر در جور ندارد.
+# Dinge & Gegenstände | Everyday Objects
+## Badezimmer & Pflege | Bathroom & Care
+die Zahnseide | the dental floss | نخ دندان
+der Rasierer | the razor | ریش‌تراش
+der Waschlappen | the flannel | لیف صورت
+die Pinzette | the tweezers | موچین
+die Nagelfeile | the nail file | سوهان ناخن
+das Wattestäbchen | the cotton bud | گوش‌پاک‌کن
+die Feuchtigkeitscreme | the moisturiser | کرم مرطوب‌کننده
+der Duschvorhang | the shower curtain | پرده‌ی حمام
+die Körperwaage | the bathroom scales | ترازوی حمام
+ein Bad einlassen | to run a bath | وان را پر کردن
+sich kalt abduschen | to take a cold shower | دوش آب سرد گرفتن
+sich die Augenbrauen zupfen | to pluck your eyebrows | ابرو برداشتن
+eine Maske auftragen | to apply a face mask | ماسک صورت زدن
+aussehen wie aus dem Ei gepellt | to look as neat as a new pin | تر و تمیز و اتوکشیده بودن
+wie ein begossener Pudel dastehen | to stand there looking sheepish | مثل موش آب‌کشیده و سرافکنده ایستادن
+Katzenwäsche machen | to have a quick wash | گربه‌شور کردن
+Der Spiegel ist total beschlagen. | The mirror is completely steamed up. | آینه کاملاً بخار گرفته.
+Von dieser Seife bekomme ich trockene Haut. | This soap dries out my skin. | این صابون پوستم را خشک می‌کند.
+Welches Shampoo verträgst du gut? | Which shampoo agrees with you? | کدام شامپو با موهایت سازگار است؟
+Lüfte nach dem Duschen, sonst schimmelt es. | Air the room after showering or you'll get mould. | بعد از دوش هوا را عوض کن، وگرنه کپک می‌زند.
+der Spiegelschrank | the mirrored cabinet | کمد آینه‌دار
+die Damenbinde | the sanitary pad | نوار بهداشتی
+Ich nehme nur noch parfümfreie Produkte. | I only use fragrance-free products now. | دیگر فقط محصولات بدون عطر استفاده می‌کنم.
+der Rasierschaum | shaving foam | کف ریش
+die Haarspange | the hair clip | گیره‌ی مو
+die Körperlotion | body lotion | لوسیون بدن

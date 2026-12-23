@@ -1,10 +1,8 @@
 # Länder, Sprachen & Leben im Ausland | Countries & Living Abroad
 ## Ankommen in Deutschland | Settling in Germany
-die Anmeldung | the registration of residence | ثبت محل سکونت
 der Integrationskurs | the integration course | دوره‌ی ادغام اجتماعی
 der Rundfunkbeitrag | the broadcasting fee | هزینه‌ی رادیو و تلویزیون
 die Anerkennung | the recognition of qualifications | ارزشیابی مدرک
-einen Termin buchen | to book an appointment | وقت قبلی گرفتن
 in einer WG unterkommen | to find a room in a shared flat | در خانه‌ی اشتراکی جا پیدا کردن
 den Führerschein umschreiben lassen | to have your licence exchanged | گواهینامه را تبدیل کردن
 einen Bescheid erhalten | to receive an official decision | ابلاغیه‌ی رسمی دریافت کردن
@@ -13,12 +11,28 @@ Behördendeutsch | officialese | زبان خشک اداری
 sich durchbeißen | to tough it out | سختی را تاب آوردن و رد شدن
 Dienst nach Vorschrift machen | to do the bare minimum | فقط در حد وظیفه کار کردن
 Ohne Termin kommt man da nicht dran. | You won't be seen there without an appointment. | آنجا بدون وقت قبلی کارت راه نمی‌افتد.
-Könnten Sie das bitte etwas langsamer erklären? | Could you explain that a bit more slowly, please? | می‌شود لطفاً کمی آهسته‌تر توضیح بدهید؟
 Ist die Kaution im Mietvertrag festgelegt? | Is the deposit set out in the tenancy agreement? | مبلغ ودیعه در قرارداد اجاره مشخص شده؟
-Sonntags haben die Läden fast alle zu. | Almost all the shops are shut on Sundays. | یکشنبه‌ها تقریباً همه‌ی مغازه‌ها بسته‌اند.
-Bar zahlen ist hier immer noch üblich. | Paying in cash is still common here. | پرداخت نقدی هنوز اینجا رایج است.
-Wo kann ich eine Beratungsstelle finden? | Where can I find an advice centre? | کجا می‌توانم مرکز مشاوره پیدا کنم؟
-Die ersten Monate waren wirklich hart. | The first few months were really tough. | چند ماه اول واقعاً سخت بود.
-Langsam fühle ich mich hier zu Hause. | I'm slowly starting to feel at home here. | کم‌کم اینجا احساس خانه بودن می‌کنم.
 die Blaue Karte | the EU Blue Card | کارت آبی اتحادیه‌ی اروپا
 Achte darauf, dass dein Name am Briefkasten steht. | Make sure your name is on the letter box. | حواست باشد اسمت روی صندوق پست باشد.
+die Anmeldebestätigung | the registration confirmation | تأییدیه‌ی ثبت‌نام
+die Krankenkassenkarte | the health insurance card | کارت بیمه‌ی درمانی
+die Kaution hinterlegen | to pay the deposit | ودیعه‌ی خانه را سپردن
+der Wohnberechtigungsschein | the social housing entitlement certificate | گواهی استحقاق مسکن ارزان
+die Nebenkosten | the additional housing costs | هزینه‌های جانبی اجاره
+das Pfandsystem | the bottle deposit system | سیستم گرویی بطری
+die Mülltonne für Bioabfall | the organic waste bin | سطل زباله‌ی تر
+das Deutschlandticket | the nationwide public transport pass | بلیت ماهانه‌ی سراسری
+ein Girokonto eröffnen | to open a current account | حساب جاری باز کردن
+sich um eine Wohnung bewerben | to apply for a flat | برای اجاره‌ی خانه درخواست دادن
+seinen Abschluss anerkennen lassen | to have your degree recognised | مدرک تحصیلی را معادل‌سازی کردن
+sich einen Hausarzt suchen | to find a family doctor | پزشک خانواده پیدا کردن
+in einem Verein Mitglied werden | to join a club | عضو انجمن یا باشگاه شدن
+Das ist die Kaltmiete, die Heizkosten kommen noch dazu. | That's the rent without heating; heating costs come on top. | این اجارهٔ پایه است و هزینهٔ گرمایش جدا حساب می‌شود.
+Die Wohnungssuche ist eine echte Geduldsprobe. | Flat hunting really tests your patience. | پیدا کردن خانه واقعاً صبر ایوب می‌خواهد.
+Am Anfang habe ich nur Bahnhof verstanden. | At first it was all Greek to me. | اوایل هیچ سر درنمی‌آوردم.
+die Verbraucherzentrale | the consumer advice centre | مرکز مشاوره‌ی مصرف‌کنندگان
+der Sperrmüll | bulky waste | زباله‌ی حجیم
+die Zwischenmiete | the sublet | اجاره‌ی دست‌دوم موقت
+das Bürgeramt | the citizens' registration office | اداره‌ی خدمات شهروندی
+der Mietspiegel | the local rent index | شاخص اجاره‌بهای محله
+die Kita-Platzsuche | the search for a nursery place | گشتن دنبال جای مهدکودک

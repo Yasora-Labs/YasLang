@@ -46,3 +46,10 @@ Unterstützen Sie mich beim Anerkennungsverfahren? | Will you support me with th
 Ich könnte zunächst als Pflegehelferin anfangen. | I could start off as a nursing assistant. | می‌توانم اول به‌عنوان کمک‌پرستار شروع کنم.
 der Pflegeplan | the care plan | برنامهٔ مراقبت پرستاری
 Haben Sie Schmerzen beim Aufstehen? | Does it hurt when you get up? | موقع بلند شدن درد دارید؟
+die Schichtbereitschaft | the willingness to work shifts | آمادگی برای کار شیفتی
+Ich habe drei Jahre auf einer Intensivstation gearbeitet. | I worked in an intensive care unit for three years. | سه سال در بخش مراقبت‌های ویژه کار کرده‌ام.
+Wie reagieren Sie, wenn ein Patient die Medikamente verweigert? | How do you respond if a patient refuses their medication? | اگر بیمار دارویش را نخورد چه می‌کنید؟
+die Angehörigen behutsam informieren | to inform the relatives sensitively | موضوع را با ملاحظه به خانواده‌ی بیمار گفتن
+Meine Approbation ist beantragt. | I have applied for my medical licence. | درخواست پروانه‌ی پزشکی‌ام را داده‌ام.
+Bei Unsicherheit hole ich lieber eine zweite Meinung ein. | If I'm unsure, I'd rather get a second opinion. | اگر مطمئن نباشم ترجیح می‌دهم نظر دوم بگیرم.
+Nachtdienste bin ich gewohnt. | I'm used to night shifts. | به شیفت شب عادت دارم.

@@ -1,5 +1,7 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Steuern | Taxes
+Das läuft unter der Hand. | That's done on the quiet. | این کار زیرمیزی انجام می‌شود.
+Ehepaare können gemeinsam veranlagt werden. | Married couples can be assessed jointly. | زوج‌ها می‌توانند مالیاتشان را مشترک حساب کنند.
 die Sonderausgaben | special expenses | هزینه‌های خاص قابل‌کسر
 die Einkommensteuer | income tax | مالیات بر درآمد
 die Kapitalertragsteuer | capital gains tax | مالیات بر سود سرمایه

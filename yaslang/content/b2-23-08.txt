@@ -1,48 +1,43 @@
 # Dinge & Gegenstände | Everyday Objects
-## Musikinstrumente | Musical Instruments
-die Geige | the violin | ویولن
-das Klavier | the piano | پیانو
-die Querflöte | the flute | فلوت
-die Gitarrensaite | the guitar string | سیم گیتار
-der Bogen | the bow | آرشه
-die Trompete | the trumpet | ترومپت
-das Cello | the cello | ویولنسل
-die Trommel | the drum | طبل
-der Notenständer | the music stand | پایه‌ی نت
-das Stimmgerät | the tuner | دستگاه کوک
-ein Instrument stimmen | to tune an instrument | ساز را کوک کردن
-Klavier spielen | to play the piano | پیانو زدن
-eine Tonleiter üben | to practise a scale | گام تمرین کردن
-Unterricht nehmen | to take lessons | کلاس رفتن
-auswendig spielen | to play from memory | از حفظ نواختن
-den Takt halten | to keep time | ریتم را نگه داشتن
-in einer Band mitspielen | to play in a band | در گروه موسیقی نواختن
-jemanden am Klavier begleiten | to accompany someone on the piano | کسی را با پیانو همراهی کردن
-eine Saite neu aufziehen | to restring an instrument | سیم ساز را عوض کردن
-in die Tasten hauen | to hammer away at the keys | محکم روی کلیدها کوبیدن
-ein Stück einstudieren | to rehearse a piece | قطعه‌ای را تمرین و آماده کردن
-ein Solo hinlegen | to deliver a solo | تک‌نوازی اجرا کردن
-die zweite Geige spielen | to play second fiddle | در درجه‌ی دوم بودن
-jemandem den Marsch blasen | to read someone the riot act | حساب کسی را رسیدن
-mit Pauken und Trompeten durchfallen | to fail spectacularly | مفتضحانه رد شدن
-Trübsal blasen | to mope | غمباد گرفتن
-Spielst du ein Instrument? | Do you play an instrument? | سازی می‌زنی؟
-Ich habe als Kind Geige gelernt, aber alles verlernt. | I learnt the violin as a child, but I've forgotten it all. | بچگی ویولن یاد گرفتم ولی همه‌اش یادم رفته.
-Die Gitarre ist völlig verstimmt. | The guitar is completely out of tune. | گیتار کاملاً از کوک خارج شده.
-Mir ist beim Spielen eine Saite gerissen. | I broke a string while playing. | وسط نواختن یک سیمم پاره شد.
-Kannst du das nach Gehör nachspielen? | Can you play that by ear? | می‌توانی گوشی بزنی‌اش؟
-Sie übt jeden Tag eine halbe Stunde. | She practises for half an hour every day. | او هر روز نیم ساعت تمرین می‌کند.
-Die Nachbarn beschweren sich über das Schlagzeug. | The neighbours complain about the drums. | همسایه‌ها از صدای درامز شاکی‌اند.
-Kann man das Keyboard leise stellen? | Can you turn the keyboard down? | می‌شود صدای کیبورد را کم کرد؟
-Ein gebrauchtes Instrument reicht für den Anfang. | A second-hand instrument is fine to start with. | برای شروع ساز دست‌دوم کافی است.
-Dieses Stück ist mir noch zu schwer. | This piece is still too difficult for me. | این قطعه هنوز برایم زیادی سخت است.
-Ich komme bei der Stelle immer raus. | I always lose my place at that bit. | همیشه سر آن تکه قاطی می‌کنم.
-Du musst lockerer aus dem Handgelenk spielen. | You need to keep your wrist looser when you play. | باید با مچ رهاتری بنوازی.
-der Verstärker | the amplifier | آمپلی‌فایر
-das Saxofon | the saxophone | ساکسوفون
-die Mundharmonika | the harmonica | سازدهنی
-die Harfe | the harp | چنگ
-das Akkordeon | the accordion | آکاردئون
-der Geigenkasten | the violin case | جعبه‌ی ویولن
-die Rassel | the rattle | جغجغه
-Der Applaus wollte gar nicht mehr aufhören. | The applause just wouldn't stop. | تشویق‌ها تمامی نداشت.
+## Fahrzeuge | Vehicles
+der Lieferwagen | the delivery van | وانت بار
+das Lastenrad | the cargo bike | دوچرخه‌ی باربر
+der Hubschrauber | the helicopter | بالگرد
+ein Auto anmelden | to register a car | خودرو را شماره‌گذاری کردن
+eine Probefahrt machen | to go for a test drive | ماشین را برای امتحان راندن
+die Winterreifen aufziehen | to put on winter tyres | لاستیک زمستانی انداختن
+ein Fahrzeug abschleppen | to tow away a vehicle | خودرو را بکسل کردن
+in die Werkstatt bringen | to take to the garage | به تعمیرگاه بردن
+den Gang einlegen | to put it into gear | دنده را جا انداختن
+eine alte Klapperkiste | an old banger | ابوقراضه
+ein fahrbarer Untersatz | a set of wheels | وسیله‌ای زیر پا
+das fünfte Rad am Wagen sein | to feel like a third wheel | وصلهٔ ناجور بودن
+in die Eisen steigen | to slam on the brakes | محکم زدن روی ترمز
+Die Bremsen quietschen seit gestern. | The brakes have been squealing since yesterday. | ترمزها از دیروز جیرجیر می‌کنند.
+Lohnt sich ein Elektroauto für kurze Strecken? | Is an electric car worth it for short journeys? | خودروی برقی برای مسیرهای کوتاه می‌ارزد؟
+Die nächste Ladesäule ist ziemlich weit weg. | The nearest charging point is quite far off. | نزدیک‌ترین ایستگاه شارژ نسبتاً دور است.
+Der Kofferraum ist erstaunlich geräumig. | The boot is surprisingly roomy. | صندوق‌عقب به طرز عجیبی جادار است.
+Der Wagen hat erst wenige Kilometer auf dem Tacho. | The car has very little on the clock. | ماشین کارکرد کمی دارد.
+Wegen eines Motorschadens mussten wir liegen bleiben. | We broke down because of engine failure. | به خاطر خرابی موتور در راه ماندیم.
+Bitte lassen Sie die Rettungsgasse frei. | Please keep the emergency lane clear. | لطفاً مسیر امدادرسانی را باز بگذارید.
+Seit ich Carsharing nutze, vermisse ich kein eigenes Auto. | Since joining a car-sharing scheme, I haven't missed having my own car. | از وقتی از خودروی اشتراکی استفاده می‌کنم، دلم ماشین شخصی نمی‌خواهد.
+die Windschutzscheibe | the windscreen | شیشه‌ی جلو
+Die Fahrradkette ist schon wieder abgesprungen. | The bike chain has come off again. | زنجیر دوچرخه دوباره درآمده.
+Könnten Sie mir Starthilfe geben? | Could you give me a jump start? | می‌شود باتری به باتری کنید؟
+der Kombi | the estate car | استیشن
+die Seilbahn | the cable car | تله‌کابین
+die Kutsche | the horse-drawn carriage | کالسکه
+der Kleinwagen | the small car | ماشین جمع‌وجور
+die Stoßstange | the bumper | سپر
+die Handbremse anziehen | to put on the handbrake | ترمز دستی را کشیدن
+ein Auto volltanken | to fill up a car | باک ماشین را پر کردن
+Die Karre springt schon wieder nicht an. | The old banger won't start again. | این قراضه باز هم روشن نمی‌شود.
+Mein Auto muss nächsten Monat zum TÜV. | My car is due for its roadworthiness test next month. | ماشینم ماه بعد باید معاینه‌ی فنی برود.
+Die Windschutzscheibe hat einen Sprung. | There's a crack in the windscreen. | شیشه‌ی جلو ترک خورده.
+die Planierraupe | the bulldozer | بولدوزر
+der Beiwagen | the sidecar | سایدکار
+der Tankwagen | the tanker lorry | تانکر
+das Schlauchboot | the inflatable dinghy | قایق بادی
+die Schneefräse | the snow blower | برف‌روب موتوری
+der Kipplaster | the tipper truck | کامیون کمپرسی
+das Gespann | the car and trailer combination | خودرو با یدک

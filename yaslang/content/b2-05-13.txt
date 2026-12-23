@@ -1,52 +1,26 @@
 # Essen & Kochen | Food & Cooking
 ## Geschmack beschreiben | Describing Taste
-der Geschmack | the taste | مزه
-der Geruch | the smell | بو
 der Duft | the fragrance | عطر
-die Konsistenz | the texture | قوام
 der Nachgeschmack | the aftertaste | ته‌مزه
 die Schärfe | the spiciness | تندی
 die Säure | the acidity | ترشی
 die Süße | the sweetness | شیرینی
 die Bitterkeit | the bitterness | تلخی
-der Gaumen | the palate | ذائقه
-süßlich | sweetish | کمی شیرین
 säuerlich | slightly sour | ترش‌مزه
 herzhaft | savoury | خوش‌طعم و پرمایه
 pikant | piquant | تندوتیز
 würzig | well-seasoned | پرادویه
 fade | bland | بی‌مزه
 versalzen | oversalted | زیادی شور
-ranzig | rancid | تند و فاسد (روغن)
-modrig | musty | بوی نم‌گرفته
-mehlig | floury | آردی
 matschig | mushy | له و وارفته
 knackig | crunchy | ترد و آبدار
 knusprig | crispy | برشته و ترد
 cremig | creamy | خامه‌ای
-Das ist ein Gedicht! | It's pure poetry! | محشر است!
-Das schmeckt zum Niederknien. | It's to die for. | از خوشمزگی آدم غش می‌کند.
-Das haut mich nicht vom Hocker. | It doesn't blow me away. | چنگی به دل نمی‌زند.
 Pfui Teufel! | Yuck! | اَه، چندش!
-Mir dreht sich der Magen um. | My stomach's turning. | دلم دارد به‌هم می‌خورد.
-Über Geschmack lässt sich nicht streiten. | There's no accounting for taste. | سلیقه‌ها فرق می‌کند.
 Hunger ist der beste Koch. | Hunger is the best sauce. | آدم گرسنه سنگ را هم می‌خورد.
-Das lässt sich essen. | That's quite edible. | بدک نیست.
-Wie findest du die Soße? | What do you think of the sauce? | سس چطور است؟
-Das ist mir eine Spur zu süß. | It's a touch too sweet for me. | برایم یک ذره زیادی شیرین است.
 Am Anfang süß, hinten raus ziemlich scharf. | Sweet at first, then pretty hot at the end. | اولش شیرین است و آخرش حسابی تند.
 Die Konsistenz erinnert mich an Pudding. | The texture reminds me of pudding. | قوامش مرا یاد پودینگ می‌اندازد.
 Die Pommes sind total labberig. | The chips are completely limp. | سیب‌زمینی‌ها کاملاً شل و وارفته‌اند.
 Irgendwie schmeckt das nach Seife. | Somehow it tastes of soap. | یک‌جورهایی مزهٔ صابون می‌دهد.
 Die Butter riecht ranzig. | The butter smells rancid. | کره بوی کهنگی می‌دهد.
-Sei ehrlich, schmeckt es dir nicht? | Be honest, don't you like it? | راستش را بگو، خوشت نیامده؟
-Das ist nicht so mein Fall. | It's not really my thing. | خیلی باب دلم نیست.
-Als Kind mochte ich keine Oliven. | As a child I didn't like olives. | بچه که بودم زیتون دوست نداشتم.
-Inzwischen habe ich Gefallen daran gefunden. | I've come to like it since. | حالا دیگر خوشم آمده.
 Bei Schnupfen schmecke ich rein gar nichts. | I can't taste a thing with a cold. | وقتی سرما خورده‌ام هیچ مزه‌ای حس نمی‌کنم.
-Es sieht besser aus, als es schmeckt. | It looks better than it tastes. | ظاهرش از مزه‌اش بهتر است.
-Er mäkelt an allem herum. | He picks at everything. | از همه چیز ایراد می‌گیرد.
-die Geschmacksknospe | the taste bud | جوانهٔ چشایی
-der Leckerbissen | the titbit | لقمهٔ خوشمزه
-Lass mich mal probieren! | Let me try some! | بگذار من هم بچشم!
-Kalt schmeckt das überhaupt nicht. | It's no good at all cold. | سردش اصلاً مزه ندارد.

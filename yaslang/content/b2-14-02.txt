@@ -51,3 +51,5 @@ Wie iteriere ich gleichzeitig über zwei Listen? | How do I loop over two lists 
 Der f-String macht die Ausgabe viel lesbarer. | The f-string makes the output much more readable. | با f-string خروجی خیلی خواناتر می‌شود.
 Die Datei wird mit with automatisch wieder geschlossen. | Using with closes the file again automatically. | با with فایل خودش دوباره بسته می‌شود.
 die Standardbibliothek von Python | the Python standard library | کتابخانه‌ی استاندارد پایتون
+Das Skript läuft lokal, aber nicht auf dem Server. | The script runs locally but not on the server. | اسکریپت روی سیستم خودم اجرا می‌شود ولی روی سرور نه.
+Die Fehlermeldung zeigt auf die falsche Zeile. | The error message points to the wrong line. | پیام خطا سطر اشتباهی را نشان می‌دهد.

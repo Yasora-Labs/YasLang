@@ -1,5 +1,12 @@
 # Gesundheit | Health
 ## Krankenhaus | Hospital
+der Chefarzt | the head physician | رئیس بخش
+die Oberärztin | the senior doctor | پزشک ارشد
+jemanden künstlich beatmen | to put someone on a ventilator | کسی را به دستگاه تنفس وصل کردن
+auf eigene Verantwortung gehen | to discharge yourself at your own risk | با رضایت شخصی ترخیص شدن
+Sie ist noch nicht ganz bei sich. | She isn't quite with it yet. | هنوز کاملاً هوش و حواسش سر جا نیامده.
+Er hat noch einmal die Kurve gekriegt. | He pulled through after all. | باز هم جان سالم به در برد.
+Es herrscht akuter Pflegenotstand. | There's a severe shortage of nursing staff. | کمبود شدید پرستار وجود دارد.
 die Einweisung | hospital admission order | دستورِ بستری
 der Eingriff | procedure, operation | عملِ جراحی
 die Vollnarkose | general anaesthetic | بیهوشیِ کامل
@@ -18,7 +25,5 @@ die Wunde vernähen | to stitch up the wound | زخم را بخیه زدن
 jemanden auf eigenen Wunsch entlassen | to discharge someone at their own request | کسی را به خواستِ خودش مرخص کردن
 das Bett hüten | to stay in bed | بستری و خانه‌نشین ماندن
 auf dem Wege der Besserung sein | to be on the mend | رو به بهبود بودن
-Wann darf ich wieder nach Hause? | When can I go home? | کِی مرخص می‌شوم؟
 Sein Zustand ist stabil. | His condition is stable. | حالش پایدار است.
-Die Besuchszeit ist gleich vorbei. | Visiting hours are nearly over. | ساعتِ ملاقات دارد تمام می‌شود.
 Ab Mitternacht dürfen Sie nichts mehr zu sich nehmen. | Nothing by mouth after midnight. | از نیمه‌شب به بعد چیزی نخورید و ننوشید.

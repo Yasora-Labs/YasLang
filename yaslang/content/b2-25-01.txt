@@ -1,22 +1,14 @@
 # Länder, Sprachen & Leben im Ausland | Countries & Living Abroad
 ## Länder & Nationalitäten | Countries & Nationalities
 das Herkunftsland | the country of origin | کشور مبدأ
-die Niederlande | the Netherlands | هلند
-die Schweiz | Switzerland | سوئیس
-die Türkei | Turkey | ترکیه
-die Vereinigten Staaten | the United States | ایالات متحده
 das Vereinigte Königreich | the United Kingdom | بریتانیا
 der Franzose | the Frenchman | مرد فرانسوی
 die Österreicherin | the Austrian woman | زن اتریشی
 der Iraner | the Iranian man | مرد ایرانی
 die Doppelstaatsbürgerschaft | dual citizenship | تابعیت دوگانه
-aus dem Iran stammen | to come from Iran | اهل ایران بودن
-in die Schweiz reisen | to travel to Switzerland | به سوئیس سفر کردن
 zweisprachig aufwachsen | to grow up bilingual | دوزبانه بزرگ شدن
 fließend Persisch sprechen | to speak fluent Persian | فارسی را روان حرف زدن
 die Staatsbürgerschaft annehmen | to take citizenship | تابعیت گرفتن
-ins Ausland ziehen | to move abroad | به خارج از کشور کوچ کردن
-einen Akzent haben | to have an accent | لهجه داشتن
 eine Sprache beherrschen | to have a command of a language | بر زبانی مسلط بودن
 zwischen zwei Kulturen leben | to live between two cultures | بین دو فرهنگ زندگی کردن
 ursprünglich aus Polen kommen | to be originally from Poland | اصالتاً لهستانی بودن
@@ -28,20 +20,15 @@ andere Länder, andere Sitten | other countries, other customs | هر جا رس�
 Das kommt mir spanisch vor. | That strikes me as fishy. | یک کاسه‌ای زیر نیم‌کاسه است.
 in aller Herren Länder | all over the world | در چهارگوشه‌ی دنیا
 ein echter Berliner | a true Berliner | برلینی اصیل
-Woher kommen Sie ursprünglich? | Where are you from originally? | اصالتاً اهل کجا هستید؟
-Welche Sprachen sprechen Sie zu Hause? | Which languages do you speak at home? | در خانه به چه زبانی حرف می‌زنید؟
-Ich bin in Teheran geboren und in Köln aufgewachsen. | I was born in Tehran and grew up in Cologne. | در تهران به دنیا آمده‌ام و در کلن بزرگ شده‌ام.
 Man hört mir an, dass ich nicht von hier bin. | You can tell from my speech that I'm not from here. | از لهجه‌ام معلوم است اهل اینجا نیستم.
 In Belgien hat man mehrere Amtssprachen. | Belgium has several official languages. | بلژیک چند زبان رسمی دارد.
 Viele halten mich für eine Italienerin. | Lots of people take me for an Italian. | خیلی‌ها فکر می‌کنند ایتالیایی‌ام.
 Kanada grenzt im Süden an die USA. | Canada borders the USA to the south. | کانادا از جنوب با آمریکا هم‌مرز است.
 Die Japaner gelten als sehr höflich. | The Japanese are considered very polite. | ژاپنی‌ها را خیلی مؤدب می‌دانند.
-Mein Kollege ist Grieche, seine Frau Schwedin. | My colleague is Greek, his wife Swedish. | همکارم یونانی است و همسرش سوئدی.
 Österreichisches Deutsch klingt für mich ganz anders. | Austrian German sounds quite different to me. | آلمانی اتریشی به گوشم کاملاً فرق دارد.
-Er hat einen deutschen und einen iranischen Pass. | He has a German and an Iranian passport. | هم پاسپورت آلمانی دارد هم ایرانی.
-In welchem Land hast du studiert? | Which country did you study in? | در کدام کشور درس خواندی؟
 Vorurteile über Nationalitäten nerven mich. | Stereotypes about nationalities annoy me. | کلیشه‌ها درباره‌ی ملیت‌ها کلافه‌ام می‌کند.
 die Amtssprache | the official language | زبان رسمی
 der Staatenlose | the stateless person | فرد بی‌تابعیت
 der Nachbarstaat | the neighbouring country | کشور همسایه
-Ägypten liegt größtenteils in Afrika. | Most of Egypt is in Africa. | بیشتر خاک مصر در آفریقاست.
+Sie ist gebürtige Schweizerin. | She's Swiss by birth. | او اصالتاً سوئیسی است.
+der Landsmann | the fellow countryman | هم‌وطن

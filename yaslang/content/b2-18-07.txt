@@ -4,16 +4,13 @@ die Debatte | the debate | مناظره
 das Streitgespräch | the heated discussion | جدل
 die Streitfrage | the point at issue | موضوع مورد اختلاف
 der Moderator | the moderator | مجری مناظره
-das Totschlagargument | the conversation-stopping argument | استدلالی که راه بحث را می‌بندد
 die Schlagfertigkeit | the quick-wittedness | حاضرجوابی
-das Scheinargument | the bogus argument | مغلطه
 eine These vertreten | to argue a position | از نظریه‌ای دفاع کردن
 Stellung beziehen | to take a stand | موضع گرفتن
 jemandem etwas unterstellen | to impute something to someone | چیزی را به ناحق به کسی نسبت دادن
 eine Behauptung belegen | to back up a claim | برای ادعایی دلیل آوردن
 einen Kompromiss aushandeln | to negotiate a compromise | بر سر مصالحه چانه زدن
 die Gegenseite überzeugen | to win over the other side | طرف مقابل را قانع کردن
-sich in Widersprüche verwickeln | to tie oneself in contradictions | دچار تناقض‌گویی شدن
 jemanden persönlich angreifen | to attack someone personally | به شخص کسی حمله کردن
 ein Zugeständnis machen | to make a concession | امتیاز دادن
 jemandem den Wind aus den Segeln nehmen | to take the wind out of someone's sails | باد طرف مقابل را خالی کردن
@@ -31,3 +28,25 @@ Bleiben wir bitte sachlich. | Let's please stick to the facts. | لطفاً من
 Mag sein, aber das ändert nichts am Problem. | Maybe, but that doesn't change the problem. | شاید، ولی این چیزی از مشکل کم نمی‌کند.
 Wir drehen uns im Kreis. | We're going round in circles. | داریم دور خودمان می‌چرخیم.
 das Schlusswort | the closing statement | سخن پایانی
+die Redezeitbegrenzung | the speaking-time limit | محدودیت زمان صحبت
+der Zwischenruf | the heckle | پریدن وسط حرف از میان جمع
+auf die Sachebene zurückkehren | to get back to the facts | به اصل موضوع برگشتن
+jemanden in die Enge treiben | to back someone into a corner | کسی را در تنگنا گذاشتن
+Das ist ein Angriff auf die Person, nicht auf die Sache. | That's an attack on the person, not the point. | این حمله به شخص است، نه به موضوع.
+Da vergleichen Sie Äpfel mit Birnen. | You're comparing apples and oranges there. | دارید دو چیز کاملاً بی‌ربط را مقایسه می‌کنید.
+Diese Zahl ist aus dem Zusammenhang gerissen. | That figure has been taken out of context. | این عدد از متنش جدا شده است.
+Genau an diesem Punkt widerspreche ich Ihnen. | This is exactly where I disagree with you. | دقیقاً همین‌جا با شما مخالفم.
+Die Beweislast liegt bei Ihnen. | The burden of proof is on you. | بار اثبات بر عهده‌ی شماست.
+Ich lasse diesen Vorwurf so nicht stehen. | I can't let that accusation stand. | نمی‌توانم این اتهام را بی‌جواب بگذارم.
+Bleiben wir bitte beim Thema. | Let's stick to the subject, please. | لطفاً از موضوع خارج نشویم.
+Das Publikum darf jetzt abstimmen. | The audience may now vote. | حالا حاضران می‌توانند رأی بدهند.
+der Schlagabtausch | the heated exchange | بگومگوی تند
+mit offenem Visier streiten | to argue openly and honestly | رودررو و صادقانه بحث کردن
+Das müssen Sie mir erst einmal beweisen. | You'll have to prove that to me first. | اول باید این را برایم ثابت کنید.
+Die Diskussion dreht sich im Kreis. | The discussion is going round in circles. | بحث دارد دور خودش می‌چرخد.
+die Eröffnungsrede der Debatte | the opening speech of the debate | نطق آغازین مناظره
+eine Behauptung in den Raum stellen | to throw out an unproven claim | ادعایی بی‌پشتوانه مطرح کردن
+Wollen Sie das wirklich so stehen lassen? | Do you really want to leave it at that? | واقعاً می‌خواهید حرفتان همین بماند؟
+Jetzt machen Sie es sich aber sehr einfach. | Now you're making it far too easy for yourself. | دارید خیلی ساده از کنارش می‌گذرید.
+die Zwischenfrage zulassen | to accept a question mid-speech | اجازه‌ی سؤال وسط سخنرانی دادن
+Da sind wir uns ausnahmsweise einig. | For once we agree. | این یک مورد استثنائاً هم‌نظریم.

@@ -1,16 +1,12 @@
 # Lernen & Wissenschaft | Study & Science
 ## Geschichte & Geografie | History & Geography
-das Jahrhundert | the century | قرن
 das Mittelalter | the Middle Ages | قرون وسطا
 die Antike | the ancient world | دوران باستان
 das Kaiserreich | the empire | امپراتوری
 der Weltkrieg | the world war | جنگ جهانی
 die Ausgrabung | the excavation | حفاری باستان‌شناسی
 der Kontinent | the continent | قاره
-die Hauptstadt | the capital city | پایتخت
-das Gebirge | the mountain range | رشته‌کوه
 die Halbinsel | the peninsula | شبه‌جزیره
-die Küste | the coast | ساحل دریا
 der Breitengrad | the degree of latitude | عرض جغرافیایی
 ein Land erobern | to conquer a country | کشوری را فتح کردن
 die Macht ergreifen | to seize power | قدرت را به دست گرفتن
@@ -26,17 +22,12 @@ ins Meer münden | to flow into the sea | به دریا ریختن
 über dem Meeresspiegel liegen | to lie above sea level | بالاتر از سطح دریا بودن
 der Opfer gedenken | to commemorate the victims | یاد قربانیان را گرامی داشتن
 die Vergangenheit aufarbeiten | to come to terms with the past | با گذشته‌ی خود روبه‌رو شدن
-Anno dazumal | way back in the day | عهد بوق
 Alle Wege führen nach Rom. | All roads lead to Rome. | همه‌ی راه‌ها به رم ختم می‌شود.
 am Ende der Welt wohnen | to live in the back of beyond | آن سر دنیا زندگی کردن
 Die Geschichte wiederholt sich. | History repeats itself. | تاریخ تکرار می‌شود.
 Rom wurde nicht an einem Tag erbaut. | Rome wasn't built in a day. | رم یک‌روزه ساخته نشد.
 Das hat Geschichte geschrieben. | That made history. | این اتفاق تاریخ‌ساز شد.
 Er ist in der Welt herumgekommen. | He's been around the world a bit. | دنیادیده است.
-Wann wurde die Berliner Mauer gebaut? | When was the Berlin Wall built? | دیوار برلین کی ساخته شد؟
-Die Mauer fiel 1989. | The Wall came down in 1989. | دیوار در ۱۹۸۹ فرو ریخت.
-Die Stadt wurde im Krieg stark zerstört. | The city was badly destroyed in the war. | شهر در جنگ به‌شدت ویران شد.
-Damals lebten die Menschen ganz anders. | People lived quite differently back then. | آن زمان مردم جور دیگری زندگی می‌کردند.
 Das Römische Reich ging allmählich unter. | The Roman Empire gradually declined. | امپراتوری روم کم‌کم از هم پاشید.
 Die Industrialisierung veränderte die Gesellschaft. | Industrialisation changed society. | صنعتی شدن جامعه را دگرگون کرد.
 Persepolis gehört zum Weltkulturerbe. | Persepolis is a World Heritage Site. | تخت جمشید جزو میراث جهانی است.
@@ -44,9 +35,7 @@ Die Alpen erstrecken sich über mehrere Länder. | The Alps stretch across sever
 Der Rhein fließt durch mehrere Staaten. | The Rhine flows through several countries. | رود راین از چند کشور می‌گذرد.
 Der Iran liegt in Vorderasien. | Iran is located in Western Asia. | ایران در غرب آسیا قرار دارد.
 Der Damavand ist der höchste Berg Irans. | Damavand is Iran's highest mountain. | دماوند بلندترین کوه ایران است.
-Wie viele Einwohner hat das Land? | How many inhabitants does the country have? | آن کشور چقدر جمعیت دارد؟
 Im Süden ist das Klima deutlich milder. | The climate is noticeably milder in the south. | در جنوب آب‌وهوا به‌مراتب معتدل‌تر است.
-Wo genau liegt das auf der Karte? | Where exactly is that on the map? | دقیقاً کجای نقشه است؟
 Diese Grenze wurde mehrmals verschoben. | This border has been moved several times. | این مرز چند بار جابه‌جا شده.
 Aus Fehlern der Vergangenheit sollte man lernen. | We should learn from the mistakes of the past. | باید از اشتباهات گذشته درس گرفت.
 Die Quellen darüber sind widersprüchlich. | The sources on this are contradictory. | منابع در این باره ضد و نقیض‌اند.

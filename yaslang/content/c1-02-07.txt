@@ -1,5 +1,11 @@
 # Umgangssprache | Colloquial Language
 ## Überraschung, Ärger, Freude | Surprise, Anger, Joy
+die Verblüffung | amazement | بهت
+der Jubel | cheering | هلهله
+jemanden zur Weißglut bringen | to drive someone mad with anger | خون کسی را به جوش آوردن
+Er ist auf hundertachtzig. | He's hopping mad. | خون خونش را می‌خورد.
+Ich könnte die ganze Welt umarmen. | I could hug the whole world. | دلم می‌خواهد همه‌ی دنیا را بغل کنم.
+Welche Laus ist dir über die Leber gelaufen? | What's eating you? | چرا سگرمه‌هایت توی هم است؟
 die Fassungslosigkeit | utter disbelief | بهت
 die Entrüstung | indignation | برآشفتگی
 der Unmut | displeasure | نارضایتی
@@ -10,10 +16,7 @@ an die Decke gehen | to hit the roof | از کوره در رفتن
 auf Wolke sieben schweben | to be on cloud nine | در ابرها سیر کردن
 Freudensprünge machen | to jump for joy | از شادی بالا و پایین پریدن
 jemandem bleibt die Spucke weg | to be left speechless | زبانِ کسی بند آمدن
-Ich fass es nicht! | I can't believe it! | باورم نمی‌شود!
-Das gibt's doch gar nicht! | No way! | مگر می‌شود!
 Ich glaub, ich spinne. | I must be seeing things. | نکند خواب می‌بینم!
-Wer hätte das gedacht! | Who would have thought it! | کی فکرش را می‌کرد!
 Jetzt schlägt's aber dreizehn! | That really takes the biscuit! | دیگر شورش را درآورده‌اند!
 Das ist ja die Höhe! | That's the limit! | دیگر نوبرش است!
 Ich habe die Nase gestrichen voll. | I've had it up to here. | دیگر به این‌جایم رسیده.

@@ -2,51 +2,22 @@
 ## Auto & Fahren | Cars & Driving
 das Lenkrad | the steering wheel | فرمان
 das Gaspedal | the accelerator | پدال گاز
-die Bremse | the brake | ترمز
 der Schalthebel | the gear lever | دسته‌دنده
 die Schaltung | the manual transmission | دنده‌ی دستی
 das Automatikgetriebe | the automatic transmission | گیربکس اتوماتیک
-der Kofferraum | the boot | صندوق‌عقب
 die Motorhaube | the bonnet | کاپوت
 der Außenspiegel | the wing mirror | آینه‌ی بغل
 der Scheibenwischer | the windscreen wiper | برف‌پاک‌کن
-der Blinker | the indicator | چراغ راهنما
 der Tankdeckel | the fuel cap | درِ باک
-auf den toten Winkel achten | to watch the blind spot | حواس به نقطه‌ی کور بودن
-den Motor anlassen | to start the engine | ماشین را روشن کردن
-den Motor abwürgen | to stall the engine | ماشین را ناخواسته خاموش کردن
 einen Gang höher schalten | to shift up a gear | دنده را بالا بردن
 in den Rückwärtsgang schalten | to put it into reverse | دنده‌عقب گرفتن
 rückwärts einparken | to reverse into a parking space | دنده‌عقب پارک کردن
-den Sicherheitsgurt anlegen | to put your seatbelt on | کمربند ایمنی بستن
 Gas geben | to step on the gas | گاز دادن
 scharf bremsen | to brake hard | محکم ترمز گرفتن
 einen Lastwagen überholen | to overtake a lorry | از کامیون سبقت گرفتن
-Abstand halten | to keep your distance | فاصله را رعایت کردن
-im Stau stehen | to be stuck in a jam | در ترافیک گیر کردن
 eine Versicherung abschließen | to take out insurance | بیمه کردن
-jemanden im Auto mitnehmen | to give someone a lift | کسی را با ماشین رساندن
-Der Wagen hat schon einiges auf dem Buckel. | That car's been around a fair bit. | این ماشین کلی کار کرده است.
-Mein Auto schluckt wie ein Loch. | My car guzzles fuel. | ماشینم بنزین را می‌بلعد.
 Da ist mir einer reingefahren. | Someone ran into me. | یکی زد به من.
-Kannst du mich nach Hause fahren? | Can you drive me home? | می‌توانی من را برسانی خانه؟
-Wo ist die nächste Tankstelle? | Where's the nearest petrol station? | نزدیک‌ترین پمپ‌بنزین کجاست؟
-Wie viel verbraucht der Wagen auf hundert Kilometer? | How much does the car use per hundred kilometres? | ماشین در هر صد کیلومتر چقدر مصرف دارد؟
-Hatte der Wagen schon mal einen Unfall? | Has the car ever been in an accident? | ماشین تا حالا تصادف داشته؟
-Wollen wir uns beim Fahren abwechseln? | Shall we take turns driving? | نوبتی رانندگی کنیم؟
-Pass auf, der bremst! | Watch out, he's braking! | مواظب باش، ترمز کرد!
-Die Ampel ist schon längst grün. | The light went green ages ago. | چراغ خیلی وقت است سبز شده.
-An der nächsten Raststätte machen wir Pause. | We'll take a break at the next service station. | در مجتمع رفاهی بعدی استراحت می‌کنیم.
 Auf der Autobahn gibt es eine Umleitung. | There's a diversion on the motorway. | در آزادراه مسیر جایگزین گذاشته‌اند.
-Die Parkgebühren in der Innenstadt sind happig. | Parking charges in the centre are steep. | هزینه‌ی پارک در مرکز شهر خیلی بالاست.
 Die Kontrollleuchte für den Ölstand blinkt. | The oil warning light is flashing. | چراغ هشدار روغن چشمک می‌زند.
 Die Bremsen quietschen fürchterlich. | The brakes squeal terribly. | ترمزها بدجور صدا می‌دهند.
-Ich fahre lieber Schaltwagen. | I prefer driving a manual. | من ماشین دنده‌ای را ترجیح می‌دهم.
 Die Reichweite reicht locker bis München. | The range will easily get us to Munich. | شارژ باتری راحت تا مونیخ می‌رسد.
-Die Wertminderung nach einem Jahr ist enorm. | The car loses a huge amount of value after a year. | افت قیمت بعد از یک سال خیلی زیاد است.
-Heute bin ich der Fahrer, ich trinke nichts. | I'm driving tonight, so no alcohol for me. | امشب من راننده‌ام، چیزی نمی‌نوشم.
-Stell mal den Sitz ein Stück nach vorne. | Move the seat forward a bit. | صندلی را یک کم بیاور جلو.
-Mit dem neuen Auto bin ich noch nicht warm geworden. | I haven't got used to the new car yet. | هنوز با ماشین جدید اخت نشده‌ام.
-Vor der Abfahrt kratze ich noch das Eis weg. | I'll scrape the ice off before we set off. | قبل از راه افتادن یخ شیشه را می‌تراشم.
-Der Wagen liegt gut auf der Straße. | The car holds the road well. | ماشین خوب به جاده می‌چسبد.
-Fahr vorsichtig und melde dich! | Drive safely and let me know you've arrived! | یواش برو و خبر بده!

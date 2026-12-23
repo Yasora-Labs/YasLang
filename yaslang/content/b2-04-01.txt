@@ -3,50 +3,23 @@
 der Grundriss | the floor plan | نقشه‌ی کف خانه
 die Diele | the entrance hall | ورودی خانه
 die Abstellkammer | the storage room | انباری داخل خانه
-die Speisekammer | the pantry | انبار خوراکی
 die Dachschräge | the sloping ceiling | سقف شیب‌دار
 die Fensterbank | the windowsill | لبه‌ی پنجره
-die Fußleiste | the skirting board | قرنیز
 die Türschwelle | the doorstep | آستانه‌ی در
-der Altbau | the period building | ساختمان قدیمی‌ساز
-der Neubau | the new build | ساختمان نوساز
-das Dachgeschoss | the top floor under the roof | طبقه‌ی زیر شیروانی
-das Erdgeschoss | the ground floor | طبقه‌ی همکف
 nach Süden ausgerichtet sein | to face south | رو به جنوب بودن
 auf den Hof hinausgehen | to look out onto the courtyard | رو به حیاط بودن
 viel Tageslicht bekommen | to get plenty of daylight | نور طبیعی زیادی داشتن
-offen gestaltet sein | to be open-plan | طراحی باز داشتن
 ineinander übergehen | to flow into one another | به هم راه داشتن و یکی شدن
 ein Zimmer als Büro nutzen | to use a room as a study | از یک اتاق به‌عنوان دفتر کار استفاده کردن
 eine Wand durchbrechen | to knock through a wall | دیوار را برداشتن
-ein Zimmer unterteilen | to partition a room | اتاقی را تقسیم کردن
 sich häuslich einrichten | to make yourself at home | جا خوش کردن
 jeden Quadratmeter ausnutzen | to use every square metre | از هر متر فضا استفاده کردن
-den Raum optisch vergrößern | to make the room look bigger | فضا را بزرگ‌تر نشان دادن
 einzeln begehbar sein | to have separate access | ورودی جداگانه داشتن
 über zwei Etagen gehen | to be spread over two floors | دوطبقه بودن
 unter dem Dach wohnen | to live in the attic flat | زیر شیروانی زندگی کردن
-Hier kann man sich kaum umdrehen. | There's hardly room to swing a cat here. | این‌جا جای سوزن انداختن نیست.
-Bei uns ist es richtig gemütlich. | Our place is really cosy. | خانه‌ی ما خیلی دنج و راحت است.
-Mir fällt die Decke auf den Kopf. | I'm going stir-crazy. | دارم توی چاردیواری دق می‌کنم.
 Die Bude ist der Hammer! | This place is amazing! | عجب خانه‌ی محشری!
-Das Zimmer wirkt viel größer, als es ist. | The room feels much bigger than it is. | اتاق خیلی بزرگ‌تر از اندازه‌اش به نظر می‌رسد.
-Das Bad hat leider kein Fenster. | Unfortunately the bathroom has no window. | متأسفانه حمام پنجره ندارد.
-Wir haben die Wand zwischen Küche und Esszimmer entfernt. | We've taken out the wall between the kitchen and dining room. | دیوار بین آشپزخانه و ناهارخوری را برداشته‌ایم.
-Von hier aus sieht man bis zu den Bergen. | From here you can see all the way to the mountains. | از این‌جا تا کوه‌ها پیداست.
-Die Decken sind über drei Meter hoch. | The ceilings are over three metres high. | ارتفاع سقف بیشتر از سه متر است.
-Im Winter ist der Fußboden eiskalt. | In winter the floor is freezing. | زمستان‌ها کف خانه مثل یخ است.
-Wir könnten hier ein Kinderzimmer einrichten. | We could turn this into a child's room. | می‌توانیم این‌جا را اتاق بچه کنیم.
-Wo ist bei euch die Toilette? | Where's your loo? | دستشویی‌تان کجاست؟
-Ist das Gäste-WC separat? | Is the guest toilet separate? | دستشویی مهمان جداست؟
-Passt ein Esstisch in die Küche? | Will a dining table fit in the kitchen? | میز ناهارخوری توی آشپزخانه جا می‌شود؟
-Wie viele Stufen sind es bis nach oben? | How many steps are there to the top? | تا بالا چند پله است؟
 Die Wohnung ist charmant, aber verwinkelt. | The flat is charming but full of nooks and crannies. | آپارتمان بانمک است ولی پر از کنج و گوشه.
 Unser Flur ist so lang wie ein Schlauch. | Our hallway is as long and narrow as a tube. | راهروی ما مثل دالان دراز و باریک است.
-Am liebsten sitze ich auf der Fensterbank. | I like sitting on the windowsill best. | بیشتر از همه دوست دارم لب پنجره بنشینم.
 Die Abstellkammer platzt aus allen Nähten. | The storage room is bursting at the seams. | انباری دیگر جای سوزن انداختن ندارد.
 Kipp doch kurz das Fenster. | Tilt the window open for a bit. | پنجره را یک کم از بالا باز کن.
-Es hat geklingelt, machst du auf? | That was the doorbell, can you get it? | زنگ زدند، در را باز می‌کنی؟
-Zieh bitte die Schuhe im Flur aus. | Please take your shoes off in the hall. | لطفاً کفش‌هایت را در راهرو دربیاور.
 Hier fehlt noch die persönliche Note. | The place still needs a personal touch. | این‌جا هنوز رنگ‌وبوی خودمان را ندارد.
-Vom Wohnzimmer kommt man direkt auf die Terrasse. | You can step straight from the living room onto the patio. | از پذیرایی مستقیم می‌شود رفت روی تراس.

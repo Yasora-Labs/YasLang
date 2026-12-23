@@ -2,9 +2,6 @@
 ## Symptome & Krankheiten | Symptoms & Illnesses
 der Schüttelfrost | the shivers | لرز
 der Schwindel | dizziness | سرگیجه
-die Übelkeit | nausea | حالت تهوع
-der Brechreiz | the urge to vomit | عق زدن
-der Durchfall | diarrhoea | اسهال
 das Sodbrennen | heartburn | ترش کردن معده
 der Ausschlag | the rash | جوش و دانه‌ی پوستی
 der Juckreiz | the itching | خارش
@@ -14,39 +11,18 @@ die Mandelentzündung | tonsillitis | التهاب لوزه
 die Lungenentzündung | pneumonia | ذات‌الریه
 sich anstecken | to catch an infection | مبتلا شدن از دیگری
 jemanden anstecken | to pass an illness on to someone | دیگری را مبتلا کردن
-eine Erkältung ausbrüten | to be coming down with a cold | در حال سرما خوردن بودن
 an Migräne leiden | to suffer from migraines | میگرن داشتن
-Fieber bekommen | to develop a fever | تب کردن
-sich übergeben | to throw up | بالا آوردن
 in Ohnmacht fallen | to faint | غش کردن
-über Kopfschmerzen klagen | to complain of headaches | از سردرد نالیدن
 sich den Magen verderben | to get an upset stomach | رودل کردن
 sich einen Virus einfangen | to pick up a virus | ویروس گرفتن
 eine Krankheit überstehen | to get through an illness | بیماری را پشت سر گذاشتن
 einen Rückfall erleiden | to suffer a relapse | دوباره دچار بیماری شدن
 chronisch krank sein | to be chronically ill | بیماری مزمن داشتن
-sich im Anfangsstadium befinden | to be at an early stage | در مراحل اولیه بودن
-Ich bin total erkältet. | I've got a really bad cold. | بدجوری سرما خورده‌ام.
-Mich hat es ganz schön erwischt. | I've really come down with something. | بدجور افتاده‌ام.
-Ich bin wieder auf dem Damm. | I'm back on my feet. | دوباره سر پا شده‌ام.
-Du siehst aber blass um die Nase aus. | You look a bit pale around the gills. | رنگ و رویت پریده.
-Bei mir geht gerade etwas um. | There's a bug going round where I am. | یک ویروسی دوروبر ما افتاده.
 Mir ist speiübel. | I feel sick as a dog. | دارم از تهوع می‌میرم.
-Ich bin nicht ganz auf der Höhe. | I'm not quite up to par. | زیاد روبه‌راه نیستم.
 Mir ist ganz flau im Magen. | My stomach feels queasy. | دلم مالش می‌رود.
-Sie hustet sich die Seele aus dem Leib. | She's coughing her lungs out. | آن‌قدر سرفه می‌کند که دل و روده‌اش بالا می‌آید.
 Das schlägt mir auf den Magen. | That upsets my stomach. | این معده‌ام را به هم می‌ریزد.
 Mir ist schwarz vor Augen geworden. | Everything went black. | چشمم سیاهی رفت.
-Ich habe seit gestern Abend Halsschmerzen. | I've had a sore throat since last night. | از دیشب گلودرد دارم.
 Es ist ein stechender Schmerz. | It's a stabbing pain. | دردش تیز و تیرکشنده است.
-Nachts wird der Husten schlimmer. | The cough gets worse at night. | شب‌ها سرفه‌ام بدتر می‌شود.
-Die Beschwerden kommen und gehen. | The symptoms come and go. | ناراحتی می‌آید و می‌رود.
-Meine Nase ist völlig zu. | My nose is completely blocked. | بینی‌ام کاملاً کیپ شده.
 Beim Schlucken tut es höllisch weh. | It hurts like hell to swallow. | موقع قورت دادن بدجوری درد می‌گیرد.
-Nach dem Essen habe ich Bauchkrämpfe. | I get stomach cramps after eating. | بعد از غذا دل‌پیچه می‌گیرم.
-Ist das ansteckend? | Is it catching? | واگیر دارد؟
-Seit wann geht das schon so? | How long has this been going on? | از کی این‌طور شده‌ای؟
-Geht es dir inzwischen besser? | Are you feeling any better now? | حالا بهتر شده‌ای؟
-Bleib lieber zu Hause, bevor du alle ansteckst. | You'd better stay home before you infect everyone. | بهتر است خانه بمانی تا همه را مریض نکنی.
 Die Grippewelle hat dieses Jahr früh begonnen. | The flu season started early this year. | موج آنفلوانزا امسال زود شروع شده.
 Die Krankheit ist heute gut behandelbar. | The disease is very treatable these days. | این بیماری امروزه به‌خوبی قابل درمان است.

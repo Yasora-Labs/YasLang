@@ -2,7 +2,6 @@
 ## Synonyme & Nuancen | Synonyms & Nuances
 das Synonym | the synonym | مترادف
 die Nuance | the nuance | تفاوت ظریف
-die Bedeutung | the meaning | معنی
 der Beiklang | the connotation | بار معنایی
 die Stilebene | the level of style | سطح زبانی
 die Umgangssprache | the colloquial speech | زبان محاوره
@@ -45,3 +44,11 @@ Das Wort ist zwar korrekt, aber veraltet. | The word is correct but old-fashione
 Wir meinen dasselbe, nur mit anderen Worten. | We mean the same thing, just in different words. | منظورمان یکی است، فقط با کلمات دیگر.
 Ein Grinsen ist kein Lächeln. | A grin isn't a smile. | نیشخند با لبخند فرق دارد.
 Er hat es nicht vergessen, sondern verdrängt. | He hasn't forgotten it; he's blocked it out. | فراموشش نکرده، پسش زده.
+„Sparsam“ klingt positiv, „knauserig“ dagegen abwertend. | "Thrifty" sounds positive, whereas "tight-fisted" is disparaging. | «صرفه‌جو» بار مثبت دارد ولی «خسیس» تحقیرآمیز است.
+flüstern, murmeln, nuscheln | to whisper, murmur, mumble | پچ‌پچ کردن، زمزمه کردن، من‌من کردن
+schlendern, eilen, stapfen | to stroll, hurry, trudge | پرسه زدن، شتافتن، سنگین قدم برداشتن
+betrübt statt traurig | sorrowful instead of sad | اندوهگین به جای ناراحت
+Dieses Wort wirkt ziemlich gehoben. | This word sounds rather formal. | این کلمه حالت ادبی و رسمی دارد.
+nörgeln oder sachlich kritisieren | to nag or to criticise objectively | غر زدن یا منصفانه نقد کردن
+der feine Unterschied zwischen „Angst“ und „Furcht“ | the subtle difference between "anxiety" and "fear" | تفاوت ظریف میان «اضطراب» و «ترس»
+grübeln | to brood | در فکر فرو رفتن

@@ -1,5 +1,9 @@
 # Arbeit & Büro | Work & Office
 ## Besprechungen | Meetings
+eine Besprechung anberaumen | to schedule a meeting | جلسه‌ای تعیین کردن
+ein Fass aufmachen | to open a can of worms | بحث دردسرسازی را پیش کشیدن
+etwas unter den Tisch fallen lassen | to let something drop quietly | چیزی را مسکوت گذاشتن
+Können wir das bilateral klären? | Can we sort that out between the two of us? | می‌شود این را دو نفری حل کنیم؟
 die Beschlussfassung | passing of a resolution | تصمیم‌گیری رسمی
 die Lagebesprechung | status briefing | جلسهٔ بررسی وضعیت
 die Zwischenbilanz | interim assessment | جمع‌بندی میان‌دوره‌ای
@@ -12,9 +16,7 @@ den Vorsitz führen | to chair | ریاست جلسه را بر عهده داشت
 etwas zur Sprache bringen | to raise a matter | موضوعی را مطرح کردن
 zur Abstimmung stellen | to put to the vote | به رأی گذاشتن
 Das würde ich gern vorerst zurückstellen. | I'd like to park that for now. | ترجیح می‌دهم فعلاً این را کنار بگذاریم.
-Sind damit alle einverstanden? | Is everyone happy with that? | همه با این موافق‌اند؟
 Halten wir fest, dass die Frist bestehen bleibt. | Let's record that the deadline stands. | ثبت کنیم که مهلت سر جای خودش می‌ماند.
-Wer übernimmt das? | Who's going to take that on? | چه کسی این را به عهده می‌گیرد؟
 Die Zeit ist leider schon fortgeschritten. | I'm afraid time is getting on. | متأسفانه وقت دارد تنگ می‌شود.
 Ich fasse die Ergebnisse kurz zusammen. | I'll briefly sum up the outcomes. | نتایج را کوتاه جمع‌بندی می‌کنم.
 Das sprengt den Rahmen dieser Runde. | That goes beyond what this meeting can cover. | این در ظرفیت این جلسه نیست.

@@ -3,8 +3,6 @@
 die Wirtschaft | the economy | اقتصاد
 die Rezession | the recession | رکود اقتصادی
 das Wachstum | the growth | رشد
-der Gewinn | the profit | سود
-der Verlust | the loss | زیان
 die Nachfrage | the demand | تقاضا
 der Zinssatz | the interest rate | نرخ بهره
 die Preise erhöhen | to raise prices | قیمت‌ها را بالا بردن
@@ -14,7 +12,6 @@ in etwas investieren | to invest in something | در چیزی سرمایه‌گ�
 Waren exportieren | to export goods | کالا صادر کردن
 die Konjunktur ankurbeln | to stimulate the economy | به اقتصاد رونق دادن
 mit etwas handeln | to trade in something | چیزی را خرید و فروش کردن
-Alles wird teurer. | Everything's getting more expensive. | همه‌چیز دارد گران می‌شود.
 pleitegehen | to go bust | ورشکست شدن
 jemanden über Wasser halten | to keep someone afloat | کسی را سرپا نگه داشتن
 Die Inflationsrate ist leicht zurückgegangen. | The inflation rate has fallen slightly. | نرخ تورم کمی پایین آمده.
@@ -36,3 +33,18 @@ Ohne Kredit hätten wir den Laden nicht eröffnen können. | Without a loan we c
 Die Schere zwischen Arm und Reich geht weiter auseinander. | The gap between rich and poor is widening. | شکاف فقیر و غنی بیشتر می‌شود.
 Die Gewerkschaft fordert sechs Prozent mehr Lohn. | The union is demanding a six per cent pay rise. | اتحادیه خواستار شش درصد افزایش دستمزد است.
 der Verbraucherpreis | the consumer price | قیمت مصرف‌کننده
+die Konjunkturflaute | the economic slowdown | رکود موقت اقتصادی
+der Leitzins | the key interest rate | نرخ بهره‌ی پایه
+die Kaufkraft | the purchasing power | قدرت خرید
+die Lieferkette | the supply chain | زنجیره‌ی تأمین
+der Außenhandel | foreign trade | تجارت خارجی
+Zölle erheben | to impose tariffs | تعرفه‌ی گمرکی وضع کردن
+die Ausgaben kürzen | to cut spending | هزینه‌ها را کاهش دادن
+einen Betrieb verstaatlichen | to nationalise a company | شرکتی را دولتی کردن
+Die Preise schießen in die Höhe. | Prices are shooting up. | قیمت‌ها سر به فلک کشیده‌اند.
+Die Wirtschaft erholt sich nur schleppend. | The economy is recovering only sluggishly. | اقتصاد خیلی کند دارد جان می‌گیرد.
+die Staatsverschuldung | the national debt | بدهی دولت
+der Mindestlohn | the minimum wage | حداقل دستمزد
+die Aktiengesellschaft | the public limited company | شرکت سهامی
+die Nachfrage ankurbeln | to stimulate demand | تقاضا را تحریک کردن
+Die Nachfrage ist eingebrochen. | Demand has collapsed. | تقاضا سقوط کرده.

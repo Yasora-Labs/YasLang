@@ -1,7 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Transport & Fahrdienst | Transport & Driving Jobs
 der Berufskraftfahrer | the professional driver | راننده‌ی حرفه‌ای
-der Fahrgast | the passenger | مسافر
 der Kurierdienst | the courier service | پیک
 der Sattelzug | the articulated lorry | تریلی
 die Lenkzeit | driving time | مدت مجاز رانندگی
@@ -25,27 +24,21 @@ das Fahrzeug abstellen | to park the vehicle | خودرو را متوقف و خ�
 Überholverbot beachten | to observe the no-overtaking sign | ممنوعیت سبقت را رعایت کردن
 Ich bin seit vier Uhr auf Achse. | I've been on the road since four. | از ساعت چهار در جاده‌ام.
 Die Straße ist dicht. | The road is jammed. | جاده قفل است.
-Er fährt wie eine gesengte Sau. | He drives like a maniac. | مثل دیوانه‌ها رانندگی می‌کند.
 Mir sind die Augen fast zugefallen. | I almost nodded off. | چیزی نمانده بود چرتم ببرد.
 Heute hatte ich nur Kurzstrecken. | I only had short fares today. | امروز همه‌اش مسیر کوتاه خورد.
 Der hat mir die Vorfahrt genommen. | He cut in and ignored my right of way. | پیچید جلویم و حق تقدم را رعایت نکرد.
 Wir kommen keinen Meter voran. | We're not moving an inch. | یک قدم هم جلو نمی‌رویم.
 Jetzt drück auf die Tube! | Step on it now! | حالا گازش را بگیر!
-Wohin darf ich Sie bringen? | Where can I take you? | کجا تشریف می‌برید؟
-Das macht achtzehn Euro fünfzig. | That's eighteen euros fifty. | می‌شود هجده یورو و پنجاه سنت.
-Können Sie mir eine Quittung ausstellen? | Could you give me a receipt? | می‌توانید رسید بدهید؟
-Bitte schnallen Sie sich an. | Please fasten your seat belt. | لطفاً کمربندتان را ببندید.
-Der Zug hat Verspätung, ich warte am Bahnhof. | The train is late, so I'll wait at the station. | قطار تأخیر دارد، در ایستگاه منتظر می‌مانم.
 Die Zustellung war nicht möglich. | Delivery was not possible. | تحویل مرسوله ممکن نشد.
 Ich muss jetzt meine Pause einlegen. | I have to take my break now. | الان باید استراحتم را بگیرم.
 Auf dieser Strecke gibt es viele Baustellen. | There are lots of roadworks on this route. | در این مسیر کارگاه جاده‌ای زیاد است.
-Der Reifen ist geplatzt. | The tyre has burst. | لاستیک ترکیده.
 Ich fahre die Nachtschicht für den Lieferdienst. | I drive the night shift for the delivery service. | برای سرویس ارسال شیفت شب رانندگی می‌کنم.
 Haben Sie den Führerschein der Klasse CE? | Do you have a category CE licence? | گواهینامه‌ی پایه‌ی سی‌ئی دارید؟
 Der Bus fällt wegen eines Defekts aus. | The bus is cancelled due to a fault. | اتوبوس به‌خاطر خرابی حرکت نمی‌کند.
 Die Ladefläche ist voll. | The loading area is full. | قسمت بار پر است.
 Bei Glatteis fahre ich besonders vorsichtig. | I drive especially carefully on black ice. | روی یخ خیلی احتیاط می‌کنم.
-Nehmen Sie auch Kartenzahlung? | Do you take cards? | کارت‌خوان دارید؟
-Ich wurde geblitzt. | I got caught by a speed camera. | دوربین سرعت از من عکس گرفت.
-Könnten Sie mir beim Gepäck helfen? | Could you help me with my luggage? | می‌شود در جابه‌جایی چمدان کمکم کنید؟
 Die Tour dauert bis in den Abend. | The round lasts into the evening. | دور تحویل تا عصر طول می‌کشد.
+die Ladung mit Gurten sichern | to secure the load with straps | بار را با تسمه مهار کردن
+der Personenbeförderungsschein | the passenger transport licence | مجوز حمل مسافر
+Ich stehe seit einer Stunde an der Rampe. | I've been waiting at the loading bay for an hour. | یک ساعت است دم سکوی بارگیری معطلم.
+Bitte bestätigen Sie den Abholzeitpunkt schriftlich. | Please confirm the pick-up time in writing. | لطفاً زمان تحویل‌گیری را کتبی تأیید کنید.

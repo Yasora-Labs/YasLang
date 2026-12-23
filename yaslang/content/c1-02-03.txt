@@ -1,5 +1,16 @@
 # Umgangssprache | Colloquial Language
 ## Sprichwörter | Proverbs
+die Binsenweisheit | the truism | حرف بدیهی
+der Leitspruch | the motto | شعار زندگی
+einen Rat in den Wind schlagen | to ignore advice | نصیحتی را پشت گوش انداختن
+den ersten Schritt wagen | to dare the first step | قدم اول را برداشتن
+Was du heute kannst besorgen, das verschiebe nicht auf morgen. | Never put off till tomorrow what you can do today. | کار امروز را به فردا مینداز.
+Gut Ding will Weile haben. | Good things take time. | هر چیز خوب زمان می‌خواهد.
+Ein Unglück kommt selten allein. | Misfortunes never come singly. | بدبختی که می‌آید تنها نمی‌آید.
+Wie man in den Wald hineinruft, so schallt es heraus. | What goes around comes around. | از هر دست بدهی از همان دست می‌گیری.
+Hochmut kommt vor dem Fall. | Pride comes before a fall. | غرور آدم را زمین می‌زند.
+Irren ist menschlich. | To err is human. | انسان جایزالخطاست.
+Den Letzten beißen die Hunde. | The devil take the hindmost. | آخرین نفر چوبش را می‌خورد.
 sprichwörtlich | proverbial | ضرب‌المثلی
 ein geflügeltes Wort | a well-known saying | سخنِ ورد زبان‌ها
 Lügen haben kurze Beine. | Lies don't travel far. | دروغ‌گو زود رسوا می‌شود.
@@ -9,7 +20,6 @@ Hunde, die bellen, beißen nicht. | His bark is worse than his bite. | سگی ک
 Der Krug geht so lange zum Brunnen, bis er bricht. | Push your luck too far and it will run out. | یک بار جستی ملخک، دو بار جستی ملخک…
 In der Kürze liegt die Würze. | Brevity is the soul of wit. | کم گوی و گزیده گوی.
 Not macht erfinderisch. | Necessity is the mother of invention. | احتیاج مادرِ اختراع است.
-Wo ein Wille ist, ist auch ein Weg. | Where there's a will there's a way. | خواستن توانستن است.
 Man soll den Tag nicht vor dem Abend loben. | Don't count your chickens before they're hatched. | جوجه را آخرِ پاییز می‌شمارند.
 Eile mit Weile. | More haste, less speed. | عجله کارِ شیطان است.
 Wer nicht wagt, der nicht gewinnt. | Nothing ventured, nothing gained. | تا خطر نکنی، چیزی به دست نمی‌آوری.

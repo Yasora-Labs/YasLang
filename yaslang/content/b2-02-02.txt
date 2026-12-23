@@ -6,47 +6,25 @@ die wörtliche Übersetzung | the literal translation | ترجمه‌ی تحت�
 der Ursprung | the origin | ریشه
 das Sprachbild | the figure of speech | تصویر زبانی
 der rote Faden | the common thread | خط اصلی و پیوسته‌ی مطلب
-das fünfte Rad am Wagen | the fifth wheel | آدم اضافی و مزاحم
-die Gretchenfrage | the crucial question | سؤال اصلی و سرنوشت‌ساز
-der Zankapfel | the bone of contention | مایه‌ی دعوا
 die Schnapsidee | the hare-brained idea | فکر احمقانه
-das Luftschloss | the castle in the air | خیال خام
 der Teufelskreis | the vicious circle | دور باطل
 ins Schwarze treffen | to hit the bull's-eye | به هدف زدن
-auf dem Schlauch stehen | to be slow on the uptake | دوزاری کسی نیفتادن
 den Nagel auf den Kopf treffen | to hit the nail on the head | درست به خال زدن
-blau machen | to skive off work | سر کار نرفتن و پیچاندن
-Tomaten auf den Augen haben | to fail to see the obvious | چشم داشتن و ندیدن
-unter die Räder kommen | to go to the dogs | زیر دست و پا له شدن
-reinen Tisch machen | to clear the air once and for all | تکلیف را یک‌سره کردن
-den Löffel abgeben | to kick the bucket | ریق رحمت را سر کشیدن
-alles auf eine Karte setzen | to stake everything on one card | همه‌ی تخم‌مرغ‌ها را در یک سبد گذاشتن
-ins kalte Wasser springen | to jump in at the deep end | دل به دریا زدن
-auf der Kippe stehen | to hang in the balance | به مویی بند بودن
-Schnee von gestern sein | to be old news | کهنه و تمام‌شده بودن
-etwas in den Sand setzen | to make a mess of something | چیزی را خراب کردن
-aus allen Wolken fallen | to be completely taken aback | جا خوردن و مات ماندن
 Das ist nicht mein Bier. | That's not my business. | به من ربطی ندارد.
 Ich verstehe nur Bahnhof. | It's all Greek to me. | هیچ سر در نمی‌آورم.
-Da liegt der Hund begraben. | That's the crux of the matter. | گیر کار همین‌جاست.
 Das ist mir Wurst. | I couldn't care less. | برایم هیچ فرقی نمی‌کند.
 Jetzt ist der Groschen gefallen. | Now the penny has dropped. | دوزاری‌ام افتاد.
-Das schlägt dem Fass den Boden aus. | That's the last straw. | این دیگر آخرش است.
 Der Chef hat grünes Licht gegeben. | The boss has given the go-ahead. | رئیس چراغ سبز نشان داد.
 Du hast wohl einen Vogel! | You must be off your head! | عقلت را از دست داده‌ای!
 Wir sitzen alle im selben Boot. | We're all in the same boat. | همه‌مان در یک کشتی نشسته‌ایم.
-Ich fühle mich wie gerädert. | I feel completely wrecked. | انگار کتک خورده‌ام.
 Er nimmt kein Blatt vor den Mund. | He doesn't mince his words. | رک و بی‌پرده حرف می‌زند.
 Das kannst du dir abschminken. | You can forget about that. | فکرش را از سرت بیرون کن.
 Jetzt haben wir den Salat. | Now we're in a right mess. | بفرما، حالا خر بیار و باقالی بار کن.
 Das steht noch in den Sternen. | That's still anyone's guess. | هنوز معلوم نیست.
 Ich bin fix und fertig. | I'm absolutely shattered. | از پا درآمده‌ام.
-Das ist doch kalter Kaffee. | That's stale news. | این که خبر سوخته است.
 Den Termin kannst du dir im Kalender rot anstreichen. | That's a date to mark in red. | این تاریخ را توی تقویمت علامت بزن.
-Ihr könnt mir nicht das Wasser reichen. | You're not a patch on me. | انگشت کوچک من هم نمی‌شوید.
 Wir müssen Nägel mit Köpfen machen. | We need to get down to brass tacks. | باید کار را درست و حسابی یک‌سره کنیم.
-Lass die Kirche im Dorf. | Don't get carried away. | دیگر شورش را درنیاور.
-Der hat Dreck am Stecken. | He's got skeletons in the closet. | ریگی به کفش دارد.
 Mir ist ein Licht aufgegangen. | It suddenly dawned on me. | تازه برایم روشن شد.
 Das zieht sich wie Kaugummi. | It's dragging on forever. | مثل آدامس کش می‌آید.
 Am Ball bleiben lohnt sich. | It pays to stick at it. | پیگیر ماندن می‌ارزد.
+die Katze aus dem Sack lassen | to let the cat out of the bag | بند را آب دادن و راز را لو دادن

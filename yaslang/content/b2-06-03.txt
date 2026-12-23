@@ -3,50 +3,22 @@
 das Elektrofachgeschäft | the electrical retailer | فروشگاه تخصصی لوازم برقی
 die Akkulaufzeit | the battery life | مدت کارکرد باتری
 der Arbeitsspeicher | the RAM | حافظه‌ی رم
-die Bildschirmdiagonale | the screen size | اندازه‌ی قطر صفحه‌نمایش
 die Auflösung | the resolution | وضوح تصویر
 der Anschluss | the port | درگاه اتصال
-das Ladekabel | the charging cable | کابل شارژ
 das Netzteil | the power adapter | آداپتور برق
-die Herstellergarantie | the manufacturer's warranty | ضمانت سازنده
 das Zubehör | the accessories | لوازم جانبی
-das Auslaufmodell | the discontinued model | مدلی که تولیدش متوقف شده
-das Vorführgerät | the display model | دستگاه نمایشی
 sich ausführlich beraten lassen | to get detailed advice | مشاوره‌ی مفصل گرفتن
-Testberichte lesen | to read reviews and test reports | گزارش‌های آزمایش و نقد را خواندن
-den Akku aufladen | to charge the battery | باتری را شارژ کردن
 ein Gerät in Betrieb nehmen | to start using a device | دستگاه را راه‌اندازی کردن
 eine Versicherung dazubuchen | to add insurance cover | بیمه‌ی اضافی هم خریدن
 auf Werkseinstellungen zurücksetzen | to reset to factory settings | به تنظیمات کارخانه برگرداندن
 sich über die Funktionen informieren | to find out about the features | درباره‌ی قابلیت‌ها اطلاعات گرفتن
 in Raten zahlen | to pay in instalments | قسطی پرداختن
-mit dem WLAN verbinden | to connect to the Wi-Fi | به وای‌فای وصل کردن
-ein Update installieren | to install an update | به‌روزرسانی نصب کردن
 einen Vertrag abschließen | to take out a contract | قرارداد بستن
-den Vertrag kündigen | to cancel the contract | قرارداد را فسخ کردن
-ein generalüberholtes Gerät kaufen | to buy a refurbished device | دستگاه بازسازی‌شده خریدن
 den Speicher erweitern | to expand the storage | حافظه را بیشتر کردن
 Das Ding ist ein echter Stromfresser. | That thing really guzzles electricity. | این دستگاه واقعاً برق زیادی می‌خورد.
-Mein alter Laptop pfeift aus dem letzten Loch. | My old laptop is on its last legs. | لپ‌تاپ قدیمی‌ام نفس‌های آخرش را می‌کشد.
 Damit kann man nicht viel falsch machen. | You can't go far wrong with that one. | با این یکی کمتر پشیمان می‌شوی.
-Für meine Zwecke reicht das dicke. | That's more than enough for my needs. | برای کار من از سرم هم زیاد است.
-Das ist der letzte Schrei. | It's the latest craze. | این آخرین مُد روز است.
 Das Preis-Leistungs-Verhältnis stimmt. | It's good value for money. | نسبت قیمت به کیفیتش خوب است.
-Ich bin technisch eine Niete. | I'm hopeless with technology. | من در کار فنی صفرم.
-Das läuft wie geschmiert. | It runs like clockwork. | مثل ساعت کار می‌کند.
-Die Kiste hat schon einiges auf dem Buckel. | That old thing has been through a lot. | این دستگاه دیگر کلی کار کرده.
-Der hat nur Kauderwelsch geredet. | He just talked gibberish. | یک مشت حرف نامفهوم بلغور کرد.
-Worin unterscheiden sich die beiden Modelle? | How do the two models differ? | فرق این دو مدل چیست؟
-Ist das Ladegerät im Lieferumfang enthalten? | Is the charger included? | شارژر هم همراهش هست؟
-Wie viel Garantie ist dabei? | How much warranty comes with it? | چقدر ضمانت دارد؟
-Haben Sie den noch auf Lager? | Do you still have this one in stock? | هنوز این را در انبار دارید؟
 Ist der Drucker mit meinem Mac kompatibel? | Is the printer compatible with my Mac? | این چاپگر با مک من سازگار است؟
-Welches Kabel brauche ich dafür? | Which cable do I need for that? | برای این چه کابلی لازم دارم؟
 Ich würde lieber noch eine Nacht darüber schlafen. | I'd rather sleep on it. | ترجیح می‌دهم یک شب رویش فکر کنم.
-Nehmen Sie die alte Waschmaschine mit? | Will you take the old washing machine away? | ماشین لباس‌شویی قدیمی را هم می‌برید؟
-Das Gerät lässt sich nicht einschalten. | The device won't switch on. | دستگاه روشن نمی‌شود.
 Ohne Kassenbon keine Garantieleistung. | No receipt, no warranty service. | بدون قبض خرید خدمات ضمانت ندارد.
-Ein neues wäre kaum teurer. | A new one would hardly cost more. | نوَش هم تقریباً همین‌قدر درمی‌آید.
-Das Angebot gilt nur noch bis Samstag. | The offer only lasts until Saturday. | این پیشنهاد فقط تا شنبه اعتبار دارد.
-Der Ventilator ist mir zu laut. | The fan is too loud for me. | صدای پنکه برایم زیادی بلند است.
 Der Toaster qualmt, zieh den Stecker! | The toaster's smoking, pull the plug! | توستر دود می‌کند، دوشاخه را بکش!

@@ -1,18 +1,13 @@
 # Gesundheit | Health
 ## Arztbesuch | Seeing the Doctor
-die Sprechstunde | consultation hours | ساعت ویزیت
-das Wartezimmer | the waiting room | اتاق انتظار
 der Befund | the test results | نتیجه‌ی معاینه و آزمایش
-die Diagnose | the diagnosis | تشخیص بیماری
 die Blutabnahme | the blood sample taking | خون‌گیری
 der Ultraschall | the ultrasound scan | سونوگرافی
 das Röntgenbild | the X-ray image | عکس رادیولوژی
 die Vorsorgeuntersuchung | the preventive check-up | معاینه‌ی دوره‌ای پیشگیرانه
-der Hausarzt | the family doctor | پزشک خانواده
 der Facharzt | the specialist | پزشک متخصص
 die Krankschreibung | the sick note | گواهی استعلاجی
 die Krankengeschichte | the medical history | سابقه‌ی پزشکی
-einen Termin absagen | to cancel an appointment | وقت را لغو کردن
 sich untersuchen lassen | to get yourself examined | خود را به دکتر نشان دادن
 den Blutdruck messen | to take someone's blood pressure | فشار خون گرفتن
 Blut abnehmen | to take blood | خون گرفتن
@@ -25,28 +20,11 @@ sich impfen lassen | to get vaccinated | واکسن زدن
 an einen Kollegen überweisen | to refer someone to a colleague | به همکار دیگری ارجاع دادن
 den Oberkörper frei machen | to strip to the waist | بالاتنه را برهنه کردن
 lange Wartezeiten in Kauf nehmen | to put up with long waits | انتظار طولانی را به جان خریدن
-über Risiken aufklären | to explain the risks | درباره‌ی خطرها توضیح دادن
-Ich komme gleich dran. | I'm up next. | الان نوبت من است.
-Da muss ich erst mal in den sauren Apfel beißen. | I'll just have to bite the bullet. | چاره‌ای نیست، باید تحمل کنم.
 Vorbeugen ist besser als heilen. | Prevention is better than cure. | پیشگیری بهتر از درمان است.
-Der Arzt redet Fachchinesisch. | The doctor talks in medical gobbledygook. | دکتر قلمبه‌سلمبه حرف می‌زند.
-Ich hätte gern einen Termin zur Kontrolle. | I'd like to book a check-up. | برای معاینه‌ی کنترلی وقت می‌خواستم.
-Nehmen Sie noch neue Patienten auf? | Are you taking on new patients? | بیمار جدید می‌پذیرید؟
-Bitte nehmen Sie noch kurz Platz. | Please take a seat for a moment. | لطفاً چند لحظه بنشینید.
 Was führt Sie zu mir? | What brings you to see me? | مشکلتان چیست؟
-Gibt es Vorerkrankungen in der Familie? | Are there any illnesses that run in the family? | بیماری خاصی در خانواده‌تان سابقه دارد؟
-Sind irgendwelche Allergien bekannt? | Do you have any known allergies? | به چیزی حساسیت دارید؟
-Rauchen Sie oder trinken Sie Alkohol? | Do you smoke or drink alcohol? | سیگار می‌کشید یا الکل مصرف می‌کنید؟
-Sagen Sie mal „Ah“. | Say "ah" for me. | بگویید «آ».
 Ich tippe auf eine Entzündung. | My guess is that it's an inflammation. | حدس می‌زنم التهاب باشد.
-Ihre Blutwerte sind unauffällig. | Your blood results are normal. | آزمایش خونتان مشکلی ندارد.
-Schonen Sie sich ein paar Tage. | Take it easy for a few days. | چند روزی استراحت کنید.
-Kommen Sie wieder, falls es nicht besser wird. | Come back if it doesn't improve. | اگر بهتر نشد دوباره بیایید.
-Können Sie mir das bitte verständlich erklären? | Could you explain that in plain language, please? | می‌شود لطفاً ساده توضیح بدهید؟
 Muss ich dafür nüchtern sein? | Do I need to fast for that? | باید برای این کار ناشتا باشم؟
-Könnten Sie mir das Folgerezept ausstellen? | Could you write me a repeat prescription? | می‌شود نسخه‌ام را تمدید کنید؟
 Ich traue mich kaum zu fragen. | I hardly dare ask. | رویم نمی‌شود بپرسم.
-Mir wird beim Anblick von Spritzen ganz anders. | I come over all funny at the sight of needles. | آمپول که می‌بینم حالم بد می‌شود.
 Drücken Sie hier bitte fest auf den Tupfer. | Press the swab firmly here, please. | لطفاً پنبه را اینجا محکم فشار دهید.
 Die Praxis ist wegen Urlaubs geschlossen. | The practice is closed for the holidays. | مطب به‌خاطر مرخصی تعطیل است.
 Ich rufe wegen meiner Laborergebnisse an. | I'm calling about my lab results. | برای جواب آزمایشم زنگ زده‌ام.

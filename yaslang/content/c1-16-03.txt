@@ -19,8 +19,6 @@ ein Konto überziehen | to overdraw an account | بیش از موجودی برد
 Geld vom Konto abbuchen | to debit money from the account | پول از حساب برداشتن
 ein Darlehen gewähren | to grant a loan | وام اعطا کردن
 Ohne Sicherheiten gibt es keinen Kredit. | There's no loan without collateral. | بدون وثیقه وامی در کار نیست.
-Die Überweisung ist noch nicht eingegangen. | The transfer hasn't arrived yet. | واریزی هنوز نرسیده است.
-Mein Konto ist mal wieder im Minus. | My account is overdrawn again. | باز حسابم منفی شده است.
 Die Bank hat den Antrag abschlägig beschieden. | The bank turned down the application. | بانک درخواست را رد کرده است.
 Bitte prüfen Sie die Abbuchung, sie ist mir unbekannt. | Please check this debit, I don't recognise it. | لطفاً این برداشت را بررسی کنید، آن را نمی‌شناسم.
 tief in der Kreide stehen | to be deep in debt | تا خرخره زیر قرض بودن

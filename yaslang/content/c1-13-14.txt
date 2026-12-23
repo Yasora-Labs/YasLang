@@ -1,5 +1,7 @@
 # Berufe & Branchen | Professions & Industries
 ## Automobilindustrie | Automotive
+Die Branche steht unter Strom. | The industry is under great pressure. | این صنعت زیر فشار شدیدی است.
+Das war ein Schuss in den Ofen. | That was a complete flop. | تیرمان به سنگ خورد.
 die Fertigungstiefe | vertical range of manufacture | عمق تولید داخلی
 die Taktzeit | cycle time | زمان چرخهٔ هر مرحلهٔ تولید
 das Fahrwerk | chassis / running gear | سیستم تعلیق و شاسی

@@ -26,16 +26,13 @@ die Sprachbarriere überwinden | to overcome the language barrier | از سد ز
 nicht mein Bier | none of my business | به من مربوط نیست
 sich wie ein Fisch auf dem Trockenen fühlen | to feel like a fish out of water | مثل ماهی بیرون از آب بودن
 „Wie geht's?“ ist dort oft nur eine Begrüßung. | "How are you?" is often just a greeting there. | آنجا «حالت چطوره؟» اغلب فقط سلام است.
-Kannst du das bitte buchstabieren? | Can you spell that, please? | می‌شود لطفاً هجی‌اش کنی؟
 Die Leute entschuldigen sich hier ständig. | People apologise all the time here. | مردم اینجا مدام عذرخواهی می‌کنند.
 Ich habe die Redewendung völlig falsch verstanden. | I completely misunderstood the expression. | آن اصطلاح را کاملاً اشتباه فهمیدم.
 In London frisst die Miete das halbe Gehalt. | In London, rent eats up half your salary. | در لندن اجاره نصف حقوق را می‌بلعد.
-Schau beim Überqueren zuerst nach rechts. | Look right first when you cross the road. | موقع رد شدن از خیابان اول به راست نگاه کن.
 In Amerika kommt die Steuer erst an der Kasse dazu. | In America, tax is only added at the till. | در آمریکا مالیات تازه موقع پرداخت اضافه می‌شود.
 Die Fenster sind oft nur einfach verglast. | The windows are often only single-glazed. | پنجره‌ها اغلب تک‌جداره‌اند.
 Ohne Auto ist man in vielen Vororten aufgeschmissen. | In many suburbs you're stuck without a car. | در خیلی از حومه‌ها بدون ماشین لنگ می‌مانی.
 Mein Englisch reicht für den Alltag, aber nicht fürs Amt. | My English is fine for everyday life, but not for officialdom. | انگلیسی‌ام برای زندگی روزمره بس است ولی برای کارهای اداری نه.
-Die Uni verlangt einen Sprachtest. | The university requires a language test. | دانشگاه آزمون زبان می‌خواهد.
 Welche Behörde ist für das Visum zuständig? | Which authority deals with visas? | کدام اداره مسئول ویزاست؟
 In der Kneipe bestellt man direkt am Tresen. | In a pub you order straight at the bar. | در میخانه مستقیم سر پیشخوان سفارش می‌دهند.
 Manche Witze verstehe ich immer noch nicht. | Some jokes still go over my head. | بعضی شوخی‌ها را هنوز نمی‌گیرم.
@@ -44,3 +41,5 @@ die Anzahlung auf die Wohnung | the holding deposit on a flat | بیعانه‌�
 die Referenz vom Vorvermieter | the landlord reference | معرفی‌نامه از صاحب‌خانه‌ی قبلی
 die Meile | the mile | مایل
 Die Entfernungen werden in Meilen angegeben. | Distances are given in miles. | فاصله‌ها را با مایل می‌نویسند.
+die Zuzahlung beim Arzt in den USA | the co-pay | سهم بیمار از هزینه‌ی ویزیت در آمریکا
+Small Talk gehört dort einfach dazu. | Small talk is just part of life there. | آنجا گپ کوتاه جزو عادت‌هاست.

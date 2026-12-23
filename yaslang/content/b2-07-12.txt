@@ -1,52 +1,27 @@
 # Reisen & Verkehr | Travel & Transport
-## Camping & Outdoor | Camping & Outdoors
-das Zelt | the tent | چادر
-der Schlafsack | the sleeping bag | کیسه‌خواب
-die Isomatte | the sleeping mat | زیرانداز عایق
-die Luftmatratze | the air bed | تشک بادی
-die Zeltplane | the tent canvas | پارچه‌ی چادر
-der Campingkocher | the camping stove | اجاق سفری
-die Stirnlampe | the head torch | چراغ پیشانی
-das Taschenmesser | the pocket knife | چاقوی جیبی
-der Wohnwagen | the caravan | کاروان
-das Wohnmobil | the motorhome | خودروی خانه‌دار
-der Stellplatz | the pitch | جای مخصوص چادر یا کاروان
-die Feuerstelle | the fire pit | جای آتش
-ein Zelt aufbauen | to pitch a tent | چادر زدن
-wild campen | to camp wild | خارج از کمپ چادر زدن
-im Freien übernachten | to sleep outdoors | زیر آسمان خوابیدن
-Holz sammeln | to gather wood | هیزم جمع کردن
-ein Feuer entfachen | to light a fire | آتش روشن کردن
-auf dem Kocher kochen | to cook on the stove | روی اجاق سفری غذا پختن
-eine Wanderung antreten | to set off on a hike | پیاده‌روی کوهستانی را شروع کردن
-den Gipfel erklimmen | to climb to the summit | به قله رسیدن
-dem markierten Pfad folgen | to follow the marked trail | از مسیر علامت‌گذاری‌شده رفتن
-vom Weg abkommen | to stray from the path | از مسیر خارج شدن
-den Proviant einpacken | to pack the provisions | آذوقه برداشتن
-nach Pilzen suchen | to look for mushrooms | دنبال قارچ گشتن
-im See schwimmen | to swim in the lake | در دریاچه شنا کردن
-Müll wieder mitnehmen | to take your rubbish away with you | زباله را با خود برگرداندن
-Wir kommen ohne Komfort klar. | We manage without home comforts. | بدون امکانات رفاهی هم سر می‌کنیم.
-Das ist Urlaub vom Feinsten. | That's a holiday at its best. | این یعنی تعطیلات درجه‌یک.
-Ich habe gefroren wie ein Schneider. | I was freezing to death. | از سرما داشتم یخ می‌زدم.
-Ein Gewitter zieht auf. | A thunderstorm is coming. | دارد رعدوبرق می‌شود.
-Es hat durch die Naht reingeregnet. | Rain got in through the seam. | از درز باران آمد تو.
-Die Gaskartusche ist leer. | The gas cartridge is empty. | کپسول گاز خالی شده.
-Wo dürfen wir unser Zelt aufschlagen? | Where may we pitch our tent? | کجا می‌توانیم چادر بزنیم؟
-Gibt es auf dem Platz warme Duschen? | Are there hot showers on the site? | کمپ دوش آب گرم دارد؟
-Wo können wir Strom anschließen? | Where can we hook up to the electricity? | کجا می‌توانیم برق وصل کنیم؟
-Ab wann ist Nachtruhe? | What time does quiet time start? | ساعت سکوت شبانه از کی است؟
-Ist der Aufstieg sehr steil? | Is the ascent very steep? | سربالایی خیلی تند است؟
-Lass uns umkehren, bevor es dunkel wird. | Let's turn back before it gets dark. | بیا قبل از تاریک شدن برگردیم.
-Der Wetterbericht meldet Nachtfrost. | The forecast says there'll be a frost overnight. | هواشناسی خبر یخ‌زدگی شبانه داده.
-Lebensmittel sollte man nicht offen liegen lassen. | Food shouldn't be left lying around. | خوراکی را نباید روباز رها کرد.
-Wir haben bis spät am Feuer gesessen. | We sat by the fire until late. | تا دیروقت دور آتش نشستیم.
-Morgens weckt einen das Vogelgezwitscher. | The birdsong wakes you in the morning. | صبح‌ها صدای پرنده‌ها آدم را بیدار می‌کند.
-Frische Luft macht hungrig. | Fresh air gives you an appetite. | هوای تازه آدم را گرسنه می‌کند.
-Wir haben Stockbrot über der Glut gebacken. | We baked twist bread over the embers. | خمیر را دور چوب پیچیدیم و روی زغال نان پختیم.
-Meine Füße sind voller Blasen. | My feet are covered in blisters. | پاهایم پر از تاول است.
-Zum Glück hatten wir eine Plane als Regenschutz. | Luckily we had a tarp as rain cover. | خوشبختانه یک مشمع برای محافظت از باران داشتیم.
-Mit dem Wohnmobil sind wir völlig unabhängig. | With the motorhome we're completely independent. | با ماشین خانه‌دار کاملاً مستقلیم.
-Bitte das Grauwasser nur an der Entsorgungsstation ablassen. | Please empty grey water only at the disposal point. | لطفاً آب خاکستری را فقط در محل تخلیه خالی کنید.
-Ohne Handyempfang sollte man jemandem die Route nennen. | Without phone signal, tell someone your route. | جایی که آنتن نیست باید مسیرت را به کسی خبر بدهی.
-Pack die Badehose ein. | Pack your swimming trunks. | مایو یادت نرود.
+## Schiff & Kreuzfahrt | Ships & Cruises
+der Anleger | the landing stage | اسکله‌ی پهلوگیری
+das Deck | the deck | عرشه
+der Anker | the anchor | لنگر
+der Matrose | the sailor | ملوان
+in See stechen | to put to sea | راهی دریا شدن
+vor Anker liegen | to lie at anchor | در لنگرگاه ایستادن
+im Hafen anlegen | to dock in the harbour | در بندر پهلو گرفتن
+an Deck gehen | to go up on deck | به عرشه رفتن
+den Kurs ändern | to change course | مسیر کشتی را تغییر دادن
+auf Grund laufen | to run aground | به گل نشستن
+über Bord gehen | to go overboard | از کشتی به دریا افتادن
+eine Rettungsübung durchführen | to hold a lifeboat drill | مانور نجات برگزار کردن
+gegen die Wellen ankämpfen | to battle the waves | با موج‌ها دست‌وپنجه نرم کردن
+Volle Kraft voraus! | Full steam ahead! | با تمام قوا به پیش!
+Alle Mann an Bord! | All aboard! | همه سوار شوند!
+Mir ist kotzübel. | I feel like throwing up. | حالم دارد به هم می‌خورد.
+Die See ist heute spiegelglatt. | The sea is like glass today. | دریا امروز مثل آینه صاف است.
+Wegen des Wellengangs fällt die Überfahrt aus. | The crossing is cancelled because of the swell. | به‌خاطر موج‌ها سفر دریایی لغو شده.
+Beim Auslaufen ertönte das Schiffshorn. | The ship's horn sounded as we departed. | موقع حرکت، بوق کشتی به صدا درآمد.
+Die Kabine ist klein, aber zweckmäßig. | The cabin is small but practical. | کابین کوچک است ولی کارراه‌انداز.
+Auf dem Rhein machen wir eine Dampferfahrt. | We're taking a steamer trip on the Rhine. | روی رود راین یک گشت با کشتی می‌رویم.
+Kinder dürfen nicht allein an die Reling. | Children mustn't go to the railing alone. | بچه‌ها نباید تنها کنار نرده بروند.
+Mein Magen dreht sich bei jeder Welle um. | My stomach turns with every wave. | با هر موج دلم زیرورو می‌شود.
+Am ersten Tag habe ich mich auf dem Schiff ständig verlaufen. | I kept getting lost on the ship the first day. | روز اول مدام توی کشتی گم می‌شدم.
+Er träumt davon, einmal die Welt zu umsegeln. | He dreams of sailing round the world one day. | آرزویش این است که روزی با قایق بادبانی دنیا را دور بزند.

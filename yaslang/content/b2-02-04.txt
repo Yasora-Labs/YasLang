@@ -1,27 +1,20 @@
 # Umgangssprache | Colloquial Language
 ## Jugendsprache & Slang | Youth Language & Slang
-die Jugendsprache | youth slang | زبان جوان‌ها
 das Jugendwort des Jahres | the youth word of the year | واژه‌ی سال جوانان
 der Kerl | the bloke | یارو
 die Tussi | the bimbo | دختره‌ی قرتی
-der Macker | the boyfriend, the macho | دوست‌پسر، آدم قلدرمآب
 die Kohle | the dough | مایه، پول
-die Klamotten (Plural) | the gear | لباس‌ها
 die Bude | the pad | خانه، آلونک
 die Karre | the old banger | ابوقراضه
 der Zoff | the aggro | بگومگو
 die Fete | the bash | دورهمی پرسروصدا
 der Stubenhocker | the couch potato | خانه‌نشین
-mit jemandem abhängen | to hang out with someone | با کسی ول گشتن
 jemanden anbaggern | to chat someone up | مخ کسی را زدن
 auf jemanden stehen | to fancy someone | از کسی خوشش آمدن
 bei jemandem pennen | to crash at someone's place | خانه‌ی کسی خوابیدن
-eine Runde chillen | to chill for a bit | کمی لم دادن و استراحت کردن
-jemanden verarschen | to take the mickey out of someone | کسی را دست انداختن
 sich reinhängen | to really go for it | مایه گذاشتن
 etwas vergeigen | to mess something up | گند زدن به چیزی
 einen auf dicke Hose machen | to act the big shot | قیافه گرفتن
-jemanden abservieren | to dump someone | کسی را دک کردن
 jemanden dissen | to diss someone | به کسی تکه انداختن
 sich aufbrezeln | to get dolled up | تیپ زدن حسابی
 ausflippen | to flip out | قاطی کردن
@@ -35,7 +28,6 @@ Sie ist total verknallt. | She's totally smitten. | حسابی دلش رفته.
 Lass mal was essen gehen. | Let's go grab a bite. | بریم یه چیزی بزنیم.
 Ich schwör's! | I swear! | به جون خودم!
 Mach dich mal locker. | Loosen up a bit. | یه کم ریلکس باش.
-Ich bin pleite. | I'm skint. | جیبم خالیه.
 Gönn dir! | Treat yourself! | نوش جونت، به خودت برس!
 Er flext schon wieder mit seinem neuen Handy. | He's flexing his new phone again. | باز داره با گوشی جدیدش پز می‌ده.
 Komm, wir ziehen um die Häuser. | Come on, let's hit the town. | پاشو بریم بیرون گشت بزنیم.
@@ -44,9 +36,8 @@ Was für ein Vollpfosten! | What a numpty! | عجب خنگیه!
 Laber nicht! | Stop talking rubbish! | چرت نگو!
 Er ist ein richtiger Nerd. | He's a proper nerd. | از اون خوره‌هاست.
 Kannst du mir ein paar Euro pumpen? | Can you lend me a few euros? | چند یورو دستی بهم می‌دی؟
-Krieg dich wieder ein. | Get a grip. | خودت رو جمع کن.
 Ich mach mich vom Acker. | I'm off. | من دیگه زدم به چاک.
-Er hat sie voll zugeschwallt. | He went on at her nonstop. | کلی براش وراجی کرد.
 Mein Sohn redet nur noch in Jugendsprache. | My son only speaks in slang these days. | پسرم دیگه فقط با اصطلاحات جوونا حرف می‌زنه.
 Ich bin am Start. | I'm in, I'm ready. | من حاضر به یراقم.
 Voll der Abturn. | What a turn-off. | حال آدم گرفته می‌شه.
+lässig | laid-back, cool | باحال و خونسرد

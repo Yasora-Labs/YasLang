@@ -1,0 +1,10 @@
+# Essen & Kochen | Food & Cooking
+## Getränke | Drinks
+das Mineralwasser | the mineral water | آب معدنی
+der Fruchtsaft | the fruit juice | آب‌میوه
+der Eistee | the iced tea | چای سرد
+Ich hole uns schnell was zu trinken. | I'll quickly get us something to drink. | سریع یک نوشیدنی برایمان می‌آورم.
+Mit oder ohne Kohlensäure? | Sparkling or still? | گازدار باشد یا بدون گاز؟
+Möchtest du Eis dazu? | Would you like ice with that? | یخ هم می‌خواهی؟
+Bring bitte zwei Kisten Wasser vom Getränkemarkt mit. | Please bring two crates of water from the drinks store. | لطفاً دو جعبه آب از فروشگاه نوشیدنی بیاور.
+Trink aus, wir müssen los. | Drink up, we've got to go. | سر بکش، باید برویم.

@@ -26,10 +26,8 @@ zwischen den Stühlen sitzen | to be caught between two camps | از اینجا 
 jemanden in eine Schublade stecken | to pigeonhole someone | به کسی برچسب زدن
 ein Behördendschungel | a jungle of bureaucracy | هزارتوی اداری
 alle über einen Kamm scheren | to tar everyone with the same brush | همه را با یک چوب راندن
-Seit wann leben Sie in Deutschland? | How long have you been living in Germany? | از کی در آلمان زندگی می‌کنید؟
 Mein Visum läuft nächsten Monat ab. | My visa expires next month. | ویزایم ماه بعد تمام می‌شود.
 Ohne Sprachkenntnisse ist der Einstieg sehr schwer. | Without the language, getting started is very hard. | بدون بلد بودن زبان، شروع خیلی سخت است.
-Ich besuche zurzeit einen Integrationskurs. | I'm currently attending an integration course. | الان دارم دورهٔ ادغام می‌گذرانم.
 Bei der Ausländerbehörde muss man lange auf Termine warten. | At the immigration office you wait ages for appointments. | در ادارهٔ اتباع خارجی باید مدت‌ها منتظر وقت ماند.
 Die Bevölkerung wird immer älter. | The population is getting older and older. | جمعیت روزبه‌روز پیرتر می‌شود.
 Viele Fachkräfte kommen aus dem Ausland. | Many skilled workers come from abroad. | خیلی از نیروهای متخصص از خارج می‌آیند.
@@ -45,3 +43,8 @@ Wie hast du dich hier eingelebt? | How have you settled in here? | اینجا چ
 Er wurde wegen seines Namens nicht eingeladen. | He wasn't invited because of his name. | به خاطر اسمش دعوتش نکردند.
 Die Debatte wird oft sehr emotional geführt. | The debate often gets very emotional. | این بحث اغلب خیلی احساسی می‌شود.
 die Minderheit | the minority | اقلیت
+die Chancengleichheit | equal opportunities | برابری فرصت‌ها
+jemanden wegen seiner Herkunft benachteiligen | to disadvantage someone because of their origin | کسی را به خاطر اصل و نسبش مورد تبعیض قرار دادن
+Die Gesellschaft altert zusehends. | Society is visibly ageing. | جامعه آشکارا دارد پیر می‌شود.
+das Ehrenamt | voluntary work | فعالیت داوطلبانه
+Die Debatte spaltet das Land. | The debate is dividing the country. | این بحث کشور را دوقطبی کرده است.

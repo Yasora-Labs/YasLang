@@ -1,0 +1,10 @@
+# Dinge & Gegenstände | Everyday Objects
+## Fahrzeuge | Vehicles
+der Krankenwagen | the ambulance | آمبولانس
+der Gebrauchtwagen | the used car | خودروی دست‌دوم
+den Wagen mieten | to hire the car | ماشین کرایه کردن
+Mein Wagen springt nicht an. | My car won't start. | ماشینم روشن نمی‌شود.
+Ich habe einen Platten. | I've got a flat tyre. | پنچر کرده‌ام.
+Wie viel verbraucht das Auto auf hundert Kilometer? | How much fuel does the car use per hundred kilometres? | مصرف ماشین در صد کیلومتر چقدر است؟
+das Kennzeichen | the number plate | پلاک
+das Cabrio | the convertible | ماشین کروکی

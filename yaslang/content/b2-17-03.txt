@@ -1,48 +1,27 @@
 # Lernen & Wissenschaft | Study & Science
 ## Sprachen lernen | Learning Languages
-die Muttersprache | the mother tongue | زبان مادری
-die Fremdsprache | the foreign language | زبان خارجی
-der Wortschatz | the vocabulary | دایره‌ی واژگان
-die Aussprache | the pronunciation | تلفظ
-die Rechtschreibung | the spelling | املا
-der Akzent | the accent | لهجه
-die Karteikarte | the flashcard | فلش‌کارت
 der Tandempartner | the language exchange partner | همیار تبادل زبان
 das Hörverständnis | the listening comprehension | درک شنیداری
-der Sprachkurs | the language course | دوره‌ی زبان
 das Sprachniveau | the language level | سطح زبان
 Vokabeln pauken | to drill vocabulary | لغت حفظ کردن
 die Grammatik beherrschen | to have a good command of the grammar | به دستور زبان مسلط بودن
 fließend sprechen | to speak fluently | روان صحبت کردن
-ein Wort nachschlagen | to look up a word | معنی کلمه‌ای را پیدا کردن
-einen Text übersetzen | to translate a text | متنی را ترجمه کردن
 aus dem Zusammenhang erschließen | to work out from context | از روی متن حدس زدن
 in die Sprache eintauchen | to immerse yourself in the language | در محیط زبان غرق شدن
-Fehler verbessern | to correct mistakes | غلط‌ها را اصلاح کردن
 die Sprechhemmung überwinden | to overcome the fear of speaking | ترس از حرف زدن را کنار گذاشتن
-etwas auswendig lernen | to learn something by heart | چیزی را از بر کردن
 eine Sprache aufschnappen | to pick up a language | زبانی را همین‌طوری یاد گرفتن
-Er redet, wie ihm der Schnabel gewachsen ist. | He says it just the way it comes out. | خودمانی و بی‌تکلف حرف می‌زند.
 Ich radebreche nur. | I can only get by in broken phrases. | فقط دست‌وپا شکسته حرف می‌زنم.
 Das geht mir leicht von den Lippen. | It rolls off my tongue easily. | راحت روی زبانم می‌چرخد.
 Langsam macht es klick. | It's slowly starting to click. | کم‌کم دارد دستم می‌آید.
 Dafür habe ich kein Händchen. | I've no knack for that. | استعداد این کار را ندارم.
-Wie sagt man das auf Deutsch? | How do you say that in German? | این به آلمانی چه می‌شود؟
-Was bedeutet dieses Wort? | What does this word mean? | این کلمه یعنی چه؟
-Könnten Sie bitte langsamer sprechen? | Could you speak more slowly, please? | می‌شود لطفاً آهسته‌تر صحبت کنید؟
-Wie schreibt man das? | How do you spell that? | این را چطور می‌نویسند؟
 Verbessere mich ruhig, wenn ich Fehler mache. | Feel free to correct me if I make mistakes. | اگر اشتباه کردم راحت تصحیحم کن.
-Ich verstehe mehr, als ich sagen kann. | I understand more than I can say. | بیشتر از آنچه می‌توانم بگویم می‌فهمم.
-Mir fehlen oft die passenden Wörter. | I often can't find the right words. | خیلی وقت‌ها کلمه‌ی مناسب پیدا نمی‌کنم.
-Der Dialekt ist schwer zu verstehen. | The dialect is hard to understand. | فهمیدن این گویش سخت است.
-Spreche ich das richtig aus? | Am I pronouncing that correctly? | درست تلفظش می‌کنم؟
-Seit wann lernst du schon Deutsch? | How long have you been learning German? | از کی آلمانی می‌خوانی؟
-Ich übe jeden Tag eine halbe Stunde. | I practise for half an hour every day. | هر روز نیم ساعت تمرین می‌کنم.
-Podcasts helfen mir beim Zuhören. | Podcasts help me with listening. | پادکست به گوشم کمک می‌کند.
-Die Artikel sind das Schwierigste. | The articles are the hardest part. | حرف‌های تعریف از همه سخت‌ترند.
-Ich denke inzwischen schon auf Deutsch. | I've started thinking in German by now. | دیگر کم‌کم به آلمانی فکر می‌کنم.
 Ich möchte mein Deutsch auffrischen. | I'd like to brush up my German. | می‌خواهم آلمانی‌ام را تازه کنم.
 Das ist ein falscher Freund. | That's a false friend. | این از آن کلمه‌های غلط‌انداز است.
 Man hört kaum, dass du nicht von hier bist. | You can hardly tell you're not from here. | تقریباً معلوم نمی‌شود اهل اینجا نیستی.
-Ohne Sprechen lernt man es nicht. | You won't learn it without speaking. | بدون حرف زدن یاد نمی‌گیری.
 Wir wechseln uns mit den Sprachen ab. | We take turns with the two languages. | زبان‌ها را نوبتی عوض می‌کنیم.
+Das Wort liegt mir auf der Zunge. | The word is on the tip of my tongue. | کلمه نوک زبانم است.
+seine Sprachkenntnisse auffrischen | to brush up your language skills | زبان خود را دوره و تقویت کردن
+sich etwas aus dem Zusammenhang erschließen | to work something out from context | معنی را از روی متن حدس زدن
+an der Aussprache feilen | to work on your pronunciation | تلفظ خود را صیقل دادن
+akzentfrei sprechen | to speak without an accent | بدون لهجه حرف زدن
+Sein Akzent verrät, woher er kommt. | His accent gives away where he's from. | لهجه‌اش لو می‌دهد اهل کجاست.

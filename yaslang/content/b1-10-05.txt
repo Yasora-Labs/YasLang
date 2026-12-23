@@ -1,0 +1,11 @@
+# Unterhaltung & Hobbys | Entertainment & Hobbies
+## Videospiele | Video Games
+ein Spiel installieren | to install a game | بازی نصب کردن
+den Fortschritt speichern | to save your progress | پیشرفت بازی را ذخیره کردن
+ein Update herunterladen | to download an update | به‌روزرسانی را دانلود کردن
+Welches Spiel zockst du gerade? | What game are you playing these days? | الان چه بازی‌ای می‌کنی؟
+Warte, ich kann das Spiel nicht einfach anhalten. | Wait, I can't just pause the game. | صبر کن، بازی را که نمی‌شود همین‌طوری نگه داشت.
+Ich habe nur noch ein Leben. | I've only got one life left. | فقط یک جان برایم مانده.
+Gibt es das auch für den Rechner? | Is it available for PC too? | نسخه‌ی کامپیوترش هم هست؟
+Die Kinder dürfen am Wochenende eine Stunde spielen. | The children are allowed to play for an hour at weekends. | بچه‌ها آخر هفته اجازه دارند یک ساعت بازی کنند.
+der Bildschirm | the monitor | مانیتور

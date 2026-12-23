@@ -1,0 +1,15 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Werkstatt & Reinigung | Garage & Dry Cleaner
+die Autowerkstatt | the car repair shop | تعمیرگاه خودرو
+die Winterreifen | the winter tyres | لاستیک زمستانی
+Kühlwasser nachfüllen | to top up the coolant | آب رادیاتور اضافه کردن
+Mein Auto macht komische Geräusche. | My car is making strange noises. | ماشینم صداهای عجیبی می‌دهد.
+Die Batterie ist völlig platt. | The battery is completely flat. | باتری کاملاً خالی شده.
+Wann kann ich den Wagen abholen? | When can I pick up the car? | ماشین را کی می‌توانم بگیرم؟
+Rufen Sie mich bitte an, bevor Sie etwas austauschen. | Please ring me before you replace anything. | قبل از تعویض هر چیزی لطفاً به من زنگ بزنید.
+Das Teil müssen wir erst bestellen. | We'll have to order the part first. | قطعه را اول باید سفارش بدهیم.
+Gibt es einen Expressservice? | Is there an express service? | سرویس فوری دارید؟
+An dem Mantel ist jetzt ein Loch. | There's a hole in the coat now. | حالا پالتو سوراخ شده.
+Der Tank ist fast leer. | The tank is nearly empty. | باک تقریباً خالی است.
+Die Reinigung hat montags Ruhetag. | The dry cleaner's is closed on Mondays. | خشک‌شویی دوشنبه‌ها تعطیل است.
+Die alten Teile hätte ich gern zurück. | I'd like the old parts back. | قطعه‌های قدیمی را پس می‌خواهم.

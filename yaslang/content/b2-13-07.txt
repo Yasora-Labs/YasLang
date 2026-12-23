@@ -2,7 +2,6 @@
 ## Finanzen & Buchhaltung | Finance & Accounting
 die Forderung | the receivable, claim | مطالبه‌ی مالی
 die Verbindlichkeit | the liability | بدهی
-die Rückstellung | the provision | ذخیره‌ی حسابداری
 die Abschreibung | the depreciation | استهلاک
 der Beleg | the voucher, receipt | سند مالی
 die Liquidität | liquidity | نقدینگی
@@ -24,8 +23,6 @@ Wir schreiben rote Zahlen. | We're in the red. | داریم ضرر می‌دهی
 Endlich sind wir in den schwarzen Zahlen. | We're finally in the black. | بالاخره به سوددهی رسیدیم.
 Er dreht jeden Cent zweimal um. | He thinks twice about every penny. | خیلی حساب‌وکتاب خرج می‌کند.
 Die Rechnung geht nicht auf. | The sums don't add up. | حساب‌ها جور درنمی‌آید.
-Wir sitzen auf dem Trockenen. | We've run out of money. | دستمان خالی است.
-Da hat jemand in die eigene Tasche gewirtschaftet. | Someone has been lining their own pockets. | یک نفر جیب خودش را پر کرده.
 Bis wann muss die Rechnung beglichen werden? | By when does the invoice have to be paid? | فاکتور تا کی باید تسویه شود؟
 Der Betrag wurde doppelt abgebucht. | The amount has been debited twice. | مبلغ دو بار از حساب کم شده.
 Ohne Beleg kann ich das nicht erstatten. | I can't reimburse that without a receipt. | بدون رسید نمی‌توانم این را پرداخت کنم.
@@ -45,3 +42,7 @@ Wie hoch ist die Gewinnspanne? | What's the profit margin? | حاشیه‌ی س�
 Ich prüfe gerade die Spesenabrechnung. | I'm just checking the expense claim. | دارم صورت‌هزینه‌ی مأموریت را بررسی می‌کنم.
 Die Anschaffung lässt sich steuerlich absetzen. | The purchase is tax-deductible. | این خرید را می‌شود از مالیات کسر کرد.
 Der Kredit belastet unsere Bilanz. | The loan is weighing on our balance sheet. | این وام روی ترازنامه‌مان سنگینی می‌کند.
+einen Beleg verbuchen | to post a voucher | سند را در حساب‌ها ثبت کردن
+offene Posten abgleichen | to reconcile open items | اقلام باز را تطبیق دادن
+Die Summen stimmen nicht überein. | The totals don't match. | جمع‌ها با هم نمی‌خواند.
+die Liquidität sichern | to safeguard liquidity | نقدینگی را تأمین کردن

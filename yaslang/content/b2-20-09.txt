@@ -4,11 +4,8 @@ das Gestein | rock | سنگ (زمین‌شناسی)
 der Marmor | marble | مرمر
 der Granit | granite | گرانیت
 der Sandstein | sandstone | ماسه‌سنگ
-das Eisen | iron | آهن
 der Stahl | steel | فولاد
 das Kupfer | copper | مس
-das Gold | gold | طلا
-das Silber | silver | نقره
 der Diamant | the diamond | الماس
 der Rubin | the ruby | یاقوت سرخ
 der Türkis | turquoise | فیروزه
@@ -32,8 +29,6 @@ zum alten Eisen gehören | to be on the scrap heap | از رده خارج بود
 Reden ist Silber, Schweigen ist Gold. | Speech is silver, silence is golden. | اگر سخن نقره است، سکوت طلاست.
 Man muss das Eisen schmieden, solange es heiß ist. | Strike while the iron is hot. | تا تنور داغ است باید نان را چسباند.
 keinen Stein auf dem anderen lassen | to leave no stone standing | سنگ روی سنگ باقی نگذاشتن
-Ist der Ring aus echtem Gold? | Is the ring real gold? | انگشتر طلای اصل است؟
-Sie trägt eine Kette aus Weißgold. | She's wearing a white gold necklace. | گردنبند طلای سفید انداخته.
 Der schönste Türkis kommt aus Nischapur. | The finest turquoise comes from Nishapur. | مرغوب‌ترین فیروزه از نیشابور است.
 Diamanten sind das härteste natürliche Mineral. | Diamonds are the hardest natural mineral. | الماس سخت‌ترین کانی طبیعی است.
 Kupfer leitet Strom besonders gut. | Copper conducts electricity particularly well. | مس رسانای خیلی خوبی برای برق است.
@@ -51,3 +46,4 @@ Zinn wird seit der Antike verarbeitet. | Tin has been worked since ancient times
 Der Juwelier hat den Stein unter der Lupe geprüft. | The jeweller examined the stone with a loupe. | جواهرفروش سنگ را با ذره‌بین بررسی کرد.
 Das Besteck ist leider nur versilbert. | Unfortunately the cutlery is only silver-plated. | متأسفانه قاشق‌وچنگال فقط آب‌نقره دارد.
 der Edelstahl | stainless steel | فولاد زنگ‌نزن
+der Rost | rust | زنگ آهن

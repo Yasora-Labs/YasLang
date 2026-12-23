@@ -1,51 +1,23 @@
 # Wohnen & Haushalt | Home & Household
 ## Reparaturen & Handwerker | Repairs & Tradespeople
-der Klempner | the plumber | لوله‌کش
-der Elektriker | the electrician | برق‌کار
 der Schreiner | the joiner | نجار
-der Maler | the painter and decorator | نقاش ساختمان
-der Fliesenleger | the tiler | کاشی‌کار
 der Dachdecker | the roofer | سقف‌کار
 der Schlüsseldienst | the locksmith service | خدمات قفل‌سازی
 der Heizungsmonteur | the heating engineer | تعمیرکار شوفاژ
 der Kostenvoranschlag | the estimate | برآورد هزینه
-die Anfahrtspauschale | the call-out charge | هزینه‌ی ثابت ایاب‌وذهاب
 der Rohrbruch | the burst pipe | ترکیدگی لوله
 der Wasserschaden | the water damage | خسارت آب‌زدگی
-einen Handwerker beauftragen | to hire a tradesperson | کار را به استادکار سپردن
-einen Termin zur Reparatur ausmachen | to book a repair appointment | برای تعمیر وقت گرفتن
-den Schaden melden | to report the damage | خرابی را گزارش دادن
 den Haupthahn zudrehen | to turn off the mains tap | شیر اصلی آب را بستن
 den verstopften Abfluss freibekommen | to unblock the drain | گرفتگی لوله را باز کردن
 ein Loch in die Wand bohren | to drill a hole in the wall | دیوار را سوراخ کردن
-eine Glühbirne wechseln | to change a light bulb | لامپ عوض کردن
 ein Zimmer tapezieren | to wallpaper a room | اتاق را کاغذ دیواری کردن
-etwas provisorisch flicken | to patch something up for now | چیزی را موقتاً سرهم‌بندی کردن
 fachgerecht montieren | to install properly | اصولی نصب کردن
-auf Gewährleistung bestehen | to insist on your statutory warranty rights | بر حق ضمانت قانونی پافشاری کردن
-eine Frist zur Nachbesserung setzen | to set a deadline for putting it right | برای رفع نقص مهلت تعیین کردن
 schwarz arbeiten lassen | to have work done off the books | کار را بدون فاکتور دادن
 selbst Hand anlegen | to do it yourself | خودِ آدم دست به کار شدن
-Das ist doch alles Murks. | It's all a botch job. | همه‌اش سرهم‌بندی است.
-Er hat den Dreh raus. | He's got the knack. | قلق کار دستش آمده.
-Da ist Hopfen und Malz verloren. | It's a lost cause. | دیگر هیچ امیدی به آن نیست.
 Das Wasser läuft mir in die Wohnung! | Water's pouring into my flat! | آب دارد می‌ریزد توی خانه‌ام!
-Der Hahn tropft ununterbrochen. | The tap won't stop dripping. | شیر آب یک‌بند چکه می‌کند.
-Aus der Leitung kommt nur kaltes Wasser. | Only cold water is coming out. | فقط آب سرد می‌آید.
-Im ganzen Haus ist der Strom ausgefallen. | The power's out in the whole building. | برق کل ساختمان رفته.
-Es riecht nach Gas. | I can smell gas. | بوی گاز می‌آید.
 An der Decke ist ein feuchter Fleck. | There's a damp patch on the ceiling. | روی سقف لکه‌ی نم هست.
 Das Türschloss hakt. | The door lock is sticking. | قفل در گیر می‌کند.
 Der Schlüssel ist im Schloss abgebrochen. | The key has snapped off in the lock. | کلید توی قفل شکسته.
-Wann können Sie frühestens kommen? | When's the earliest you can come? | زودترین وقتی که می‌توانید بیایید کی است؟
-Was wird das ungefähr kosten? | Roughly what will it cost? | تقریباً چقدر خرج برمی‌دارد؟
-Ist das Material im Preis inbegriffen? | Is the material included in the price? | مصالح هم در قیمت حساب شده؟
-Wie lange wird die Reparatur dauern? | How long will the repair take? | تعمیر چقدر طول می‌کشد؟
-Ich habe den Vermieter schon zweimal angeschrieben. | I've already written to the landlord twice. | تا حالا دو بار به صاحب‌خانه نامه نوشته‌ام.
-Der Handwerker hat uns schon wieder versetzt. | The workman has stood us up again. | تعمیرکار باز هم قال‌مان گذاشت.
-Uns fehlt noch ein Ersatzteil. | We're still missing a spare part. | هنوز یک قطعه‌ی یدکی کم داریم.
-Bitte unterschreiben Sie den Arbeitsnachweis. | Please sign the work sheet. | لطفاً برگه‌ی انجام کار را امضا کنید.
-Die Rechnung war höher als vereinbart. | The bill was higher than agreed. | صورت‌حساب از مبلغ توافقی بیشتر بود.
 Reich mir mal den Schraubenzieher. | Pass me the screwdriver. | پیچ‌گوشتی را بده به من.
 Seit der Sanierung funktioniert alles tadellos. | Since the refurbishment everything has worked perfectly. | از وقتی بازسازی شده همه‌چیز بی‌نقص کار می‌کند.
 Am Sicherungskasten sollte nur ein Fachmann arbeiten. | Only a professional should work on the fuse box. | فقط متخصص باید به جعبه‌فیوز دست بزند.

@@ -1,52 +1,36 @@
 # Reisen & Verkehr | Travel & Transport
-## Zoll & Grenze | Customs & Border
-der Zoll | customs | گمرک
-der Zollbeamte | the customs officer | مأمور گمرک
-die Passkontrolle | passport control | کنترل گذرنامه
-der Reisepass | the passport | گذرنامه
-der Personalausweis | the identity card | کارت ملی
-das Visum | the visa | روادید
-die Einreise | entry into a country | ورود به کشور
-die Ausreise | departure from a country | خروج از کشور
-der Grenzübergang | the border crossing | گذرگاه مرزی
-die Zollanmeldung | the customs declaration | اظهارنامه‌ی گمرکی
-die Freimenge | the duty-free allowance | سقف معافیت گمرکی
-die Einfuhrsteuer | the import tax | مالیات واردات
-den Ausweis vorzeigen | to show your ID | مدرک شناسایی نشان دادن
-Waren verzollen | to pay duty on goods | برای کالا عوارض گمرکی دادن
-etwas anmelden | to declare something | چیزی را اظهار کردن
-ein Visum beantragen | to apply for a visa | درخواست ویزا دادن
-ein Visum verweigern | to refuse a visa | ویزا ندادن
-den Pass abstempeln | to stamp the passport | مهر زدن به گذرنامه
-den Koffer durchsuchen | to search the suitcase | چمدان را گشتن
-Zigaretten schmuggeln | to smuggle cigarettes | سیگار قاچاق کردن
-Bußgeld verhängen | to impose a fine | جریمه کردن
-jemanden abschieben | to deport someone | کسی را اخراج کردن از کشور
-Asyl beantragen | to apply for asylum | درخواست پناهندگی دادن
-illegal einreisen | to enter illegally | غیرقانونی وارد شدن
-eine Vollmacht mitführen | to carry written authorisation | وکالت‌نامه همراه داشتن
-jemanden zurückweisen | to turn someone back | کسی را از مرز برگرداندن
-Ich habe nichts zu verbergen. | I've nothing to hide. | چیزی برای پنهان کردن ندارم.
-Da verstehen die keinen Spaß. | They don't mess about with that. | سر این چیزها اصلاً شوخی ندارند.
-Mir ist das Herz in die Hose gerutscht. | My heart skipped a beat. | دلم هُری ریخت.
-Wie lange beabsichtigen Sie zu bleiben? | How long do you intend to stay? | چه مدت قصد دارید بمانید؟
-Haben Sie etwas zu verzollen? | Do you have anything to declare? | کالایی برای اظهار دارید؟
-Öffnen Sie bitte diese Tasche. | Please open this bag. | لطفاً این کیف را باز کنید.
-Kennen Sie jemanden in diesem Land? | Do you know anyone in this country? | در این کشور کسی را می‌شناسید؟
-Schauen Sie bitte in die Kamera. | Please look at the camera. | لطفاً به دوربین نگاه کنید.
-Ich reise rein privat. | I'm travelling purely privately. | سفرم کاملاً شخصی است.
-Die Medikamente sind für den Eigenbedarf. | The medication is for my own use. | داروها برای مصرف شخصی است.
-Muss ich das anmelden? | Do I need to declare this? | باید این را اظهار کنم؟
-Welche Unterlagen brauche ich für die Einreise? | What documents do I need to enter? | برای ورود چه مدارکی لازم است؟
-Man hat mir die Wurst abgenommen. | They took my sausage off me. | سوسیسم را از من گرفتند.
-Pflanzen und Samen unterliegen strengen Regeln. | Plants and seeds are subject to strict rules. | گیاه و بذر مقررات سخت‌گیرانه‌ای دارند.
-Innerhalb des Schengen-Raums gibt es meist keine Kontrollen. | There are usually no checks within the Schengen area. | داخل منطقه‌ی شنگن معمولاً بازرسی مرزی نیست.
-Die Befragung dauerte über eine Stunde. | The questioning lasted over an hour. | بازجویی بیش از یک ساعت طول کشید.
-Für Kinder braucht man ein eigenes Reisedokument. | Children need their own travel document. | بچه‌ها باید مدرک سفر جداگانه داشته باشند.
-Ich muss die Rechnung als Nachweis einreichen. | I have to submit the invoice as proof. | باید فاکتور را به‌عنوان مدرک ارائه بدهم.
-Die Botschaft stellt einen Ersatzpass aus. | The embassy issues an emergency passport. | سفارت گذرنامه‌ی موقت صادر می‌کند.
-Ohne Einladungsschreiben wird der Antrag abgelehnt. | Without a letter of invitation the application is rejected. | بدون دعوت‌نامه درخواست رد می‌شود.
-Die Einreisebestimmungen ändern sich ständig. | Entry requirements keep changing. | مقررات ورود مدام عوض می‌شود.
-An der Grenze stellte sich heraus, dass er per Haftbefehl gesucht wurde. | At the border it turned out there was a warrant for his arrest. | در مرز معلوم شد حکم بازداشت دارد.
-Das Visum ist abgelaufen. | The visa has expired. | مهلت ویزا تمام شده.
-Bitte warten Sie hinter der gelben Linie. | Please wait behind the yellow line. | لطفاً پشت خط زرد منتظر بمانید.
+## Führerschein & Verkehrsregeln | Driving Licence & Road Rules
+die Theorieprüfung | the theory test | آزمون آیین‌نامه
+die Sonderfahrt | the compulsory special lesson | جلسه‌ی ویژه‌ی اجباری رانندگی
+die Probezeit | the probationary period | دوره‌ی آزمایشی
+die Vorfahrtsregel | the right-of-way rule | قانون حق تقدم
+das Verkehrszeichen | the road sign | علامت راهنمایی
+das Tempolimit | the speed limit | محدودیت سرعت
+der Blitzer | the speed camera | دوربین کنترل سرعت
+das Fahrverbot | the driving ban | محرومیت از رانندگی
+bei Rot über die Ampel fahren | to run a red light | از چراغ قرمز رد شدن
+im Parkverbot stehen | to be parked illegally | در محل پارک‌ممنوع پارک کرده بودن
+Punkte in Flensburg sammeln | to collect penalty points | نمره‌ی منفی گرفتن
+betrunken am Steuer sitzen | to drive drunk | مست پشت فرمان نشستن
+ins Röhrchen pusten | to blow into the breathalyser | در دستگاه الکل‌سنج فوت کردن
+eine Verwarnung erhalten | to receive a caution | تذکر کتبی گرفتن
+ein Überholverbot missachten | to ignore a no-overtaking sign | سبقت ممنوع را رعایت نکردن
+auf der linken Spur drängeln | to tailgate in the fast lane | در لاین سرعت به ماشین جلویی فشار آوردن
+einen Führerschein umschreiben lassen | to have a licence converted | گواهی‌نامه را به نوع محلی تبدیل کردن
+Ich habe den Führerschein frisch in der Tasche. | I've just passed my test. | تازه گواهی‌نامه گرفته‌ام.
+Das Handy gehört während der Fahrt nicht in die Hand. | Your phone doesn't belong in your hand while driving. | موقع رانندگی نباید گوشی دستت باشد.
+Wird mein ausländischer Führerschein anerkannt? | Is my foreign licence recognised? | گواهی‌نامه‌ی خارجی‌ام معتبر است؟
+Kann ich das Bußgeld in Raten zahlen? | Can I pay the fine in instalments? | می‌توانم جریمه را قسطی بدهم؟
+Vor dem Abbiegen immer den Schulterblick machen. | Always look over your shoulder before turning. | قبل از پیچیدن همیشه از روی شانه نگاه کن.
+Fußgänger haben am Zebrastreifen Vorrang. | Pedestrians have priority on zebra crossings. | روی خط عابر، تقدم با پیاده است.
+Rechts überholen ist grundsätzlich verboten. | Overtaking on the right is generally forbidden. | سبقت از راست اصولاً ممنوع است.
+In der Probezeit gilt absolutes Alkoholverbot. | No alcohol at all is allowed during probation. | در دوره‌ی آزمایشی مصرف الکل مطلقاً ممنوع است.
+Das Parken auf dem Gehweg kostet inzwischen deutlich mehr. | Parking on the pavement now costs considerably more. | پارک روی پیاده‌رو حالا خیلی گران‌تر تمام می‌شود.
+Der Bescheid kam drei Wochen später per Post. | The notice arrived by post three weeks later. | برگه‌ی جریمه سه هفته بعد با پست آمد.
+Nach dem Verstoß wurde seine Probezeit verlängert. | His probation was extended after the offence. | بعد از تخلف دوره‌ی آزمایشی‌اش تمدید شد.
+Den Erste-Hilfe-Kurs habe ich schon hinter mir. | I've already done the first-aid course. | دوره‌ی کمک‌های اولیه را گذرانده‌ام.
+Mein Fahrlehrer hat Nerven wie Drahtseile. | My instructor has nerves of steel. | مربی‌ام اعصاب فولادی دارد.
+Ich wäre fast in die Fußgängerzone gefahren. | I almost drove into the pedestrian zone. | نزدیک بود وارد پیاده‌راه شوم.
+Die Strafen im Ausland können saftig sein. | Fines abroad can be hefty. | جریمه‌ها در خارج ممکن است سنگین باشند.
+Er fährt seit Jahren unfallfrei. | He's been driving accident-free for years. | سال‌هاست بدون تصادف رانندگی می‌کند.
+Ich trinke keinen Tropfen, wenn ich fahre. | I don't touch a drop when I'm driving. | وقتی رانندگی می‌کنم لب به مشروب نمی‌زنم.

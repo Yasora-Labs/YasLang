@@ -1,13 +1,11 @@
 # Essen & Kochen | Food & Cooking
 ## Lebensmittel | Groceries
 das Grundnahrungsmittel | the staple food | مادهٔ غذایی اصلی
-die Konserve | the tinned food | کنسرو
 die Tiefkühlkost | the frozen food | مواد غذایی منجمد
 das Mindesthaltbarkeitsdatum | the best-before date | تاریخ «بهترین زمان مصرف»
 das Verbrauchsdatum | the use-by date | تاریخ انقضا
 das Konservierungsmittel | the preservative | مادهٔ نگهدارنده
 der Zusatzstoff | the additive | مادهٔ افزودنی
-die Zutatenliste | the list of ingredients | فهرست مواد تشکیل‌دهنده
 das Vollkornprodukt | the wholegrain product | محصول سبوس‌دار
 die Hülsenfrucht | the pulse | حبوبات
 das Milchprodukt | the dairy product | فراوردهٔ لبنی
@@ -19,33 +17,17 @@ den Wocheneinkauf erledigen | to do the weekly shop | خرید هفتگی را �
 Lebensmittel verschwenden | to waste food | مواد غذایی را هدر دادن
 etwas kühl und trocken lagern | to store something in a cool, dry place | چیزی را در جای خشک و خنک نگه داشتن
 beim Einkaufen auf den Preis schauen | to watch the prices when shopping | موقع خرید حواس به قیمت بودن
-etwas im Angebot kaufen | to buy something on offer | چیزی را با تخفیف خریدن
 etwas auf Vorrat kaufen | to buy something to have in stock | چیزی را برای ذخیره خریدن
 Pfandflaschen zurückbringen | to take back deposit bottles | بطری‌های ودیعه‌دار را پس دادن
 etwas vor dem Verfall retten | to save something before it goes off | چیزی را پیش از خراب شدن نجات دادن
-aus der Region stammen | to be locally produced | محصول همان منطقه بودن
 ohne Gentechnik hergestellt sein | to be produced without genetic engineering | بدون دستکاری ژنتیکی تولید شدن
 im Überfluss vorhanden sein | to be available in abundance | به‌وفور موجود بودن
-Das geht ganz schön ins Geld. | That really adds up. | این حسابی خرج برمی‌دارد.
-Das ist reine Abzocke! | That's a total rip-off! | این که دیگر سرگردنه است!
 Der Kühlschrank ist gähnend leer. | The fridge is completely empty. | تو یخچال پرنده پر نمی‌زند.
 Die Preise sind durch die Decke gegangen. | Prices have gone through the roof. | قیمت‌ها سر به فلک کشیده.
-Wir sind versorgt bis zum Gehtnichtmehr. | We're stocked up to the eyeballs. | تا دلت بخواهد آذوقه داریم.
-Da hast du ein Schnäppchen gemacht. | You got a real bargain there. | خرید مفتی کردی.
-Das Zeug hält ewig. | That stuff lasts forever. | این چیز انگار خراب‌شدنی نیست.
 Die Milch hat einen Stich. | The milk has turned slightly. | شیر کمی ترش شده.
-Haben wir noch genug Eier da? | Do we still have enough eggs? | هنوز تخم‌مرغ کافی داریم؟
-Schreib Hefe mit auf den Zettel. | Put yeast on the list too. | مخمر را هم تو لیست بنویس.
-Die Nudeln sind leider ausverkauft. | I'm afraid the pasta is sold out. | متأسفانه ماکارونی تمام شده.
-Haben Sie das auch in einer größeren Packung? | Do you have this in a bigger pack too? | این را در بستهٔ بزرگ‌تر هم دارید؟
 Kann Spuren von Nüssen enthalten. | May contain traces of nuts. | ممکن است مقدار بسیار کمی آجیل داشته باشد.
 Innerhalb von drei Tagen verbrauchen. | Use within three days. | ظرف سه روز مصرف شود.
 Ich kaufe lieber lose Ware, um Müll zu vermeiden. | I prefer buying loose goods to avoid waste. | برای کم شدن زباله ترجیح می‌دهم فله بخرم.
-Die Bio-Eier sind mir ehrlich gesagt zu teuer. | To be honest, the organic eggs are too expensive for me. | راستش تخم‌مرغ ارگانیک برایم زیادی گران است.
 Könnten Sie mir bitte dreihundert Gramm abwiegen? | Could you weigh out three hundred grams for me, please? | می‌شود لطفاً سیصد گرم برایم بکشید؟
-Darf es ein bisschen mehr sein? | Is it all right if it's a bit over? | کمی بیشتر بشود اشکالی ندارد؟
 Ich würde das gern reklamieren, die Dose ist verbeult. | I'd like to return this; the tin is dented. | می‌خواهم این را برگردانم، قوطی‌اش قُر شده.
 Frische Ware kommt immer dienstags rein. | Fresh stock always comes in on Tuesdays. | جنس تازه همیشه سه‌شنبه‌ها می‌آید.
-Die Butter ist schon wieder teurer geworden. | Butter has gone up again. | کره باز گران‌تر شده.
-Ohne Liste vergesse ich die Hälfte. | Without a list I forget half of it. | بدون لیست نصف چیزها یادم می‌رود.
-Riech mal an der Sahne, ist die noch gut? | Smell the cream, is it still all right? | خامه را بو کن ببین هنوز سالم است؟

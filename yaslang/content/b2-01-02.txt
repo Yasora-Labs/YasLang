@@ -1,129 +1,14 @@
 # Menschen & Alltagsgespräche | People & Everyday Talk
-## Begrüßung & Verabschiedung | Greetings & Goodbyes
-Na, du Langschläfer! | Morning, sleepyhead! | سلام خوش‌خواب!
-Wie schön, euch alle zu sehen! | How lovely to see you all! | چه خوب که همه‌تان را می‌بینم!
-Lange nichts von dir gehört. | I haven't heard from you in ages. | خیلی وقت است خبری ازت نیست.
-Verzeihen Sie die Verspätung. | Please forgive me for being late. | تأخیرم را ببخشید.
-Passt auf euch auf! | Look after yourselves! | مواظب خودتان باشید!
-jemanden in Empfang nehmen | to receive someone | به پیشواز کسی رفتن
-sich klammheimlich davonschleichen | to sneak off | دزدکی در رفتن
-die Abschiedsfeier | the farewell party | مهمانی خداحافظی
-das Lebewohl | the final goodbye | بدرود
 ## Sich vorstellen | Introducing Yourself
-Wir sind gerade erst nebenan eingezogen. | We've just moved in next door. | تازه همین بغل ساکن شده‌ایم.
-Ich habe den Beruf vor Kurzem gewechselt. | I changed careers not long ago. | تازگی شغلم را عوض کرده‌ام.
+Ich glaube, wir kennen uns noch nicht. | I don't think we've met. | فکر نمی‌کنم قبلاً آشنا شده باشیم.
+Ich verwechsle Sie bestimmt. | I must be mistaking you for someone else. | حتماً اشتباه گرفته‌ام.
+das Eis brechen | to break the ice | یخ مجلس را شکستن
+Anschluss finden | to make friends in a new place | در جای تازه دوست پیدا کردن
+sich gut einleben | to settle in well | خوب جا افتادن
+Verbessern Sie mich ruhig. | Feel free to correct me. | راحت اشتباهم را بگیرید.
+Wir haben bisher nur gemailt. | We've only emailed until now. | تا حالا فقط ایمیلی در تماس بوده‌ایم.
+Ich fasse mich kurz. | I'll keep it short. | خلاصه می‌گویم.
+Das war eher Zufall. | It was more by chance. | بیشتر اتفاقی بود.
 Ich bin ein eingefleischter Fußballfan. | I'm a die-hard football fan. | طرفدار پروپاقرص فوتبالم.
 Ich bin eher der praktische Typ. | I'm more the practical type. | من بیشتر آدم عملی‌ام.
-Ich bin nah am Wasser gebaut. | I cry easily. | اشکم دم مشکم است.
-sich einen Namen machen | to make a name for yourself | اسمی برای خود دست‌وپا کردن
-kein unbeschriebenes Blatt sein | to already have a reputation | از قبل سابقه‌ای داشتن
 der Quereinsteiger | the career changer | کسی که از رشته‌ی دیگر آمده
-## Smalltalk | Small Talk
-Der Sommer lässt auf sich warten. | Summer is taking its time. | تابستان ناز می‌کند.
-Alles beim Alten. | Nothing's changed. | همان آش و همان کاسه.
-Was treibst du so? | What have you been up to? | این روزها چه می‌کنی؟
-Die Baustelle nimmt auch kein Ende. | Those roadworks go on for ever. | این عملیات ساختمانی هم تمامی ندارد.
-Man kommt ja zu nichts mehr. | There's no time for anything any more. | دیگر به هیچ کاری نمی‌رسیم.
-Da ist was dran. | There's something in that. | بی‌راه هم نمی‌گویی.
-## Familie | Family
-das Pflegekind | the foster child | فرزند تحت سرپرستی
-Wir feiern Silvester im engsten Kreis. | We're seeing in the new year with close family only. | سال نو را فقط با نزدیکان جشن می‌گیریم.
-Über Geld wird bei uns nicht gesprochen. | We don't talk about money at home. | در خانه‌ی ما حرف پول زده نمی‌شود.
-Wir haben das Haus von den Großeltern geerbt. | We inherited the house from our grandparents. | خانه از پدربزرگ و مادربزرگ به ما ارث رسید.
-ein Kind zur Welt bringen | to give birth to a child | بچه به دنیا آوردن
-jemandem den Rücken freihalten | to hold the fort for someone | بارِ کارها را از دوش کسی برداشتن
-## Freunde | Friends
-Er nimmt nie ein Blatt vor den Mund. | He never minces his words. | هیچ‌وقت حرفش را نمی‌خورد.
-Du bist mir ja ein schöner Freund! | A fine friend you are! | عجب رفیقی هستی تو!
-Ich habe ein Hühnchen mit dir zu rupfen. | I've got a bone to pick with you. | باید حسابم را با تو صاف کنم.
-Es liegt nicht an dir. | It's not you. | تقصیر تو نیست.
-jemanden um Rat fragen | to ask someone's advice | از کسی مشورت خواستن
-ein Geheimnis für sich behalten | to keep a secret | رازداری کردن
-jemandem auf die Nerven gehen | to get on someone's nerves | روی اعصاب کسی رفتن
-sich gegenseitig auf den Arm nehmen | to pull each other's leg | سربه‌سر هم گذاشتن
-alte Zeiten aufleben lassen | to relive old times | یاد ایام کردن
-## Partnerschaft & Dating | Relationships & Dating
-Ich habe mich Hals über Kopf verliebt. | I've fallen head over heels in love. | یک دل نه صد دل عاشق شدم.
-Liebe auf den ersten Blick | love at first sight | عشق در نگاه اول
-Schmetterlinge im Bauch haben | to have butterflies in your stomach | دل توی دل نبودن
-ein Auge auf jemanden werfen | to have your eye on someone | گلوی آدم پیش کسی گیر کردن
-mit jemandem flirten | to flirt with someone | با کسی لاس زدن
-jemanden nach einem Date fragen | to ask someone out | کسی را به قرار دعوت کردن
-Darf ich dich auf einen Kaffee einladen? | Can I buy you a coffee? | یک قهوه مهمانم می‌شوی؟
-Ich bin glücklich vergeben. | I'm happily taken. | در رابطه‌ام و خوشحالم.
-Das erste Treffen lief super. | The first date went brilliantly. | قرار اول عالی پیش رفت.
-Wir sind jetzt fest zusammen. | We're officially together now. | دیگر رسماً با همیم.
-Du bedeutest mir sehr viel. | You mean a lot to me. | برایم خیلی ارزش داری.
-Du fehlst mir jede Minute. | I miss you every minute. | هر لحظه دلم برایت تنگ است.
-der Lebensgefährte | the life partner | شریک زندگی
-die bessere Hälfte | the better half | نیمه‌ی بهتر (همسر)
-der Schwarm | the crush | کسی که دلت پیشش است
-die Fernbeziehung | the long-distance relationship | رابطه‌ی راه دور
-die Verlobung | the engagement | نامزدی
-der Heiratsantrag | the marriage proposal | خواستگاری
-der Jahrestag | the anniversary | سالگرد
-die Trennung | the break-up | جدایی
-der Liebeskummer | the heartache | غم عشق
-die Untreue | the infidelity | خیانت
-Sie haben sich im Mai verlobt. | They got engaged in May. | ماه مه نامزد کردند.
-Wir ziehen bald zusammen. | We're moving in together soon. | به‌زودی با هم همخانه می‌شویم.
-Wir haben unterschiedliche Vorstellungen vom Leben. | We have different ideas about life. | برداشتمان از زندگی فرق دارد.
-Wir müssen reden. | We need to talk. | باید حرف بزنیم.
-Ich komme einfach nicht über sie hinweg. | I just can't get over her. | نمی‌توانم فراموشش کنم.
-Die Zeit heilt alle Wunden. | Time heals all wounds. | زمان همه‌ی زخم‌ها را التیام می‌دهد.
-Zwischen den beiden knistert es. | There's a spark between those two. | بین آن دو یک چیزهایی هست.
-jemandem treu sein | to be faithful to someone | به کسی وفادار بودن
-fremdgehen | to cheat on your partner | خیانت کردن در رابطه
-sich auseinanderleben | to drift apart | از هم دور افتادن
-eine Beziehung eingehen | to enter into a relationship | وارد رابطه شدن
-Kompromisse schließen | to make compromises | کوتاه آمدن دوطرفه
-sich blind verstehen | to understand each other without words | بی‌کلام هم را فهمیدن
-jemandem Blumen mitbringen | to bring someone flowers | برای کسی گل بردن
-ein romantisches Abendessen | a romantic dinner | شام عاشقانه
-Händchen halten | to hold hands | دست در دست بودن
-die rosarote Brille tragen | to see everything through rose-tinted glasses | با عینک خوش‌بینی عاشقانه دیدن
-Alte Liebe rostet nicht. | Old love never dies. | عشق قدیمی کهنه نمی‌شود.
-Gegensätze ziehen sich an. | Opposites attract. | ضدها همدیگر را جذب می‌کنند.
-jemandem einen Korb geben | to turn someone down | به کسی جواب رد دادن
-Er trägt sie auf Händen. | He treats her like a queen. | او را روی چشمش می‌گذارد.
-## Nachbarn | Neighbours
-die Nachbarschaft | the neighbourhood | همسایگی
-der Hausflur | the hallway | راهرو ساختمان
-das Treppenhaus | the stairwell | راه‌پله
-der Briefkasten | the letterbox | صندوق پست
-der Hausmeister | the caretaker | سرایدار
-die Ruhezeit | the quiet hours | ساعت سکوت
-die Lärmbelästigung | the noise nuisance | مزاحمت صوتی
-der Gartenzaun | the garden fence | نرده‌ی حیاط
-die Mülltonne | the dustbin | سطل زباله‌ی بزرگ
-die Eigentümerversammlung | the residents' meeting | جلسه‌ی مالکان
-Entschuldigung, könnten Sie die Musik leiser drehen? | Excuse me, could you turn the music down? | ببخشید، می‌شود صدای موسیقی را کم کنید؟
-Es ist schon nach zehn. | It's already past ten. | ساعت از ده گذشته.
-Wir haben heute eine kleine Feier. | We're having a little party today. | امروز مهمانی کوچکی داریم.
-Könnten Sie ein Paket für mich annehmen? | Could you take in a parcel for me? | می‌شود بسته‌ی پستی مرا تحویل بگیرید؟
-Hier ist der Ersatzschlüssel. | Here's the spare key. | این کلید یدک.
-Haben Sie vielleicht zwei Eier für mich? | Could you spare me a couple of eggs? | دو تا تخم‌مرغ دارید به من بدهید؟
-Ihr Auto steht in unserer Einfahrt. | Your car is in our driveway. | ماشینتان جلوی پارکینگ ماست.
-Die Kinder von oben trampeln ständig. | The children upstairs are always stomping about. | بچه‌های طبقه‌ی بالا مدام می‌کوبند.
-Es wird nicht wieder vorkommen. | It won't happen again. | دیگر تکرار نمی‌شود.
-Wir sind die Neuen aus dem dritten Stock. | We're the new people on the third floor. | ما همسایه‌ی تازه‌ی طبقه‌ی سومیم.
-Das Licht im Flur ist kaputt. | The light in the hallway is broken. | چراغ راهرو خراب است.
-Der Fahrradkeller ist völlig zugestellt. | The bike room is completely blocked. | انباری دوچرخه کاملاً پر شده.
-Bitte keine Schuhe im Treppenhaus. | No shoes on the stairs, please. | لطفاً کفش در راه‌پله نگذارید.
-die Hausgemeinschaft | the people in the building | ساکنان ساختمان
-der Nachbarschaftsstreit | the neighbour dispute | دعوای همسایگی
-Rücksicht nehmen | to be considerate | رعایت دیگران را کردن
-sich über Lärm beschweren | to complain about noise | از سروصدا شکایت کردن
-ein Paket abholen | to pick up a parcel | بسته‌ای را تحویل گرفتن
-jemandem aushelfen | to help someone out | دست کسی را گرفتن
-gut miteinander auskommen | to get along well together | خوب با هم ساختن
-den Hof fegen | to sweep the yard | حیاط را جارو کردن
-Schnee räumen | to clear the snow | برف پارو کردن
-Die Wände hier sind hauchdünn. | The walls here are paper-thin. | دیوارهای اینجا مثل کاغذ است.
-Frau Krause weiß über alles Bescheid. | Mrs Krause knows everything that goes on. | خانم کراوزه از همه‌چیز خبر دارد.
-Die sind sehr für sich. | They keep themselves to themselves. | سرشان به کار خودشان است.
-Soll ich Ihnen etwas vom Einkauf mitbringen? | Shall I get you anything from the shops? | از خرید چیزی برایتان بیاورم؟
-Ich habe Ihre Post aus Versehen bekommen. | I got your post by mistake. | نامه‌ی شما اشتباهی به دست من رسید.
-Wir renovieren, es könnte staubig werden. | We're renovating, it might get dusty. | داریم بازسازی می‌کنیم، ممکن است گردوخاک شود.
-Ab nächster Woche wird das Wasser abgestellt. | The water will be turned off from next week. | از هفته‌ی بعد آب قطع می‌شود.
-Das geht mich nichts an. | That's none of my business. | به من ربطی ندارد.

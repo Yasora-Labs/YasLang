@@ -1,5 +1,10 @@
 # Umgangssprache | Colloquial Language
 ## Zustimmen & Widersprechen | Agreeing & Disagreeing
+klein beigeben | to back down | کوتاه آمدن
+jemandem den Rücken stärken | to back someone up | پشت کسی ایستادن
+sich quer stellen | to dig your heels in | سنگ انداختن و مخالفت کردن
+Das ist doch an den Haaren herbeigezogen. | That's really far-fetched. | این دیگر خیلی من‌درآوردی است.
+Da reden wir aneinander vorbei. | We're talking at cross purposes. | حرف همدیگر را نمی‌فهمیم.
 der Vorbehalt | reservation | ملاحظه، تردید
 der Widerspruch | dissent, contradiction | مخالفت
 das Einvernehmen | agreement, mutual consent | توافقِ دوطرفه
@@ -13,9 +18,7 @@ Da rennst du bei mir offene Türen ein. | You're preaching to the converted. | �
 Ganz meine Rede! | That's just what I've been saying! | من هم که همین را می‌گویم!
 Da hast du nicht unrecht. | You're not wrong there. | پربی‌راه نمی‌گویی.
 Das mag schon sein, aber … | That may well be, but … | شاید همین‌طور باشد، ولی…
-Bei allem Respekt, das sehe ich anders. | With all due respect, I disagree. | با احترام، نظرِ من چیز دیگری است.
 So pauschal würde ich das nicht sagen. | I wouldn't make such a sweeping statement. | من این‌قدر کلی نمی‌گفتم.
 Das greift meiner Meinung nach zu kurz. | In my view that doesn't go far enough. | به نظرم این نگاه خیلی سطحی است.
 Worauf willst du hinaus? | What are you getting at? | منظورت چیست؟
 Das lasse ich so nicht stehen. | I can't let that stand. | این را بی‌جواب نمی‌گذارم.
-Mag sein, dass ich mich irre. | I may be mistaken. | شاید هم من اشتباه می‌کنم.

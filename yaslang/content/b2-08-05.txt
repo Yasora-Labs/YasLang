@@ -3,49 +3,28 @@
 der Backenzahn | the molar | دندان آسیاب
 der Schneidezahn | the incisor | دندان پیشین
 der Eckzahn | the canine tooth | دندان نیش
-der Weisheitszahn | the wisdom tooth | دندان عقل
 der Milchzahn | the milk tooth | دندان شیری
 der Zahnschmelz | the tooth enamel | مینای دندان
-die Zahnwurzel | the tooth root | ریشه‌ی دندان
-der Zahnnerv | the dental nerve | عصب دندان
 die Karies | tooth decay | پوسیدگی دندان
 der Zahnstein | tartar | جرم دندان
-der Zahnbelag | dental plaque | پلاک دندان
 die Krone | the crown | روکش دندان
-einen Zahn ziehen | to pull a tooth | دندان کشیدن
 ein Loch bohren | to drill a cavity | دندان را تراشیدن
 eine Plombe verlieren | to lose a filling | پرکردگی دندان افتادن
-sich die Zähne putzen | to brush your teeth | مسواک زدن
 den Mund ausspülen | to rinse out your mouth | دهان را شستن
-den Mund weit aufmachen | to open your mouth wide | دهان را کاملاً باز کردن
 örtlich betäuben | to give a local anaesthetic | موضعی بی‌حس کردن
-einen Abdruck nehmen | to take an impression | قالب گرفتن از دندان
 auf etwas Hartes beißen | to bite on something hard | روی چیز سفتی گاز زدن
 eine Ecke abbrechen | to chip off a corner | لب‌پر شدن دندان
 empfindlich auf Kälte reagieren | to be sensitive to cold | به سرما حساس بودن
 eine Schiene tragen | to wear a mouth guard | محافظ دندان گذاشتن
-den Zahn provisorisch versorgen | to treat a tooth temporarily | دندان را موقت درست کردن
 zur halbjährlichen Kontrolle gehen | to go for a six-monthly check-up | هر شش ماه برای معاینه رفتن
-Den Zahn muss ich dir leider ziehen. | I'm afraid I'll have to burst that bubble. | متأسفانه باید این خیال را از سرت بیرون کنم.
-Er zeigt endlich Zähne. | He's finally showing his teeth. | بالاخره دارد محکم برخورد می‌کند.
 Mir graut vor dem Zahnarzt. | I dread the dentist. | از دندان‌پزشک وحشت دارم.
-Ich habe tierische Zahnschmerzen. | I've got a terrible toothache. | دندان‌دردِ وحشتناکی دارم.
-Hinten links tut es beim Kauen weh. | It hurts at the back on the left when I chew. | عقب، سمت چپ، موقع جویدن درد می‌گیرد.
-Mir ist ein Stück vom Zahn abgebrochen. | A bit of my tooth has broken off. | یک تکه از دندانم شکسته.
 Bei Heißem zieht es richtig. | Hot things really make it twinge. | با چیز داغ حسابی تیر می‌کشد.
 Die Krone wackelt. | The crown is loose. | روکشم لق شده.
-Können Sie mir bitte eine Spritze geben? | Could you give me an injection, please? | می‌شود لطفاً بی‌حسی بزنید؟
-Heben Sie die Hand, wenn es wehtut. | Raise your hand if it hurts. | اگر درد داشت دستتان را بالا بیاورید.
 Jetzt bitte fest zubeißen. | Now bite down firmly, please. | حالا لطفاً دندان‌ها را محکم روی هم فشار دهید.
 Da hat sich ein kleines Loch gebildet. | A small cavity has formed there. | آنجا یک پوسیدگی کوچک ایجاد شده.
 Der Zahn ist leider nicht mehr zu retten. | I'm afraid the tooth can't be saved. | متأسفانه این دندان دیگر قابل نگه‌داشتن نیست.
-Sie sollten zwei Stunden nichts essen. | You shouldn't eat anything for two hours. | تا دو ساعت چیزی نخورید.
 Meine Lippe ist noch ganz taub. | My lip is still completely numb. | لبم هنوز کاملاً بی‌حس است.
 Was kostet mich das als Eigenanteil? | What's my share of the cost going to be? | سهمی که خودم باید بدهم چقدر می‌شود؟
 Zahlt die Kasse auch eine Keramikfüllung? | Does the insurer pay for a ceramic filling too? | بیمه هزینه‌ی پرکردگی سرامیکی را هم می‌دهد؟
-Mit welcher Bürste soll ich putzen? | What kind of brush should I use? | با چه مسواکی مسواک بزنم؟
-Putz dir die Zähne, bevor du ins Bett gehst! | Brush your teeth before you go to bed! | قبل از خواب دندان‌هایت را مسواک بزن!
-Ich brauche einen Schmerztermin noch heute. | I need an emergency appointment today. | به‌خاطر درد همین امروز وقت لازم دارم.
-Wann darf ich wieder Kaffee trinken? | When can I drink coffee again? | کی می‌توانم دوباره قهوه بخورم؟
 Nach dem Ziehen hat es stark nachgeblutet. | It bled a lot after the extraction. | بعد از کشیدن دندان خیلی خونریزی کرد.
 Am besten kühlen Sie die Stelle. | It's best to cool the area. | بهتر است رویش چیز سرد بگذارید.

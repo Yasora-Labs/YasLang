@@ -31,7 +31,6 @@ Licht ins Dunkel bringen | to shed light on something | موضوعی را روش
 ein verzerrtes Bild liefern | to give a distorted picture | تصویر نادرستی نشان دادن
 Korrelation bedeutet noch keine Kausalität. | Correlation doesn't imply causation. | همبستگی به معنی رابطه‌ی علت و معلولی نیست.
 Die Stichprobe ist viel zu klein. | The sample is far too small. | نمونه خیلی کوچک است.
-Woher stammen diese Zahlen? | Where do these figures come from? | این اعداد از کجا آمده‌اند؟
 Der Ausreißer zieht den Mittelwert nach oben. | The outlier pulls the mean up. | داده‌ی پرت میانگین را بالا می‌کشد.
 Seit März ist der Umsatz deutlich gestiegen. | Turnover has risen significantly since March. | از ماه مارس فروش به‌طور محسوسی بالا رفته است.
 Die Kurve flacht allmählich ab. | The curve is gradually levelling off. | منحنی کم‌کم دارد مسطح می‌شود.
@@ -48,3 +47,5 @@ Die Daten werden vor der Analyse anonymisiert. | The data is anonymised before a
 Das Modell passt zu gut auf die alten Daten. | The model overfits the old data. | مدل بیش‌ازحد روی داده‌های قدیمی برازش شده است.
 die Datenquelle | the data source | منبع داده
 die Daten gewichten | to weight the data | به داده‌ها وزن دادن
+die Datenbereinigung | the data cleaning | پاک‌سازی داده‌ها
+die Stichprobengröße | the sample size | حجم نمونه

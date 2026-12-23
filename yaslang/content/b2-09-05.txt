@@ -4,7 +4,6 @@ die Skipiste | the ski slope | پیست اسکی
 der Sessellift | the chairlift | تله‌سیژ
 der Skipass | the ski pass | بلیت تله‌کابین و پیست
 die Skiausrüstung | the ski equipment | تجهیزات اسکی
-der Schlitten | the sledge | سورتمه
 die Lawine | the avalanche | بهمن
 der Pulverschnee | powder snow | برف پودری
 die Eisbahn | the ice rink | پیست پاتیناژ
@@ -12,42 +11,26 @@ der Schlittschuh | the ice skate | کفش پاتیناژ
 der Skistock | the ski pole | باتوم اسکی
 die Skibrille | the ski goggles | عینک اسکی
 der Langlauf | cross-country skiing | اسکی صحرانوردی
-Ski fahren | to ski | اسکی کردن
-Schlittschuh laufen | to ice-skate | پاتیناژ کردن
 rodeln gehen | to go tobogganing | سورتمه‌سواری رفتن
 die Piste hinunterfahren | to ski down the slope | از پیست پایین آمدن
 die Skier anschnallen | to clip on your skis | چوب‌های اسکی را بستن
 Skier ausleihen | to hire skis | چوب اسکی کرایه کردن
 einen Skikurs belegen | to take a ski course | در دوره‌ی اسکی ثبت‌نام کردن
 im Pflug bremsen | to brake with a snowplough | با حالت هشتی ترمز کردن
-das Gleichgewicht verlieren | to lose your balance | تعادل را از دست دادن
 eine Lawine auslösen | to set off an avalanche | باعث ریزش بهمن شدن
 abseits der Pisten fahren | to ski off-piste | بیرون از پیست اسکی کردن
-eine Schneeballschlacht machen | to have a snowball fight | گلوله‌برف‌بازی کردن
 die Ski wachsen | to wax the skis | واکس زدن چوب اسکی
-auf dem Holzweg sein | to be barking up the wrong tree | راه را اشتباه رفتن
-sich aufs Glatteis begeben | to venture onto slippery ground | وارد بحث یا کار پرخطر شدن
-jemanden aufs Glatteis führen | to trip someone up | کسی را به دام انداختن
 Mir sind die Finger abgefroren. | My fingers are frozen off. | انگشت‌هایم از سرما بی‌حس شده.
 Es ist saukalt. | It's bloody freezing. | سگ‌لرز می‌زنم از سرما.
 Schnee von gestern | old news | حرف‌های کهنه
 Ski und Rodel gut! | Great conditions for skiing and sledging! | شرایط برای اسکی و سورتمه عالی است!
 Stehst du zum ersten Mal auf Skiern? | Is this your first time on skis? | اولین بار است روی اسکی می‌ایستی؟
 Die schwarze Piste traue ich mich noch nicht. | I don't dare try the black run yet. | هنوز جرئت پیست سیاه را ندارم.
-Der Lift fährt nur bis vier Uhr. | The lift only runs until four. | تله فقط تا ساعت چهار کار می‌کند.
-Im Tal liegt kaum noch Schnee. | There's hardly any snow left in the valley. | پایین دره دیگر تقریباً برفی نمانده.
 Die Pisten sind frisch präpariert. | The slopes have been freshly groomed. | پیست‌ها تازه آماده‌سازی شده‌اند.
 Wegen Lawinengefahr ist die Strecke gesperrt. | The route is closed because of the avalanche risk. | مسیر به‌خاطر خطر بهمن بسته است.
-Ich bin dreimal hingefallen, aber es hat Spaß gemacht. | I fell three times, but it was fun. | سه بار زمین خوردم ولی خوش گذشت.
-Meine Skischuhe sind viel zu eng. | My ski boots are far too tight. | کفش اسکی‌ام خیلی تنگ است.
-Zieh dir lieber mehrere Schichten an. | You'd better wear several layers. | بهتر است چند لایه لباس بپوشی.
 Nach dem Skifahren wärmen wir uns in der Hütte auf. | After skiing we warm up in the mountain hut. | بعد از اسکی در کلبه‌ی کوهستانی خودمان را گرم می‌کنیم.
 Ich verfolge im Fernsehen gern das Skispringen. | I like following ski jumping on TV. | دوست دارم پرش با اسکی را از تلویزیون دنبال کنم.
 das Snowboard | the snowboard | اسنوبرد
-die Schneekanone | the snow cannon | برف‌ساز
 die Gondelbahn | the gondola lift | تله‌کابین
 die Thermounterwäsche | thermal underwear | لباس زیر حرارتی
-einen Schneemann bauen | to build a snowman | آدم‌برفی درست کردن
-sich das Bein brechen | to break your leg | پای خود را شکستن
 die Anfängerpiste | the nursery slope | پیست مبتدی‌ها
-Der See ist noch nicht tragfähig zugefroren. | The lake isn't frozen solid enough to walk on yet. | دریاچه هنوز آن‌قدر یخ نزده که بشود رویش رفت.

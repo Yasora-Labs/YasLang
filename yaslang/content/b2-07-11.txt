@@ -1,52 +1,23 @@
 # Reisen & Verkehr | Travel & Transport
-## Führerschein & Verkehrsregeln | Driving Licence & Road Rules
-der Führerschein | the driving licence | گواهی‌نامه‌ی رانندگی
-die Fahrschule | the driving school | آموزشگاه رانندگی
-der Fahrlehrer | the driving instructor | مربی رانندگی
-die Theorieprüfung | the theory test | آزمون آیین‌نامه
-die Fahrprüfung | the driving test | آزمون عملی رانندگی
-die Sonderfahrt | the compulsory special lesson | جلسه‌ی ویژه‌ی اجباری رانندگی
-die Probezeit | the probationary period | دوره‌ی آزمایشی
-die Vorfahrtsregel | the right-of-way rule | قانون حق تقدم
-das Verkehrszeichen | the road sign | علامت راهنمایی
-das Tempolimit | the speed limit | محدودیت سرعت
-der Blitzer | the speed camera | دوربین کنترل سرعت
-das Fahrverbot | the driving ban | محرومیت از رانندگی
-den Führerschein machen | to take your driving licence | گواهی‌نامه گرفتن
-Fahrstunden nehmen | to take driving lessons | کلاس رانندگی رفتن
-durch die Prüfung fallen | to fail the test | در امتحان رد شدن
-zu schnell fahren | to speed | تند رفتن
-bei Rot über die Ampel fahren | to run a red light | از چراغ قرمز رد شدن
-im Parkverbot stehen | to be parked illegally | در محل پارک‌ممنوع پارک کرده بودن
-Punkte in Flensburg sammeln | to collect penalty points | نمره‌ی منفی گرفتن
-den Führerschein entziehen | to revoke a licence | گواهی‌نامه را باطل کردن
-betrunken am Steuer sitzen | to drive drunk | مست پشت فرمان نشستن
-ins Röhrchen pusten | to blow into the breathalyser | در دستگاه الکل‌سنج فوت کردن
-eine Verwarnung erhalten | to receive a caution | تذکر کتبی گرفتن
-ein Überholverbot missachten | to ignore a no-overtaking sign | سبقت ممنوع را رعایت نکردن
-auf der linken Spur drängeln | to tailgate in the fast lane | در لاین سرعت به ماشین جلویی فشار آوردن
-einen Führerschein umschreiben lassen | to have a licence converted | گواهی‌نامه را به نوع محلی تبدیل کردن
-Er ist mit Vollgas in die Falle getappt. | He drove straight into the trap at full speed. | با تمام سرعت صاف افتاد توی تله.
-Ich bin mit einem blauen Auge davongekommen. | I got off lightly. | قسر در رفتم.
-Ich habe den Führerschein frisch in der Tasche. | I've just passed my test. | تازه گواهی‌نامه گرفته‌ام.
-Fahrzeugpapiere, bitte. | Your vehicle documents, please. | مدارک خودرو، لطفاً.
-Haben Sie etwas getrunken? | Have you been drinking? | مشروب خورده‌اید؟
-Das Handy gehört während der Fahrt nicht in die Hand. | Your phone doesn't belong in your hand while driving. | موقع رانندگی نباید گوشی دستت باشد.
-Was bedeutet dieses Schild? | What does this sign mean? | این تابلو یعنی چه؟
-Wird mein ausländischer Führerschein anerkannt? | Is my foreign licence recognised? | گواهی‌نامه‌ی خارجی‌ام معتبر است؟
-Kann ich das Bußgeld in Raten zahlen? | Can I pay the fine in instalments? | می‌توانم جریمه را قسطی بدهم؟
-Vor dem Abbiegen immer den Schulterblick machen. | Always look over your shoulder before turning. | قبل از پیچیدن همیشه از روی شانه نگاه کن.
-Fußgänger haben am Zebrastreifen Vorrang. | Pedestrians have priority on zebra crossings. | روی خط عابر، تقدم با پیاده است.
-Rechts überholen ist grundsätzlich verboten. | Overtaking on the right is generally forbidden. | سبقت از راست اصولاً ممنوع است.
-In der Probezeit gilt absolutes Alkoholverbot. | No alcohol at all is allowed during probation. | در دوره‌ی آزمایشی مصرف الکل مطلقاً ممنوع است.
-Das Parken auf dem Gehweg kostet inzwischen deutlich mehr. | Parking on the pavement now costs considerably more. | پارک روی پیاده‌رو حالا خیلی گران‌تر تمام می‌شود.
-Der Bescheid kam drei Wochen später per Post. | The notice arrived by post three weeks later. | برگه‌ی جریمه سه هفته بعد با پست آمد.
-Nach dem Verstoß wurde seine Probezeit verlängert. | His probation was extended after the offence. | بعد از تخلف دوره‌ی آزمایشی‌اش تمدید شد.
-Den Erste-Hilfe-Kurs habe ich schon hinter mir. | I've already done the first-aid course. | دوره‌ی کمک‌های اولیه را گذرانده‌ام.
-Mein Fahrlehrer hat Nerven wie Drahtseile. | My instructor has nerves of steel. | مربی‌ام اعصاب فولادی دارد.
-Ich wäre fast in die Fußgängerzone gefahren. | I almost drove into the pedestrian zone. | نزدیک بود وارد پیاده‌راه شوم.
-Das Lichthupen ist hier nicht gern gesehen. | Flashing your lights isn't appreciated here. | اینجا نوربالا زدن برای اخطار خوشایند نیست.
-Die Strafen im Ausland können saftig sein. | Fines abroad can be hefty. | جریمه‌ها در خارج ممکن است سنگین باشند.
-Er fährt seit Jahren unfallfrei. | He's been driving accident-free for years. | سال‌هاست بدون تصادف رانندگی می‌کند.
-Fahren Sie bitte rechts ran. | Please pull over. | لطفاً بزنید کنار.
-Ich trinke keinen Tropfen, wenn ich fahre. | I don't touch a drop when I'm driving. | وقتی رانندگی می‌کنم لب به مشروب نمی‌زنم.
+## Camping & Outdoor | Camping & Outdoors
+die Isomatte | the sleeping mat | زیرانداز عایق
+die Luftmatratze | the air bed | تشک بادی
+der Campingkocher | the camping stove | اجاق سفری
+die Stirnlampe | the head torch | چراغ پیشانی
+das Taschenmesser | the pocket knife | چاقوی جیبی
+das Wohnmobil | the motorhome | خودروی خانه‌دار
+der Stellplatz | the pitch | جای مخصوص چادر یا کاروان
+die Feuerstelle | the fire pit | جای آتش
+wild campen | to camp wild | خارج از کمپ چادر زدن
+eine Wanderung antreten | to set off on a hike | پیاده‌روی کوهستانی را شروع کردن
+dem markierten Pfad folgen | to follow the marked trail | از مسیر علامت‌گذاری‌شده رفتن
+vom Weg abkommen | to stray from the path | از مسیر خارج شدن
+Müll wieder mitnehmen | to take your rubbish away with you | زباله را با خود برگرداندن
+Das ist Urlaub vom Feinsten. | That's a holiday at its best. | این یعنی تعطیلات درجه‌یک.
+Es hat durch die Naht reingeregnet. | Rain got in through the seam. | از درز باران آمد تو.
+Der Wetterbericht meldet Nachtfrost. | The forecast says there'll be a frost overnight. | هواشناسی خبر یخ‌زدگی شبانه داده.
+Morgens weckt einen das Vogelgezwitscher. | The birdsong wakes you in the morning. | صبح‌ها صدای پرنده‌ها آدم را بیدار می‌کند.
+Meine Füße sind voller Blasen. | My feet are covered in blisters. | پاهایم پر از تاول است.
+Zum Glück hatten wir eine Plane als Regenschutz. | Luckily we had a tarp as rain cover. | خوشبختانه یک مشمع برای محافظت از باران داشتیم.
+Mit dem Wohnmobil sind wir völlig unabhängig. | With the motorhome we're completely independent. | با ماشین خانه‌دار کاملاً مستقلیم.
+Ohne Handyempfang sollte man jemandem die Route nennen. | Without phone signal, tell someone your route. | جایی که آنتن نیست باید مسیرت را به کسی خبر بدهی.

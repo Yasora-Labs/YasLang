@@ -4,7 +4,6 @@ die Gebäudereinigung | building cleaning | نظافت ساختمان
 die Unterhaltsreinigung | routine maintenance cleaning | نظافت دوره‌ای روزانه
 die Grundreinigung | deep cleaning | نظافت اساسی
 die Glasfassade | glass façade | نمای شیشه‌ای
-das Desinfektionsmittel | disinfectant | مادهٔ ضدعفونی‌کننده
 der Hygieneplan | hygiene plan | برنامهٔ بهداشتی
 der Wischbezug | mop cover | پارچهٔ تی
 der Werkschutz | plant security | حراست کارخانه
@@ -18,7 +17,6 @@ die Sachkundeprüfung | competence examination | آزمون صلاحیت
 der Einbruchdiebstahl | burglary | سرقت با ورود غیرمجاز
 das Hausrecht | right to control premises | حق تعیین ورود و خروج به ملک
 die Sorgfaltspflicht | duty of care | وظیفهٔ مراقبت
-rutschig | slippery | لغزنده
 die Flecken gründlich entfernen | to remove stains thoroughly | لکه‌ها را کامل پاک کردن
 Oberflächen desinfizieren | to disinfect surfaces | سطوح را ضدعفونی کردن
 ein Warnschild aufstellen | to put up a warning sign | تابلوی هشدار گذاشتن
@@ -28,8 +26,6 @@ deeskalierend eingreifen | to intervene to de-escalate | برای فرونشان
 die Lage im Griff haben | to have the situation under control | اوضاع را در دست داشتن
 Die Reinigung erfolgt außerhalb der Bürozeiten. | Cleaning takes place outside office hours. | نظافت بیرون از ساعت اداری انجام می‌شود.
 Bitte mischen Sie die Mittel niemals miteinander. | Please never mix the products together. | لطفاً مواد شوینده را هرگز با هم مخلوط نکنید.
-Der Alarm wurde versehentlich ausgelöst. | The alarm was triggered by mistake. | دزدگیر اشتباهی به صدا درآمد.
 Unbefugten ist der Zutritt untersagt. | Unauthorised persons are not allowed to enter. | ورود افراد متفرقه ممنوع است.
 Der Wachmann hat besonnen reagiert. | The guard reacted level-headedly. | نگهبان خونسردانه و سنجیده واکنش نشان داد.
-Sauberkeit fällt erst auf, wenn sie fehlt. | Cleanliness only gets noticed when it's missing. | تمیزی فقط وقتی به چشم می‌آید که نباشد.
 alles blitzblank hinterlassen | to leave everything spotless | همه‌چیز را برق‌انداخته تحویل دادن

@@ -1,5 +1,12 @@
 # Gesundheit | Health
 ## Apotheke & Medikamente | Pharmacy & Medicine
+die Wechselwirkung | the drug interaction | تداخل دارویی
+eine Spritze verabreichen | to give an injection | آمپول تزریق کردن
+Da ist kein Kraut gewachsen. | There's no cure for that. | دوا و درمانی ندارد.
+Die Dosis macht das Gift. | The dose makes the poison. | زیادی هر چیزی سم است.
+Lieber nicht auf eigene Faust herumdoktern. | Better not treat yourself on your own. | بهتر است سرخود خوددرمانی نکنی.
+Gibt es ein günstigeres Generikum? | Is there a cheaper generic? | مشابه ارزان‌تر ژنریکش را دارید؟
+Es gibt derzeit einen Lieferengpass. | There's currently a supply shortage. | فعلاً در تأمینش کمبود هست.
 die Gegenanzeige | contraindication | منعِ مصرف
 die Dosierung | dosage | مقدارِ مصرف
 die Überdosierung | overdose | مصرفِ بیش از حد
@@ -7,7 +14,6 @@ das Nachahmerpräparat | generic drug | داروی ژنریک
 der Entzündungshemmer | anti-inflammatory | داروی ضدالتهاب
 das Abführmittel | laxative | ملین
 das Beruhigungsmittel | sedative | آرام‌بخش
-die Zuzahlung | co-payment | سهمِ پرداختیِ بیمار
 die Notdienstapotheke | pharmacy on duty | داروخانه‌ی کشیک
 rezeptpflichtig | prescription-only | فقط با نسخه
 rezeptfrei | over-the-counter | بدون نسخه
@@ -21,8 +27,6 @@ Bitte unzerkaut mit reichlich Wasser einnehmen. | Swallow whole with plenty of w
 Dreimal täglich vor den Mahlzeiten. | Three times a day before meals. | روزی سه بار قبل از غذا.
 Vor Gebrauch gut schütteln. | Shake well before use. | قبل از مصرف خوب تکان دهید.
 Außerhalb der Reichweite von Kindern aufbewahren. | Keep out of the reach of children. | دور از دسترسِ کودکان نگه دارید.
-Bei Raumtemperatur lagern. | Store at room temperature. | در دمای اتاق نگه دارید.
-Das Verfallsdatum ist abgelaufen. | It's past its expiry date. | تاریخِ انقضایش گذشته.
 Nehmen Sie sonst noch etwas ein? | Are you taking anything else? | داروی دیگری هم مصرف می‌کنید؟
 Haben Sie ein pflanzliches Präparat? | Do you have a herbal remedy? | داروی گیاهی دارید؟
 Zu Risiken und Nebenwirkungen fragen Sie Ihren Arzt oder Apotheker. | For risks and side effects, ask your doctor or pharmacist. | درباره‌ی خطرات و عوارض از پزشک یا داروساز بپرسید.

@@ -1,0 +1,14 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Werkstatt & Reinigung | Garage & Dry Cleaner
+die Bremsbeläge | the brake pads | لنت ترمز
+die Lichtmaschine | the alternator | دینام
+der Keilriemen | the V-belt | تسمه‌ی پروانه
+den Fehlerspeicher auslesen | to read out the fault codes | خطاهای ثبت‌شده را با دستگاه خواندن
+eine Delle ausbeulen | to knock out a dent | تورفتگی را صافکاری کردن
+ein Kleidungsstück ruinieren | to ruin a garment | لباسی را خراب کردن
+Der Motor säuft ständig ab. | The engine keeps stalling. | موتور مدام خفه می‌کند.
+Der Scheibenwischer schmiert nur noch. | The wiper just smears now. | برف‌پاک‌کن فقط لک می‌اندازد.
+Das ist eine Schrottkiste. | It's a heap of junk. | این لگن است.
+Die Kiste läuft wieder wie eine Eins. | The thing runs like a dream again. | دوباره مثل روز اول کار می‌کند.
+Das riecht nach einem teuren Spaß. | This smells like an expensive business. | بوی خرج سنگین می‌آید.
+Das macht der Meister persönlich. | The head mechanic does that himself. | این را خود استادکار انجام می‌دهد.

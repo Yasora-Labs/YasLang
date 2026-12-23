@@ -1,0 +1,7 @@
+# Länder, Sprachen & Leben im Ausland | Countries & Living Abroad
+## Länder & Nationalitäten | Countries & Nationalities
+die Schweiz | Switzerland | سوئیس
+die Türkei | Turkey | ترکیه
+Woher kommen Sie ursprünglich? | Where are you from originally? | اصالتاً اهل کجا هستید؟
+Welche Sprachen sprechen Sie zu Hause? | Which languages do you speak at home? | در خانه به چه زبانی حرف می‌زنید؟
+In welchem Land hast du studiert? | Which country did you study in? | در کدام کشور درس خواندی؟

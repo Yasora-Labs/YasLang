@@ -1,23 +1,16 @@
 # Gesundheit | Health
 ## Apotheke & Medikamente | Pharmacy & Medicine
-das Schmerzmittel | the painkiller | مسکن
 das Antibiotikum | the antibiotic | آنتی‌بیوتیک
 das Nasenspray | the nasal spray | اسپری بینی
 der Hustensaft | the cough syrup | شربت سرفه
 die Salbe | the ointment | پماد
 das Zäpfchen | the suppository | شیاف
 die Tropfen | the drops | قطره
-die Kapsel | the capsule | کپسول
 die Brausetablette | the effervescent tablet | قرص جوشان
 der Beipackzettel | the package leaflet | برگه‌ی راهنمای دارو
-die Nebenwirkung | the side effect | عارضه‌ی جانبی
-die Wechselwirkung | the drug interaction | تداخل دارویی
 ein Rezept einlösen | to have a prescription filled | نسخه را از داروخانه گرفتن
 ein Medikament verschreiben | to prescribe a medicine | دارو تجویز کردن
-eine Tablette einnehmen | to take a tablet | قرص خوردن
 eine Salbe auftragen | to apply an ointment | پماد مالیدن
-ein Mittel absetzen | to stop taking a medication | دارو را قطع کردن
-eine Spritze verabreichen | to give an injection | آمپول تزریق کردن
 gegen Schmerzen helfen | to help against pain | درد را تسکین دادن
 schnell wirken | to work quickly | زود اثر کردن
 Nebenwirkungen auslösen | to cause side effects | عارضه ایجاد کردن
@@ -26,27 +19,15 @@ rezeptfrei erhältlich sein | to be available over the counter | بدون نسخ
 kühl und trocken lagern | to store in a cool, dry place | در جای خشک و خنک نگه داشتن
 außer Reichweite von Kindern aufbewahren | to keep out of reach of children | دور از دسترس کودکان نگه داشتن
 vor Gebrauch schütteln | to shake before use | قبل از مصرف تکان دادن
-Da ist kein Kraut gewachsen. | There's no cure for that. | دوا و درمانی ندارد.
 Die Tablette haut ganz schön rein. | That tablet really packs a punch. | این قرص خیلی قوی است.
-Das Zeug schmeckt scheußlich. | This stuff tastes vile. | این دارو مزه‌ی افتضاحی دارد.
-Die Dosis macht das Gift. | The dose makes the poison. | زیادی هر چیزی سم است.
 Das wirkt bei mir Wunder. | That works wonders for me. | برای من معجزه می‌کند.
-Lieber nicht auf eigene Faust herumdoktern. | Better not treat yourself on your own. | بهتر است سرخود خوددرمانی نکنی.
-Haben Sie etwas gegen Halsschmerzen? | Do you have something for a sore throat? | چیزی برای گلودرد دارید؟
 Leider ist das verschreibungspflichtig. | I'm afraid that's prescription only. | متأسفانه این فقط با نسخه است.
-Gibt es ein günstigeres Generikum? | Is there a cheaper generic? | مشابه ارزان‌تر ژنریکش را دارید؟
-Vor oder nach dem Essen? | Before or after meals? | قبل از غذا یا بعد از غذا؟
-Dreimal täglich eine Tablette nach den Mahlzeiten. | One tablet three times a day after meals. | روزی سه بار، هر بار یک قرص بعد از غذا.
-Darf man danach noch Auto fahren? | Is it all right to drive after taking it? | بعد از مصرفش می‌شود رانندگی کرد؟
 Verträgt sich das mit meinen Blutdrucktabletten? | Is this safe with my blood pressure tablets? | با قرص فشارم تداخل ندارد؟
-Ich vertrage kein Penicillin. | I can't take penicillin. | به پنی‌سیلین حساسیت دارم.
 Kann ich das in der Stillzeit nehmen? | Can I take this while breastfeeding? | در دوران شیردهی می‌توانم مصرفش کنم؟
 Das Medikament müssen wir erst bestellen. | We'll have to order that medicine in. | این دارو را باید سفارش بدهیم.
-Ist das im Moment lieferbar? | Is it in stock at the moment? | الان موجود است؟
-Es gibt derzeit einen Lieferengpass. | There's currently a supply shortage. | فعلاً در تأمینش کمبود هست.
 Nehmen Sie das Antibiotikum bis zum Ende. | Take the antibiotic until the course is finished. | آنتی‌بیوتیک را تا آخر دوره مصرف کنید.
 Nicht zusammen mit Milchprodukten einnehmen. | Do not take with dairy products. | همراه لبنیات مصرف نشود.
-Nimm nicht gleich die doppelte Menge! | Don't go taking a double dose! | دو برابر نخور!
 Seit der neuen Salbe juckt es weniger. | It's been itching less since I started the new ointment. | از وقتی پماد جدید می‌زنم خارشش کمتر شده.
-Wo ist die nächste Notdienstapotheke? | Where's the nearest all-night pharmacy? | نزدیک‌ترین داروخانه‌ی کشیک کجاست؟
-Könnten Sie mir das bitte auf die Schachtel schreiben? | Could you write that on the box for me? | می‌شود لطفاً روی جعبه بنویسید؟
+die Zuzahlung | co-payment | سهمِ پرداختیِ بیمار
+Bei Raumtemperatur lagern. | Store at room temperature. | در دمای اتاق نگه دارید.
+Das Verfallsdatum ist abgelaufen. | It's past its expiry date. | تاریخِ انقضایش گذشته.

@@ -1,5 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Transport & Fahrdienst | Transport & Driving Jobs
+Er fährt wie eine gesengte Sau. | He drives like a maniac. | مثل دیوانه‌ها رانندگی می‌کند.
 das Zwischenlager | interim storage | انبار موقت
 die Tourenplanung | route planning | برنامه‌ریزی مسیر
 die Leerfahrt | empty run | سفر بدون بار
@@ -20,7 +21,6 @@ Die Sendung wurde beim Zoll aufgehalten. | The consignment was held up at custom
 Fahren Sie bitte den kürzesten Weg, aber meiden Sie die Baustellen. | Please take the shortest route but avoid the roadworks. | لطفاً از کوتاه‌ترین راه بروید اما از محل‌های کارگاهی دوری کنید.
 Wegen Personalmangels fallen Fahrten aus. | Trips are being cancelled due to staff shortages. | به‌خاطر کمبود نیرو سفرها لغو می‌شوند.
 Der Sprit ist inzwischen der größte Kostenblock. | Fuel is now the biggest cost block. | سوخت حالا بزرگ‌ترین بخش هزینه است.
-Bitte bestätigen Sie den Abholzeitpunkt schriftlich. | Please confirm the pick-up time in writing. | لطفاً زمان تحویل‌گیری را کتبی تأیید کنید.
 Vollgas geben | to step on it / go all out | تخته‌گاز رفتن
 die Kurve kratzen | to clear off / slip away | جیم شدن
 auf der Strecke bleiben | to fall by the wayside | در میانهٔ راه جا ماندن

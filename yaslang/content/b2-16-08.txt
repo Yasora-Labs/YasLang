@@ -1,20 +1,15 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Handy- & Internetvertrag | Phone & Internet Contracts
 der Mobilfunkvertrag | the mobile contract | قرارداد تلفن همراه
-der Tarif | the plan | طرح تعرفه
-die Flatrate | the flat rate | طرح نامحدود
 das Datenvolumen | the data allowance | حجم اینترنت
 die Mindestlaufzeit | the minimum term | حداقل مدت قرارداد
-die Prepaidkarte | the prepaid card | سیم‌کارت اعتباری
 die Netzabdeckung | the network coverage | پوشش شبکه
 der Glasfaseranschluss | the fibre connection | اتصال فیبر نوری
 die Anschlussgebühr | the connection fee | هزینه‌ی اتصال
 die Rufnummernmitnahme | the number porting | انتقال شماره به اپراتور دیگر
-den Tarif wechseln | to change plans | طرح را عوض کردن
 schriftlich kündigen | to cancel in writing | کتبی فسخ کردن
 die Rufnummer mitnehmen | to keep your number | شماره را با خود منتقل کردن
 das Datenvolumen aufbrauchen | to use up your data | حجم اینترنت را تمام کردن
-Guthaben aufladen | to top up credit | شارژ خریدن
 eine SIM-Karte aktivieren | to activate a SIM card | سیم‌کارت را فعال کردن
 den Router anschließen | to connect the router | مودم را وصل کردن
 den Techniker schicken | to send a technician | تکنسین فرستادن
@@ -23,28 +18,14 @@ sich beim Kundendienst beschweren | to complain to customer service | به پش�
 vom Widerrufsrecht Gebrauch machen | to exercise your right of withdrawal | از حق انصراف استفاده کردن
 monatlich kündbar sein | to be cancellable monthly | هر ماه قابل لغو بودن
 in der Warteschleife hängen | to be stuck on hold | پشت خط منتظر ماندن
-Ich hab hier kein Netz. | I've got no signal here. | اینجا آنتن ندارم.
-Das WLAN spinnt heute total. | The wifi is playing up completely today. | وای‌فای امروز حسابی قاطی کرده.
-Mein Akku macht schlapp. | My battery's giving out. | باتری‌ام دارد تمام می‌شود.
 Die haben mir das untergejubelt. | They slipped that in without my noticing. | این را یواشکی به من قالب کردند.
 Ich ruf dich gleich zurück, die Verbindung ist mies. | I'll call you right back, the line's terrible. | الان دوباره زنگت می‌زنم، خط خیلی خراب است.
 Du kommst nur abgehackt an. | You're breaking up. | صدایت قطع و وصل می‌شود.
 Das Kleingedruckte hat es in sich. | The small print is full of catches. | ریزنویس‌هایش پر از دردسر است.
-Ich möchte meinen Vertrag kündigen. | I'd like to cancel my contract. | می‌خواهم قراردادم را لغو کنم.
-Wie lange bin ich gebunden? | How long am I tied in for? | تا چه مدت متعهدم؟
-Sind Auslandsgespräche inklusive? | Are international calls included? | تماس خارج از کشور هم شامل می‌شود؟
-Mein Internet ist seit gestern ausgefallen. | My internet has been down since yesterday. | اینترنتم از دیروز قطع است.
-Haben Sie schon den Router neu gestartet? | Have you tried restarting the router? | مودم را خاموش و روشن کرده‌اید؟
-Die Rechnung ist viel höher als sonst. | The bill is much higher than usual. | قبض خیلی بیشتر از همیشه شده.
-Ich habe das nie bestellt. | I never ordered that. | من هیچ‌وقت این را سفارش نداده‌ام.
-Bitte bestätigen Sie mir die Kündigung. | Please confirm the cancellation. | لطفاً لغو قرارداد را تأیید کنید.
-Ab dem zweiten Jahr wird es teurer. | It gets more expensive from the second year. | از سال دوم گران‌تر می‌شود.
 Die Leitung reicht für Videokonferenzen nicht aus. | The connection isn't good enough for video calls. | سرعت خط برای جلسه‌ی تصویری کافی نیست.
-Gibt es ein günstigeres Angebot? | Is there a cheaper deal? | پیشنهاد ارزان‌تری هست؟
-Ich ziehe um, kann ich den Vertrag mitnehmen? | I'm moving; can I take the contract with me? | دارم اسباب‌کشی می‌کنم، قرارداد را می‌توانم منتقل کنم؟
 Das Roaming ist innerhalb der EU kostenlos. | Roaming within the EU is free. | رومینگ داخل اتحادیه‌ی اروپا رایگان است.
-Schalte bitte die mobilen Daten aus. | Please turn off mobile data. | لطفاً اینترنت همراه را خاموش کن.
 Der Termin mit dem Techniker ist geplatzt. | The technician appointment fell through. | قرار با تکنسین به هم خورد.
-Ich brauche dafür eine deutsche Adresse. | I need a German address for that. | برای این کار نشانی در آلمان لازم دارم.
 Der Anschluss wird erst in drei Wochen freigeschaltet. | The line won't be activated for three weeks. | خط تا سه هفته‌ی دیگر وصل نمی‌شود.
-Kannst du mir kurz einen Hotspot geben? | Can you give me a hotspot for a moment? | می‌شود یک لحظه برایم هات‌اسپات روشن کنی؟
+die Mindestvertragslaufzeit | the minimum contract term | حداقل مدت قرارداد
+die Drosselung | the speed throttling | کاهش عمدی سرعت
+Mein Datenvolumen ist schon aufgebraucht. | I've already used up my data allowance. | حجم اینترنتم تمام شده است.

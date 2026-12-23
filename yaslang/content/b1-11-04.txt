@@ -1,0 +1,23 @@
+# Arbeit & Büro | Work & Office
+## Telefonieren | Phone Calls
+die Verbindung | the connection | ارتباط تلفنی
+ans Telefon gehen | to answer the phone | تلفن را جواب دادن
+eine Nachricht hinterlassen | to leave a message | پیغام گذاشتن
+jemanden erreichen | to get hold of someone | با کسی تماس گرفتن و پیدایش کردن
+die Nummer wählen | to dial the number | شماره گرفتن
+Könnte ich bitte Herrn Braun sprechen? | Could I speak to Mr Braun, please? | ممکن است با آقای براون صحبت کنم؟
+Einen Moment, ich verbinde Sie. | One moment, I'll connect you. | یک لحظه، وصلتان می‌کنم.
+Er ist gerade in einem anderen Gespräch. | He's on another call at the moment. | الان مشغول مکالمهٔ دیگری است.
+Kann ich ihm etwas ausrichten? | Can I take a message for him? | پیغامی برایش دارید؟
+Ich höre Sie sehr schlecht. | I can barely hear you. | صدایتان خیلی بد می‌آید.
+Könnten Sie das bitte buchstabieren? | Could you spell that, please? | ممکن است هجی‌اش کنید؟
+Da haben Sie sich wohl verwählt. | I think you've got the wrong number. | فکر کنم اشتباه گرفته‌اید.
+Störe ich gerade? | Am I calling at a bad time? | بدموقع مزاحم شدم؟
+Ich rufe wegen der Rechnung an. | I'm calling about the invoice. | دربارهٔ صورت‌حساب تماس گرفته‌ام.
+Wann ist sie am besten erreichbar? | When is the best time to reach her? | چه وقتی راحت‌تر می‌شود پیدایش کرد؟
+Ich versuche es später noch einmal. | I'll try again later. | بعداً دوباره زنگ می‌زنم.
+Danke für Ihren Anruf, auf Wiederhören. | Thank you for calling, goodbye. | ممنون از تماستان، خدانگهدار.
+Könnten Sie mir Ihren Nachnamen bitte buchstabieren? | Could you spell your surname for me, please? | می‌شود نام خانوادگی‌تان را برایم هجی کنید؟
+Mit wem spreche ich, bitte? | May I ask who's speaking? | ببخشید، با چه کسی صحبت می‌کنم؟
+Worum geht es denn? | What is it regarding? | موضوع از چه قرار است؟
+Darf ich Ihre Nummer notieren? | May I take down your number? | اجازه می‌دهید شماره‌تان را یادداشت کنم؟

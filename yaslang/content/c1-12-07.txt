@@ -1,5 +1,6 @@
 # Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
 ## Interview: Software & IT | Interview: Software & IT
+mit heißer Nadel gestrickt | hastily cobbled together | سرهم‌بندی‌شده
 die Codeüberprüfung | code review | بازبینی کد
 die Ausfallsicherheit | resilience against failure | تاب‌آوری در برابر خرابی
 die Altlast | legacy burden | میراث مشکل‌ساز قدیمی

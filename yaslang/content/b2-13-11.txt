@@ -1,7 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Recht & Kanzlei | Law Firm
 die Kanzlei | the law firm | دفتر وکالت
-der Rechtsanwalt | the lawyer | وکیل دادگستری
 der Mandant | the client (of a lawyer) | موکل
 das Mandat | the brief | وکالت پرونده
 die Vollmacht | the power of attorney | وکالت‌نامه

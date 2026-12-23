@@ -1,21 +1,13 @@
 # Unterhaltung & Hobbys | Entertainment & Hobbies
 ## Kunst & Museum | Art & Museums
 das Gemälde | the painting | تابلوی نقاشی
-die Skulptur | the sculpture | تندیس
-die Ausstellung | the exhibition | نمایشگاه
-die Führung | the guided tour | بازدید با راهنما
-der Künstler | the artist | هنرمند
 das Meisterwerk | the masterpiece | شاهکار
 die Leihgabe | the item on loan | اثر امانتی
-die Zeichnung | the drawing | طراحی
 der Pinsel | the paintbrush | قلم‌مو
 die Staffelei | the easel | سه‌پایه‌ی نقاشی
 die Epoche | the period | دوره‌ی تاریخی
 der Audioguide | the audio guide | راهنمای صوتی
-eine Ausstellung besuchen | to visit an exhibition | از نمایشگاه دیدن کردن
-ein Porträt malen | to paint a portrait | چهره کشیدن
 eine Skizze anfertigen | to make a sketch | طرح اولیه کشیدن
-Farben mischen | to mix colours | رنگ‌ها را ترکیب کردن
 ein Werk ausstellen | to exhibit a work | اثری را به نمایش گذاشتن
 ein Kunstwerk deuten | to interpret a work of art | اثر هنری را تفسیر کردن
 aus Ton formen | to mould out of clay | از گل رس شکل دادن
@@ -29,15 +21,10 @@ eine Fälschung entlarven | to expose a forgery | اثر جعلی را رو کر
 Das ist brotlose Kunst. | There's no money in that. | از این کار نان درنمی‌آید.
 Das ist doch keine Kunst! | Anyone can do that! | این که کاری ندارد!
 sich ein Bild machen | to get an idea of something | تصویری از موضوع به دست آوردن
-nach allen Regeln der Kunst | by every trick of the trade | با تمام فوت‌وفن
-ein Schinken an der Wand | a big old daub on the wall | تابلوی گنده‌ی بی‌ارزش روی دیوار
 Damit kann ich nichts anfangen. | It does nothing for me. | من که چیزی از آن دستگیرم نمی‌شود.
 Die Kunst liegt darin, aufzuhören. | The trick is knowing when to stop. | هنر در این است که بدانی کی دست بکشی.
 ein Händchen dafür haben | to have a knack for it | در آن کار خوش‌دست بودن
-Wann hat das Museum geöffnet? | When is the museum open? | موزه چه ساعت‌هایی باز است؟
-Der Eintritt ist am ersten Sonntag frei. | Admission is free on the first Sunday. | ورودی در اولین یکشنبه رایگان است.
 Bitte die Exponate nicht berühren. | Please do not touch the exhibits. | لطفاً به اشیای نمایشگاهی دست نزنید.
-Wo gibt man die Garderobe ab? | Where do you leave your coats? | لباس و وسایل را کجا باید تحویل داد؟
 Aus welchem Jahrhundert stammt diese Vase? | Which century is this vase from? | این گلدان مال کدام قرن است؟
 Was will der Maler damit ausdrücken? | What is the painter trying to express? | نقاش می‌خواهد با این چه بگوید؟
 Die abstrakten Werke sprechen mich nicht an. | The abstract works don't appeal to me. | آثار انتزاعی به دلم نمی‌نشیند.

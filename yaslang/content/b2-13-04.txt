@@ -4,22 +4,18 @@ der Erzieher | the nursery teacher | مربی مهدکودک
 die Kita | the daycare centre | مهدکودک
 der Lehrplan | the curriculum | برنامه‌ی درسی
 die Aufsichtspflicht | the duty of supervision | وظیفه‌ی مراقبت از کودکان
-der Elternabend | the parents' evening | جلسه‌ی اولیا و مربیان
 die Eingewöhnung | the settling-in period | دوره‌ی عادت‌کردن به مهد
 das Lehrerzimmer | the staff room | دفتر معلمان
 die Nachhilfe | private tutoring | کلاس تقویتی
 die Unterrichtsvorbereitung | lesson preparation | آمادگی برای تدریس
 die Inklusion | inclusion | آموزش فراگیر
-das Zeugnis | the school report | کارنامه
 die Sprachförderung | language support | برنامه‌ی تقویت زبان
 den Unterricht gestalten | to plan and shape a lesson | کلاس را طراحی و اداره کردن
-Kinder betreuen | to look after children | از بچه‌ها نگهداری کردن
 eine Klassenarbeit korrigieren | to mark a class test | برگه‌ی امتحان تصحیح کردن
 Noten vergeben | to give marks | نمره دادن
 den Stoff vermitteln | to get the material across | مطلب را منتقل کردن
 die Schüler zum Mitmachen ermuntern | to encourage pupils to join in | دانش‌آموزان را به مشارکت تشویق کردن
 auf Bedürfnisse eingehen | to respond to needs | به نیازها توجه کردن
-Hausaufgaben aufgeben | to set homework | تکلیف دادن
 die Entwicklung beobachten | to observe development | رشد را زیر نظر داشتن
 ein Elterngespräch führen | to hold a talk with parents | با والدین گفت‌وگو کردن
 für Ruhe sorgen | to restore quiet | آرامش برقرار کردن
@@ -29,22 +25,16 @@ Bei ihm ist der Groschen gefallen. | The penny has dropped for him. | تازه �
 Ich habe Nerven wie Drahtseile. | I have nerves of steel. | اعصابم فولادی است.
 Sie ist ein Überflieger. | She's a real high-flyer. | او فوق‌العاده بااستعداد و موفق است.
 Er schwänzt ständig. | He's always skipping class. | مدام از کلاس جیم می‌شود.
-Die Rasselbande ist kaum zu bändigen. | That rowdy bunch is hard to handle. | این دارودسته‌ی شلوغ را نمی‌شود مهار کرد.
 Da muss man ein dickes Fell haben. | You need a thick skin for that. | برای این کار باید پوست‌کلفت بود.
 Sie hat eine Engelsgeduld. | She has the patience of a saint. | صبر ایوب دارد.
-Wer möchte die Aufgabe an der Tafel lösen? | Who would like to solve the problem on the board? | کی می‌خواهد مسئله را پای تخته حل کند؟
-Ihr Sohn hat große Fortschritte gemacht. | Your son has made great progress. | پسرتان خیلی پیشرفت کرده.
-Bitte holen Sie Ihr Kind bis 16 Uhr ab. | Please collect your child by 4 p.m. | لطفاً تا ساعت چهار دنبال بچه‌تان بیایید.
-Heute hat sie sich beim Spielen wehgetan. | She hurt herself while playing today. | امروز موقع بازی زخمی شد.
-Schlagt bitte das Buch auf Seite zwölf auf. | Please open your books at page twelve. | لطفاً کتاب را صفحه‌ی دوازده باز کنید.
 Er fällt im Unterricht oft durch Stören auf. | He often disrupts lessons. | خیلی وقت‌ها سر کلاس نظم را به هم می‌زند.
 Wir müssen den Stoff bis zum Sommer schaffen. | We have to get through the material by summer. | باید تا تابستان درس‌ها را تمام کنیم.
-Gibt es eine Warteliste für die Kita? | Is there a waiting list for the daycare centre? | مهدکودک لیست انتظار دارد؟
-Die Kinder dürfen bei Regen drinnen spielen. | The children can play indoors when it rains. | بچه‌ها وقتی باران می‌آید می‌توانند داخل بازی کنند.
 Ich unterrichte Mathe in der Mittelstufe. | I teach maths to the middle years. | در دوره‌ی متوسطه‌ی اول ریاضی درس می‌دهم.
 Hat er irgendwelche Unverträglichkeiten? | Does he have any food intolerances? | به غذای خاصی حساسیت دارد؟
 Die Versetzung ist gefährdet. | He may not be moved up to the next year. | ممکن است مردود شود.
 Wir arbeiten viel in kleinen Gruppen. | We do a lot of work in small groups. | بیشتر در گروه‌های کوچک کار می‌کنیم.
 Sie braucht beim Lesen noch Unterstützung. | She still needs help with reading. | هنوز در خواندن به کمک احتیاج دارد.
-Morgen fällt die erste Stunde aus. | The first lesson is cancelled tomorrow. | فردا زنگ اول تشکیل نمی‌شود.
 Loben wirkt oft mehr als Schimpfen. | Praise often works better than scolding. | تشویق معمولاً از دعوا کردن مؤثرتر است.
+ein Kind individuell fördern | to support a child individually | به رشد کودک متناسب با خودش کمک کردن
+einen Streit zwischen Kindern schlichten | to settle a quarrel between children | دعوای بچه‌ها را فیصله دادن
+Die Klasse ist heute kaum zu bändigen. | The class is almost impossible to control today. | امروز اصلاً نمی‌شود کلاس را آرام کرد.

@@ -2,18 +2,13 @@
 ## Gewürze & Zutaten | Spices & Ingredients
 der Safran | the saffron | زعفران
 die Kurkuma | the turmeric | زردچوبه
-der Kreuzkümmel | the cumin | زیرهٔ سبز
-der Kümmel | the caraway | زیرهٔ سیاه
-der Zimt | the cinnamon | دارچین
 der Kardamom | the cardamom | هل
 die Nelke | the clove | میخک
 die Muskatnuss | the nutmeg | جوز هندی
 der Koriander | the coriander | گشنیز
 der Dill | the dill | شوید
 die Minze | the mint | نعناع
-der Bockshornklee | the fenugreek | شنبلیله
 großzügig würzen | to season generously | حسابی ادویه زدن
-mit Salz und Pfeffer würzen | to season with salt and pepper | با نمک و فلفل مزه‌دار کردن
 eine Prise Zucker dazugeben | to add a pinch of sugar | یک ذره شکر اضافه کردن
 Safran in heißem Wasser auflösen | to steep saffron in hot water | زعفران را در آب داغ دم کردن
 Gewürze im Öl anrösten | to toast spices in oil | ادویه را در روغن تفت دادن
@@ -21,32 +16,15 @@ Pfeffer frisch mahlen | to grind pepper fresh | فلفل تازه آسیاب ک�
 Muskat fein reiben | to grate nutmeg finely | جوز هندی را ریز رنده کردن
 Kräuter trocknen | to dry herbs | سبزی خشک کردن
 Kräuter auf der Fensterbank ziehen | to grow herbs on the windowsill | سبزی معطر لب پنجره کاشتن
-den Geschmack abrunden | to round off the flavour | مزه را کامل کردن
 etwas sparsam dosieren | to use something sparingly | چیزی را با احتیاط ریختن
 luftdicht verschließen | to seal airtight | دربسته و بدون هوا نگه داشتن
 Essig und Öl anrühren | to whisk up oil and vinegar | روغن و سرکه را هم زدن
-eine Zutat weglassen | to leave out an ingredient | یک ماده را حذف کردن
-Da fehlt noch das gewisse Etwas. | It lacks that certain something. | یک چیزی کم دارد که به آن جان بدهد.
-Da hat sich der Koch verliebt. | The cook must be in love, it's oversalted. | آشپز عاشق شده که این‌قدر شور کرده.
-Er gibt immer seinen Senf dazu. | He always has to have his say. | همیشه باید نظرش را بپراند.
-gepfefferte Preise | steep prices | قیمت‌های گزاف
-Sie hat Pfeffer im Hintern. | She's got ants in her pants. | یک جا بند نمی‌شود.
-Geh doch hin, wo der Pfeffer wächst! | Go and jump in a lake! | برو گمشو آن‌جا که عرب نی انداخت!
 Kein Salz in die Wunde streuen. | Don't rub salt into the wound. | نمک روی زخم نپاش.
 Mit Zimt und Zucker bin ich sofort dabei. | With cinnamon sugar, count me in. | پای دارچین و شکر که وسط باشد، پایه‌ام.
 Ohne Kurkuma schmeckt mein Eintopf nach nichts. | Without turmeric my stew tastes of nothing. | خورشم بدون زردچوبه مزه ندارد.
 Safran ist eines der teuersten Gewürze der Welt. | Saffron is one of the most expensive spices in the world. | زعفران از گران‌ترین ادویه‌های دنیاست.
 Ein kleiner Schuss Zitronensaft genügt. | A small dash of lemon juice is enough. | یک ذره آبلیمو کافی است.
-Hast du getrockneten Dill da? | Have you got any dried dill? | شوید خشک داری؟
 Die Nelke liegt noch ganz im Reis. | There's still a whole clove in the rice. | یک میخک درسته هنوز توی برنج است.
-Vorsicht mit dem Chili, der hat es in sich. | Careful with the chilli, it packs a punch. | با این فلفل احتیاط کن، خیلی آتشین است.
 Womit kann ich die Sahne ersetzen? | What can I use instead of cream? | به جای خامه چه بریزم؟
-Die Zutaten sollten möglichst frisch sein. | The ingredients should be as fresh as possible. | مواد تا حد امکان باید تازه باشند.
-Ich mache meine Gewürzmischung selbst. | I make my own spice blend. | ادویه‌ام را خودم قاطی می‌کنم.
-Knoblauch darf bei mir nie fehlen. | I can never do without garlic. | سیر نباید هیچ‌وقت از آشپزی‌ام کم باشد.
 Riecht es nicht herrlich nach Kardamom? | Doesn't it smell wonderful of cardamom? | بوی هل محشر نیست؟
-Steht Glutamat auf der Zutatenliste? | Is MSG on the ingredients list? | گلوتامات در فهرست مواد هست؟
-Jodiertes Salz beugt Kropfbildung vor. | Iodised salt helps prevent goitre. | نمک یددار از گواتر پیشگیری می‌کند.
-Eine gute Brühe braucht Zeit und Wurzelgemüse. | A good stock needs time and root vegetables. | آب گوشت خوب وقت و سبزی ریشه‌ای می‌خواهد.
-Wie heißt dieses Gewürz eigentlich? | What is this spice actually called? | اسم این ادویه چیست؟
 Lieber nachwürzen als gleich zu viel. | Better to add more later than too much at once. | بهتر است بعداً اضافه کنی تا از اول زیاد بریزی.

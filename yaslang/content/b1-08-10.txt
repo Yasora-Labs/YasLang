@@ -1,0 +1,14 @@
+# Gesundheit | Health
+## Krankenkasse | Health Insurance
+die Leistung | the benefit | خدمت تحت پوشش
+ein Formular ausfüllen | to fill in a form | فرم پر کردن
+Das kostet mich ein Vermögen. | That's costing me a fortune. | خرجش کلی برایم آب می‌خورد.
+Wie hoch ist der monatliche Beitrag? | How much is the monthly contribution? | حق بیمه‌ی ماهانه چقدر است؟
+Ist mein Kind automatisch mitversichert? | Is my child automatically covered? | فرزندم خودبه‌خود تحت پوشش است؟
+Wird diese Behandlung übernommen? | Is this treatment covered? | هزینه‌ی این درمان پوشش داده می‌شود؟
+Ich habe noch keine neue Karte bekommen. | I still haven't received a new card. | هنوز کارت جدیدم نرسیده.
+Ich habe meine Versichertenkarte verloren. | I've lost my insurance card. | کارت بیمه‌ام را گم کرده‌ام.
+Gilt der Schutz auch im Ausland? | Am I covered abroad as well? | پوشش بیمه در خارج از کشور هم اعتبار دارد؟
+Wann kann ich mit dem Geld rechnen? | When can I expect the money? | کی پول به دستم می‌رسد؟
+Haben Sie mein Schreiben erhalten? | Did you receive my letter? | نامه‌ام به دستتان رسیده؟
+Könnten Sie mich bitte zurückrufen? | Could you call me back, please? | می‌شود لطفاً با من تماس بگیرید؟

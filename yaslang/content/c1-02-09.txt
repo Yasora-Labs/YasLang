@@ -1,5 +1,12 @@
 # Umgangssprache | Colloquial Language
 ## Höflich und direkt | Polite and Direct
+die Zumutung | the imposition | توقع بیجا
+mit seiner Meinung nicht hinterm Berg halten | not to hold back your opinion | نظر خود را پنهان نکردن
+jemanden vor den Kopf stoßen | to offend someone by being abrupt | کسی را رنجاندن
+etwas durch die Blume sagen | to say something in a roundabout way | با کنایه و سربسته گفتن
+sich im Ton vergreifen | to strike the wrong tone | لحن نامناسب به کار بردن
+Dürfte ich Sie kurz stören? | Might I trouble you for a moment? | می‌شود یک لحظه مزاحمتان شوم؟
+Deutsche wirken auf viele sehr direkt. | Germans strike many people as very direct. | آلمانی‌ها به نظر خیلی‌ها بسیار رک‌اند.
 die Beschönigung | euphemism, sugar-coating | حسنِ تعبیر
 die Höflichkeitsfloskel | polite formula | تعارف
 taktvoll | tactful | باملاحظه
@@ -20,7 +27,6 @@ Ich möchte Ihnen nicht zu nahe treten. | I don't wish to overstep. | قصدِ �
 Kommen wir zur Sache. | Let's get to the point. | برویم سرِ اصلِ مطلب.
 Um es kurz zu machen: nein. | To cut a long story short: no. | خلاصه بگویم: نه.
 Das geht Sie nichts an. | That's none of your business. | به شما ربطی ندارد.
-Jetzt mal Klartext. | Let's be straight now. | حالا بی‌تعارف حرف بزنیم.
 Da muss ich leider passen, ich bin schon verplant. | Sorry, I'll have to decline, I'm already booked. | شرمنده، از قبل برنامه دارم.
 Wenn es keine allzu großen Umstände macht. | If it's not too much trouble. | اگر زحمتِ زیادی نیست.
 Du, das passt mir grad gar nicht. | Look, this really doesn't suit me right now. | ببین، الان اصلاً برایم جور نیست.

@@ -1,0 +1,16 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Aufenthalt & Visum | Residence & Visa
+die Botschaft | the embassy | سفارت
+das Konsulat | the consulate | کنسولگری
+Das ist nur eine Frage der Zeit. | It's only a matter of time. | فقط مسئله‌ی زمان است.
+Ab wann darf ich arbeiten? | From when am I allowed to work? | از کی اجازه‌ی کار دارم؟
+Wie lange ist das Visum gültig? | How long is the visa valid? | ویزا تا کی اعتبار دارد؟
+Ich habe einen Termin bei der Botschaft. | I have an appointment at the embassy. | در سفارت وقت دارم.
+Mein Antrag wird noch geprüft. | My application is still being reviewed. | درخواستم هنوز در حال بررسی است.
+Darf ich während der Bearbeitung ausreisen? | May I travel abroad while it's being processed? | تا وقتی در حال رسیدگی است می‌توانم خارج شوم؟
+Die Wartezeit beträgt mehrere Monate. | The waiting time is several months. | انتظار چند ماه طول می‌کشد.
+Mein Pass ist noch ein Jahr gültig. | My passport is valid for another year. | گذرنامه‌ام یک سال دیگر اعتبار دارد.
+Kann mein Partner nachkommen? | Can my partner join me later? | همسرم می‌تواند بعداً به من ملحق شود؟
+Sie müssen ein Sprachzertifikat vorlegen. | You have to present a language certificate. | باید مدرک زبان ارائه دهید.
+Der Termin wurde kurzfristig verschoben. | The appointment was postponed at short notice. | وقت ملاقات یک‌باره عقب افتاد.
+Ich warte seit Monaten auf eine Rückmeldung. | I've been waiting for a reply for months. | ماه‌هاست منتظر جوابم.

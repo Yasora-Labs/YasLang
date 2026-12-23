@@ -2,7 +2,6 @@
 ## Medizin & Pflege | Medicine & Nursing
 die Patientenverfügung | the advance directive | وصیت‌نامه‌ی پزشکی
 die Infusion | the drip | سرم تزریقی
-der Verband | the dressing | پانسمان
 die Bettlägerigkeit | being bedridden | زمین‌گیری
 der Pflegegrad | the care level | درجه‌ی نیاز به مراقبت
 die Rufbereitschaft | being on call | آنکالی
@@ -17,24 +16,27 @@ Wunden versorgen | to treat wounds | به زخم‌ها رسیدگی کردن
 Ich bin völlig auf dem Zahnfleisch. | I'm completely worn out. | از خستگی دارم از پا می‌افتم.
 Heute ist auf Station die Hölle los. | It's absolute chaos on the ward today. | امروز بخش قیامت است.
 Er ist noch nicht über den Berg. | He isn't out of the woods yet. | هنوز خطر از سرش نگذشته.
-Sie ist dem Tod von der Schippe gesprungen. | She had a brush with death and survived. | از دم مرگ برگشت.
 Mir schwirrt der Kopf. | My head is spinning. | از شلوغی سرم دارد می‌ترکد.
 Ich springe für die Kollegin ein. | I'm covering for my colleague. | به‌جای همکارم شیفت می‌ایستم.
-Wie fühlen Sie sich heute Morgen? | How are you feeling this morning? | امروز صبح حالتان چطور است؟
-Wo genau haben Sie Schmerzen? | Where exactly does it hurt? | دقیقاً کجایتان درد می‌کند؟
-Haben Sie Allergien gegen bestimmte Medikamente? | Are you allergic to any medication? | به داروی خاصی حساسیت دارید؟
 Bitte nüchtern zur Untersuchung erscheinen. | Please come to the examination on an empty stomach. | لطفاً ناشتا برای معاینه بیایید.
-Ich messe kurz Ihre Temperatur. | I'll just take your temperature. | یک لحظه تبتان را اندازه می‌گیرم.
-Drücken Sie den Knopf, wenn Sie Hilfe brauchen. | Press the button if you need help. | اگر کمک خواستید دکمه را بزنید.
-Der Arzt kommt gleich zu Ihnen. | The doctor will be with you shortly. | دکتر الان می‌آید پیشتان.
 Die Operation ist ohne Komplikationen verlaufen. | The operation went without complications. | عمل بدون مشکل انجام شد.
 Sie müssen nach dem Eingriff viel trinken. | You need to drink plenty after the procedure. | بعد از عمل باید زیاد مایعات بخورید.
-Ich helfe Ihnen beim Aufstehen. | I'll help you get up. | کمکتان می‌کنم بلند شوید.
 Bitte unterschreiben Sie die Einverständniserklärung. | Please sign the consent form. | لطفاً رضایت‌نامه را امضا کنید.
 Die Werte haben sich stabilisiert. | The readings have stabilised. | مقادیر پایدار شده.
 Wann hatten Sie zuletzt Stuhlgang? | When did you last have a bowel movement? | آخرین بار کی شکمتان کار کرد؟
 Das Pflegepersonal ist chronisch unterbesetzt. | The nursing staff are chronically short-handed. | کادر پرستاری همیشه کمبود نیرو دارد.
 Er braucht rund um die Uhr Betreuung. | He needs round-the-clock care. | شبانه‌روزی به مراقبت احتیاج دارد.
 Die Angehörigen wurden informiert. | The relatives have been informed. | به خانواده‌ی بیمار خبر داده شد.
-Ich habe diese Woche Nachtdienst. | I'm on nights this week. | این هفته شیفت شب دارم.
 Bitte tief einatmen und die Luft anhalten. | Please breathe in deeply and hold it. | لطفاً نفس عمیق بکشید و نگه دارید.
+die Bettpfanne | the bedpan | لگن بیمار
+das Wundliegen | the bedsore | زخم بستر
+einen Zugang legen | to insert an IV line | رگ گرفتن
+die Vitalzeichen kontrollieren | to check vital signs | علائم حیاتی را کنترل کردن
+jemanden nüchtern lassen | to keep someone nil by mouth | کسی را ناشتا نگه داشتن
+Der Patient ist bei der Aufnahme kreislaufstabil. | The patient is haemodynamically stable on admission. | بیمار هنگام پذیرش از نظر گردش خون پایدار است.
+Klingeln Sie, wenn Sie beim Aufstehen Hilfe brauchen. | Ring if you need help getting up. | اگر برای بلند شدن کمک خواستید زنگ بزنید.
+Wir behalten Sie zur Beobachtung über Nacht hier. | We'll keep you in overnight for observation. | امشب شما را تحت نظر نگه می‌داریم.
+Der Arzt hat ihn gestern krankgeschrieben. | The doctor signed him off sick yesterday. | دکتر دیروز برایش گواهی استعلاجی نوشت.
+der Blasenkatheter | the urinary catheter | سوند ادرار
+die Infusion anhängen | to set up a drip | سرم وصل کردن
+Fäden ziehen | to remove stitches | بخیه کشیدن

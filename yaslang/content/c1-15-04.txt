@@ -1,5 +1,6 @@
 # IT, KI & SAP | IT, AI & SAP
 ## Cloud & DevOps | Cloud & DevOps
+aus den Federn klingeln | to drag someone out of bed with a call | کسی را با زنگ از خواب بیدار کردن
 die Infrastruktur als Code | infrastructure as code | زیرساخت به‌صورت کد
 die Bereitstellungspipeline | deployment pipeline | خط لولهٔ استقرار
 die kontinuierliche Integration | continuous integration | یکپارچه‌سازی پیوسته
@@ -26,8 +27,6 @@ Die Rechnung ist diesen Monat explodiert. | The bill exploded this month. | صو
 Alles lässt sich per Skript wiederherstellen. | Everything can be restored via script. | همه‌چیز با اسکریپت قابل بازیابی است.
 Die Konfiguration ist von Hand verändert worden. | The configuration has been changed by hand. | پیکربندی دستی تغییر داده شده است.
 Das Ziel ist, ohne Unterbrechung auszuliefern. | The goal is to deploy without interruption. | هدف انتشار بدون وقفه است.
-Ein Alarm um drei Uhr nachts ist kein Spaß. | An alert at three in the morning is no fun. | هشدار ساعت سه بامداد شوخی نیست.
 Niemand soll die Schuld bekommen, wir suchen die Ursache. | No one gets blamed; we're looking for the cause. | دنبال مقصر نیستیم، دنبال علتیم.
 auf Knopfdruck | at the push of a button | با فشار یک دکمه
-rund um die Uhr | around the clock | شبانه‌روزی
 reibungslos über die Bühne gehen | to go off without a hitch | بی‌دردسر انجام شدن

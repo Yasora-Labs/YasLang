@@ -1,0 +1,6 @@
+# Natur, Zeit & Zahlen | Nature, Time & Numbers
+## Uhrzeit & Datum | Time & Date
+Wie spät ist es? | What time is it? | ساعت چند است؟
+Es ist Viertel vor acht. | It's a quarter to eight. | یک ربع به هشت است.
+Der Zug fährt um halb neun. | The train leaves at half past eight. | قطار ساعت هشت و نیم حرکت می‌کند.
+Heute ist der erste März. | Today is the first of March. | امروز اول مارس است.

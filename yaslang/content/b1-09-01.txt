@@ -1,0 +1,15 @@
+# Sport & Fitness | Sport & Fitness
+## Fußball | Football
+der Schiedsrichter | the referee | داور
+der Aufstieg | promotion | صعود به دسته‌ی بالاتر
+die Tabelle | the league table | جدول رده‌بندی
+in Führung gehen | to take the lead | جلو افتادن
+unentschieden spielen | to draw | مساوی کردن
+die Meisterschaft gewinnen | to win the championship | قهرمان شدن
+Ich spiele lieber im Mittelfeld. | I prefer playing in midfield. | ترجیح می‌دهم در خط میانی بازی کنم.
+Sie haben in der letzten Minute gewonnen. | They won in the last minute. | در دقیقه‌ی آخر بردند.
+Der Schiri hat das Foul nicht gesehen. | The ref didn't see the foul. | داور خطا را ندید.
+Unsere Mannschaft ist diese Saison in Topform. | Our team is in top form this season. | تیم ما این فصل در اوج آمادگی است.
+Der Trainer wurde nach der Niederlage entlassen. | The manager was sacked after the defeat. | سرمربی بعد از شکست اخراج شد.
+Uns fehlt noch ein Mann. | We're still one player short. | هنوز یک نفر کم داریم.
+Das Spiel wurde wegen des Unwetters abgesagt. | The match was called off because of the storm. | بازی به‌خاطر توفان لغو شد.

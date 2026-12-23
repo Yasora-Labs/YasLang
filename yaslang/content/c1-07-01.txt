@@ -1,0 +1,7 @@
+# Reisen & Verkehr | Travel & Transport
+## Wegbeschreibung | Directions
+der Anhaltspunkt | the reference point | نشانه‌ی راهنما
+die Gabelung | the fork in the road | دوراهی
+Ich bin völlig aufgeschmissen. | I'm completely stuck. | کاملاً درمانده شده‌ام.
+Er hat mich völlig in die Irre geschickt. | He sent me completely the wrong way. | من را دنبال نخود سیاه فرستاد.
+Ich habe ein miserables Orientierungsvermögen. | I have a terrible sense of direction. | جهت‌یابی‌ام افتضاح است.

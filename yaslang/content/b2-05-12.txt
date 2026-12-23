@@ -1,52 +1,21 @@
 # Essen & Kochen | Food & Cooking
 ## Getränke | Drinks
-das Leitungswasser | the tap water | آب لوله‌کشی
-das Mineralwasser | the mineral water | آب معدنی
-das Sprudelwasser | the sparkling water | آب گازدار
 das stille Wasser | the still water | آب بدون گاز
-der Fruchtsaft | the fruit juice | آب‌میوه
 der Direktsaft | the not-from-concentrate juice | آب‌میوهٔ طبیعی بدون کنسانتره
-der Nektar | the fruit nectar | نکتار میوه
-die Limonade | the lemonade | لیموناد
-der Eistee | the iced tea | چای سرد
-der Kräutertee | the herbal tea | دمنوش گیاهی
 der Pfefferminztee | the peppermint tea | دمنوش نعناع
 der Schwarztee | the black tea | چای سیاه
 den Tee ziehen lassen | to let the tea brew | گذاشتن تا چای دم بکشد
 Wasser aufsetzen | to put the kettle on | کتری را گذاشتن
-eine Orange auspressen | to squeeze an orange | آب پرتقال گرفتن
 Saft mit Wasser verdünnen | to dilute juice with water | آب‌میوه را با آب رقیق کردن
 ein Getränk kalt stellen | to chill a drink | نوشیدنی را خنک کردن
 Gläser nachfüllen | to top up the glasses | لیوان‌ها را دوباره پر کردن
 in kleinen Schlucken trinken | to sip | جرعه‌جرعه نوشیدن
-in einem Zug austrinken | to down it in one | یک‌نفس سر کشیدن
 den Durst löschen | to quench one's thirst | تشنگی را رفع کردن
 sich verschlucken | to choke on a drink | آب در گلو پریدن
-etwas verschütten | to spill something | چیزی را ریختن
 Tee mit Kandiszucker süßen | to sweeten tea with rock sugar | چای را با نبات شیرین کردن
-den Wein dekantieren | to decant the wine | شراب را در تنگ ریختن
-Ich sterbe vor Durst. | I'm dying of thirst. | دارم از تشنگی هلاک می‌شوم.
 Die Cola ist schon abgestanden. | The cola's gone flat. | کولا گازش پریده.
 Darauf trinken wir! | We'll drink to that! | به افتخارش می‌نوشیم!
-Er säuft wie ein Loch. | He drinks like a fish. | مثل اسفنج می‌خورد.
 Abwarten und Tee trinken. | Let's wait and see. | صبر کنیم ببینیم چه می‌شود.
-Das ist nur ein Tropfen auf den heißen Stein. | It's only a drop in the ocean. | قطره‌ای در برابر دریاست.
-Ich hole uns schnell was zu trinken. | I'll quickly get us something to drink. | سریع یک نوشیدنی برایمان می‌آورم.
-Was darf ich dir anbieten? | What can I offer you? | چی برایت بیاورم بنوشی؟
-Mit oder ohne Kohlensäure? | Sparkling or still? | گازدار باشد یا بدون گاز؟
-Möchtest du Eis dazu? | Would you like ice with that? | یخ هم می‌خواهی؟
-Soll ich dir noch nachschenken? | Shall I top you up? | برایت باز هم بریزم؟
-Danke, ich habe noch. | No thanks, I've still got some. | ممنون، هنوز دارم.
-Der Tee ist viel zu dunkel. | The tea is far too strong. | چای خیلی پررنگ است.
-Wasser aus dem Hahn ist hier trinkbar. | The tap water here is safe to drink. | آب لولهٔ اینجا قابل شرب است.
-Auf diese Flasche gibt es 25 Cent Pfand. | There's a 25-cent deposit on this bottle. | این بطری ۲۵ سنت ودیعه دارد.
-Nach dem Sport muss ich viel trinken. | I need to drink a lot after exercise. | بعد از ورزش باید زیاد آب بخورم.
 Koffein nach vier Uhr raubt mir den Schlaf. | Caffeine after four keeps me awake. | کافئین بعد از ساعت چهار خوابم را می‌پراند.
-Kein Alkohol am Steuer! | Don't drink and drive! | پشت فرمان الکل ممنوع!
 Alkoholische Getränke gibt es erst ab 16 oder 18. | Alcohol is only sold to people over 16 or 18. | نوشیدنی الکلی فقط به افراد بالای ۱۶ یا ۱۸ سال فروخته می‌شود.
-Selbstgemachte Limonade schmeckt viel besser. | Home-made lemonade tastes much better. | لیموناد خانگی خیلی خوشمزه‌تر است.
-Ein heißer Kakao tut bei Kälte gut. | A hot cocoa is nice when it's cold. | در سرما یک کاکائوی داغ می‌چسبد.
-Bring bitte zwei Kisten Wasser vom Getränkemarkt mit. | Please bring two crates of water from the drinks store. | لطفاً دو جعبه آب از فروشگاه نوشیدنی بیاور.
-Die Kanne ist leer, ich koche neuen Tee. | The pot's empty, I'll make more tea. | قوری خالی است، دوباره چای دم می‌کنم.
 eisgekühlt servieren | to serve ice-cold | تگری سرو کردن
-Trink aus, wir müssen los. | Drink up, we've got to go. | سر بکش، باید برویم.

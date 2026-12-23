@@ -1,51 +1,27 @@
 # Umgangssprache | Colloquial Language
 ## Überraschung, Ärger, Freude | Surprise, Anger, Joy
-die Überraschung | the surprise | غافلگیری
-die Verblüffung | amazement | بهت
 das Staunen | astonishment | حیرت
 der Ärger | the annoyance | ناراحتی و دلخوری
-die Wut | rage | خشم
 der Frust | frustration | کلافگی
 der Zorn | wrath | غضب
-die Empörung | indignation | برآشفتگی
 die Vorfreude | anticipation | ذوق پیشاپیش
 die Begeisterung | enthusiasm | شور و شوق
-der Jubel | cheering | هلهله
-das Glücksgefühl | the feeling of happiness | احساس خوشبختی
-vor Freude strahlen | to beam with joy | از شادی برق زدن
-vor Wut kochen | to seethe with rage | از عصبانیت جوش آوردن
-aus der Haut fahren | to hit the roof | از کوره در رفتن
 seinen Augen nicht trauen | not to believe your eyes | به چشم خود باور نکردن
-große Augen machen | to stare wide-eyed | چشم‌های کسی گرد شدن
-jemanden zur Weißglut bringen | to drive someone mad with anger | خون کسی را به جوش آوردن
 Luftsprünge machen | to jump for joy | از خوشحالی بالا و پایین پریدن
 außer sich vor Freude sein | to be beside yourself with joy | از خوشحالی سر از پا نشناختن
-sich tierisch freuen | to be over the moon | حسابی ذوق کردن
-jemandem den Tag versüßen | to make someone's day | روز کسی را شیرین کردن
-seinem Ärger Luft machen | to vent your anger | دق دلی خالی کردن
-sich schwarz ärgern | to be livid | از حرص کبود شدن
 jemandem die Laune verderben | to spoil someone's mood | حال کسی را گرفتن
 Das gibt's doch nicht! | That can't be true! | مگر می‌شود!
-Wahnsinn! | Incredible! | معرکه است!
-Du machst Witze! | You're kidding! | شوخی می‌کنی!
 Das haut mich um. | That blows me away. | دود از کله‌ام بلند شد.
 Sag bloß! | You don't say! | نه بابا!
-Was für eine Überraschung! | What a surprise! | عجب غافلگیری!
 Jetzt reicht's mir aber! | I've had enough! | دیگر بس است!
 Ich platze gleich! | I'm about to explode! | الان است که بترکم!
-Das darf doch nicht wahr sein! | Oh, for heaven's sake! | آخر این چه وضعی است!
 Was fällt dir eigentlich ein? | How dare you? | به چه حقی؟
 Das regt mich tierisch auf. | That winds me up no end. | این خیلی حرصم را درمی‌آورد.
-Er ist auf hundertachtzig. | He's hopping mad. | خون خونش را می‌خورد.
 Hurra, wir haben's geschafft! | Hooray, we did it! | هورا، موفق شدیم!
 Besser geht's nicht! | It doesn't get any better! | از این بهتر نمی‌شود!
-Ich könnte die ganze Welt umarmen. | I could hug the whole world. | دلم می‌خواهد همه‌ی دنیا را بغل کنم.
-Ich kann's kaum erwarten! | I can't wait! | دل تو دلم نیست!
-Gott sei Dank! | Thank God! | خدا را شکر!
-Glück gehabt! | That was lucky! | شانس آوردیم!
 Mir sind vor Rührung die Tränen gekommen. | I was moved to tears. | از شدت احساس اشکم درآمد.
 Er ist gleich beleidigt. | He takes offence at once. | زود بهش برمی‌خورد.
-Welche Laus ist dir über die Leber gelaufen? | What's eating you? | چرا سگرمه‌هایت توی هم است؟
 Ich habe mich zu Tode erschrocken. | I was scared to death. | زهره‌ترک شدم.
 Sie hat vor Freude geschrien. | She screamed with joy. | از خوشحالی جیغ کشید.
 Das ist ja nicht zu fassen! | It beggars belief! | واقعاً باورنکردنی است!
+Wer hätte das gedacht! | Who would have thought it! | کی فکرش را می‌کرد!

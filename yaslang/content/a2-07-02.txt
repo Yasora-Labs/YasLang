@@ -1,0 +1,7 @@
+# Reisen & Verkehr | Travel & Transport
+## Bus & Bahn | Bus & Train
+der Fahrplan | the timetable | برنامه‌ی حرکت
+die Verspätung | the delay | تأخیر
+das Gleis | the platform | سکو
+Von welchem Gleis fährt der Zug nach Hamburg? | Which platform does the Hamburg train leave from? | قطار هامبورگ از کدام سکو حرکت می‌کند؟
+Die Fahrkarten, bitte! | Tickets, please! | بلیت‌ها، لطفاً!

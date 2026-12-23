@@ -1,5 +1,6 @@
 # Lernen & Wissenschaft | Study & Science
 ## Forschung & Fachtexte | Research & Academic Writing
+Korrelation bedeutet noch lange nicht Kausalität. | Correlation is far from meaning causation. | همبستگی به هیچ وجه به معنی علیت نیست.
 die Fragestellung | research question | پرسش پژوهش
 die Stichhaltigkeit | soundness of an argument | استحکام استدلال
 die Nachvollziehbarkeit | comprehensibility of reasoning | قابل‌پیگیری بودن

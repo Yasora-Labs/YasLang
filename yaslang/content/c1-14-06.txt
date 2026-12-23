@@ -1,5 +1,6 @@
 # Programmieren | Programming
 ## C & C++ | C & C++
+sich selbst ins Knie schießen | to shoot yourself in the foot | تیشه به ریشه‌ی خود زدن
 die dynamische Speicherreservierung | dynamic memory allocation | تخصیص پویای حافظه
 der Heap | heap | حافظهٔ هیپ
 das undefinierte Verhalten | undefined behaviour | رفتار تعریف‌نشده

@@ -1,5 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Energie & Elektrotechnik | Energy & Electrical
+Bei uns gehen die Lichter aus. | We're going under. | کارمان دارد تمام می‌شود.
 die Energiewende | energy transition | گذار انرژی
 die Grundlast | base load | بار پایه
 die Spitzenlast | peak load | بار اوج
@@ -24,7 +25,5 @@ Die Anlage deckt den Eigenbedarf weitgehend. | The system largely covers own con
 Vor Arbeiten an der Leitung muss der Strom abgeschaltet werden. | The power must be switched off before working on the line. | پیش از کار روی خط باید برق قطع شود.
 Bei Flaute und Dunkelheit springen Reservekraftwerke ein. | When there is no wind or sun, backup plants step in. | در نبود باد و آفتاب، نیروگاه‌های ذخیره وارد می‌شوند.
 Der Elektriker hat die Verkabelung fachgerecht erneuert. | The electrician replaced the wiring to professional standards. | برق‌کار سیم‌کشی را اصولی نو کرد.
-Die Stromrechnung ist durch die Decke gegangen. | The electricity bill has gone through the roof. | قبض برق سر به فلک کشیده است.
 Die Netzbetreiber kommen mit dem Ausbau nicht hinterher. | Grid operators can't keep up with expansion. | گردانندگان شبکه از توسعه عقب مانده‌اند.
-Das Gerät zieht im Standby unnötig Strom. | The device draws power unnecessarily on standby. | این دستگاه در حالت آماده‌به‌کار بی‌دلیل برق می‌کشد.
 auf dem Trockenen sitzen | to be left high and dry | دست‌خالی ماندن

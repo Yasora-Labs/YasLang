@@ -1,0 +1,12 @@
+# Behörden, Geld & Recht | Offices, Money & Law
+## Steuern | Taxes
+die Steuererklärung | the tax return | اظهارنامه‌ی مالیاتی
+Belege sammeln | to collect receipts | فاکتورها را جمع کردن
+netto übrig haben | to have left after deductions | خالص دستش ماندن
+Bis wann muss ich die Erklärung abgeben? | By when do I have to file the return? | تا کی باید اظهارنامه را بدهم؟
+Ich muss dieses Jahr nachzahlen. | I have to pay extra this year. | امسال باید مبلغی اضافه بپردازم.
+Die Steuern sollen nächstes Jahr sinken. | Taxes are supposed to fall next year. | قرار است سال بعد مالیات‌ها کم شود.
+Ich habe die Quittungen nicht mehr. | I no longer have the receipts. | دیگر قبض‌ها را ندارم.
+Wie viel Erstattung kann ich erwarten? | How much of a refund can I expect? | چقدر پس می‌گیرم؟
+Die Software führt dich Schritt für Schritt durch. | The software guides you through step by step. | نرم‌افزار قدم‌به‌قدم راهنمایی‌ات می‌کند.
+Darüber hätte man mich informieren müssen. | I should have been told about that. | باید این را به من اطلاع می‌دادند.

@@ -1,5 +1,6 @@
 # Programmieren | Programming
 ## Testen & Qualität | Testing & Quality
+auf Biegen und Brechen | by hook or by crook | به هر قیمتی
 der Komponententest | unit test | آزمون واحد
 der Systemtest | system test | آزمون سیستم
 die Attrappe (Mock) | mock object | شیء ساختگی
@@ -27,6 +28,5 @@ Qualität darf nicht dem Zeitdruck geopfert werden. | Quality mustn't be sacrifi
 Wir sollten das vor dem Release noch einmal durchspielen. | We should run through it once more before the release. | باید پیش از انتشار یک‌بار دیگر تمرینش کنیم.
 Ein guter Test prüft genau eine Sache. | A good test checks exactly one thing. | آزمون خوب دقیقاً یک چیز را می‌سنجد.
 Vorsicht ist besser als Nachsicht. | Better safe than sorry. | احتیاط شرط عقل است.
-bei genauerem Hinsehen | on closer inspection | با نگاه دقیق‌تر
 nichts dem Zufall überlassen | to leave nothing to chance | هیچ‌چیز را به بخت نسپردن
 hieb- und stichfest sein | to be watertight | مو لای درزش نرفتن

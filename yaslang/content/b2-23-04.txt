@@ -1,52 +1,29 @@
 # Dinge & Gegenstände | Everyday Objects
-## Schreibwaren & Büromaterial | Stationery & Office Supplies
-der Kugelschreiber | the ballpoint pen | خودکار
-der Textmarker | the highlighter | ماژیک هایلایت
-der Radiergummi | the rubber | پاک‌کن
-der Anspitzer | the pencil sharpener | تراش
-der Locher | the hole punch | پانچ
-der Tacker | the stapler | منگنه
-die Büroklammer | the paper clip | گیره‌ی کاغذ
-der Ordner | the ring binder | زونکن
-die Klarsichthülle | the plastic sleeve | کاور پلاستیکی
-der Klebezettel | the sticky note | کاغذ یادداشت چسب‌دار
-der Umschlag | the envelope | پاکت نامه
-das Geodreieck | the set square | گونیا
-Unterlagen abheften | to file documents | مدارک را بایگانی کردن
-ein Blatt lochen | to punch holes in a sheet | برگه را پانچ کردن
-Seiten zusammentackern | to staple pages together | برگه‌ها را منگنه کردن
-den Bleistift spitzen | to sharpen the pencil | مداد را تراشیدن
-etwas unterstreichen | to underline something | زیر چیزی خط کشیدن
-etwas durchstreichen | to cross something out | روی چیزی خط زدن
-sich Notizen machen | to take notes | یادداشت برداشتن
-einen Umschlag zukleben | to seal an envelope | در پاکت را چسباندن
-etwas doppelseitig ausdrucken | to print something double-sided | چیزی را پشت‌ورو چاپ کردن
-die Druckerpatrone austauschen | to replace the ink cartridge | کارتریج چاپگر را عوض کردن
-Büromaterial nachbestellen | to reorder office supplies | دوباره لوازم اداری سفارش دادن
-die Kappe wieder aufsetzen | to put the cap back on | سر خودکار را دوباره گذاشتن
-etwas mit Tesafilm befestigen | to fix something with sticky tape | چیزی را با چسب نواری چسباندن
-Papierkram erledigen | to get the paperwork done | کاغذبازی‌ها را انجام دادن
-etwas zu Papier bringen | to put something down on paper | چیزی را روی کاغذ آوردن
-die Akte schließen | to close the case for good | پرونده را بستن
-ein unbeschriebenes Blatt | an unknown quantity | آدم ناشناخته و بی‌سابقه
-Das kannst du dir hinter die Ohren schreiben. | You'd better remember that. | این را آویزه‌ی گوشت کن.
-Hast du mal was zum Schreiben? | Have you got something to write with? | چیزی برای نوشتن داری؟
-Der Kuli schreibt nicht mehr. | The biro has run out. | خودکار دیگر نمی‌نویسد.
-Im Drucker ist ein Papierstau. | The printer has a paper jam. | کاغذ در چاپگر گیر کرده.
-Wo ist denn die Schere geblieben? | Where have the scissors got to? | قیچی کجا رفت؟
-Kann ich mir deinen Klebestift ausleihen? | Can I borrow your glue stick? | می‌توانم چسب ماتیکی‌ات را قرض بگیرم؟
-Die Heftklammern sind alle. | We've run out of staples. | سوزن منگنه تمام شده.
-Bitte unterschreiben Sie hier mit blauer Tinte. | Please sign here in blue ink. | لطفاً اینجا با جوهر آبی امضا کنید.
-Ich habe den Termin im Kalender rot markiert. | I've marked the date in red in my diary. | تاریخ را در تقویم با قرمز علامت زده‌ام.
-Schreib das lieber auf, sonst vergisst du es. | Better write it down or you'll forget. | بهتر است بنویسی‌اش، وگرنه یادت می‌رود.
-Die Ablage auf meinem Schreibtisch quillt über. | The tray on my desk is overflowing. | سبد مدارک روی میزم سرریز کرده.
-Bring mir bitte einen Block Kästchenpapier mit. | Please bring me a pad of squared paper. | لطفاً یک دسته کاغذ شطرنجی برایم بیاور.
-Der Marker drückt auf die Rückseite durch. | The marker bleeds through to the other side. | ماژیک به پشت کاغذ پس می‌دهد.
-Haben Sie auch liniertes Papier? | Do you have lined paper too? | کاغذ خط‌دار هم دارید؟
-Vergiss nicht, die Briefmarke draufzukleben. | Don't forget to stick the stamp on. | یادت نرود تمبر بچسبانی.
-das Lineal | the ruler | خط‌کش
-der Zirkel | the pair of compasses | پرگار
-die Mappe | the folder | پوشه
-der Füller | the fountain pen | خودنویس
-der Terminplaner | the planner | سررسید
-Ein paar Seiten sind aus dem Heft gefallen. | A few pages have come out of the exercise book. | چند صفحه از دفتر جدا شده.
+## Persönliche Gegenstände | Personal Belongings
+das Brillenetui | the glasses case | جاعینکی
+das Erbstück | the heirloom | یادگار خانوادگی
+etwas in der Bahn liegen lassen | to leave something behind on the train | چیزی را در قطار جا گذاشتن
+die Taschen durchsuchen | to search your pockets | جیب‌ها را گشتن
+etwas bei sich tragen | to carry something on you | چیزی را همراه خود داشتن
+eine Verlustanzeige aufgeben | to report something as lost | گم شدن چیزی را گزارش دادن
+sich beim Fundbüro melden | to contact the lost property office | به دفتر اشیای گمشده مراجعه کردن
+den Schmuck ablegen | to take off your jewellery | زیورآلات را درآوردن
+auf sein Gepäck aufpassen | to keep an eye on your luggage | مواظب چمدان خود بودن
+etwas als Andenken aufbewahren | to keep something as a memento | چیزی را یادگاری نگه داشتن
+jemandem etwas leihweise überlassen | to let someone have something on loan | چیزی را امانت به کسی سپردن
+etwas griffbereit haben | to have something to hand | چیزی را دم دست داشتن
+etwas wie seinen Augapfel hüten | to guard something with your life | مثل تخم چشم از چیزی مراقبت کردن
+sein Hab und Gut | all your worldly goods | دار و ندار
+mit Sack und Pack | with bag and baggage | با تمام بار و بندیل
+tief in die Tasche greifen | to dig deep into your pocket | سر کیسه را شل کردن
+etwas an den Nagel hängen | to give something up for good | چیزی را بوسیدن و کنار گذاشتن
+wie vom Erdboden verschluckt | as if it had vanished into thin air | انگار آب شده رفته توی زمین
+in fremden Sachen wühlen | to rummage through other people's things | در وسایل دیگران فضولی کردن
+Hat jemand einen schwarzen Rucksack abgegeben? | Has anyone handed in a black rucksack? | کسی کوله‌ی مشکی تحویل داده؟
+Die Uhr hat mir mein Großvater vererbt. | My grandfather left me the watch. | این ساعت از پدربزرگم به من رسیده.
+Ich hänge sehr an diesem alten Ring. | I'm very attached to this old ring. | به این انگشتر قدیمی خیلی دلبستگی دارم.
+Der Finder hat die Geldbörse samt Inhalt zurückgegeben. | The finder returned the wallet with everything in it. | کسی که پیدایش کرده بود کیف را با همه‌ی محتویاتش پس داد.
+der Stoffbeutel | the tote bag | ساک پارچه‌ای
+der Taschenschirm | the folding umbrella | چتر تاشو
+die Powerbank | the power bank | پاوربانک
+etwas im Fundbüro abgeben | to hand something in to lost property | چیزی را به دفتر اشیای گمشده تحویل دادن

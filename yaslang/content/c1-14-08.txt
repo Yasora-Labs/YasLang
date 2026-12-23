@@ -19,7 +19,6 @@ Die App wurde wegen eines Richtlinienverstoßes abgelehnt. | The app was rejecte
 Die Oberfläche darf nur vom Hauptthread aus verändert werden. | The UI may only be changed from the main thread. | رابط فقط باید از رشتهٔ اصلی تغییر کند.
 Ein erzwungenes Entpacken lässt die App abstürzen. | A forced unwrap makes the app crash. | باز کردن اجباری برنامه را از کار می‌اندازد.
 Die Animation läuft auf älteren Geräten stockend. | The animation stutters on older devices. | انیمیشن روی دستگاه‌های قدیمی گیر می‌کند.
-Die neue Version unterstützt den Dunkelmodus. | The new version supports dark mode. | نسخهٔ جدید از حالت تاریک پشتیبانی می‌کند.
 Wir legen großen Wert auf eine intuitive Bedienung. | We place great value on intuitive operation. | ما به استفادهٔ آسان و شهودی اهمیت زیادی می‌دهیم.
 Der Akku wird durch die Ortung stark belastet. | Location tracking drains the battery heavily. | موقعیت‌یابی باتری را شدید مصرف می‌کند.
 Nutzer verzeihen keine langen Ladezeiten. | Users don't forgive long loading times. | کاربران زمان بارگذاری طولانی را نمی‌بخشند.

@@ -1,0 +1,9 @@
+# Lernen & Wissenschaft | Study & Science
+## Mathematik | Mathematics
+der Durchschnitt | the average | میانگین
+zwei Zahlen addieren | to add two numbers | دو عدد را جمع کردن
+mit drei multiplizieren | to multiply by three | در سه ضرب کردن
+durch vier teilen | to divide by four | بر چهار تقسیم کردن
+im Kopf rechnen | to do mental arithmetic | ذهنی حساب کردن
+Zwölf geteilt durch drei ergibt vier. | Twelve divided by three makes four. | دوازده تقسیم بر سه می‌شود چهار.
+Durch null darf man nicht teilen. | You can't divide by zero. | تقسیم بر صفر مجاز نیست.

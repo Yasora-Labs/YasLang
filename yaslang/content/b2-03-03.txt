@@ -2,51 +2,28 @@
 ## Aussehen | Appearance
 die Statur | build | هیکل
 die Körperhaltung | posture | طرز ایستادن و نشستن
-die Gesichtszüge | facial features | اجزای صورت
-der Teint | complexion | رنگ‌ورخ
 die Sommersprosse | freckle | کک‌ومک
 das Grübchen | dimple | چال گونه
 die Falte | wrinkle | چروک
 die Narbe | scar | جای زخم
 das Muttermal | birthmark | خال مادرزادی
-die Augenbraue | eyebrow | ابرو
 die Wimper | eyelash | مژه
-das Kinn | chin | چانه
 von kräftiger Statur sein | to be heavily built | هیکل درشتی داشتن
-eine schlanke Figur haben | to have a slim figure | اندام باریک داشتن
 graue Schläfen bekommen | to go grey at the temples | شقیقه‌ها سفید شدن
-sich die Haare färben | to dye your hair | موها را رنگ کردن
 sich die Spitzen schneiden lassen | to get a trim | نوک موها را کوتاه کردن
 sich schick machen | to get dressed up | شیک کردن
 Wert auf sein Äußeres legen | to care about your appearance | به سر و وضع خود اهمیت دادن
 einen gepflegten Eindruck machen | to look well groomed | مرتب و آراسته به نظر رسیدن
-jemandem wie aus dem Gesicht geschnitten sein | to be the spitting image of someone | مثل سیبی که از وسط نصف کرده باشند بودن
 nach jemandem kommen | to take after someone | به کسی رفتن
 in die Höhe schießen | to shoot up | قد کشیدن
 an Gewicht zulegen | to put on weight | وزن اضافه کردن
 sichtlich abnehmen | to lose weight visibly | به‌وضوح لاغر شدن
-blass um die Nase werden | to turn pale | رنگ از رو پریدن
-Sie sieht blendend aus. | She looks fantastic. | فوق‌العاده سرحال و زیبا به نظر می‌رسد.
 Er ist nur noch Haut und Knochen. | He's nothing but skin and bones. | فقط پوست و استخوان شده.
 Er sieht aus, als hätte er in den Klamotten geschlafen. | He looks as if he's slept in his clothes. | انگار با همین لباس‌ها خوابیده.
-Er hat sich in Schale geworfen. | He's put on his glad rags. | حسابی تیپ زده.
-Du siehst ganz schön mitgenommen aus. | You look rather worn out. | خیلی درب‌وداغان به نظر می‌رسی.
-Sie ist eine Bohnenstange. | She's a beanpole. | مثل نردبان دراز و لاغر است.
 Er schiebt einen ordentlichen Bierbauch vor sich her. | He's carrying quite a beer belly. | شکم آبجویی حسابی‌ای دارد.
-Mit dem Schnitt siehst du zehn Jahre jünger aus. | That cut makes you look ten years younger. | با این مدل مو ده سال جوان‌تر شده‌ای.
-Wie sieht die Person aus, die du suchst? | What does the person you're looking for look like? | کسی که دنبالش می‌گردی چه شکلی است؟
-Sie trug eine auffällige gelbe Jacke. | She was wearing a striking yellow jacket. | کاپشن زرد چشمگیری پوشیده بود.
 Sein linker Unterarm ist tätowiert. | His left forearm is tattooed. | ساعد چپش خالکوبی دارد.
 Die Ähnlichkeit zwischen den Brüdern ist verblüffend. | The likeness between the brothers is astonishing. | شباهت دو برادر حیرت‌آور است.
 Er sieht älter aus, als er auf den Fotos wirkte. | He looks older than he did in the photos. | از آنچه در عکس‌ها بود مسن‌تر به نظر می‌آید.
-Die Farbe steht dir ausgezeichnet. | That colour really suits you. | این رنگ خیلی بهت می‌آید.
 Auf das Äußere allein kommt es nicht an. | Looks aren't everything. | همه‌چیز به ظاهر نیست.
-Du hast dir einen Bart wachsen lassen! | You've grown a beard! | ریش گذاشته‌ای!
 Meine Haare stehen heute in alle Richtungen ab. | My hair is sticking out all over the place today. | موهایم امروز هر کدام به یک طرف سیخ شده.
 Er humpelt leicht seit dem Unfall. | He's had a slight limp since the accident. | از وقتی تصادف کرده کمی می‌لنگد.
-Auf dem Ausweisfoto erkennt man mich kaum. | You can hardly recognise me in my ID photo. | در عکس کارت شناسایی‌ام به‌سختی می‌شود مرا شناخت.
-Sie ist ungeschminkt genauso hübsch. | She's just as pretty without make-up. | بدون آرایش هم همین‌قدر زیباست.
-Zieh etwas an, in dem du dich wohlfühlst. | Wear something you feel comfortable in. | چیزی بپوش که تویش راحت باشی.
-Er hat sich ganz schön verändert. | He's changed quite a bit. | خیلی عوض شده است.
-Sie ist einen Kopf größer als ich. | She's a head taller than me. | یک سر و گردن از من بلندتر است.
-Trägst du neuerdings Kontaktlinsen? | Have you started wearing contact lenses? | تازگی‌ها لنز می‌گذاری؟

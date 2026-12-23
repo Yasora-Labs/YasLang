@@ -1,5 +1,6 @@
 # Programmieren | Programming
 ## Java & Kotlin | Java & Kotlin
+mit Kanonen auf Spatzen schießen | to use a sledgehammer to crack a nut | برای کار کوچک لشکرکشی کردن
 die abstrakte Klasse | abstract class | کلاس انتزاعی
 die Überladung | overloading | سربارگذاری متد
 die Überschreibung | overriding | بازنویسی متد
@@ -23,7 +24,6 @@ die Vererbungstiefe begrenzen | to limit inheritance depth | عمق وراثت �
 Die Anwendung verbraucht mit der Zeit immer mehr Arbeitsspeicher. | The application uses more and more memory over time. | برنامه به‌مرور حافظهٔ بیشتری مصرف می‌کند.
 Kotlin lässt sich problemlos mit Java mischen. | Kotlin can be mixed with Java without trouble. | می‌شود کاتلین و جاوا را بی‌دردسر کنار هم به کار برد.
 Komposition ist oft besser als Vererbung. | Composition is often better than inheritance. | ترکیب اغلب بهتر از وراثت است.
-Der Server stürzt unter hoher Last ab. | The server crashes under heavy load. | سرور زیر بار سنگین از کار می‌افتد.
 Die Warnung darf man nicht einfach unterdrücken. | You mustn't simply suppress the warning. | نباید هشدار را صرفاً خاموش کرد.
 Der Compiler meckert, weil der Typ nicht passt. | The compiler complains because the type doesn't fit. | کامپایلر غر می‌زند چون نوع جور درنمی‌آید.
 Das ist viel Boilerplate für wenig Nutzen. | That's a lot of boilerplate for little benefit. | این کلی کد تکراری برای فایدهٔ ناچیز است.

@@ -1,6 +1,26 @@
 # Umgangssprache | Colloquial Language
 ## Redewendungen | Idioms
-die Katze aus dem Sack lassen | to let the cat out of the bag | بند را آب دادن و راز را لو دادن
+das fünfte Rad am Wagen | the fifth wheel | آدم اضافی و مزاحم
+die Gretchenfrage | the crucial question | سؤال اصلی و سرنوشت‌ساز
+der Zankapfel | the bone of contention | مایه‌ی دعوا
+das Luftschloss | the castle in the air | خیال خام
+auf dem Schlauch stehen | to be slow on the uptake | دوزاری کسی نیفتادن
+blau machen | to skive off work | سر کار نرفتن و پیچاندن
+Tomaten auf den Augen haben | to fail to see the obvious | چشم داشتن و ندیدن
+unter die Räder kommen | to go to the dogs | زیر دست و پا له شدن
+reinen Tisch machen | to clear the air once and for all | تکلیف را یک‌سره کردن
+den Löffel abgeben | to kick the bucket | ریق رحمت را سر کشیدن
+alles auf eine Karte setzen | to stake everything on one card | همه‌ی تخم‌مرغ‌ها را در یک سبد گذاشتن
+ins kalte Wasser springen | to jump in at the deep end | دل به دریا زدن
+Schnee von gestern sein | to be old news | کهنه و تمام‌شده بودن
+etwas in den Sand setzen | to make a mess of something | چیزی را خراب کردن
+aus allen Wolken fallen | to be completely taken aback | جا خوردن و مات ماندن
+Da liegt der Hund begraben. | That's the crux of the matter. | گیر کار همین‌جاست.
+Das schlägt dem Fass den Boden aus. | That's the last straw. | این دیگر آخرش است.
+Ich fühle mich wie gerädert. | I feel completely wrecked. | انگار کتک خورده‌ام.
+Das ist doch kalter Kaffee. | That's stale news. | این که خبر سوخته است.
+Lass die Kirche im Dorf. | Don't get carried away. | دیگر شورش را درنیاور.
+Der hat Dreck am Stecken. | He's got skeletons in the closet. | ریگی به کفش دارد.
 in den sauren Apfel beißen | to bite the bullet | به ناچار تن به کارِ ناخوشایند دادن
 über seinen Schatten springen | to overcome one's own inhibitions | بر تردیدِ درونیِ خود غلبه کردن
 Wind von etwas bekommen | to get wind of something | از چیزی بو بردن

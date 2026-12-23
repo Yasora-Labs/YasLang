@@ -3,7 +3,6 @@
 der Rückschlag | the setback | ناکامی
 die Herausforderung | the challenge | چالش
 die Vorgehensweise | the approach | شیوهٔ عمل
-der Zielkonflikt | the conflict of objectives | تعارض هدف‌ها
 die Fehlerquelle | the source of error | منشأ خطا
 die Konfliktfähigkeit | the ability to handle conflict | توانایی مدیریت اختلاف
 der Lerneffekt | the lesson learned | درس‌آموخته
@@ -23,16 +22,10 @@ eine Lösung erarbeiten | to work out a solution | راه‌حلی تدوین ک
 einen Termin retten | to save a deadline | مهلت را از دست‌رفتن نجات دادن
 sich in jemanden hineinversetzen | to put yourself in someone's shoes | خود را جای کسی گذاشتن
 die Nerven verlieren | to lose your nerve | کنترل اعصاب را از دست دادن
-Die Kuh ist vom Eis. | The crisis is over. | خطر رفع شد.
-den Karren aus dem Dreck ziehen | to sort out the mess | گرهِ کارِ خراب‌شده را باز کردن
-jemandem den schwarzen Peter zuschieben | to pass the buck to someone | تقصیر را گردن کسی انداختن
 Erzählen Sie von einem Konflikt im Team. | Tell me about a conflict in your team. | از یک اختلاف در تیم بگویید.
-Wie haben Sie darauf reagiert? | How did you react to that? | چه واکنشی نشان دادید؟
-Was würden Sie heute anders machen? | What would you do differently today? | امروز چه کاری را جور دیگری انجام می‌دادید؟
 Nennen Sie ein Beispiel für einen Misserfolg. | Give an example of a failure. | نمونه‌ای از یک شکست بگویید.
 Zuerst habe ich mir beide Seiten angehört. | First I listened to both sides. | اول حرف هر دو طرف را شنیدم.
 Daraufhin habe ich einen Plan aufgestellt. | I then drew up a plan. | بعد از آن برنامه‌ای ریختم.
-Am Ende waren alle zufrieden. | In the end everyone was satisfied. | آخرش همه راضی بودند.
 Rückblickend hätte ich früher reagieren sollen. | Looking back, I should have reacted sooner. | حالا که نگاه می‌کنم، باید زودتر واکنش نشان می‌دادم.
 Der Kunde war außer sich vor Wut. | The customer was beside himself with rage. | مشتری از عصبانیت داشت منفجر می‌شد.
 Ich bin ruhig geblieben und habe nachgefragt. | I stayed calm and asked questions. | آرام ماندم و سؤال کردم.
@@ -41,8 +34,14 @@ Zwei Kollegen waren plötzlich ausgefallen. | Two colleagues were suddenly unava
 Da habe ich die Aufgaben neu verteilt. | So I redistributed the tasks. | برای همین کارها را از نو تقسیم کردم.
 Seitdem stimme ich mich regelmäßig ab. | Since then I've checked in regularly. | از آن موقع مرتب هماهنگ می‌کنم.
 Wie gehen Sie mit Kritik um? | How do you handle criticism? | با انتقاد چطور برخورد می‌کنید؟
-Lassen Sie mich kurz überlegen. | Let me think for a moment. | اجازه بدهید کمی فکر کنم.
 Mir fällt da eine Situation ein. | A situation comes to mind. | موقعیتی به ذهنم می‌رسد.
 Das war eine wertvolle Lektion. | It was a valuable lesson. | درس ارزشمندی بود.
 Haben Sie schon einmal gegen Ihre Überzeugung handeln müssen? | Have you ever had to act against your convictions? | تا حالا مجبور شده‌اید خلاف باورتان عمل کنید؟
 Wie setzen Sie Prioritäten, wenn alles dringend ist? | How do you prioritise when everything is urgent? | وقتی همه‌چیز فوری است، چطور اولویت‌بندی می‌کنید؟
+Erzählen Sie von einer Situation, in der etwas schiefgelaufen ist. | Tell me about a time when something went wrong. | از موقعیتی بگویید که کاری خراب شد.
+Ich habe das direkte Gespräch gesucht. | I sought a direct conversation. | خودم رفتم و رودررو صحبت کردم.
+Daraus habe ich gelernt, früher nachzufragen. | It taught me to ask sooner. | یاد گرفتم زودتر سؤال کنم.
+die Verantwortung für einen Fehler übernehmen | to take responsibility for a mistake | مسئولیت اشتباه را پذیرفتن
+Wie gehen Sie mit schwierigen Kollegen um? | How do you deal with difficult colleagues? | با همکاران سخت‌گیر یا مشکل‌ساز چطور کنار می‌آیید؟
+Wie sind Sie damit umgegangen? | How did you deal with it? | چطور با آن کنار آمدید؟
+Erzählen Sie von einem Misserfolg. | Tell us about a failure. | از یک ناکامی بگویید.

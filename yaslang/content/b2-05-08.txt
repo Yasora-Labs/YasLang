@@ -1,50 +1,23 @@
 # Essen & Kochen | Food & Cooking
 ## Ernährung & Diät | Nutrition & Diet
 der Nährstoff | the nutrient | مادهٔ مغذی
-das Eiweiß | the protein | پروتئین
 das Kohlenhydrat | the carbohydrate | کربوهیدرات
-die Fettsäure | the fatty acid | اسید چرب
 der Ballaststoff | the dietary fibre | فیبر غذایی
-der Mineralstoff | the mineral | مادهٔ معدنی
-das Spurenelement | the trace element | عنصر کمیاب
-die Kalorie | the calorie | کالری
-der Brennwert | the energy value | ارزش انرژی‌زایی
 der Stoffwechsel | the metabolism | سوخت‌وساز
-der Blutzuckerspiegel | the blood sugar level | قند خون
 das Cholesterin | the cholesterol | کلسترول
-auf Diät sein | to be on a diet | رژیم داشتن
-auf Zucker verzichten | to give up sugar | قند را کنار گذاشتن
 sich ausgewogen ernähren | to eat a balanced diet | تغذیهٔ متعادل داشتن
 den Fleischkonsum einschränken | to cut down on meat | مصرف گوشت را کم کردن
-Kalorien zählen | to count calories | کالری شمردن
-Mahlzeiten auslassen | to skip meals | وعدهٔ غذایی را حذف کردن
 in Maßen genießen | to enjoy in moderation | به اندازه لذت بردن
 viel Flüssigkeit zu sich nehmen | to take in plenty of fluids | مایعات فراوان نوشیدن
-den Stoffwechsel ankurbeln | to boost the metabolism | سوخت‌وساز را تند کردن
 Fett verbrennen | to burn fat | چربی سوزاندن
 einen Ernährungsplan einhalten | to stick to a meal plan | به برنامهٔ غذایی پایبند ماندن
-intermittierend fasten | to fast intermittently | روزهٔ متناوب گرفتن
 etwas schlecht vertragen | to have trouble tolerating something | با چیزی سازگار نبودن
 Ich habe wieder gesündigt. | I've been naughty again. | باز رژیم را شکستم.
-Der innere Schweinehund hat gewonnen. | My lazy side won. | تنبلی‌ام زورش چربید.
-Ich habe mir ein paar Kilos angefuttert. | I've eaten myself a few extra kilos. | چند کیلو با پرخوری بالا رفتم.
-Die Pfunde purzeln. | The pounds are dropping off. | کیلوها دارند می‌ریزند.
-Ich muss den Gürtel ein Loch weiter schnallen. | I've had to let my belt out a notch. | باید کمربندم را یک سوراخ بازتر ببندم.
-Das ist doch alles Werbegewäsch. | That's all just advertising waffle. | این‌ها همه‌اش چرت تبلیغاتی است.
-Ich will in diesem Jahr gesünder leben. | I want to live more healthily this year. | امسال می‌خواهم سالم‌تر زندگی کنم.
 Seit der Umstellung fühle ich mich fitter. | I've felt fitter since changing my diet. | از وقتی تغذیه‌ام عوض شده سرحال‌ترم.
-Ich vertrage keine Laktose. | I can't tolerate lactose. | لاکتوز به من نمی‌سازد.
-Softdrinks enthalten viel versteckten Zucker. | Soft drinks contain a lot of hidden sugar. | نوشابه‌ها قند پنهان زیادی دارند.
 Zu viel Salz erhöht den Blutdruck. | Too much salt raises blood pressure. | نمک زیاد فشار خون را بالا می‌برد.
 Haferflocken machen lange satt. | Oats keep you full for a long time. | جو دوسر آدم را تا مدت‌ها سیر نگه می‌دارد.
 Radikale Diäten bringen auf Dauer nichts. | Crash diets don't work in the long run. | رژیم‌های سخت در درازمدت فایده‌ای ندارند.
-Bewegung gehört genauso dazu. | Exercise is just as much part of it. | تحرک هم به همان اندازه لازم است.
-Abends esse ich nur noch leicht. | I only eat light in the evening now. | شب‌ها دیگر سبک غذا می‌خورم.
 Aus ethischen Gründen lebe ich vegetarisch. | I'm vegetarian for ethical reasons. | به دلایل اخلاقی گیاه‌خوارم.
-Die Ärztin hat mir zu mehr Gemüse geraten. | The doctor advised me to eat more vegetables. | پزشک توصیه کرد سبزی بیشتری بخورم.
-Ohne Frühstück habe ich keine Konzentration. | I can't concentrate without breakfast. | بدون صبحانه تمرکز ندارم.
 Kannst du mir eine App zum Tracken empfehlen? | Can you recommend a tracking app? | اپی برای ثبت غذا پیشنهاد می‌کنی؟
 Der Nutri-Score hilft beim Vergleichen. | The Nutri-Score helps when comparing. | برچسب نوتری‌اسکور به مقایسه کمک می‌کند.
 Ich habe mir das Naschen abgewöhnt. | I've broken the snacking habit. | عادت ناخنک زدن به شیرینی را ترک کرده‌ام.
-Diät halten fällt mir im Winter schwer. | I find dieting hard in winter. | رژیم گرفتن در زمستان برایم سخت است.
-Heute gönne ich mir mal was. | I'm treating myself today. | امروز می‌خواهم به خودم حال بدهم.

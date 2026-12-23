@@ -1,6 +1,5 @@
 # IT, KI & SAP | IT, AI & SAP
 ## Projektmanagement | Project Management
-das Projekt | the project | پروژه
 der Zeitplan | the schedule | زمان‌بندی
 das Budget | the budget | بودجه
 der Auftraggeber | the client | کارفرما
@@ -14,19 +13,14 @@ Risiken einschätzen | to assess risks | ریسک‌ها را ارزیابی ک�
 den Stand berichten | to report on progress | وضعیت پیشرفت را گزارش دادن
 Ressourcen einplanen | to allocate resources | منابع در نظر گرفتن
 das Ergebnis abnehmen | to sign off the deliverable | نتیجه‌ی کار را تحویل گرفتن و تأیید کردن
-ins Hintertreffen geraten | to fall behind | عقب ماندن
 unter Dach und Fach bringen | to get something wrapped up | کار را به سرانجام رساندن
 Die Zeit drängt. | Time is pressing. | وقت تنگ است.
 jemanden ins Boot holen | to bring someone on board | کسی را در کار شریک کردن
 in die Hose gehen | to go pear-shaped | خراب از آب درآمدن
-aneinander vorbeireden | to talk at cross purposes | حرف همدیگر را نفهمیدن
 Wir liegen zwei Wochen hinter dem Plan. | We're two weeks behind schedule. | دو هفته از برنامه عقبیم.
-Bis wann brauchen Sie das Angebot? | By when do you need the quote? | تا کی پیشنهاد قیمت را لازم دارید؟
-Wer ist dafür zuständig? | Who's responsible for that? | مسئول این کار کیست؟
 Lässt sich die Frist um eine Woche verlängern? | Could the deadline be extended by a week? | می‌شود مهلت را یک هفته تمدید کرد؟
 Das war so nicht vereinbart. | That's not what was agreed. | قرارمان این نبود.
 Der Umfang wächst immer weiter. | The scope keeps creeping. | محدوده‌ی کار مدام بزرگ‌تر می‌شود.
-Ich halte Sie auf dem Laufenden. | I'll keep you posted. | شما را در جریان می‌گذارم.
 Die Geschäftsführung muss das noch genehmigen. | Management still has to approve that. | هنوز باید مدیریت این را تصویب کند.
 Welche Punkte stehen auf der Tagesordnung? | What's on the agenda? | دستور جلسه چیست؟
 Uns fehlen derzeit zwei Entwickler. | We're currently two developers short. | الان دو برنامه‌نویس کم داریم.
@@ -38,3 +32,17 @@ Die Übergabe an den Betrieb ist für Juni geplant. | Handover to operations is 
 Am Ende ziehen wir Bilanz. | At the end we'll take stock. | آخر کار جمع‌بندی می‌کنیم.
 Können wir uns auf einen Kompromiss einigen? | Can we agree on a compromise? | می‌توانیم سر یک راه میانه توافق کنیم؟
 der Puffer im Zeitplan | the slack in the schedule | زمان ذخیره در برنامه
+der Lenkungsausschuss | the steering committee | کمیته‌ی راهبری
+die Aufwandsschätzung | the effort estimate | برآورد حجم کار
+die Abhängigkeiten zwischen Arbeitspaketen | the dependencies between work packages | وابستگی بین بسته‌های کاری
+den Zeitplan straffen | to tighten the schedule | زمان‌بندی را فشرده کردن
+die Anforderungen abstimmen | to align on the requirements | درباره‌ی نیازمندی‌ها به توافق رسیدن
+Risiken frühzeitig erkennen | to identify risks early | ریسک‌ها را زود شناسایی کردن
+den Fortschritt nachverfolgen | to track progress | پیشرفت کار را پیگیری کردن
+ein Projekt auf Eis legen | to put a project on ice | پروژه را متوقف و معلق گذاشتن
+Der Umfang wächst uns über den Kopf. | The scope is getting out of hand. | دامنه‌ی پروژه دارد از کنترلمان خارج می‌شود.
+Wer ist hier eigentlich federführend? | Who is actually in charge here? | اصلاً مسئول اصلی این کار کیست؟
+Wir sind gerade noch so im Plan. | We're only just on schedule. | به زحمت داریم طبق برنامه پیش می‌رویم.
+Das Budget ist fast ausgeschöpft. | The budget is almost used up. | بودجه تقریباً تمام شده است.
+Gibt es irgendwelche Blocker? | Are there any blockers? | مانعی سر راهتان هست؟
+Die Übergabe an den Betrieb ist für Mai geplant. | Handover to operations is planned for May. | تحویل به بخش بهره‌برداری برای ماه مه برنامه‌ریزی شده.

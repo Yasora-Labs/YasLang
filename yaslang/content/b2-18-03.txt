@@ -3,7 +3,6 @@
 die Einleitung | the introduction | مقدمه
 der Hauptteil | the main part | بخش اصلی
 der Schluss | the ending | بخش پایانی
-das Publikum | the audience | مخاطبان
 der Beamer | the projector | ویدئو پروژکتور
 das Handout | the handout | جزوهٔ توزیعی
 die Zusammenfassung | the summary | خلاصه
@@ -18,7 +17,6 @@ zur nächsten Folie übergehen | to move on to the next slide | به اسلای�
 frei sprechen | to speak without notes | بدون متن صحبت کردن
 Blickkontakt halten | to maintain eye contact | تماس چشمی را حفظ کردن
 die Zeit einhalten | to stick to the time limit | زمان‌بندی را رعایت کردن
-Fragen beantworten | to answer questions | به سؤال‌ها جواب دادن
 das Wort an jemanden übergeben | to hand over to someone | صحبت را به کسی سپردن
 das Publikum einbeziehen | to involve the audience | مخاطبان را مشارکت دادن
 jemanden vom Hocker reißen | to blow someone away | کسی را حسابی به وجد آوردن
@@ -33,10 +31,8 @@ Zunächst möchte ich kurz den Hintergrund erklären. | First, I'd like to brief
 Damit komme ich zum zweiten Punkt. | That brings me to my second point. | با این به نکتهٔ دوم می‌رسم.
 Wie Sie auf dieser Grafik sehen, steigen die Zahlen. | As you can see in this graph, the numbers are rising. | همان‌طور که در این نمودار می‌بینید، آمار رو به افزایش است.
 Ich fasse die wichtigsten Punkte noch einmal zusammen. | Let me sum up the main points once more. | مهم‌ترین نکته‌ها را یک بار دیگر جمع‌بندی می‌کنم.
-Gibt es noch Fragen? | Are there any more questions? | سؤال دیگری هست؟
 Das ist eine berechtigte Frage. | That's a fair question. | سؤال به‌جایی است.
 Darauf komme ich später noch zurück. | I'll come back to that later. | بعداً دوباره به این برمی‌گردم.
-Können mich alle gut verstehen? | Can everyone hear me clearly? | همه صدایم را واضح می‌شنوند؟
 Entschuldigung, die Technik spielt gerade nicht mit. | Sorry, the equipment isn't cooperating. | ببخشید، دستگاه‌ها الان همکاری نمی‌کنند.
 Unterbrechen Sie mich ruhig, wenn etwas unklar ist. | Do feel free to interrupt if anything's unclear. | اگر چیزی مبهم بود، راحت حرفم را قطع کنید.
 Ich möchte mit einer kurzen Anekdote beginnen. | I'd like to start with a short anecdote. | می‌خواهم با یک خاطرهٔ کوتاه شروع کنم.
@@ -44,3 +40,10 @@ Die Folien schicke ich Ihnen im Anschluss zu. | I'll send you the slides afterwa
 Leider kann ich diesen Aspekt nur anschneiden. | Unfortunately, I can only touch on this aspect. | متأسفانه فقط می‌توانم اشاره‌ای به این جنبه بکنم.
 Womit wir beim Ausblick wären. | Which brings us to the outlook. | و می‌رسیم به چشم‌انداز آینده.
 die Kernaussage | the key message | پیام اصلی
+Ich möchte mein Referat in drei Teile gliedern. | I'd like to divide my talk into three parts. | می‌خواهم ارائه‌ام را در سه بخش تنظیم کنم.
+Darauf komme ich gleich noch zurück. | I'll come back to that in a moment. | کمی جلوتر به این برمی‌گردم.
+Wie Sie dieser Grafik entnehmen können, stagniert der Wert. | As you can see from this chart, the figure is stagnating. | همان‌طور که در این نمودار می‌بینید، مقدار ثابت مانده است.
+Vor lauter Lampenfieber zitterten mir die Hände. | My hands were shaking with stage fright. | از اضطراب صحنه دست‌هایم می‌لرزید.
+Damit übergebe ich an meine Kollegin. | With that I'll hand over to my colleague. | با این توضیح رشته‌ی سخن را به همکارم می‌سپارم.
+Damit komme ich zum nächsten Punkt. | That brings me to my next point. | با این به نکتهٔ بعدی می‌رسم.
+Fragen können Sie gern am Ende stellen. | You're welcome to ask questions at the end. | سؤال‌ها را لطفاً آخر کار بپرسید.

@@ -1,52 +1,18 @@
 # Essen & Kochen | Food & Cooking
 ## Restaurant | Restaurant
-die Speisekarte | the menu | منو
 die Tageskarte | the daily specials menu | منوی روز
 die Empfehlung des Hauses | the house recommendation | پیشنهاد رستوران
-der Hauptgang | the main course | غذای اصلی
-die Nachspeise | the dessert | دسر
 die Getränkekarte | the drinks list | لیست نوشیدنی‌ها
-das Gedeck | the place setting | سرویس چیده‌شدهٔ یک نفر
-die Serviette | the napkin | دستمال سفره
 der Stammgast | the regular | مشتری همیشگی
 die Bedienung | the service staff | پیشخدمت
-der Kellner | the waiter | گارسون
-das Trinkgeld | the tip | انعام
-einen Tisch reservieren | to book a table | میز رزرو کردن
 eine Bestellung stornieren | to cancel an order | سفارش را لغو کردن
 getrennt bezahlen | to pay separately | دنگی حساب کردن
-jemanden zum Essen einladen | to treat someone to a meal | کسی را مهمان کردن
 sich beim Koch beschweren | to complain to the chef | به آشپز شکایت کردن
 ein Trinkgeld aufrunden | to round up as a tip | با گرد کردن مبلغ انعام دادن
 den Nachtisch teilen | to share the dessert | دسر را نصف کردن
-auswärts essen gehen | to eat out | بیرون غذا خوردن
-Essen zum Mitnehmen bestellen | to order takeaway | غذای بیرون‌بر سفارش دادن
-ein Gericht empfehlen | to recommend a dish | غذایی را پیشنهاد کردن
-auf der Terrasse sitzen | to sit on the terrace | روی تراس نشستن
 ausgebucht sein | to be fully booked | جای خالی نداشتن
-lange auf das Essen warten | to wait ages for the food | مدت زیادی منتظر غذا ماندن
-mit Karte zahlen | to pay by card | با کارت پرداختن
-Guten Appetit! | Enjoy your meal! | نوش جان!
-Ich bin pappsatt. | I'm absolutely stuffed. | دارم می‌ترکم از سیری.
-Die Rechnung geht auf mich. | This one's on me. | حساب با من.
 Die haben uns ganz schön abgezockt. | They really ripped us off. | حسابی سرمان را کلاه گذاشتند.
 Das Lokal ist ein Geheimtipp. | The place is a hidden gem. | این‌جا را کمتر کسی می‌شناسد ولی عالی است.
-Da sagen sich Fuchs und Hase gute Nacht. | It's out in the sticks. | پرت‌ترین جای دنیاست.
-Jemand hat die Zeche geprellt. | Someone left without paying. | یکی پول نداده در رفته.
 Wir haben auf den Namen Karimi reserviert. | We've booked under the name Karimi. | به نام کریمی رزرو کرده‌ایم.
-Was können Sie mir empfehlen? | What can you recommend? | چه چیزی پیشنهاد می‌کنید؟
-Ich nehme das Gleiche wie er. | I'll have the same as him. | من هم همان که او سفارش داد.
-Gibt es das auch ohne Zwiebeln? | Is it available without onions? | بدون پیاز هم دارید؟
-Ist in der Suppe Fleischbrühe? | Is there meat stock in the soup? | در سوپ آب گوشت هست؟
-Das habe ich nicht bestellt. | I didn't order this. | من این را سفارش نداده‌ام.
-Wir warten schon seit einer halben Stunde. | We've been waiting for half an hour. | نیم ساعت است که منتظریم.
-Zusammen oder getrennt? | Together or separate? | یک‌جا حساب کنم یا جدا؟
-Könnte ich bitte eine Quittung haben? | Could I have a receipt, please? | می‌شود لطفاً رسید بدهید؟
-Darf ich den Stuhl dazunehmen? | May I take this chair? | اجازه هست این صندلی را ببرم؟
-Wir sind noch nicht so weit. | We're not quite ready yet. | هنوز انتخاب نکرده‌ایم.
-Darf es noch ein Nachtisch sein? | Would you like a dessert too? | دسر هم میل دارید؟
 Ganz ausgezeichnet, ein Lob an die Küche! | Excellent, compliments to the chef! | عالی بود، دست آشپزتان درد نکند!
 Die Portionen sind ziemlich üppig. | The portions are pretty generous. | پرس‌ها حسابی پر و پیمان‌اند.
-Ohne Reservierung kommt man da kaum rein. | You can hardly get in there without booking. | بدون رزرو به‌سختی می‌شود آنجا رفت.
-Wir kommen eine Viertelstunde später. | We'll be a quarter of an hour late. | یک ربع دیرتر می‌رسیم.
-Da stimmt etwas mit der Rechnung nicht. | Something's wrong with the bill. | صورت‌حساب یک اشکالی دارد.

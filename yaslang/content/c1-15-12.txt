@@ -1,5 +1,8 @@
 # IT, KI & SAP | IT, AI & SAP
 ## SAP Module & Prozesse | SAP Modules & Processes
+auf Halde liegen | to be piling up unused | روی دست مانده بودن
+ein Dreh- und Angelpunkt | a linchpin | محور اصلی
+Kleckerbeträge | piddling amounts | مبلغ‌های خرد
 das Controlling | management accounting | حسابداری مدیریت
 die Materialwirtschaft | materials management | مدیریت مواد
 die Produktionsplanung | production planning | برنامه‌ریزی تولید

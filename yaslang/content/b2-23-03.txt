@@ -1,47 +1,35 @@
 # Dinge & Gegenstände | Everyday Objects
-## Badezimmer & Pflege | Bathroom & Care
-die Zahnseide | the dental floss | نخ دندان
-der Rasierer | the razor | ریش‌تراش
-der Föhn | the hairdryer | سشوار
-das Handtuch | the towel | حوله
-der Waschlappen | the flannel | لیف صورت
-die Pinzette | the tweezers | موچین
-die Nagelfeile | the nail file | سوهان ناخن
-das Wattestäbchen | the cotton bud | گوش‌پاک‌کن
-die Feuchtigkeitscreme | the moisturiser | کرم مرطوب‌کننده
-die Sonnencreme | the sunscreen | کرم ضدآفتاب
-der Duschvorhang | the shower curtain | پرده‌ی حمام
-die Körperwaage | the bathroom scales | ترازوی حمام
-sich die Haare föhnen | to blow-dry your hair | موها را سشوار کشیدن
-sich die Nägel schneiden | to cut your nails | ناخن‌ها را گرفتن
-sich rasieren | to shave | ریش تراشیدن
-die Toilette spülen | to flush the toilet | سیفون را کشیدن
-ein Bad einlassen | to run a bath | وان را پر کردن
-sich kalt abduschen | to take a cold shower | دوش آب سرد گرفتن
-die Haare spülen | to rinse your hair | موها را آب کشیدن
-sich die Augenbrauen zupfen | to pluck your eyebrows | ابرو برداشتن
-eine Maske auftragen | to apply a face mask | ماسک صورت زدن
-die Zahnbürste austauschen | to replace your toothbrush | مسواک را عوض کردن
-sich frisch machen | to freshen up | دست‌وروی خود را شستن و مرتب شدن
-aussehen wie aus dem Ei gepellt | to look as neat as a new pin | تر و تمیز و اتوکشیده بودن
-wie ein begossener Pudel dastehen | to stand there looking sheepish | مثل موش آب‌کشیده و سرافکنده ایستادن
-Katzenwäsche machen | to have a quick wash | گربه‌شور کردن
-Bist du bald fertig im Bad? | Will you be done in the bathroom soon? | کارت در حمام کی تمام می‌شود؟
-Das Klopapier ist alle. | We're out of toilet paper. | دستمال توالت تمام شده.
-Der Abfluss ist schon wieder verstopft. | The drain is blocked again. | راه آب دوباره گرفته.
-Der Spiegel ist total beschlagen. | The mirror is completely steamed up. | آینه کاملاً بخار گرفته.
-Vorsicht, die Fliesen sind rutschig. | Careful, the tiles are slippery. | مواظب باش، کاشی‌ها لیز است.
-Kannst du mir ein frisches Handtuch bringen? | Can you bring me a fresh towel? | می‌شود یک حوله‌ی تمیز برایم بیاوری؟
-Das warme Wasser ist plötzlich weg. | The hot water has suddenly gone. | آب گرم یک‌دفعه قطع شد.
-Von dieser Seife bekomme ich trockene Haut. | This soap dries out my skin. | این صابون پوستم را خشک می‌کند.
-Welches Shampoo verträgst du gut? | Which shampoo agrees with you? | کدام شامپو با موهایت سازگار است؟
-Ich habe mich beim Rasieren geschnitten. | I cut myself shaving. | موقع اصلاح صورتم را بریدم.
-Hast du zufällig ein Haargummi für mich? | Have you got a spare hair tie, by any chance? | احیاناً یک کش مو داری به من بدهی؟
-Die Zahnpasta ist fast leer. | The toothpaste is nearly used up. | خمیردندان تقریباً تمام شده.
-Lüfte nach dem Duschen, sonst schimmelt es. | Air the room after showering or you'll get mould. | بعد از دوش هوا را عوض کن، وگرنه کپک می‌زند.
-der Spiegelschrank | the mirrored cabinet | کمد آینه‌دار
-die Haarbürste | the hairbrush | برس مو
-das Deo | the deodorant | دئودورانت
-die Damenbinde | the sanitary pad | نوار بهداشتی
-Die Klobürste steht neben der Toilette. | The toilet brush is next to the toilet. | برس توالت کنار توالت‌فرنگی است.
-Ich nehme nur noch parfümfreie Produkte. | I only use fragrance-free products now. | دیگر فقط محصولات بدون عطر استفاده می‌کنم.
+## Schreibwaren & Büromaterial | Stationery & Office Supplies
+der Textmarker | the highlighter | ماژیک هایلایت
+der Anspitzer | the pencil sharpener | تراش
+der Locher | the hole punch | پانچ
+der Tacker | the stapler | منگنه
+die Büroklammer | the paper clip | گیره‌ی کاغذ
+die Klarsichthülle | the plastic sleeve | کاور پلاستیکی
+der Klebezettel | the sticky note | کاغذ یادداشت چسب‌دار
+das Geodreieck | the set square | گونیا
+Unterlagen abheften | to file documents | مدارک را بایگانی کردن
+ein Blatt lochen | to punch holes in a sheet | برگه را پانچ کردن
+Seiten zusammentackern | to staple pages together | برگه‌ها را منگنه کردن
+einen Umschlag zukleben | to seal an envelope | در پاکت را چسباندن
+etwas doppelseitig ausdrucken | to print something double-sided | چیزی را پشت‌ورو چاپ کردن
+die Druckerpatrone austauschen | to replace the ink cartridge | کارتریج چاپگر را عوض کردن
+Büromaterial nachbestellen | to reorder office supplies | دوباره لوازم اداری سفارش دادن
+die Kappe wieder aufsetzen | to put the cap back on | سر خودکار را دوباره گذاشتن
+etwas mit Tesafilm befestigen | to fix something with sticky tape | چیزی را با چسب نواری چسباندن
+Papierkram erledigen | to get the paperwork done | کاغذبازی‌ها را انجام دادن
+etwas zu Papier bringen | to put something down on paper | چیزی را روی کاغذ آوردن
+die Akte schließen | to close the case for good | پرونده را بستن
+ein unbeschriebenes Blatt | an unknown quantity | آدم ناشناخته و بی‌سابقه
+Das kannst du dir hinter die Ohren schreiben. | You'd better remember that. | این را آویزه‌ی گوشت کن.
+Im Drucker ist ein Papierstau. | The printer has a paper jam. | کاغذ در چاپگر گیر کرده.
+Die Heftklammern sind alle. | We've run out of staples. | سوزن منگنه تمام شده.
+Bitte unterschreiben Sie hier mit blauer Tinte. | Please sign here in blue ink. | لطفاً اینجا با جوهر آبی امضا کنید.
+Ich habe den Termin im Kalender rot markiert. | I've marked the date in red in my diary. | تاریخ را در تقویم با قرمز علامت زده‌ام.
+Die Ablage auf meinem Schreibtisch quillt über. | The tray on my desk is overflowing. | سبد مدارک روی میزم سرریز کرده.
+Bring mir bitte einen Block Kästchenpapier mit. | Please bring me a pad of squared paper. | لطفاً یک دسته کاغذ شطرنجی برایم بیاور.
+Der Marker drückt auf die Rückseite durch. | The marker bleeds through to the other side. | ماژیک به پشت کاغذ پس می‌دهد.
+der Zirkel | the pair of compasses | پرگار
+der Füller | the fountain pen | خودنویس
+der Terminplaner | the planner | سررسید
+Ein paar Seiten sind aus dem Heft gefallen. | A few pages have come out of the exercise book. | چند صفحه از دفتر جدا شده.

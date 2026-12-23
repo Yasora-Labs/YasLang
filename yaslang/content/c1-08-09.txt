@@ -1,5 +1,15 @@
 # Gesundheit | Health
 ## Schwangerschaft & Baby | Pregnancy & Baby
+das Ungeborene | the unborn child | جنین
+die Fruchtblase | the amniotic sac | کیسه‌ی آب
+die Nabelschnur | the umbilical cord | بند ناف
+die Plazenta | the placenta | جفت
+ein Bäuerchen machen | to burp | آروغ زدن نوزاد
+guter Hoffnung sein | to be expecting | چشم‌انتظار بچه بودن
+Nachwuchs bekommen | to have a little addition to the family | صاحب فرزند شدن
+in anderen Umständen sein | to be in the family way | حامله بودن
+Der Kleine ist ein richtiger Wonneproppen. | The little one is a real bundle of joy. | کوچولو تپل‌مپل و دوست‌داشتنی است.
+Unser Schreihals hält uns auf Trab. | Our little screamer keeps us on the go. | نق‌نقوی ما یک لحظه آرام‌مان نمی‌گذارد.
 die Befruchtung | fertilisation | لقاح
 der errechnete Geburtstermin | due date | تاریخِ تقریبیِ زایمان
 der Mutterschutz | statutory maternity protection | حمایتِ قانونی از مادرِ باردار
@@ -10,7 +20,6 @@ das Wochenbett | postnatal period | دوره‌ی نفاس
 der Säugling | infant | شیرخوار
 das Stillen | breastfeeding | شیردهی
 der Brutkasten | incubator | دستگاهِ نوزادِ نارس
-die Koliken | colic | دل‌پیچه‌ی نوزادی
 der wunde Po | nappy rash | سوختگیِ پای نوزاد
 die Impfempfehlung | vaccination recommendation | توصیه‌ی واکسیناسیون
 ein Kind austragen | to carry a child to term | بارداری را تا آخر رساندن

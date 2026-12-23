@@ -7,7 +7,6 @@ der Zutrittsausweis | the access pass | کارت تردد
 die Alarmanlage | the alarm system | دزدگیر
 der Brandschutz | fire protection | ایمنی در برابر آتش
 der Notausgang | the emergency exit | خروج اضطراری
-die Reinigungskraft | the cleaner | نیروی نظافت
 das Reinigungsmittel | the cleaning agent | ماده‌ی شوینده
 die Müllentsorgung | waste disposal | دفع زباله
 der Kontrollgang | the patrol round | گشت‌زنی
@@ -19,8 +18,6 @@ einen Vorfall melden | to report an incident | حادثه‌ای را گزارش
 jemandem den Zutritt verweigern | to refuse someone entry | به کسی اجازه‌ی ورود ندادن
 das Gebäude räumen | to evacuate the building | ساختمان را تخلیه کردن
 die Böden wischen | to mop the floors | زمین را تی کشیدن
-die Fenster putzen | to clean the windows | شیشه‌ها را تمیز کردن
-den Müll leeren | to empty the bins | سطل‌ها را خالی کردن
 Flächen desinfizieren | to disinfect surfaces | سطوح را ضدعفونی کردن
 Teppiche absaugen | to vacuum the carpets | فرش‌ها را جارو برقی کشیدن
 auf frischer Tat ertappen | to catch red-handed | سر بزنگاه گرفتن
@@ -32,12 +29,9 @@ Ich habe ein Auge auf die Tür. | I'm keeping an eye on the door. | حواسم �
 Da ist was faul. | Something's fishy. | یک کاسه‌ای زیر نیم‌کاسه است.
 Der Typ hat sich aus dem Staub gemacht. | The guy has cleared off. | یارو زد به چاک.
 Mach mal klar Schiff. | Get this place shipshape. | یک دستی به سر و روی اینجا بکش.
-Darf ich Ihren Ausweis sehen? | May I see your ID? | می‌شود کارت شناسایی‌تان را ببینم؟
 Zutritt nur für befugte Personen. | Authorised personnel only. | ورود فقط برای افراد مجاز.
 Bitte öffnen Sie Ihre Tasche. | Please open your bag. | لطفاً کیفتان را باز کنید.
-Nachts ist das Tor verschlossen. | The gate is locked at night. | شب‌ها دروازه قفل است.
 Im zweiten Stock wurde eingebrochen. | There's been a break-in on the second floor. | به طبقه‌ی دوم دستبرد زده‌اند.
-Bleiben Sie ruhig und verlassen Sie das Gebäude. | Stay calm and leave the building. | آرامش خود را حفظ کنید و از ساختمان خارج شوید.
 Ich habe die Polizei verständigt. | I've notified the police. | به پلیس خبر داده‌ام.
 Vorsicht, der Boden ist rutschig. | Careful, the floor is slippery. | مواظب باشید، زمین لیز است.
 Die Büros werden abends gereinigt. | The offices are cleaned in the evening. | دفترها عصرها نظافت می‌شوند.
@@ -49,3 +43,7 @@ Die Kamera zeichnet alles auf. | The camera records everything. | دوربین �
 Verdächtige Gegenstände bitte nicht anfassen. | Please don't touch any suspicious objects. | لطفاً به اشیای مشکوک دست نزنید.
 Die Übergabe steht im Wachbuch. | The handover is recorded in the guard log. | تحویل شیفت در دفتر نگهبانی ثبت شده.
 Der Feuerlöscher hängt neben dem Aufzug. | The fire extinguisher hangs next to the lift. | کپسول آتش‌نشانی کنار آسانسور است.
+das Desinfektionsmittel | disinfectant | مادهٔ ضدعفونی‌کننده
+rutschig | slippery | لغزنده
+Der Alarm wurde versehentlich ausgelöst. | The alarm was triggered by mistake. | دزدگیر اشتباهی به صدا درآمد.
+Sauberkeit fällt erst auf, wenn sie fehlt. | Cleanliness only gets noticed when it's missing. | تمیزی فقط وقتی به چشم می‌آید که نباشد.

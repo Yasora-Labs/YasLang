@@ -1,5 +1,13 @@
 # Diskutieren & Vortragen | Discussing & Presenting
 ## Offizielle Reden | Formal Speeches
+der Festakt | the ceremony | مراسم رسمی
+die Laudatio | the laudatory speech | سخنرانی در تجلیل از برگزیده
+jemandem die Ehre erweisen | to do someone the honour | به کسی ادای احترام کردن
+seiner Freude Ausdruck verleihen | to express one's delight | خوشحالی خود را ابراز کردن
+aus dem Stegreif sprechen | to speak off the cuff | بداهه صحبت کردن
+die Grußworte überbringen | to convey greetings at an event | پیام خوشامد رساندن
+Es ist mir eine außerordentliche Ehre, heute zu Ihnen zu sprechen. | It is an extraordinary honour to address you today. | افتخار بزرگی است که امروز برای شما سخن می‌گویم.
+In diesem Sinne erkläre ich die Ausstellung für eröffnet. | With that, I declare the exhibition open. | بدین‌وسیله نمایشگاه را افتتاح می‌کنم.
 die Grußworte | words of welcome | پیام خوشامد
 die Verleihung | conferral of an award | اعطای جایزه
 die Schirmherrschaft | patronage of an event | حمایت افتخاری

@@ -1,0 +1,13 @@
+# Berufe & Branchen | Professions & Industries
+## Handwerk | Skilled Trades
+der Handwerker | the tradesperson | استادکار
+die Wand streichen | to paint the wall | دیوار را رنگ زدن
+Der Wasserhahn tropft seit Tagen. | The tap has been dripping for days. | شیر آب چند روز است چکه می‌کند.
+Die Toilette ist verstopft. | The toilet is blocked. | توالت گرفته است.
+Wann können Sie vorbeikommen? | When can you come round? | کی می‌توانید سر بزنید؟
+Was wird die Reparatur ungefähr kosten? | Roughly what will the repair cost? | تعمیرش تقریباً چقدر درمی‌آید؟
+Reich mir bitte den Hammer. | Pass me the hammer, please. | لطفاً چکش را بده.
+Ich habe das Regal selbst gebaut. | I built the shelf myself. | قفسه را خودم ساخته‌ام.
+Vorsicht, die Klinge ist scharf. | Careful, the blade is sharp. | مواظب باش، تیغه تیز است.
+Die Steckdose funktioniert nicht mehr. | The socket doesn't work any more. | پریز دیگر کار نمی‌کند.
+Wann könnten Sie frühestens vorbeikommen? | What's the earliest you could come round? | زودترین وقتی که می‌توانید سر بزنید کی است؟

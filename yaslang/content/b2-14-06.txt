@@ -25,7 +25,6 @@ hardwarenah programmieren | to do low-level programming | نزدیک به سخت
 die Laufzeit verkürzen | to cut the running time | زمان اجرا را کم کردن
 ein Makro definieren | to define a macro | یک ماکرو تعریف کردن
 auf undefiniertes Verhalten stoßen | to run into undefined behaviour | به رفتار تعریف‌نشده برخوردن
-sich selbst ins Knie schießen | to shoot yourself in the foot | تیشه به ریشه‌ی خود زدن
 ein zweischneidiges Schwert | a double-edged sword | شمشیر دولبه
 Das kann ins Auge gehen. | That could backfire badly. | ممکن است کار دست آدم بدهد.
 Das Programm schmiert ab. | The program keeps crashing. | برنامه هنگ می‌کند و می‌پرد.

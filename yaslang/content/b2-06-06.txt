@@ -1,52 +1,22 @@
 # Einkaufen & Dienstleistungen | Shopping & Services
 ## Umtausch & Reklamation | Returns & Complaints
-der Umtausch | the exchange | تعویض کالا
 die Reklamation | the complaint about goods | اعتراض به کالا
-die Rückgabe | the return | پس دادن جنس
-das Widerrufsrecht | the right of withdrawal | حق انصراف از خرید
 die Widerrufsfrist | the cancellation period | مهلت انصراف
 die Gewährleistung | the statutory warranty | مسئولیت قانونی فروشنده در برابر عیب کالا
-die Kulanz | the goodwill gesture | ارفاق و همراهی فروشنده
 der Mangel | the defect | عیب
 der Materialfehler | the fault in the material | عیب جنس
-die Fehllieferung | the wrong delivery | ارسال اشتباه
-der Kundendienst | the customer service | خدمات مشتریان
 die Beschwerdestelle | the complaints office | دفتر رسیدگی به شکایات
 eine Reklamation einreichen | to file a complaint | اعتراض رسمی ثبت کردن
-sich beschweren | to complain | شکایت کردن
 den Kaufpreis erstatten | to refund the purchase price | پول خرید را برگرداندن
-vom Kaufvertrag zurücktreten | to withdraw from the purchase contract | معامله را فسخ کردن
 eine Frist setzen | to set a deadline | مهلت تعیین کردن
 Anspruch auf Ersatz haben | to be entitled to a replacement | حق دریافت جایگزین داشتن
 den Schaden dokumentieren | to document the damage | خسارت را مستند کردن
-ein Foto beifügen | to attach a photo | عکس پیوست کردن
 den Fall weiterleiten | to pass on the case | پرونده را ارجاع دادن
 sich an den Hersteller wenden | to contact the manufacturer | به سازنده مراجعه کردن
 auf sein Recht bestehen | to insist on your rights | روی حق خود پافشاری کردن
-eine Lösung anbieten | to offer a solution | راه‌حل پیشنهاد دادن
 einen Gutschein statt Geld bekommen | to get a voucher instead of money | به‌جای پول کوپن خرید گرفتن
-jemanden abwimmeln | to fob someone off | کسی را دست‌به‌سر کردن
-Das lasse ich mir nicht bieten. | I won't put up with that. | من زیر بار این نمی‌روم.
-Ich fühle mich für dumm verkauft. | I feel I'm being taken for a fool. | حس می‌کنم مرا احمق فرض کرده‌اند.
-Die stellen sich quer. | They're being difficult. | دارند سنگ می‌اندازند.
-Ich werde von Pontius zu Pilatus geschickt. | I'm being sent from pillar to post. | مرا از این‌جا به آن‌جا پاس می‌دهند.
-Die reden sich nur raus. | They're just making excuses. | فقط دارند بهانه می‌آورند.
 Da hat jemand Mist gebaut. | Someone's messed up. | یک نفر گند زده.
-Sie haben sich sehr kulant gezeigt. | They were very accommodating. | خیلی با ما راه آمدند.
-Irgendwo ist der Wurm drin. | Something's gone wrong somewhere. | یک جای کار می‌لنگد.
-Ich hätte gern mein Geld zurück. | I'd like my money back. | لطفاً پولم را پس بدهید.
-Den Kassenbon habe ich leider verlegt. | I'm afraid I've mislaid the receipt. | متأسفانه قبضش را گم کرده‌ام.
-Das war beim Auspacken schon beschädigt. | It was already damaged when I unpacked it. | وقتی از بسته درآوردم خراب بود.
-Ich habe das so nicht bestellt. | That's not what I ordered. | من این را سفارش نداده‌ام.
-Wer übernimmt die Rücksendekosten? | Who pays the return postage? | هزینه‌ی پس فرستادن با کیست؟
-Könnte ich bitte mit Ihrem Vorgesetzten sprechen? | Could I speak to your supervisor, please? | می‌شود با مسئول بالاتر صحبت کنم؟
-So kann das nicht weitergehen. | This can't go on. | این‌طوری نمی‌شود ادامه داد.
-Mir wurde etwas anderes zugesagt. | I was promised something different. | به من قول دیگری داده بودند.
-Andernfalls werde ich rechtliche Schritte einleiten. | Otherwise I will take legal action. | در غیر این صورت اقدام قانونی خواهم کرد.
 Wir bitten vielmals um Entschuldigung. | We sincerely apologise. | از صمیم قلب پوزش می‌طلبیم.
-Was genau funktioniert denn nicht? | What exactly isn't working? | دقیقاً چه چیزی کار نمی‌کند؟
 Das fällt leider nicht unter die Garantie. | I'm afraid that isn't covered by the warranty. | متأسفانه این شامل ضمانت نمی‌شود.
-Als Entschuldigung erhalten Sie einen Rabatt. | As an apology, you'll get a discount. | برای عذرخواهی به شما تخفیف می‌دهیم.
 Bleiben Sie bitte am Apparat. | Please stay on the line. | لطفاً گوشی را نگه دارید.
-Geöffnete Hygieneartikel nehmen wir nicht zurück. | We don't take back opened hygiene products. | کالای بهداشتیِ بازشده را پس نمی‌گیریم.
 Die Naht ist nach einmal Tragen aufgegangen. | The seam came apart after one wear. | با یک بار پوشیدن درزش باز شد.

@@ -1,5 +1,7 @@
 # Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
 ## Interview: Vertrieb & Kundenservice | Interview: Sales & Service
+jemandem etwas aufschwatzen | to talk someone into buying something | چیزی را به کسی قالب کردن
+Klinken putzen | to go from door to door | در به در دنبال مشتری رفتن
 die Kundengewinnung | customer acquisition | جذب مشتری
 der Bestandskunde | existing customer | مشتری فعلی
 die Umsatzvorgabe | sales target | هدف فروش
@@ -12,7 +14,6 @@ den Umsatz steigern | to boost turnover | بالا بردن فروش
 Kunden an sich binden | to build customer loyalty | وفادار کردن مشتریان
 einen Draht zu jemandem finden | to connect with someone | با کسی ارتباط برقرار کردن
 wie warme Semmeln weggehen | to sell like hot cakes | مثل نان داغ فروش رفتن
-Verkaufen Sie mir diesen Stift. | Sell me this pen. | این خودکار را به من بفروشید.
 Wie gewinnen Sie einen verärgerten Kunden zurück? | How do you win back an angry customer? | مشتری دلخور را چطور برمی‌گردانید؟
 Wie gehen Sie mit Ablehnung um? | How do you cope with rejection? | با دست رد چطور کنار می‌آیید؟
 Zunächst höre ich mir das Anliegen in Ruhe an. | First I listen calmly to the concern. | اول با آرامش حرف مشتری را می‌شنوم.

@@ -1,5 +1,6 @@
 # Berufe & Branchen | Professions & Industries
 ## Medizin & Pflege | Medicine & Nursing
+Sie ist dem Tod von der Schippe gesprungen. | She had a brush with death and survived. | از دم مرگ برگشت.
 die Differentialdiagnose | differential diagnosis | تشخیص افتراقی
 das Krankheitsbild | clinical picture | تصویر بالینی
 die Wundversorgung | wound care | مراقبت از زخم

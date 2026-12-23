@@ -1,15 +1,10 @@
 # Natur, Zeit & Zahlen | Nature, Time & Numbers
 ## Farben, Formen, Materialien | Colours, Shapes, Materials
 der Farbton | the shade | ته‌رنگ
-das Muster | the pattern | طرح
-das Quadrat | the square | مربع
 das Rechteck | the rectangle | مستطیل
 das Dreieck | the triangle | مثلث
 die Kugel | the sphere | کره
-das Holz | wood | چوب
-das Leder | leather | چرم
 der Kunststoff | synthetic material | مادهٔ مصنوعی
-gut zueinander passen | to go well together | به هم آمدن
 sich verfärben | to discolour | تغییر رنگ دادن
 in der Sonne ausbleichen | to fade in the sun | در آفتاب رنگ باختن
 eine runde Form haben | to have a round shape | شکل گرد داشتن
@@ -26,11 +21,7 @@ schwarzsehen | to be pessimistic | بدبین بودن
 grün vor Neid werden | to turn green with envy | از حسادت ترکیدن
 Das ist nicht das Gelbe vom Ei. | It's not exactly ideal. | چنگی به دل نمی‌زند.
 eine Fahrt ins Blaue | a trip with no fixed destination | گشت‌وگذار بی‌مقصد
-Welche Farbe steht mir besser? | Which colour suits me better? | کدام رنگ بیشتر به من می‌آید؟
-Ich hätte den Pullover gern in Dunkelgrün. | I'd like the jumper in dark green. | پلیور را سبز تیره می‌خواهم.
 Der Tisch ist aus massiver Eiche. | The table is made of solid oak. | میز از چوب بلوط توپر است.
-Die Vase ist zerbrechlich, pass auf! | The vase is fragile, careful! | گلدان شکستنی است، مواظب باش!
-Ist die Tasche aus echtem Leder? | Is the bag real leather? | کیف چرم اصل است؟
 Reine Baumwolle ist angenehm auf der Haut. | Pure cotton feels nice on the skin. | پارچهٔ صددرصد نخی روی پوست حس خوبی دارد.
 Das Blau beißt sich mit dem Orange. | The blue clashes with the orange. | آبی با نارنجی جور درنمی‌آید.
 Die Kanten sind ganz schön scharf. | The edges are really sharp. | لبه‌ها حسابی تیزند.
@@ -45,3 +36,6 @@ Gummi ist elastisch und dehnbar. | Rubber is elastic and stretchy. | لاستی�
 Der Spiegel hat einen ovalen Rahmen. | The mirror has an oval frame. | آینه قاب بیضی دارد.
 Ton lässt sich leicht formen. | Clay is easy to shape. | گِل رس راحت شکل می‌گیرد.
 der Zylinder | the cylinder | استوانه
+türkisfarben | turquoise-coloured | فیروزه‌ای
+Die Farbe ist mit der Zeit verblasst. | The colour has faded over time. | رنگ به مرور زمان پریده است.
+ein leicht gewölbter Deckel | a slightly curved lid | دری با کمی برآمدگی

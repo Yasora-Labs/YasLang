@@ -1,46 +1,73 @@
 # Sport & Fitness | Sport & Fitness
 ## Laufen & Radsport | Running & Cycling
+der Sattel | the saddle | زین
+der Lenker | the handlebars | فرمان دوچرخه
+die Fahrradkette | the bicycle chain | زنجیر دوچرخه
+die Gangschaltung | the gears | سیستم دنده
+das Pedal | the pedal | رکاب
+die Speiche | the spoke | پرّه‌ی چرخ
+die Felge | the rim | رینگ
+der Schlauch | the inner tube | تیوب
+das Flickzeug | the puncture repair kit | وسایل پنچرگیری
+die Luftpumpe | the air pump | تلمبه
+das Fahrradschloss | the bike lock | قفل دوچرخه
+der Gepäckträger | the luggage rack on a bike | ترک‌بند
+in die Pedale treten | to pedal hard | محکم رکاب زدن
+ein Loch flicken | to patch a puncture | پنچری گرفتن
+den Sattel höher stellen | to raise the saddle | زین را بالاتر بردن
+einen Gang runterschalten | to change down a gear | دنده را سبک کردن
+ein Handzeichen geben | to give a hand signal | با دست علامت دادن
+eine Radtour unternehmen | to go on a bike tour | گردش با دوچرخه رفتن
+außer Puste sein | to be out of breath | از نفس افتادن
+Ich habe einen Achter im Rad. | My wheel is buckled. | چرخم تاب برداشته.
+Mir ist die Puste ausgegangen. | I've run out of puff. | دیگر نفسم درنیامد.
+Die Kette ist schon wieder abgesprungen. | The chain has come off again. | زنجیر دوباره دررفت.
+Jemand hat mir das Vorderrad geklaut. | Someone's pinched my front wheel. | یکی چرخ جلویم را دزدیده.
+Könnten Sie meine Schaltung neu einstellen? | Could you adjust my gears? | می‌شود دنده‌هایم را تنظیم کنید؟
+Das E-Bike hat meinen Arbeitsweg verändert. | The e-bike has transformed my commute. | دوچرخه‌ی برقی راه کارم را زیرورو کرده.
+Der Radweg endet plötzlich im Nichts. | The cycle path suddenly ends nowhere. | مسیر دوچرخه یک‌دفعه بی‌سرانجام تمام می‌شود.
+Ohne Licht riskiert man ein Bußgeld. | Riding without lights risks a fine. | بدون چراغ رفتن جریمه دارد.
+Den Diebstahl habe ich der Polizei gemeldet. | I reported the theft to the police. | سرقت را به پلیس گزارش دادم.
+Der Sattel drückt nach einer Stunde. | The saddle gets uncomfortable after an hour. | زین بعد از یک ساعت اذیت می‌کند.
+Die Stadt baut das Radwegenetz aus. | The city is expanding its cycle network. | شهر دارد شبکه‌ی مسیر دوچرخه را گسترش می‌دهد.
+Ich habe mir das Knie aufgeschürft. | I grazed my knee. | زانویم خراشیده شد.
+Frühjahrsputz für das Rad ist längst überfällig. | The bike is long overdue for a spring clean. | وقت تمیزکاری بهاره‌ی دوچرخه خیلی وقت است گذشته.
+Halt mal an, mein Schnürsenkel hängt in der Kette. | Stop a moment, my shoelace is caught in the chain. | وایسا، بند کفشم لای زنجیر رفته.
 die Laufstrecke | the running route | مسیر دویدن
 das Rennrad | the racing bike | دوچرخه‌ی کورسی
 der Halbmarathon | the half marathon | نیمه‌ماراتن
 die Bestzeit | the personal best | بهترین رکورد شخصی
-der Muskelkater | sore muscles | کوفتگی عضلات
 die Pulsuhr | the heart rate monitor watch | ساعت ضربان‌سنج
-der Radweg | the cycle path | مسیر دوچرخه‌سواری
 der Windschatten | the slipstream | پناه باد پشت دوچرخه‌سوار جلویی
-joggen gehen | to go jogging | برای دویدن آرام بیرون رفتن
 das Tempo halten | to keep up the pace | سرعت را حفظ کردن
-sich aufwärmen | to warm up | بدن را گرم کردن
 Kilometer zurücklegen | to cover kilometres | کیلومتر پیمودن
 den Reifen flicken | to patch a tyre | پنچرگیری کردن
 die Kette ölen | to oil the chain | زنجیر را روغن زدن
-an einem Lauf teilnehmen | to take part in a run | در مسابقه‌ی دو شرکت کردن
 die Ziellinie überqueren | to cross the finish line | از خط پایان گذشتن
 Seitenstechen bekommen | to get a stitch | پهلو درد گرفتن
 bergauf fahren | to cycle uphill | سربالایی رکاب زدن
 sich die Kräfte einteilen | to pace yourself | نیرو را تقسیم‌بندی کردن
-den inneren Schweinehund überwinden | to force yourself to get going | بر تنبلی خود غلبه کردن
 Mir geht die Puste aus. | I'm running out of steam. | دارم از نفس می‌افتم.
 einen Zahn zulegen | to step on it | تندتر کردن
 auf dem letzten Loch pfeifen | to be on your last legs | رمقی برای کسی نماندن
-die Flinte ins Korn werfen | to throw in the towel | جا زدن
 Jetzt bloß nicht schlappmachen! | Don't you dare give up now! | حالا یک وقت وا ندهی!
-Wie oft gehst du in der Woche laufen? | How often do you go running each week? | هفته‌ای چند بار می‌دوی؟
-Ich trainiere gerade für meinen ersten Marathon. | I'm training for my first marathon. | دارم برای اولین ماراتنم تمرین می‌کنم.
-Ich fahre bei jedem Wetter mit dem Rad zur Arbeit. | I cycle to work whatever the weather. | هر هوایی باشد با دوچرخه سر کار می‌روم.
-Vergiss deinen Helm nicht. | Don't forget your helmet. | کلاه ایمنی‌ات یادت نرود.
-Meine Bremsen quietschen fürchterlich. | My brakes squeal terribly. | ترمزهایم بدجوری جیرجیر می‌کنند.
 Mir ist unterwegs die Kette abgesprungen. | My chain came off on the way. | وسط راه زنجیر دوچرخه‌ام در رفت.
 Die neuen Laufschuhe drücken an den Zehen. | The new running shoes pinch my toes. | کفش دوی نو انگشت‌های پایم را می‌زند.
 Lass uns das Tempo etwas drosseln. | Let's slow down a bit. | بیا کمی آهسته‌تر برویم.
 Nach fünf Kilometern brauche ich eine Verschnaufpause. | After five kilometres I need a breather. | بعد از پنج کیلومتر باید نفسی تازه کنم.
 Unbeleuchtet Rad zu fahren ist gefährlich. | Cycling without lights is dangerous. | دوچرخه‌سواری بدون چراغ خطرناک است.
 Gegen den Wind kommt man kaum voran. | You barely get anywhere against the wind. | خلاف باد به‌سختی می‌شود جلو رفت.
-Kann man hier irgendwo Räder ausleihen? | Can you hire bikes anywhere round here? | این اطراف جایی دوچرخه کرایه می‌دهند؟
 die Startnummer | the race number | شماره‌ی مسابقه
 der Fahrradsattel | the bike saddle | زین دوچرخه
-der Laufschuh | the running shoe | کفش دو
 auslaufen nach dem Training | to jog gently to cool down | بعد از تمرین آرام دویدن برای سرد کردن
-das Fahrrad abschließen | to lock the bike | دوچرخه را قفل کردن
 im Freien Sport treiben | to exercise outdoors | در فضای باز ورزش کردن
-Ich habe meine Bestzeit um zwei Minuten unterboten. | I beat my personal best by two minutes. | رکوردم را دو دقیقه بهتر کردم.
+das Seitenstechen | the side stitch | تیر کشیدن پهلو
+der Trittwiderstand | the pedalling resistance | مقاومت رکاب
+die Laufschuhberatung | the running shoe fitting advice | مشاوره‌ی انتخاب کفش دو
+den Windschatten eines anderen ausnutzen | to draft behind another rider | از پشت‌باد دوچرخه‌سوار دیگر استفاده کردن
+einen Platten flicken | to patch a flat tyre | پنچری گرفتن
+sich beim Bergauffahren verausgaben | to wear yourself out on the climb | در سربالایی از نفس افتادن
+die Pace halten | to hold the pace | سرعت ثابت را حفظ کردن
+Bei Kilometer dreißig kam der Mann mit dem Hammer. | At kilometre thirty I hit the wall. | سر کیلومتر سی یکهو از پا افتادم.
+Meine Kette ist mitten im Anstieg abgesprungen. | My chain came off halfway up the hill. | وسط سربالایی زنجیرم در رفت.
+Laufen wir die letzten Meter locker aus? | Shall we jog the last bit to cool down? | متر‌های آخر را آرام بدویم که بدنمان سرد شود؟

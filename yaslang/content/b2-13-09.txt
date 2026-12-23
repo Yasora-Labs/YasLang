@@ -1,6 +1,5 @@
 # Berufe & Branchen | Professions & Industries
 ## Logistik & Lager | Logistics & Warehouse
-das Lager | the warehouse | انبار
 der Gabelstapler | the forklift truck | لیفتراک
 die Palette | the pallet | پالت
 der Lieferschein | the delivery note | برگه‌ی تحویل کالا
@@ -29,21 +28,20 @@ Die Kiste ist sauschwer. | That crate is damn heavy. | این صندوق بدج�
 Das Paket ist irgendwo versackt. | The parcel has got stuck somewhere. | بسته یک جایی گم‌وگور شده.
 Jetzt ist Land in Sicht. | We can see light at the end of the tunnel. | دیگر آخرهای کار است.
 Wir ersticken in Retouren. | We're drowning in returns. | زیر مرجوعی‌ها دفن شده‌ایم.
-Wohin soll ich die Paletten stellen? | Where should I put the pallets? | پالت‌ها را کجا بگذارم؟
-Die Lieferung ist unvollständig. | The delivery is incomplete. | محموله ناقص است.
 Der Artikel ist zurzeit nicht vorrätig. | The item is currently out of stock. | این کالا فعلاً موجود نیست.
 Der Fahrer steht schon an der Rampe. | The driver is already waiting at the ramp. | راننده کنار سکو منتظر است.
 Die Sendung wird morgen zugestellt. | The shipment will be delivered tomorrow. | مرسوله فردا تحویل می‌شود.
 Bitte prüfen Sie die Ware auf Schäden. | Please check the goods for damage. | لطفاً کالا را از نظر آسیب بررسی کنید.
 Die Stückzahl stimmt nicht mit dem Schein überein. | The quantity doesn't match the note. | تعداد با برگه‌ی تحویل نمی‌خواند.
-Vorsicht, zerbrechlich! | Careful, fragile! | احتیاط، شکستنی!
 Die Container hängen im Hafen fest. | The containers are stuck at the port. | کانتینرها در بندر گیر کرده‌اند.
 Wann trifft die nächste Lieferung ein? | When does the next delivery arrive? | محموله‌ی بعدی کی می‌رسد؟
-Bitte hier nicht durchgehen. | Please don't walk through here. | لطفاً از اینجا رد نشوید.
 Die Ware muss gekühlt transportiert werden. | The goods must be transported chilled. | کالا باید در حالت سرد حمل شود.
 Bitte füllen Sie die Zollerklärung aus. | Please fill in the customs declaration. | لطفاً اظهارنامه‌ی گمرکی را پر کنید.
-Die Regale sind bis oben hin voll. | The shelves are full to the top. | قفسه‌ها تا بالا پر است.
 Wir nehmen die Sendung nicht an. | We won't accept the shipment. | مرسوله را قبول نمی‌کنیم.
 Der Versand erfolgt per Luftfracht. | It's being shipped by air freight. | ارسال با حمل هوایی انجام می‌شود.
 Seit dem Streik läuft nichts mehr. | Nothing has been moving since the strike. | از وقتی اعتصاب شده همه‌چیز خوابیده.
-Die Frühschicht beginnt um sechs. | The early shift starts at six. | شیفت صبح ساعت شش شروع می‌شود.
+die Kommissionierung | the order picking | جمع‌آوری اقلام سفارش
+Paletten auf den Lkw verladen | to load pallets onto the lorry | پالت‌ها را بار کامیون کردن
+eine Inventur durchführen | to do a stocktake | انبارگردانی کردن
+Die Ware ist im Zoll hängen geblieben. | The goods got stuck in customs. | کالا در گمرک گیر کرده است.
+Der Lagerbestand geht zur Neige. | Stock is running low. | موجودی انبار دارد تمام می‌شود.

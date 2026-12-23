@@ -3,16 +3,11 @@
 die Gastronomie | the catering trade | صنعت رستوران‌داری
 der Service | table service | سرویس‌دهی سالن
 die Küchenhilfe | the kitchen assistant | کمک‌آشپز
-der Koch | the cook | آشپز
 das Zimmermädchen | the chambermaid | خانه‌دار هتل
-die Reservierung | the booking | رزرو
 die Hochsaison | the high season | فصل اوج
 das Gesundheitszeugnis | the food hygiene certificate | گواهی سلامت برای کار با مواد غذایی
 der Teildienst | the split shift | شیفت دوتکه
 die Spülküche | the dishwashing area | قسمت ظرف‌شویی
-Gäste empfangen | to welcome guests | از مهمان‌ها استقبال کردن
-Bestellungen aufnehmen | to take orders | سفارش گرفتن
-Speisen servieren | to serve food | غذا سرو کردن
 Tische eindecken | to lay the tables | میزها را چیدن
 beim Gast abkassieren | to take the guest's payment | از مهمان حساب گرفتن
 Zimmer herrichten | to prepare rooms | اتاق‌ها را آماده کردن
@@ -27,17 +22,12 @@ die Theke übernehmen | to take over the bar | مسئولیت پیشخوان ر�
 Hochbetrieb haben | to be rushed off your feet | سرِ خیلی شلوغی داشتن در اوج مشتری
 Es geht drunter und drüber. | It's total chaos. | همه‌چیز قاطی‌پاطی است.
 flinke Hände haben | to be quick with your hands | فرز بودن
-nah am Wasser gebaut sein | to be easily moved to tears | دل‌نازک بودن
 Der Laden brummt. | Business is booming. | کاروبار حسابی سکه است.
 die gute Seele des Hauses | the heart and soul of the place | دلسوز و ستون خانه
 immer ein Lächeln auf den Lippen haben | to always have a smile on your face | همیشه لبخند به لب داشتن
-Haben Sie schon einmal gekellnert? | Have you ever worked as a waiter? | قبلاً گارسونی کرده‌اید؟
-Ich habe zwei Sommer lang im Café gearbeitet. | I worked in a café for two summers. | دو تابستان در کافه کار کرده‌ام.
-Können Sie auch abends und an Feiertagen arbeiten? | Can you also work evenings and public holidays? | عصرها و روزهای تعطیل هم می‌توانید کار کنید؟
 Langes Stehen macht mir nichts aus. | Standing for long periods doesn't bother me. | سرپا ماندن طولانی اذیتم نمی‌کند.
 Wie verhalten Sie sich bei einer Beschwerde über das Essen? | What do you do if a guest complains about the food? | اگر کسی از غذا شکایت کند چه می‌کنید؟
 Ich entschuldige mich und biete Ersatz an. | I apologise and offer a replacement. | عذرخواهی می‌کنم و جایگزین پیشنهاد می‌دهم.
-Wird das Trinkgeld im Team geteilt? | Are tips shared among the team? | انعام بین همکاران تقسیم می‌شود؟
 Gibt es Personalessen während der Schicht? | Are staff meals provided during the shift? | در طول شیفت غذای کارکنان دارید؟
 Ich spreche mehrere Sprachen, was Gästen hilft. | I speak several languages, which helps guests. | چند زبان بلدم که به کار مهمان‌ها می‌آید.
 Probearbeiten würde ich sehr gern. | I'd be very happy to do a trial shift. | با کمال میل یک روز آزمایشی کار می‌کنم.
@@ -50,4 +40,6 @@ Auch im größten Trubel bleibe ich freundlich. | Even when it's really busy, I 
 Die Speisekarte lerne ich schnell auswendig. | I learn the menu by heart quickly. | منو را زود حفظ می‌کنم.
 die Tagesschicht | the day shift | شیفت روز
 ein Zimmer zuweisen | to allocate a room | به مهمان اتاق دادن
-Hat es Ihnen geschmeckt? | Did you enjoy your meal? | غذا به دهانتان مزه کرد؟
+Am Wochenende zu arbeiten, macht mir nichts aus. | I don't mind working weekends. | کار آخر هفته برایم مشکلی نیست.
+Langes Stehen bin ich gewohnt. | I'm used to being on my feet for long periods. | به سرپا ماندن طولانی عادت دارم.
+Wird die Arbeitskleidung gestellt? | Is work clothing provided? | لباس کار را خودتان می‌دهید؟

@@ -1,5 +1,9 @@
 # Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
 ## Interview: Verhaltensfragen | Interview: Behavioural Questions
+der Zielkonflikt | the conflict of objectives | تعارض هدف‌ها
+Die Kuh ist vom Eis. | The crisis is over. | خطر رفع شد.
+den Karren aus dem Dreck ziehen | to sort out the mess | گرهِ کارِ خراب‌شده را باز کردن
+jemandem den schwarzen Peter zuschieben | to pass the buck to someone | تقصیر را گردن کسی انداختن
 die Konfliktsituation | conflict situation | موقعیت تعارض
 der Fehlschlag | setback | شکست
 die Herangehensweise | approach | شیوهٔ برخورد با مسئله
@@ -13,8 +17,6 @@ Schadensbegrenzung betreiben | to do damage control | جلوی خسارت بیش
 die Nerven behalten | to keep one's nerve | خود را نباختن
 aus der Not eine Tugend machen | to make a virtue of necessity | از تهدید فرصت ساختن
 Schildern Sie eine schwierige Situation aus Ihrem Berufsalltag. | Describe a difficult situation from your working life. | یک موقعیت سخت از کارتان را تعریف کنید.
-Wie sind Sie damit umgegangen? | How did you deal with it? | چطور با آن کنار آمدید؟
-Erzählen Sie von einem Misserfolg. | Tell us about a failure. | از یک ناکامی بگویید.
 Wie reagieren Sie auf ungerechtfertigte Kritik? | How do you respond to unjustified criticism? | به انتقاد ناروا چه واکنشی نشان می‌دهید؟
 Kurz vor der Abgabe fiel eine Kollegin aus. | A colleague dropped out just before the deadline. | درست پیش از تحویل، یکی از همکاران غایب شد.
 Zunächst habe ich die Lage nüchtern analysiert. | First I analysed the situation soberly. | اول وضعیت را با خونسردی تحلیل کردم.

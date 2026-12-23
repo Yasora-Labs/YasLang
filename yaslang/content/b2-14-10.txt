@@ -52,3 +52,4 @@ Ein Label gehört zu jedem Eingabefeld. | Every input field needs a label. | ه�
 die Fußzeile | the footer | پاورقی صفحه
 die Kopfzeile fixieren | to make the header sticky | سربرگ را ثابت نگه داشتن
 Die Seite sieht in jedem Browser etwas anders aus. | The page looks slightly different in every browser. | صفحه در هر مرورگر کمی متفاوت دیده می‌شود.
+der Kontrast | contrast | تضاد رنگی

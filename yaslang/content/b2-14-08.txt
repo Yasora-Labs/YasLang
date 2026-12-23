@@ -1,6 +1,5 @@
 # Programmieren | Programming
 ## Swift & iOS | Swift & iOS
-die App | the app | اپ
 die Ansicht | the view | نما
 der Simulator | the simulator | شبیه‌ساز
 das Optional | the optional | مقدار اختیاری (optional)
@@ -28,7 +27,6 @@ Da heißt es Daumen drücken. | Time to keep our fingers crossed. | حالا ب�
 pingelig sein | to be picky | وسواسی و سخت‌گیر بودن
 auf den letzten Drücker | at the last minute | دقیقه‌ی نود
 ein Dorn im Auge sein | to be a thorn in one's side | خارِ چشم بودن
-Das sieht schick aus. | That looks slick. | خیلی شیک شده.
 Die App wurde bei der Prüfung abgelehnt. | The app was rejected in review. | اپ در بازبینی رد شد.
 Xcode meldet ein Problem mit dem Bereitstellungsprofil. | Xcode is reporting a provisioning profile problem. | ‏Xcode از پروفایل توزیع ایراد می‌گیرد.
 SwiftUI aktualisiert die Ansicht, sobald sich der Zustand ändert. | SwiftUI updates the view as soon as the state changes. | با تغییر وضعیت، SwiftUI خودش نما را به‌روز می‌کند.
@@ -48,3 +46,7 @@ Für In-App-Käufe gelten eigene Regeln. | In-app purchases have their own rules
 die Eigenschaft beobachten | to observe a property | تغییرات یک ویژگی را زیر نظر گرفتن
 Hast du die App schon auf dem iPad ausprobiert? | Have you tried the app on an iPad yet? | اپ را روی آیپد امتحان کرده‌ای؟
 Die Prüfung dauert meist ein bis zwei Tage. | Review usually takes a day or two. | بازبینی معمولاً یکی دو روز طول می‌کشد.
+das Bereitstellungsprofil | the provisioning profile | پروفایل پرویژنینگ
+einen Referenzzyklus vermeiden | to avoid a retain cycle | از چرخه‌ی ارجاع جلوگیری کردن
+die Ansichtshierarchie | the view hierarchy | سلسله‌مراتب ویوها
+Die neue Version unterstützt den Dunkelmodus. | The new version supports dark mode. | نسخهٔ جدید از حالت تاریک پشتیبانی می‌کند.

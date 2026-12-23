@@ -1,0 +1,20 @@
+# Wohnen & Haushalt | Home & Household
+## Reparaturen & Handwerker | Repairs & Tradespeople
+der Klempner | the plumber | لوله‌کش
+der Elektriker | the electrician | برق‌کار
+einen Handwerker beauftragen | to hire a tradesperson | کار را به استادکار سپردن
+einen Termin zur Reparatur ausmachen | to book a repair appointment | برای تعمیر وقت گرفتن
+den Schaden melden | to report the damage | خرابی را گزارش دادن
+eine Glühbirne wechseln | to change a light bulb | لامپ عوض کردن
+Der Hahn tropft ununterbrochen. | The tap won't stop dripping. | شیر آب یک‌بند چکه می‌کند.
+Aus der Leitung kommt nur kaltes Wasser. | Only cold water is coming out. | فقط آب سرد می‌آید.
+Im ganzen Haus ist der Strom ausgefallen. | The power's out in the whole building. | برق کل ساختمان رفته.
+Es riecht nach Gas. | I can smell gas. | بوی گاز می‌آید.
+Wann können Sie frühestens kommen? | When's the earliest you can come? | زودترین وقتی که می‌توانید بیایید کی است؟
+Was wird das ungefähr kosten? | Roughly what will it cost? | تقریباً چقدر خرج برمی‌دارد؟
+Ist das Material im Preis inbegriffen? | Is the material included in the price? | مصالح هم در قیمت حساب شده؟
+Wie lange wird die Reparatur dauern? | How long will the repair take? | تعمیر چقدر طول می‌کشد؟
+Ich habe den Vermieter schon zweimal angeschrieben. | I've already written to the landlord twice. | تا حالا دو بار به صاحب‌خانه نامه نوشته‌ام.
+Uns fehlt noch ein Ersatzteil. | We're still missing a spare part. | هنوز یک قطعه‌ی یدکی کم داریم.
+Bitte unterschreiben Sie den Arbeitsnachweis. | Please sign the work sheet. | لطفاً برگه‌ی انجام کار را امضا کنید.
+Die Rechnung war höher als vereinbart. | The bill was higher than agreed. | صورت‌حساب از مبلغ توافقی بیشتر بود.

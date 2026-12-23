@@ -1,154 +1,21 @@
 # Menschen & Alltagsgespräche | People & Everyday Talk
-## Freunde | Friends
-jemanden auf dem Laufenden halten | to keep someone posted | کسی را در جریان گذاشتن
-Wir haben uns sofort wiedererkannt. | We recognised each other at once. | فوراً همدیگر را شناختیم.
-## Partnerschaft & Dating | Relationships & Dating
-Wann ist es denn so weit? | So when's the big day? | خب کی قرار است؟
-Er hat mir den Kopf verdreht. | He's swept me off my feet. | دل و دینم را برده.
-## Nachbarn | Neighbours
-das Gartentor | the garden gate | درِ حیاط
-Könnten Sie die bitte zurückschneiden? | Could you trim it back, please? | می‌شود لطفاً کوتاهش کنید؟
-Bei uns wurde eingebrochen. | We've had a break-in. | خانه‌ی ما دزد زده.
-Der Aufzug ist schon wieder außer Betrieb. | The lift is out of order again. | آسانسور باز خراب است.
-jemandem die Tür aufhalten | to hold the door for someone | در را برای کسی نگه داشتن
-mit jemandem auf gutem Fuß stehen | to be on good terms with someone | با کسی رابطه‌ی خوبی داشتن
-sich beim Vermieter melden | to contact the landlord | به صاحبخانه خبر دادن
-Stellen Sie das bitte nicht in den Flur. | Please don't leave that in the hallway. | لطفاً آن را در راهرو نگذارید.
-Könnten Sie den Briefkasten leeren? | Could you empty the letterbox? | می‌شود صندوق پست را خالی کنید؟
-## Einladungen & Verabredungen | Invitations & Plans
-Hast du Lust, mitzukommen? | Fancy coming along? | حوصله داری بیایی؟
-Wir würden uns freuen, wenn du kommst. | We'd be delighted if you came. | خوشحال می‌شویم بیایی.
-Ich möchte dich zum Essen einladen. | I'd like to invite you for a meal. | می‌خواهم برای غذا دعوتت کنم.
-Soll ich etwas beisteuern? | Shall I contribute something? | چیزی بیاورم؟
-Komm, wann es dir passt. | Come whenever suits you. | هر وقت راحتی بیا.
-Leider muss ich absagen. | Unfortunately I have to decline. | متأسفانه نمی‌توانم بیایم.
-Ich gebe dir noch Bescheid. | I'll let you know. | خبرت می‌کنم.
-Samstag passt mir gut. | Saturday works for me. | شنبه برایم خوب است.
-Treffen wir uns vor dem Kino. | Let's meet outside the cinema. | جلوی سینما قرار بگذاریم.
-Fangt ruhig ohne mich an. | Do start without me. | بدون من شروع کنید.
-Wie wäre es nächste Woche? | How about next week? | هفته‌ی بعد چطور است؟
-Abgemacht! | It's a deal! | قبول!
-Mal sehen, ob ich es schaffe. | Let's see if I can make it. | ببینم می‌رسم یا نه.
-Wir feiern unsere Einweihung. | We're having a housewarming. | مهمانی خانه‌ی نو داریم.
-Bitte sagt bis Mittwoch zu oder ab. | Please let us know by Wednesday either way. | لطفاً تا چهارشنبه خبر آمدن یا نیامدن را بدهید.
-die Einladung | the invitation | دعوت
-die Zusage | the acceptance | پاسخ مثبت
-die Absage | the refusal | پاسخ منفی
-die Verabredung zum Essen | the dinner arrangement | قرار شام
-der Treffpunkt | the meeting point | محل قرار
-die Einweihungsparty | the housewarming party | مهمانی خانه‌ی نو
-der Ehrengast | the guest of honour | مهمان ویژه
-die Gästeliste | the guest list | فهرست مهمانان
-das Mitbringsel | the little present for the host | هدیه‌ی کوچک برای میزبان
-der Terminkalender | the appointment diary | دفتر قرارها
-jemanden einladen | to invite someone | کسی را دعوت کردن
-eine Einladung annehmen | to accept an invitation | دعوت را پذیرفتن
-eine Einladung ausschlagen | to turn down an invitation | دعوت را رد کردن
-sich verabreden | to arrange to meet | قرار گذاشتن
-einen Termin ausmachen | to fix a time | وقت تعیین کردن
-ein Treffen absagen | to cancel a meeting | قرار را لغو کردن
-jemanden versetzen | to stand someone up | کسی را سر قرار کاشتن
-unangemeldet vorbeikommen | to drop in unannounced | سرزده آمدن
-sich selbst einladen | to invite yourself | خود را دعوت کردن
-den Gastgeber unterstützen | to help the host | به میزبان کمک کردن
-beim Aufräumen helfen | to help tidy up | در جمع‌وجور کردن کمک کردن
-bis spät in die Nacht bleiben | to stay late into the night | تا دیروقت ماندن
-als Erster gehen | to be the first to leave | اولین نفر رفتن
-Greift zu! | Help yourselves! | بفرمایید، شروع کنید!
-Danke, ich bin pappsatt. | Thanks, I'm stuffed. | ممنون، حسابی سیر شدم.
-Stoßen wir an! | Let's clink glasses! | به سلامتی بزنیم!
-Nächstes Mal kommt ihr zu uns. | Next time you must come to us. | دفعه‌ی بعد شما بیایید خانه‌ی ما.
-Ich habe mich prächtig amüsiert. | I had a marvellous time. | خیلی به من خوش گذشت.
-Von mir aus gern. | Fine by me. | از نظر من که خوب است.
-Das klingt verlockend. | That sounds tempting. | وسوسه‌انگیز است.
-Spontan geht bei mir immer. | I'm always up for something spontaneous. | برای برنامه‌ی یک‌دفعه‌ای همیشه پایه‌ام.
-Bist du gut hergekommen? | Did you find your way here all right? | راحت پیدا کردی؟
-die Wegbeschreibung | the directions | نشانی راه
-## Glückwünsche & Beileid | Congratulations & Condolences
-Herzlichen Glückwunsch zum Geburtstag! | Happy birthday! | تولدت مبارک!
-Alles Gute nachträglich! | Happy belated birthday! | تولدت با تأخیر مبارک!
-Ich wünsche dir von Herzen alles Gute. | I wish you all the very best. | از ته دل برایت بهترین‌ها را آرزو می‌کنم.
-Herzlichen Glückwunsch zur Hochzeit! | Congratulations on your wedding! | عروسی‌تان مبارک!
-Glückwunsch zum Nachwuchs! | Congratulations on the new arrival! | قدم نورسیده مبارک!
-Ich wusste, dass du das schaffst. | I knew you could do it. | می‌دانستم از پسش برمی‌آیی.
-Glückwunsch zur Beförderung! | Congratulations on your promotion! | ترفیعت مبارک!
-Hals- und Beinbruch! | Break a leg! | موفق باشی!
-Gute Besserung! | Get well soon! | زود خوب شوی!
-Frohe Weihnachten! | Merry Christmas! | کریسمس مبارک!
-Frohe Ostern! | Happy Easter! | عید پاک مبارک!
-Ein frohes Nouruz! | Happy Nowruz! | نوروزتان پیروز!
-Zum Wohl! | Cheers! | به سلامتی!
-Es tut mir unendlich leid für dich. | I'm so terribly sorry for you. | بی‌نهایت برایت متأسفم.
-Ich wünsche euch viel Kraft. | I wish you lots of strength. | برایتان صبر و توان آرزو می‌کنم.
-Sie war ein wunderbarer Mensch. | She was a wonderful person. | انسان فوق‌العاده‌ای بود.
-Du bist nicht allein. | You're not alone. | تنها نیستی.
-der Glückwunsch | the congratulation | تبریک
-die Glückwunschkarte | the greetings card | کارت تبریک
-das Geschenk | the present | هدیه
-der Blumenstrauß | the bouquet | دسته‌گل
-die Torte | the gateau | کیک خامه‌ای
-die Geburtstagskerze | the birthday candle | شمع تولد
-das Jubiläum | the jubilee | سالگرد مهم
-die Taufe | the christening | غسل تعمید
-die Einschulung | the first day of school | جشن ورود به مدرسه
-der Abschluss | the graduation | فارغ‌التحصیلی
-die Beförderung | the promotion | ترفیع
-der Ruhestand | the retirement | بازنشستگی
-der Trauerfall | the bereavement | داغداری
-jemandem gratulieren | to congratulate someone | به کسی تبریک گفتن
-auf jemanden anstoßen | to drink to someone | به سلامتی کسی نوشیدن
-ein Geschenk überreichen | to present a gift | هدیه تقدیم کردن
-ein Geschenk auspacken | to unwrap a present | کادو باز کردن
-ein Ständchen singen | to serenade someone on their birthday | برای تولد کسی آواز خواندن
-jemandem sein Beileid aussprechen | to offer someone your condolences | به کسی تسلیت گفتن
-um jemanden trauern | to mourn someone | برای کسی سوگواری کردن
-Abschied nehmen | to pay your last respects | وداع آخر کردن
-jemandes Andenken ehren | to honour someone's memory | یاد کسی را گرامی داشتن
-eine Schweigeminute einlegen | to observe a minute's silence | یک دقیقه سکوت کردن
-Das ist aber lieb von dir! | That's so sweet of you! | چقدر مهربانی!
-Wie alt wirst du, wenn ich fragen darf? | How old are you turning, if I may ask? | اگر فضولی نیست چند ساله می‌شوی؟
-Auf die nächsten fünfzig Jahre! | Here's to the next fifty years! | به امید پنجاه سال دیگر!
-Der Umtausch ist möglich, falls es nicht passt. | You can exchange it if it doesn't fit. | اگر اندازه نبود می‌شود عوضش کرد.
-Genieß deinen großen Tag! | Enjoy your big day! | از روز بزرگت لذت ببر!
-Nur das Beste für die Zukunft. | Nothing but the best for the future. | برای آینده فقط بهترین‌ها.
-Schade, dass wir nicht mitfeiern können. | What a pity we can't celebrate with you. | حیف که نمی‌توانیم با شما جشن بگیریم.
-## Bitten, Danken, Entschuldigen | Asking, Thanking, Apologising
-Könntest du mir kurz helfen? | Could you give me a quick hand? | می‌شود یک لحظه کمکم کنی؟
-Hättest du einen Moment Zeit? | Have you got a moment? | یک لحظه وقت داری؟
-Wärst du so nett, das Fenster zu schließen? | Would you be so kind as to close the window? | لطف می‌کنی پنجره را ببندی؟
-Ich hätte da eine Bitte. | I have a favour to ask. | یک خواهشی دارم.
-Reich mir bitte mal das Salz. | Pass me the salt, please. | لطفاً نمک را بده.
-Stört es Sie, wenn ich das Fenster öffne? | Do you mind if I open the window? | ناراحت نمی‌شوید پنجره را باز کنم؟
-Mache ich doch gern. | I'm happy to. | با کمال میل.
-Da muss ich leider passen. | I'm afraid I'll have to pass. | متأسفانه از من برنمی‌آید.
-Danke, sehr aufmerksam von Ihnen. | Thank you, that's very thoughtful of you. | ممنون، چقدر به فکرید.
-Du bist ein Schatz! | You're a treasure! | تو گلی!
-Danke für die schnelle Antwort. | Thanks for the quick reply. | ممنون که زود جواب دادی.
-Danke, dass du dir Zeit genommen hast. | Thank you for taking the time. | ممنون که وقت گذاشتی.
-Nichts zu danken. | No need to thank me. | تشکر لازم نیست.
-Entschuldigen Sie bitte die Störung. | Please excuse the interruption. | ببخشید که مزاحم شدم.
-Das war mein Fehler. | That was my mistake. | اشتباه از من بود.
-Ich wollte dich nicht verletzen. | I didn't mean to hurt you. | نمی‌خواستم ناراحتت کنم.
-Schon vergessen. | Already forgotten. | فراموشش کن.
-Kann jedem mal passieren. | It could happen to anyone. | برای هر کسی پیش می‌آید.
-die Bitte | the request | خواهش
-der Dank | the thanks | سپاس
-die Dankbarkeit | the gratitude | قدردانی
-die Entschuldigung | the apology | پوزش
-das Versehen | the oversight | سهو
-das Missverständnis | the misunderstanding | سوءتفاهم
-die Unannehmlichkeit | the inconvenience | دردسر
-die Nachsicht | the leniency | گذشت
-die Höflichkeit | the politeness | ادب
-um Hilfe bitten | to ask for help | کمک خواستن
-sich bei jemandem bedanken | to say thank you to someone | از کسی تشکر کردن
-sich für etwas entschuldigen | to apologise for something | بابت چیزی عذر خواستن
-jemandem verzeihen | to forgive someone | کسی را بخشیدن
-Reue zeigen | to show remorse | ابراز پشیمانی کردن
-die Schuld auf sich nehmen | to take the blame | تقصیر را گردن گرفتن
-jemandem zu Dank verpflichtet sein | to be indebted to someone | مدیون لطف کسی بودن
-eine Bitte abschlagen | to refuse a request | خواهشی را رد کردن
-jemandem entgegenkommen | to accommodate someone | با کسی راه آمدن
-Verständnis zeigen | to show understanding | درک نشان دادن
-Vielen Dank im Voraus. | Many thanks in advance. | پیشاپیش ممنونم.
-Mach dir bitte keine Mühe. | Please don't go to any trouble. | خودت را به زحمت نینداز.
+## Smalltalk | Small Talk
+Kannst du eine gute Serie empfehlen? | Can you recommend a good series? | سریال خوب سراغ داری؟
+der Gesprächsstoff | the topic of conversation | سوژه‌ی صحبت
+der Tratsch | the gossip | غیبت
+die Neuigkeit | the piece of news | خبر تازه
+über Gott und die Welt reden | to talk about anything and everything | از هر دری حرف زدن
+um den heißen Brei herumreden | to beat about the bush | طفره رفتن
+ins Fettnäpfchen treten | to put your foot in it | سوتی دادن
+ein Gespräch am Laufen halten | to keep a conversation going | صحبت را گرم نگه داشتن
+Ich will ja nicht neugierig sein, aber was ist passiert? | I don't want to pry, but what happened? | نمی‌خواهم فضولی کنم، ولی چه شده؟
+Das ist doch nicht der Rede wert. | It's really not worth mentioning. | اصلاً قابلی ندارد.
+Die Parkplatzsuche war eine Katastrophe. | Finding a parking space was a nightmare. | پیدا کردن جای پارک مصیبت بود.
+Das ist aber ein schicker Mantel. | That's a smart coat. | چه پالتوی شیکی!
+Ich bin noch in der Eingewöhnungsphase. | I'm still settling in. | هنوز دارم عادت می‌کنم.
+Man kommt ja zu nichts mehr. | There's no time for anything any more. | دیگر به هیچ کاری نمی‌رسیم.
+Da ist was dran. | There's something in that. | بی‌راه هم نمی‌گویی.
+Woher kennen Sie eigentlich die Gastgeber? | So how do you know our hosts? | راستی، میزبان‌ها را از کجا می‌شناسید؟
+Apropos Urlaub, waren Sie dieses Jahr schon weg? | Speaking of holidays, have you been away yet this year? | حرفِ تعطیلات شد، امسال سفر رفته‌اید؟
+Das ist ja eine halbe Ewigkeit her! | It's been absolutely ages! | یک عمر گذشته!
+Entschuldigen Sie mich kurz, da winkt mir jemand. | Excuse me a moment, someone's waving at me. | یک لحظه ببخشید، یک نفر دارد برایم دست تکان می‌دهد.

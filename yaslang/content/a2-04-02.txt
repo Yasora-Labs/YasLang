@@ -1,0 +1,6 @@
+# Wohnen & Haushalt | Home & Household
+## Wohnungssuche | Flat Hunting
+der Makler | the estate agent | مشاور املاک
+der Vermieter | the landlord | موجر
+Ab wann ist die Wohnung frei? | When is the flat available from? | خانه از کی خالی است؟
+Sind Haustiere erlaubt? | Are pets allowed? | نگهداری حیوان خانگی مجاز است؟

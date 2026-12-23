@@ -19,7 +19,6 @@ Belege sortieren | to sort receipts | رسیدها را دسته‌بندی کر
 Zahlungen anweisen | to authorise payments | دستور پرداخت دادن
 Daten erfassen | to enter data | داده وارد کردن
 Dienstreisen organisieren | to organise business trips | مأموریت‌های کاری را هماهنگ کردن
-die Post bearbeiten | to deal with the mail | به نامه‌های رسیده رسیدگی کردن
 einen Bericht erstellen | to prepare a report | گزارش تهیه کردن
 das Budget planen | to plan the budget | بودجه‌بندی کردن
 Akten archivieren | to archive files | پرونده‌ها را بایگانی کردن
@@ -28,8 +27,6 @@ Abweichungen aufklären | to clear up discrepancies | مغایرت‌ها را �
 die Fristen überwachen | to keep track of deadlines | موعدها را زیر نظر داشتن
 ein Zahlenmensch sein | to be a numbers person | آدم اهل حساب‌وکتاب بودن
 Papierkram | paperwork | کاغذبازی
-auf Heller und Pfennig | down to the last penny | تا قران آخر
-eine Milchmädchenrechnung | a naive calculation | حساب‌وکتاب خام و ساده‌لوحانه
 schwarze Zahlen schreiben | to be in the black | سودده بودن
 rote Zahlen schreiben | to be in the red | زیان‌ده بودن
 die Fäden in der Hand halten | to be the one holding it all together | رشتهٔ امور را در دست داشتن

@@ -1,5 +1,11 @@
 # Gesundheit | Health
 ## Symptome & Krankheiten | Symptoms & Illnesses
+der Brechreiz | the urge to vomit | عق زدن
+sich im Anfangsstadium befinden | to be at an early stage | در مراحل اولیه بودن
+Du siehst aber blass um die Nase aus. | You look a bit pale around the gills. | رنگ و رویت پریده.
+Bei mir geht gerade etwas um. | There's a bug going round where I am. | یک ویروسی دوروبر ما افتاده.
+Ich bin nicht ganz auf der Höhe. | I'm not quite up to par. | زیاد روبه‌راه نیستم.
+Sie hustet sich die Seele aus dem Leib. | She's coughing her lungs out. | آن‌قدر سرفه می‌کند که دل و روده‌اش بالا می‌آید.
 die Kurzatmigkeit | shortness of breath | تنگیِ نفس
 das Herzrasen | racing heart | تپشِ قلب
 der Schweißausbruch | sudden sweating | عرقِ ناگهانی

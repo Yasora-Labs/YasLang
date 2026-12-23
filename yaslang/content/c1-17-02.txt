@@ -22,7 +22,6 @@ der Numerus clausus | restricted entry based on grades | ظرفیت محدود �
 sich für ein Studium einschreiben | to enrol in a degree programme | برای تحصیل ثبت‌نام کردن
 ein Seminar belegen | to take a seminar | یک سمینار برداشتن
 die Studienrichtung wechseln | to switch one's field of study | رشتهٔ تحصیلی را عوض کردن
-eine Vorlesung schwänzen | to skip a lecture | سر کلاس نرفتن
 an seiner Doktorarbeit sitzen | to be working on one's doctorate | مشغول نوشتن رسالهٔ دکتری بودن
 einen Ruf an eine Universität erhalten | to be offered a professorship | برای استادی به دانشگاهی دعوت شدن
 sich neben dem Studium etwas dazuverdienen | to earn some money on the side while studying | کنار درس کمی پول درآوردن
@@ -32,5 +31,4 @@ Er promoviert über ein recht sperriges Thema. | He's doing his doctorate on a r
 Die Stelle ist auf drei Jahre befristet. | The position is limited to three years. | این موقعیت سه‌ساله و موقت است.
 Ohne Vitamin B kommt man an den Lehrstuhl kaum ran. | Without connections you hardly get near that chair. | بدون پارتی به آن کرسی به‌سختی می‌شود رسید.
 Die Leistungen werden mir leider nicht anerkannt. | Unfortunately my credits won't be recognised. | متأسفانه واحدهایم را قبول نمی‌کنند.
-Die Sprechstunde fällt diese Woche aus. | Office hours are cancelled this week. | ساعت مراجعهٔ استاد این هفته برگزار نمی‌شود.
 Ich habe mich im Studium ziemlich verzettelt. | I spread myself far too thin at university. | در دوران تحصیل زیادی پراکنده‌کاری کردم.

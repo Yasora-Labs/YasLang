@@ -16,7 +16,6 @@ die Route planen | to plan the route | مسیر را برنامه‌ریزی ک�
 auf Lager halten | to keep in stock | در انبار نگه داشتن
 ins Stocken kommen | to stall | کند شدن و از حرکت افتادن
 Die Lieferung steckt beim Zoll fest. | The delivery is stuck at customs. | محموله در گمرک گیر کرده است.
-Der Artikel ist derzeit nicht vorrätig. | The item is currently out of stock. | این کالا فعلاً موجود نیست.
 Die Stückzahl stimmt nicht mit dem Lieferschein überein. | The quantity doesn't match the delivery note. | تعداد با حواله نمی‌خواند.
 Bitte den Empfang quittieren. | Please sign for receipt. | لطفاً رسید را امضا کنید.
 Die Ware ist unversehrt angekommen. | The goods arrived intact. | کالا سالم رسیده است.

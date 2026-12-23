@@ -1,9 +1,9 @@
 # Bewerbung & Vorstellungsgespräch | Applications & Job Interviews
 ## Stellenanzeigen | Job Ads
+das Anforderungsprofil | the person specification | شرایط مورد نیاز متقاضی
+die eierlegende Wollmilchsau suchen | to be looking for a jack of all trades who can do everything | دنبال آدم همه‌فن‌حریف و بی‌نقص بودن
 das Aufgabengebiet | scope of duties | حیطهٔ وظایف
 der Berufseinsteiger | entry-level applicant | تازه‌وارد بازار کار
-die Festanstellung | permanent position | استخدام دائم
-die Teilzeitstelle | part-time post | شغل پاره‌وقت
 die Elternzeitvertretung | parental leave cover | جانشینی موقت مرخصی والدین
 die Zeitarbeitsfirma | temp agency | شرکت تأمین نیروی موقت
 der Personalvermittler | recruiter | واسطهٔ استخدام

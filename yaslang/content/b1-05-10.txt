@@ -1,0 +1,12 @@
+# Essen & Kochen | Food & Cooking
+## Fleisch & Fisch | Meat & Fish
+das Lammfleisch | the lamb | گوشت بره
+die Hähnchenbrust | the chicken breast | سینهٔ مرغ
+das Hackfleisch | the minced meat | گوشت چرخ‌کرده
+der Speck | the bacon | بیکن
+Ein halbes Kilo Gulasch vom Rind, bitte. | Half a kilo of beef for goulash, please. | نیم کیلو گوشت خورشتی گاو لطفاً.
+Ist das Fleisch halal? | Is the meat halal? | این گوشت حلال است؟
+Vom Grill schmeckt es einfach am besten. | It just tastes best off the grill. | کبابی‌اش چیز دیگری است.
+Leg noch ein paar Würstchen auf. | Put a few more sausages on. | چند تا سوسیس دیگر بگذار.
+Gutes Fleisch hat eben seinen Preis. | Good meat has its price. | گوشت خوب قیمت خودش را دارد.
+Dafür braucht man eine richtig heiße Pfanne. | You need a really hot pan for that. | برای این کار تابهٔ حسابی داغ لازم است.

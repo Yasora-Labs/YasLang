@@ -7,7 +7,6 @@ andeuten | to hint | با اشاره فهماندن
 unterstellen | to insinuate | نسبت دادن بدون دلیل
 beteuern | to protest one's innocence or sincerity | با تأکید و اصرار گفتن
 murmeln | to mumble | زیر لب گفتن
-flüstern | to whisper | پچ‌پچ کردن
 brüllen | to bellow | نعره زدن
 nörgeln | to grumble pettily | غرغر کردن
 spähen | to peer | دزدکی نگاه کردن
@@ -21,14 +20,10 @@ grinsen | to grin | نیش باز کردن
 schmunzeln | to smile to oneself | لبخند ریز زدن
 kichern | to giggle | هرهر خندیدن
 schluchzen | to sob | هق‌هق کردن
-grübeln | to brood | در فکر فرو رفتن
 erwägen | to weigh up | سبک‌سنگین کردن
-vermuten | to suppose | حدس زدن
 erahnen | to sense vaguely | به‌طور مبهم حس کردن
 die Schwermut | melancholy | اندوه سنگین
 die Gleichgültigkeit | indifference | بی‌تفاوتی
 emsig | busily diligent | پرکار و پرجنب‌وجوش
 penibel | fussily precise | وسواسی
-sparsam | thrifty | صرفه‌جو
-geizig | miserly | خسیس
 Dasselbe ist nicht das Gleiche. | "The very same one" isn't "one just like it". | «همان» با «یکی مثل آن» فرق دارد.

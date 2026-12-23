@@ -29,10 +29,8 @@ Da ist Saft drauf. | It's live. | برق دارد.
 Ich habe eine gewischt bekommen. | I got a shock. | برق من را گرفت.
 Die Leitung ist tot. | The line is dead. | خط قطعِ قطع است.
 Das frisst unheimlich viel Strom. | It guzzles electricity. | خیلی برق می‌خورد.
-Bei uns gehen die Lichter aus. | We're going under. | کارمان دارد تمام می‌شود.
 Wir sind voll unter Strom. | We're completely wired and stressed. | حسابی در تب‌وتاب کاریم.
 Vor dem Arbeiten die Spannungsfreiheit feststellen. | Verify that there is no voltage before starting work. | قبل از شروع کار مطمئن شوید برقی در مدار نیست.
-Die Strompreise sind stark gestiegen. | Electricity prices have risen sharply. | قیمت برق خیلی بالا رفته.
 Im ganzen Viertel ist der Strom weg. | The power is out across the whole district. | برق کل محله رفته.
 Das Kabel ist beschädigt und muss ersetzt werden. | The cable is damaged and must be replaced. | کابل آسیب دیده و باید عوض شود.
 Deutschland steigt aus der Kohle aus. | Germany is phasing out coal. | آلمان دارد زغال‌سنگ را کنار می‌گذارد.
@@ -49,4 +47,5 @@ Wir messen den Widerstand mit dem Multimeter. | We measure the resistance with a
 Die Abhängigkeit von Importen ist hoch. | Dependence on imports is high. | وابستگی به واردات زیاد است.
 Das Gerät hat eine schlechte Energiebilanz. | The appliance has a poor energy rating. | این دستگاه از نظر مصرف انرژی ضعیف است.
 Windkraft allein reicht nicht aus. | Wind power alone isn't enough. | انرژی باد به‌تنهایی کافی نیست.
-Bitte schalten Sie den Hauptschalter aus. | Please switch off the main switch. | لطفاً کلید اصلی را قطع کنید.
+Die Stromrechnung ist durch die Decke gegangen. | The electricity bill has gone through the roof. | قبض برق سر به فلک کشیده است.
+Das Gerät zieht im Standby unnötig Strom. | The device draws power unnecessarily on standby. | این دستگاه در حالت آماده‌به‌کار بی‌دلیل برق می‌کشد.

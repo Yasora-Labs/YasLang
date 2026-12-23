@@ -1,0 +1,4 @@
+# Tiere | Animals
+## Wildtiere | Wild Animals
+der Löwe | the lion | شیر
+der Elefant | the elephant | فیل

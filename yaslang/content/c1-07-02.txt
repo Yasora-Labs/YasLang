@@ -1,0 +1,12 @@
+# Reisen & Verkehr | Travel & Transport
+## Bus & Bahn | Bus & Train
+der Schienenersatzverkehr | the rail replacement service | اتوبوس جایگزین قطار
+die Zugbindung | the restriction to a specific train | محدودیت بلیت به یک قطار مشخص
+auf offener Strecke stehen bleiben | to stop in the middle of the line | وسط راه متوقف شدن
+außerplanmäßig halten | to make an unscheduled stop | توقف خارج از برنامه کردن
+in umgekehrter Wagenreihung einfahren | to arrive with the coaches in reverse order | با ترتیب واگن برعکس وارد شدن
+sich an der Halteschlaufe festhalten | to hold on to the strap | دستگیره‌ی آویز را گرفتن
+Der Zug ist abgefahren. | That ship has sailed. | دیگر کار از کار گذشته است.
+Grund dafür ist eine Signalstörung. | This is due to a signal failure. | علتش خرابی علائم راه‌آهن است.
+Der Zug wird heute auf Gleis acht bereitgestellt. | The train will depart from platform eight today. | قطار امروز روی سکوی هشت قرار می‌گیرد.
+Ich sitze auf heißen Kohlen. | I'm on tenterhooks. | دل توی دلم نیست.

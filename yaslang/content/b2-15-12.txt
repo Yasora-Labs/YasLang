@@ -6,18 +6,13 @@ das Finanzwesen (FI) | financial accounting | حسابداری مالی (FI)
 das Controlling (CO) | controlling | کنترلینگ (CO)
 die Produktionsplanung (PP) | production planning | برنامه‌ریزی تولید (PP)
 die Bestellanforderung | the purchase requisition | درخواست خرید
-die Bestellung | the purchase order | سفارش خرید
 der Kundenauftrag | the sales order | سفارش فروش
-die Lieferung | the delivery | تحویل کالا
 die Faktura | the billing document | صورت‌حساب فروش
-eine Bestellung anlegen | to create a purchase order | سفارش خرید ثبت کردن
 den Wareneingang buchen | to post the goods receipt | رسید کالا را ثبت کردن
-eine Rechnung prüfen | to verify an invoice | فاکتور را بررسی کردن
 eine Zahlung ausführen | to execute a payment | پرداخت را انجام دادن
 Ware kommissionieren | to pick goods | کالای سفارش را از انبار جمع کردن
 den Warenausgang buchen | to post the goods issue | خروج کالا را ثبت کردن
 den Kunden fakturieren | to bill the customer | برای مشتری صورت‌حساب صادر کردن
-die Verfügbarkeit prüfen | to check availability | موجودی را بررسی کردن
 den Materialbedarf planen | to plan material requirements | نیاز مواد را برنامه‌ریزی کردن
 einen Fertigungsauftrag rückmelden | to confirm a production order | انجام سفارش تولید را ثبت کردن
 Kosten auf eine Kostenstelle kontieren | to assign costs to a cost centre | هزینه را به مرکز هزینه منظور کردن
@@ -25,20 +20,12 @@ den Monatsabschluss durchführen | to carry out the month-end closing | بستن
 offene Posten ausgleichen | to clear open items | اقلام باز را تسویه کردن
 die Inventur durchführen | to take stock | انبارگردانی کردن
 Hand in Hand gehen | to go hand in hand | دست در دست هم پیش رفتن
-von A bis Z | from start to finish | از سیر تا پیاز
-auf Halde liegen | to be piling up unused | روی دست مانده بودن
-ein Dreh- und Angelpunkt | a linchpin | محور اصلی
-Kleckerbeträge | piddling amounts | مبلغ‌های خرد
 Hinten raus wird es eng. | Things get tight towards the end. | آخر کار وقت کم می‌آید.
-Die Rechnung stimmt nicht mit der Bestellung überein. | The invoice doesn't match the purchase order. | فاکتور با سفارش خرید نمی‌خواند.
 Ohne Wareneingang wird die Zahlung gesperrt. | Without a goods receipt the payment is blocked. | بدون رسید کالا پرداخت مسدود می‌شود.
-Das Material ist nicht auf Lager. | The material isn't in stock. | این کالا در انبار موجود نیست.
-Wann wird der Auftrag ausgeliefert? | When will the order be shipped? | سفارش کی ارسال می‌شود؟
 Der Beschaffungsprozess beginnt mit dem Bedarf. | The procurement process starts with a requirement. | فرایند تدارکات با شناسایی نیاز شروع می‌شود.
 Der Lieferant hat nur eine Teilmenge geschickt. | The supplier only sent part of the quantity. | تأمین‌کننده فقط بخشی از مقدار را فرستاده است.
 Am Monatsende ist in der Buchhaltung die Hölle los. | It's mayhem in accounting at the end of the month. | آخر ماه در حسابداری قیامت است.
 Die Buchung aktualisiert automatisch den Bestand. | The posting updates stock automatically. | با ثبت سند، موجودی خودکار به‌روز می‌شود.
-Welche Module sind bei euch im Einsatz? | Which modules do you use? | شما از کدام ماژول‌ها استفاده می‌کنید؟
 FI liefert die externe, CO die interne Sicht auf die Zahlen. | FI gives the external view of the figures, CO the internal one. | ‏FI نگاه برون‌سازمانی به اعداد می‌دهد و CO نگاه درون‌سازمانی.
 Der Auftrag hängt wegen einer Kreditsperre. | The order is stuck because of a credit block. | سفارش به خاطر مسدودی اعتبار متوقف مانده است.
 Jeder Beleg zieht einen Folgebeleg nach sich. | Each document leads to a follow-on document. | هر سند یک سند بعدی به دنبال دارد.
@@ -49,3 +36,4 @@ Der Preis wird aus dem Infosatz vorgeschlagen. | The price is proposed from the 
 Bitte prüf, ob die Gutschrift schon gebucht ist. | Please check whether the credit note has been posted yet. | لطفاً ببین اعلامیه‌ی بستانکار ثبت شده یا نه.
 die Stornorechnung | the cancellation invoice | فاکتور ابطالی
 ein Angebot in einen Auftrag umwandeln | to turn a quotation into an order | پیش‌فاکتور را به سفارش تبدیل کردن
+Der Transport liegt noch im Testsystem. | The transport request is still in the test system. | ترنسپورت هنوز در سیستم تست است.

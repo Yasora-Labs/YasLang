@@ -3,9 +3,6 @@
 die Erziehung | the upbringing | تربیت
 die Grenze | the boundary | حد و مرز
 die Konsequenz | the consequence | پیامد
-die Belohnung | the reward | پاداش
-die Strafe | the punishment | تنبیه
-das Taschengeld | the pocket money | پول توجیبی
 die Schlafenszeit | the bedtime | وقت خواب
 die Bildschirmzeit | the screen time | مدت استفاده از صفحه‌نمایش
 das Vorbild | the role model | الگو
@@ -15,7 +12,6 @@ die Pubertät | puberty | دوران بلوغ
 Regeln aufstellen | to lay down rules | قانون گذاشتن
 sich an Abmachungen halten | to stick to agreements | به قول و قرار پایبند بودن
 konsequent bleiben | to be consistent | سر حرف خود ماندن
-ein Kind loben | to praise a child | از بچه تعریف کردن
 ein Kind ausschimpfen | to tell a child off | بچه را دعوا کردن
 jemandem Hausarrest geben | to ground someone | کسی را از بیرون رفتن محروم کردن
 gewaltfrei erziehen | to bring up children without violence | بدون خشونت تربیت کردن
@@ -27,19 +23,12 @@ ein gutes Beispiel vorleben | to set a good example | با رفتار خود ا�
 die Zügel anziehen | to tighten the reins | سخت‌گیری را بیشتر کردن
 ein Machtwort sprechen | to put your foot down | حرف آخر را زدن
 auf taube Ohren stoßen | to fall on deaf ears | به گوش کسی نرفتن
-Was Hänschen nicht lernt, lernt Hans nimmermehr. | You can't teach an old dog new tricks. | چوب تر را چنان که خواهی پیچ.
-Räum bitte dein Zimmer auf, bevor du rausgehst. | Please tidy your room before you go out. | قبل از بیرون رفتن لطفاً اتاقت را مرتب کن.
-Wie oft muss ich dir das noch sagen? | How many times do I have to tell you? | چند بار دیگر باید بهت بگویم؟
 Um neun wird das Handy abgegeben. | Phones get handed in at nine. | ساعت نه گوشی را تحویل می‌دهی.
-Du darfst erst fernsehen, wenn du fertig bist. | You can watch TV once you've finished. | وقتی کارت تمام شد اجازه داری تلویزیون ببینی.
 Bei uns wird niemand geschlagen. | Nobody gets hit in our family. | در خانه‌ی ما کسی کتک نمی‌خورد.
-Entschuldige dich bei deiner Schwester. | Say sorry to your sister. | از خواهرت عذرخواهی کن.
 Wir sind uns bei der Erziehung nicht immer einig. | We don't always agree on how to raise the children. | سر تربیت بچه همیشه هم‌نظر نیستیم.
 Kinder brauchen feste Rituale. | Children need fixed routines. | بچه‌ها به برنامه‌ی ثابت نیاز دارند.
 Mit Schreien erreicht man gar nichts. | Shouting gets you nowhere. | با داد زدن هیچ چیز درست نمی‌شود.
 Er testet gerade aus, wie weit er gehen kann. | He's testing how far he can go. | دارد امتحان می‌کند تا کجا می‌تواند پیش برود.
-Meine Eltern waren ziemlich streng mit mir. | My parents were quite strict with me. | پدر و مادرم با من نسبتاً سخت‌گیر بودند.
-Darf ich heute länger aufbleiben? | Can I stay up later tonight? | می‌شود امشب دیرتر بخوابم؟
 Versprochen ist versprochen. | A promise is a promise. | قول قول است.
 Lass sie ruhig ihre eigenen Fehler machen. | Let her make her own mistakes. | بگذار خودش اشتباه کند و یاد بگیرد.
 der Wutausbruch | the outburst of anger | فوران خشم
@@ -48,3 +37,6 @@ die Erziehungsberatung | the parenting advice service | مشاوره‌ی ترب
 das Jugendamt | the youth welfare office | اداره‌ی امور کودک و نوجوان
 die Mithilfe im Haushalt | the help around the house | کمک در کارهای خانه
 Ein Nein sollte auch ein Nein bleiben. | A no should stay a no. | وقتی می‌گویی نه، باید نه بماند.
+der Trotzanfall | the tantrum | قشقرق لجبازی
+Jetzt ist aber Schluss mit dem Gezanke! | That's enough squabbling now! | دیگر بگومگو بس است!
+Ohne Zähneputzen geht es nicht ins Bett. | No bed without brushing your teeth. | تا مسواک نزنی خواب بی خواب.

@@ -1,52 +1,16 @@
 # Reisen & Verkehr | Travel & Transport
 ## Wegbeschreibung | Directions
 die Abzweigung | the turn-off | انشعاب راه
-die Kreuzung | the crossroads | چهارراه
-der Kreisverkehr | the roundabout | میدان
-die Ampel | the traffic lights | چراغ راهنمایی
 die Unterführung | the underpass | زیرگذر
 die Überführung | the overpass | روگذر
 der Wegweiser | the signpost | تابلوی راهنما
 die Himmelsrichtung | the compass direction | جهت جغرافیایی
-der Anhaltspunkt | the reference point | نشانه‌ی راهنما
-der Umweg | the detour | راه دورتر
 die Querstraße | the cross street | خیابان فرعی متقاطع
-die Gabelung | the fork in the road | دوراهی
-nach dem Weg fragen | to ask the way | راه را پرسیدن
-jemandem den Weg erklären | to explain the way to someone | راه را برای کسی توضیح دادن
-links abbiegen | to turn left | به چپ پیچیدن
 rechts einbiegen | to turn right into a road | به راست وارد خیابان شدن
-geradeaus weitergehen | to carry straight on | مستقیم ادامه دادن
-an der Kirche vorbeigehen | to walk past the church | از کنار کلیسا رد شدن
-dem Schild folgen | to follow the sign | طبق تابلو رفتن
 einen Umweg machen | to take a roundabout route | راه را دور کردن
-sich verlaufen | to get lost on foot | راه را گم کردن
 sich verfahren | to take a wrong turn while driving | با ماشین راه را اشتباه رفتن
-wieder zurückgehen | to walk back | برگشتن
 den Hügel hinaufgehen | to walk up the hill | از تپه بالا رفتن
-am Fluss entlanglaufen | to walk along the river | در امتداد رودخانه قدم زدن
-den Standort teilen | to share your location | موقعیت مکانی را فرستادن
 Einfach immer der Nase nach. | Just follow your nose. | همین‌طور مستقیم برو.
-Ich bin völlig aufgeschmissen. | I'm completely stuck. | کاملاً درمانده شده‌ام.
-Ich bin hier auch fremd. | I'm a stranger here myself. | من خودم هم اینجا غریبم.
 Da sind Sie hier ganz falsch. | You're completely in the wrong place. | کاملاً اشتباه آمده‌اید.
-Er hat mich völlig in die Irre geschickt. | He sent me completely the wrong way. | من را دنبال نخود سیاه فرستاد.
-Entschuldigung, wie komme ich zum Rathaus? | Excuse me, how do I get to the town hall? | ببخشید، چطور به شهرداری بروم؟
-Bin ich hier richtig zum Stadtpark? | Am I on the right way to the city park? | برای پارک شهر راه را درست می‌روم؟
-Gibt es hier in der Nähe einen Geldautomaten? | Is there a cash machine near here? | این نزدیکی‌ها خودپرداز هست؟
-In welche Richtung muss ich gehen? | Which way do I need to go? | به کدام طرف باید بروم؟
-Gehen Sie bis zur zweiten Ampel und dann links. | Go to the second set of lights and then turn left. | تا چراغ دوم بروید و بعد به چپ بپیچید.
-Die Bibliothek ist direkt neben der Post. | The library is right next to the post office. | کتابخانه درست کنار اداره‌ی پست است.
 Am besten kehren Sie um. | You'd best turn back. | بهتر است برگردید.
-Der Eingang befindet sich auf der Rückseite. | The entrance is at the back. | ورودی پشت ساختمان است.
-Sie müssen einmal ganz um das Gebäude herum. | You have to go right round the building. | باید ساختمان را کامل دور بزنید.
-Ich schicke dir gleich den Standort. | I'll send you the location in a moment. | الان لوکیشن را برایت می‌فرستم.
-Ich hole dich an der Haltestelle ab. | I'll meet you at the stop. | دم ایستگاه می‌آیم دنبالت.
-Hast du die Hausnummer im Kopf? | Can you remember the house number? | شماره‌ی پلاک یادت هست؟
-Wir hätten vorhin abbiegen sollen. | We should have turned earlier. | باید قبلاً می‌پیچیدیم.
-Ich habe ein miserables Orientierungsvermögen. | I have a terrible sense of direction. | جهت‌یابی‌ام افتضاح است.
 Biegen Sie hinter der Tankstelle scharf rechts ab. | Turn sharp right after the petrol station. | بعد از پمپ‌بنزین کاملاً به راست بپیچید.
-Sie sehen es dann schon von Weitem. | You'll see it from a long way off. | از دور معلوم است.
-Tut mir leid, da bin ich überfragt. | Sorry, I really couldn't tell you. | ببخشید، واقعاً نمی‌دانم.
-Sind Sie zu Fuß oder mit dem Auto unterwegs? | Are you on foot or by car? | پیاده‌اید یا با ماشین؟
-Wir sehen uns vor dem Haupteingang. | See you in front of the main entrance. | جلوی درِ اصلی همدیگر را می‌بینیم.

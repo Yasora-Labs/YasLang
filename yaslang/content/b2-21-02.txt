@@ -5,10 +5,7 @@ das Gegenteil | the opposite | متضاد
 die Steigerung | the comparison of adjectives | درجه‌بندی صفت
 der Komparativ | the comparative | صفت برتر
 der Superlativ | the superlative | صفت برترین
-der Unterschied | the difference | تفاوت
 die Beschreibung | the description | توصیف
-der Vorteil | the advantage | مزیت
-der Nachteil | the disadvantage | عیب
 die Deklination | the declension | صرف اسم و صفت
 großzügig oder geizig sein | to be generous or stingy | دست‌ودل‌باز یا خسیس بودن
 zuverlässig oder unzuverlässig wirken | to seem reliable or unreliable | قابل‌اعتماد یا غیرقابل‌اعتماد به نظر رسیدن
@@ -35,7 +32,6 @@ Die neue Wohnung ist viel geräumiger. | The new flat is much more spacious. | �
 Sein Vorschlag klingt ziemlich vernünftig. | His suggestion sounds quite sensible. | پیشنهادش نسبتاً معقول به نظر می‌رسد.
 Sie ist eher zurückhaltend als schüchtern. | She's reserved rather than shy. | او بیشتر تودار است تا خجالتی.
 Das Angebot war verlockend, aber riskant. | The offer was tempting but risky. | پیشنهاد وسوسه‌انگیز اما پرخطر بود.
-Je früher, desto besser. | The sooner, the better. | هرچه زودتر، بهتر.
 Der Film war weniger spannend als erwartet. | The film was less exciting than expected. | فیلم کمتر از انتظار هیجان‌انگیز بود.
 Das ist halb so teuer wie in der Stadt. | That's half as expensive as in town. | نصف قیمت شهر است.
 Ist das eher ein Vorteil oder ein Nachteil? | Is that more of an advantage or a disadvantage? | این بیشتر مزیت است یا عیب؟
@@ -45,6 +41,9 @@ Er wirkt selbstbewusst, ohne arrogant zu sein. | He comes across as confident wi
 Das war eine denkbar schlechte Idee. | That was about the worst idea imaginable. | فکری بدتر از این نمی‌شد.
 Die Unterschiede sind kaum wahrnehmbar. | The differences are barely noticeable. | تفاوت‌ها به‌سختی به چشم می‌آیند.
 Ich finde die Aufgabe durchaus machbar. | I think the task is perfectly doable. | به نظرم این کار کاملاً شدنی است.
-Heute bin ich außergewöhnlich gut gelaunt. | I'm in an unusually good mood today. | امروز فوق‌العاده سرحالم.
 Am liebsten hätte ich etwas Schlichtes. | What I'd like most is something plain. | بیشتر از همه چیز ساده‌ای می‌خواهم.
 Diese Regel ist längst veraltet. | This rule is long out of date. | این قانون مدت‌هاست منسوخ شده.
+vorläufig und endgültig | provisional and final | موقت و قطعی
+durchlässig und dicht | permeable and watertight | نفوذپذیر و آب‌بندی‌شده
+zuversichtlich und verzagt | confident and despondent | امیدوار و دلسرد
+ergiebig und dürftig | productive and meagre | پربار و کم‌مایه

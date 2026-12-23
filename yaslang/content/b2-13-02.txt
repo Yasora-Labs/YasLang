@@ -1,6 +1,5 @@
 # Berufe & Branchen | Professions & Industries
 ## Bau & Architektur | Construction & Architecture
-die Baustelle | the building site | کارگاه ساختمانی
 die Baugenehmigung | the planning permission | پروانه‌ی ساخت
 das Fundament | the foundation | پی ساختمان
 der Rohbau | the building shell | اسکلت ساختمان
@@ -23,14 +22,9 @@ ein Dach decken | to roof a building | سقف را پوشاندن
 die Bauvorschriften beachten | to observe building regulations | مقررات ساختمانی را رعایت کردن
 das Gelände vermessen | to survey the site | زمین را نقشه‌برداری کردن
 Das ist Pfusch am Bau. | That's shoddy building work. | این کار سرهم‌بندی است.
-Die stampfen das Haus aus dem Boden. | They're throwing the house up in no time. | ساختمان را یک‌شبه بالا می‌برند.
-Wir haben nah am Limit kalkuliert. | We cut the calculation very fine. | حساب‌وکتاب را لب مرز بستیم.
-Jetzt geht es ans Eingemachte. | Now we're getting to the serious part. | حالا رسیدیم به اصل ماجرا.
 Der Plan ist ins Wasser gefallen. | The plan has fallen through. | برنامه به هم خورد.
 Das steht auf wackligen Beinen. | That's on shaky ground. | پایه‌اش سست است.
-Heute machen wir früher Feierabend. | We're knocking off early today. | امروز زودتر کار را تعطیل می‌کنیم.
 Alles im Lot? | Everything all right? | همه‌چیز روبه‌راه است؟
-Betreten der Baustelle verboten! | No entry to the building site! | ورود به کارگاه ممنوع!
 Wann ist mit der Fertigstellung zu rechnen? | When can we expect completion? | کی می‌شود منتظر اتمام کار بود؟
 Der Bau verzögert sich wegen des Frosts. | Construction is delayed because of the frost. | کار ساخت به‌خاطر یخبندان عقب افتاده.
 Die Kosten sind aus dem Ruder gelaufen. | Costs have spiralled out of control. | هزینه‌ها از کنترل خارج شده.

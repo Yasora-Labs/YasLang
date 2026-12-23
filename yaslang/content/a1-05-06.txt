@@ -1,0 +1,5 @@
+# Essen & Kochen | Food & Cooking
+## Restaurant | Restaurant
+die Speisekarte | the menu | منو
+der Kellner | the waiter | گارسون
+Guten Appetit! | Enjoy your meal! | نوش جان!

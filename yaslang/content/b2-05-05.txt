@@ -2,7 +2,6 @@
 ## Küchengeräte | Kitchen Tools
 der Schneebesen | the whisk | همزن دستی
 die Reibe | the grater | رنده
-der Sparschäler | the peeler | پوست‌کن
 das Sieb | the sieve | الک
 der Durchschlag | the colander | آبکش
 die Knoblauchpresse | the garlic press | سیرله‌کن
@@ -11,41 +10,59 @@ der Pfannenwender | the spatula | کفگیر
 der Kochlöffel | the wooden spoon | قاشق چوبی
 der Schaumlöffel | the skimmer | کفگیر سوراخ‌دار
 der Dosenöffner | the tin opener | دربازکن کنسرو
-der Flaschenöffner | the bottle opener | دربازکن بطری
 der Korkenzieher | the corkscrew | چوب‌پنبه‌کش
 der Schnellkochtopf | the pressure cooker | زودپز
-den Herd anstellen | to turn the cooker on | گاز را روشن کردن
 ein Messer schleifen | to sharpen a knife | چاقو تیز کردن
 Käse reiben | to grate cheese | پنیر رنده کردن
 die Suppe mit dem Stabmixer pürieren | to purée the soup with a hand blender | سوپ را با گوشت‌کوب برقی پوره کردن
 Töpfe auskratzen | to scrape out the pots | ته قابلمه را تراشیدن
-nicht spülmaschinenfest sein | not to be dishwasher-safe | قابل شستن در ماشین نبودن
-Das Messer ist total stumpf. | The knife is completely blunt. | چاقو کاملاً کند شده.
-Die Pfanne ist hinüber. | The pan has had it. | تابه دیگر به درد نمی‌خورد.
-Er arbeitet heute nur auf Sparflamme. | He's only working at half throttle today. | امروز نصفه‌نیمه کار می‌کند.
 nicht alle Tassen im Schrank haben | to have a screw loose | یک تخته‌اش کم بودن
 Er hat sie nicht mehr alle. | He's lost the plot. | پاک عقلش را از دست داده.
-die Weisheit mit Löffeln gefressen haben | to think one knows it all | خود را علامهٔ دهر دانستن
-Das ist ja ein Fass ohne Boden. | It's a bottomless pit. | چاه ویل است.
-Kannst du mir mal die Reibe reichen? | Could you pass me the grater? | رنده را می‌دهی؟
-Der Abfluss ist verstopft. | The drain is blocked. | راه آب گرفته.
 Der Wasserkocher ist schon wieder verkalkt. | The kettle's furred up again. | کتری باز رسوب گرفته.
-Vorsicht, der Griff ist noch heiß! | Careful, the handle is still hot! | مواظب باش، دسته‌اش هنوز داغ است!
 Nimm lieber den Topflappen. | Better use the oven cloth. | دستگیره را بردار.
 Das Schneidebrett rutscht. | The chopping board is slipping. | تخته لیز می‌خورد.
 Metall darf nicht in die Mikrowelle. | Metal must not go in the microwave. | ظرف فلزی نباید در مایکروویو برود.
 Holzbretter gehören nicht in die Spülmaschine. | Wooden boards don't belong in the dishwasher. | تختهٔ چوبی را نباید در ماشین ظرف‌شویی گذاشت.
 Ein scharfes Messer ist sicherer als ein stumpfes. | A sharp knife is safer than a blunt one. | چاقوی تیز از چاقوی کند امن‌تر است.
 Mit dem Schnellkochtopf geht's doppelt so schnell. | It's twice as fast with a pressure cooker. | با زودپز دو برابر سریع‌تر می‌شود.
-Meine Küche ist winzig, da passt wenig rein. | My kitchen is tiny, there's not much room. | آشپزخانه‌ام فسقلی است، چیز زیادی جا نمی‌شود.
-Ich brauche unbedingt eine neue Küchenwaage. | I really need new kitchen scales. | حتماً باید ترازوی آشپزخانهٔ نو بخرم.
 Die Küchenschubladen sind völlig vollgestopft. | The kitchen drawers are crammed full. | کشوهای آشپزخانه تا خرخره پرند.
-Wie bedient man diesen Ofen? | How do you work this oven? | با این فر چطور کار می‌کنند؟
-Gibt es dafür noch Garantie? | Is this still under warranty? | این هنوز گارانتی دارد؟
 Das Ersatzteil bekommt man nicht mehr. | You can't get the spare part any more. | قطعهٔ یدکی‌اش دیگر پیدا نمی‌شود.
 Der Toaster ist auf die höchste Stufe gestellt. | The toaster is set to the highest level. | توستر روی بالاترین درجه است.
 Häng den Lappen zum Trocknen auf. | Hang the cloth up to dry. | دستمال را پهن کن خشک شود.
 die Alufolie | the tin foil | فویل آلومینیومی
-der Samowar | the samovar | سماور
-den Mülleimer ausleeren | to empty the bin | سطل آشغال را خالی کردن
 Der Kühlschrank taut ab. | The fridge is defrosting. | یخچال دارد برفک آب می‌کند.
+das Schneidebrett | the chopping board | تخته‌ی خردکن
+das Backblech | the baking tray | سینی فر
+der Messbecher | the measuring jug | پیمانه‌ی مدرج
+die Frischhaltefolie | the cling film | سلفون
+den Deckel abnehmen | to take off the lid | در قابلمه را برداشتن
+Teig ausrollen | to roll out dough | خمیر را پهن کردن
+Eiweiß steif schlagen | to beat egg whites until stiff | سفیده را آن‌قدر زدن که سفت شود
+die Herdplatte ausschalten | to switch off the hob | اجاق را خاموش کردن
+die Nudeln abgießen | to drain the pasta | آب ماکارونی را خالی کردن
+etwas luftdicht verschließen | to seal something airtight | در چیزی را کاملاً کیپ بستن
+die Pfanne einfetten | to grease the pan | ماهیتابه را چرب کردن
+die Scherben aufkehren | to sweep up the broken pieces | خرده‌شیشه‌ها را جارو کردن
+etwas warm halten | to keep something warm | چیزی را گرم نگه داشتن
+Viele Köche verderben den Brei. | Too many cooks spoil the broth. | آشپز که دو تا شد آش یا شور می‌شود یا بی‌نمک.
+In der Pfanne brennt immer alles an. | Everything always sticks and burns in this pan. | در این ماهیتابه همیشه همه چیز ته می‌گیرد.
+Nimm lieber die Topflappen. | Better use the oven cloths. | بهتر است دستگیره برداری.
+Darf diese Schüssel in die Mikrowelle? | Is this bowl microwave-safe? | این کاسه را می‌شود در مایکروفر گذاشت؟
+Das Holzbrett sollte nicht in die Spülmaschine. | The wooden board shouldn't go in the dishwasher. | تخته‌ی چوبی نباید در ماشین ظرف‌شویی برود.
+Der Kühlschrank kühlt nicht mehr richtig. | The fridge isn't keeping things cold any more. | یخچال دیگر خوب خنک نمی‌کند.
+Die Kaffeemaschine muss entkalkt werden. | The coffee machine needs descaling. | قهوه‌ساز باید رسوب‌زدایی شود.
+Deck den Topf zu und lass alles köcheln. | Cover the pot and let it all simmer. | در قابلمه را بگذار تا آرام بجوشد.
+Der Wasserkocher ist schon voller Kalk. | The kettle is already full of limescale. | کتری برقی پر از رسوب شده.
+der Topfdeckel | the saucepan lid | در قابلمه
+das Nudelholz | the rolling pin | وردنه
+die Küchenrolle | the kitchen roll | دستمال حوله‌ای
+Lass das Fett erst abkühlen, bevor du es wegschüttest. | Let the fat cool before you throw it out. | اول بگذار روغن خنک شود، بعد دورش بریز.
+Die Tupperdose hat keinen passenden Deckel mehr. | The plastic tub no longer has a matching lid. | ظرف پلاستیکی دیگر در جور ندارد.
+der Topflappen | the pot holder | دستگیره‌ی قابلمه
+den Wasserkocher entkalken | to descale the kettle | رسوب کتری برقی را گرفتن
+der Trichter | the funnel | قیف
+der Mörser | the mortar | هاون
+die Auflaufform | the casserole dish | ظرف مخصوص فر
+die Salatschleuder | the salad spinner | سبزی‌خشک‌کن
+der Stampfer | the masher | گوشت‌کوب
+der Nussknacker | the nutcracker | فندق‌شکن

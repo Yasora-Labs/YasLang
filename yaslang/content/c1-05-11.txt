@@ -1,0 +1,15 @@
+# Essen & Kochen | Food & Cooking
+## Gewürze & Zutaten | Spices & Ingredients
+der Kreuzkümmel | the cumin | زیرهٔ سبز
+der Kümmel | the caraway | زیرهٔ سیاه
+der Bockshornklee | the fenugreek | شنبلیله
+den Geschmack abrunden | to round off the flavour | مزه را کامل کردن
+Da fehlt noch das gewisse Etwas. | It lacks that certain something. | یک چیزی کم دارد که به آن جان بدهد.
+Da hat sich der Koch verliebt. | The cook must be in love, it's oversalted. | آشپز عاشق شده که این‌قدر شور کرده.
+Er gibt immer seinen Senf dazu. | He always has to have his say. | همیشه باید نظرش را بپراند.
+gepfefferte Preise | steep prices | قیمت‌های گزاف
+Sie hat Pfeffer im Hintern. | She's got ants in her pants. | یک جا بند نمی‌شود.
+Geh doch hin, wo der Pfeffer wächst! | Go and jump in a lake! | برو گمشو آن‌جا که عرب نی انداخت!
+Vorsicht mit dem Chili, der hat es in sich. | Careful with the chilli, it packs a punch. | با این فلفل احتیاط کن، خیلی آتشین است.
+Steht Glutamat auf der Zutatenliste? | Is MSG on the ingredients list? | گلوتامات در فهرست مواد هست؟
+Eine gute Brühe braucht Zeit und Wurzelgemüse. | A good stock needs time and root vegetables. | آب گوشت خوب وقت و سبزی ریشه‌ای می‌خواهد.

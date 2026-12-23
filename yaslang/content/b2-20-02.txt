@@ -4,11 +4,8 @@ der Zeitpunkt | the point in time | مقطع زمانی
 das Jahrzehnt | the decade | دهه
 das Schaltjahr | the leap year | سال کبیسه
 die Zeitumstellung | the clock change | تغییر ساعت رسمی
-der Wecker | the alarm clock | ساعت زنگ‌دار
 die Uhr vorstellen | to put the clock forward | ساعت را جلو کشیدن
-den Wecker stellen | to set the alarm | زنگ ساعت را تنظیم کردن
 sich Zeit nehmen | to make time | وقت گذاشتن
-früh dran sein | to be early | زود رسیده بودن
 die Uhr geht nach | the clock is slow | ساعت عقب است
 die Uhr geht vor | the clock is fast | ساعت جلو است
 alle Jubeljahre | once in a blue moon | سالی ماهی یک بار
@@ -16,23 +13,18 @@ in aller Herrgottsfrühe | at the crack of dawn | کلهٔ سحر
 von jetzt auf gleich | from one moment to the next | یکهو و بی‌مقدمه
 Höchste Eisenbahn! | It's high time we got going! | دیر شد، بجنب!
 ewig und drei Tage | for ever and a day | یک عمر
-Wie spät ist es? | What time is it? | ساعت چند است؟
-Es ist Viertel vor acht. | It's a quarter to eight. | یک ربع به هشت است.
-Der Zug fährt um halb neun. | The train leaves at half past eight. | قطار ساعت هشت و نیم حرکت می‌کند.
-Den Wievielten haben wir heute? | What's today's date? | امروز چندم است؟
-Heute ist der erste März. | Today is the first of March. | امروز اول مارس است.
-Wir treffen uns übermorgen gegen Mittag. | We'll meet around midday the day after tomorrow. | پس‌فردا حوالی ظهر همدیگر را می‌بینیم.
-Vorgestern war ich noch in Teheran. | The day before yesterday I was still in Tehran. | پریروز هنوز تهران بودم.
 Der Antrag muss bis Ende des Monats eingehen. | The application must arrive by the end of the month. | درخواست باید تا آخر ماه برسد.
-Ich bin im Jahr neunzehnhundertneunzig geboren. | I was born in nineteen ninety. | من سال ۱۹۹۰ به دنیا آمده‌ام.
 Die Sprechstunde ist dienstags von zehn bis zwölf. | Consultation hours are Tuesdays from ten to twelve. | ساعت مراجعه سه‌شنبه‌ها از ده تا دوازده است.
 In einer Dreiviertelstunde bin ich da. | I'll be there in three quarters of an hour. | سه ربع دیگر آنجا هستم.
-Das ist schon eine halbe Ewigkeit her. | That was ages ago. | از آن موقع خیلی گذشته.
-Seit anderthalb Jahren wohne ich hier. | I've been living here for a year and a half. | یک سال و نیم است اینجا زندگی می‌کنم.
-Passt dir nächste Woche Donnerstag? | Does Thursday of next week suit you? | پنج‌شنبهٔ هفتهٔ بعد برایت خوب است؟
-Ich komme Punkt sieben. | I'll be there at seven sharp. | سر ساعت هفت می‌آیم.
 Der Laden hat rund um die Uhr geöffnet. | The shop is open round the clock. | مغازه شبانه‌روزی باز است.
 Im Laufe des Nachmittags melde ich mich. | I'll get in touch some time during the afternoon. | در طول بعدازظهر خبر می‌دهم.
-Anfang Juli beginnen die Ferien. | The holidays start at the beginning of July. | تعطیلات اوایل ژوئیه شروع می‌شود.
-Wie die Zeit vergeht! | How time flies! | زمان چه زود می‌گذرد!
 Die Besprechung dauert voraussichtlich bis halb vier. | The meeting will probably last until half past three. | جلسه احتمالاً تا ساعت سه و نیم طول می‌کشد.
+der Zeitraum | the period of time | بازه‌ی زمانی
+Es ist kurz vor knapp. | We're cutting it very fine. | دقیقه‌ی نود است.
+Heute in vierzehn Tagen fliege ich. | I fly two weeks today. | دو هفته‌ی دیگر همین امروز پرواز دارم.
+Die Frist endet am Monatsletzten. | The deadline is the last day of the month. | مهلت تا روز آخر ماه است.
+Das war irgendwann Mitte der Neunziger. | That was some time in the mid-nineties. | حدود اواسط دهه‌ی نود بود.
+Zwischen den Jahren haben wir geschlossen. | We're closed between Christmas and New Year. | بین کریسمس و سال نو تعطیلیم.
+Er kam erst gegen Viertel vor zwölf. | He didn't arrive until around a quarter to twelve. | تازه حدود یک ربع به دوازده رسید.
+werktags von neun bis siebzehn Uhr | weekdays from nine to five | روزهای کاری از نه تا هفده
+im Laufe der nächsten Woche | in the course of next week | در طول هفته‌ی آینده

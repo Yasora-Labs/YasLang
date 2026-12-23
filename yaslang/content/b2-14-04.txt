@@ -26,7 +26,6 @@ eine statische Methode aufrufen | to call a static method | یک متد ایست
 die JVM konfigurieren | to configure the JVM | JVM را تنظیم کردن
 einen Thread starten | to start a thread | یک ریسه را راه انداختن
 viel Aufwand für wenig Ertrag | a lot of effort for little return | زحمت زیاد برای نتیجه‌ی کم
-mit Kanonen auf Spatzen schießen | to use a sledgehammer to crack a nut | برای کار کوچک لشکرکشی کردن
 Das ist der reinste Boilerplate. | That's pure boilerplate. | همه‌اش کدِ تکراریِ قالبی است.
 über den Tellerrand schauen | to look beyond your own patch | فراتر از دایره‌ی خود را دیدن
 Schon wieder eine NullPointerException! | Yet another NullPointerException! | باز هم NullPointerException!
@@ -48,3 +47,6 @@ Welches JDK ist auf deinem Rechner eingerichtet? | Which JDK is set up on your m
 Die Lambda-Ausdrücke haben den Code deutlich verschlankt. | The lambda expressions have slimmed the code down considerably. | عبارت‌های لامبدا کد را خیلی جمع‌وجورتر کرده‌اند.
 Statisch typisierte Sprachen verzeihen weniger. | Statically typed languages are less forgiving. | زبان‌های دارای نوع‌دهی ایستا سخت‌گیرترند.
 der Bytecode | the bytecode | بایت‌کد
+die Nullzeigerausnahme | the null pointer exception | خطای اشاره‌گر تهی
+In Kotlin sind Klassen standardmäßig nicht vererbbar. | In Kotlin, classes are final by default. | در کاتلین کلاس‌ها به‌طور پیش‌فرض قابل ارث‌بری نیستند.
+Der Server stürzt unter hoher Last ab. | The server crashes under heavy load. | سرور زیر بار سنگین از کار می‌افتد.

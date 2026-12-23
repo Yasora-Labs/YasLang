@@ -1,0 +1,11 @@
+# Wohnen & Haushalt | Home & Household
+## Nebenkosten & Hausordnung | Utilities & House Rules
+der Verteilerschlüssel | the apportionment formula | شیوه‌ی سرشکن کردن هزینه‌ها
+der Heizkostenverteiler | the heat cost allocator | کنتور سهم گرمایش
+eine Einzugsermächtigung erteilen | to set up a direct debit | مجوز برداشت خودکار دادن
+zu Buche schlagen | to make a dent in your budget | خرج قابل‌توجهی روی دست گذاشتن
+Kann man hier nicht mal in Ruhe schlafen? | Can't a person get any sleep around here? | یعنی نمی‌شود این‌جا یک خواب راحت داشت؟
+Sonntags wird nicht gebohrt. | No drilling on Sundays. | یکشنبه‌ها دریل‌کاری ممنوع است.
+Das Rauchen im Treppenhaus ist untersagt. | Smoking in the stairwell is prohibited. | سیگار کشیدن در راه‌پله ممنوع است.
+Diese Position darf nicht umgelegt werden. | This item can't be passed on to tenants. | این قلم را نمی‌شود پای مستأجر نوشت.
+Kann ich das in Raten abstottern? | Can I pay it off bit by bit? | می‌شود کم‌کم و قسطی بدهم؟

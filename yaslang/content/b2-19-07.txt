@@ -1,39 +1,20 @@
 # Gesellschaft & Welt | Society & World
 ## Feste & Feiertage | Festivals & Holidays
-der Feiertag | the public holiday | تعطیل رسمی
-Weihnachten | Christmas | کریسمس
-Ostern | Easter | عید پاک
-das Silvester | New Year's Eve | شب سال نو میلادی
-das Neujahr | New Year's Day | روز اول سال
 das persische Neujahr | the Persian New Year | نوروز
 die Bescherung | the giving of presents | مراسم باز کردن کادوها
 der Weihnachtsmarkt | the Christmas market | بازارچهٔ کریسمس
 der Adventskranz | the Advent wreath | حلقهٔ گل ادونت
 das Fastenbrechen | the breaking of the fast | افطار
-der Umzug | the parade | رژهٔ خیابانی
-ein Fest feiern | to celebrate a festival | جشن گرفتن
 den Baum schmücken | to decorate the tree | درخت را تزئین کردن
-Geschenke einpacken | to wrap presents | کادو پیچیدن
-Plätzchen backen | to bake biscuits | شیرینی پختن
-Kerzen anzünden | to light candles | شمع روشن کردن
-Eier färben | to dye eggs | تخم‌مرغ رنگ کردن
-jemandem frohe Feiertage wünschen | to wish someone happy holidays | تبریک عید گفتن
-die Verwandten besuchen | to visit relatives | عیددیدنی رفتن
 auf das neue Jahr anstoßen | to toast the new year | به سلامتی سال نو نوشیدن
 Raketen abschießen | to set off rockets | ترقه و موشک هوا کردن
 sich verkleiden | to dress up in costume | لباس مبدل پوشیدن
 gute Vorsätze fassen | to make New Year's resolutions | تصمیم‌های سال نو گرفتن
 über das Feuer springen | to jump over the fire | از روی آتش پریدن
 den Tisch festlich decken | to lay the table festively | سفرهٔ عید چیدن
-Guten Rutsch! | Happy New Year in advance! | سال نو پیشاپیش مبارک!
-Schöne Bescherung! | What a fine mess! | بفرما، گل بود به سبزه نیز آراسته شد!
 die Nacht durchfeiern | to party all night | تا صبح جشن گرفتن
 Alle Jahre wieder dasselbe Theater. | The same old fuss every year. | هر سال همین بساط است.
-Feste soll man feiern, wie sie fallen. | Make the most of every chance to celebrate. | هر وقت فرصت جشن پیش آمد، باید غنیمتش شمرد.
-Frohe Weihnachten und ein gesundes neues Jahr! | Merry Christmas and a healthy New Year! | کریسمس مبارک و سال نو پر از سلامتی!
-Was macht ihr über die Feiertage? | What are you doing over the holidays? | تعطیلات عید چه کار می‌کنید؟
 Am dritten Oktober ist Tag der Deutschen Einheit. | The third of October is German Unity Day. | سوم اکتبر روز اتحاد آلمان است.
-Heiligabend verbringen wir immer mit der Familie. | We always spend Christmas Eve with the family. | شب کریسمس را همیشه با خانواده می‌گذرانیم.
 Die Geschäfte schließen heute schon um vierzehn Uhr. | The shops are closing at two today. | مغازه‌ها امروز ساعت دو تعطیل می‌شوند.
 Der Nikolaus hat die Stiefel mit Süßigkeiten gefüllt. | St Nicholas has filled the boots with sweets. | سنت نیکلاس چکمه‌ها را پر از شیرینی کرده.
 Fällt der Feiertag dieses Jahr aufs Wochenende? | Does the holiday fall on a weekend this year? | امسال این تعطیلی به آخر هفته می‌افتد؟
@@ -41,9 +22,8 @@ Im Fasching ist in Köln die Hölle los. | All hell breaks loose in Cologne at c
 Die Kinder suchen im Garten nach Ostereiern. | The children are hunting for Easter eggs in the garden. | بچه‌ها در حیاط دنبال تخم‌مرغ عید پاک می‌گردند.
 Nach dem Fasten wird gemeinsam gegessen. | After fasting, people eat together. | بعد از روزه همه با هم غذا می‌خورند.
 Die längste Nacht des Jahres feiern wir mit Granatäpfeln. | We celebrate the longest night of the year with pomegranates. | شب یلدا را با انار جشن می‌گیریم.
-Hast du schon alle Geschenke besorgt? | Have you got all your presents yet? | همهٔ کادوها را خریده‌ای؟
-Herzlichen Dank für die Einladung zum Fest. | Thank you so much for inviting me to the celebration. | خیلی ممنون که مرا به جشن دعوت کردید.
 Dieses Jahr feiern wir im kleinen Kreis. | We're having a small celebration this year. | امسال جمع‌وجور جشن می‌گیریم.
 Zum Erntedank wird die Kirche mit Früchten geschmückt. | At harvest festival the church is decorated with fruit. | در جشن برداشت محصول، کلیسا را با میوه تزئین می‌کنند.
-Am ersten Mai wird nicht gearbeitet. | Nobody works on the first of May. | اول ماه مه کسی کار نمی‌کند.
 Ich vermisse die Feste aus meiner Kindheit. | I miss the celebrations of my childhood. | دلم برای جشن‌های بچگی‌ام تنگ شده.
+der Brückentag | the bridging day | تعطیلی بین‌التعطیلین
+An Nouruz decken wir den Haft-Sin-Tisch. | At Nowruz we lay the Haft-Sin table. | نوروز سفره‌ی هفت‌سین می‌چینیم.

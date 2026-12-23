@@ -1,0 +1,16 @@
+# Gesundheit | Health
+## Apotheke & Medikamente | Pharmacy & Medicine
+das Schmerzmittel | the painkiller | مسکن
+die Kapsel | the capsule | کپسول
+die Nebenwirkung | the side effect | عارضه‌ی جانبی
+eine Tablette einnehmen | to take a tablet | قرص خوردن
+Das Zeug schmeckt scheußlich. | This stuff tastes vile. | این دارو مزه‌ی افتضاحی دارد.
+Haben Sie etwas gegen Halsschmerzen? | Do you have something for a sore throat? | چیزی برای گلودرد دارید؟
+Vor oder nach dem Essen? | Before or after meals? | قبل از غذا یا بعد از غذا؟
+Dreimal täglich eine Tablette nach den Mahlzeiten. | One tablet three times a day after meals. | روزی سه بار، هر بار یک قرص بعد از غذا.
+Darf man danach noch Auto fahren? | Is it all right to drive after taking it? | بعد از مصرفش می‌شود رانندگی کرد؟
+Ich vertrage kein Penicillin. | I can't take penicillin. | به پنی‌سیلین حساسیت دارم.
+Ist das im Moment lieferbar? | Is it in stock at the moment? | الان موجود است؟
+Nimm nicht gleich die doppelte Menge! | Don't go taking a double dose! | دو برابر نخور!
+Wo ist die nächste Notdienstapotheke? | Where's the nearest all-night pharmacy? | نزدیک‌ترین داروخانه‌ی کشیک کجاست؟
+Könnten Sie mir das bitte auf die Schachtel schreiben? | Could you write that on the box for me? | می‌شود لطفاً روی جعبه بنویسید؟

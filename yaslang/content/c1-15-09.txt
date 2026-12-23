@@ -1,5 +1,7 @@
 # IT, KI & SAP | IT, AI & SAP
 ## Agile & Scrum | Agile & Scrum
+sich verzetteln | to spread yourself too thin | خود را درگیر هزار کار کردن
+Butter bei die Fische! | Come on, spit it out! | رک و راست بگو!
 das agile Vorgehen | agile approach | رویکرد چابک
 die Sprintplanung | sprint planning | برنامه‌ریزی اسپرینت
 das Produkt-Backlog | product backlog | فهرست کارهای محصول
@@ -17,7 +19,6 @@ Feedback in kurzen Zyklen einholen | to gather feedback in short cycles | در �
 ein Sprintziel festlegen | to set a sprint goal | هدف اسپرینت را تعیین کردن
 Wir haben uns im Sprint übernommen. | We overcommitted in the sprint. | در این اسپرینت زیادی قول دادیم.
 Die Story ist noch nicht reif für die Umsetzung. | The story isn't ready to be implemented yet. | این داستان هنوز آمادهٔ پیاده‌سازی نیست.
-Was lief gut, was können wir verbessern? | What went well, what can we improve? | چه چیزی خوب پیش رفت و چه چیزی را می‌شود بهتر کرد؟
 Das Meeting zieht sich unnötig in die Länge. | The meeting is dragging on unnecessarily. | جلسه بی‌خودی طولانی می‌شود.
 Agilität ist mehr als ein Haufen Rituale. | Agility is more than a bunch of rituals. | چابکی چیزی بیش از مشتی آیین است.
 Lass uns das Thema für später parken. | Let's park that topic for later. | این موضوع را فعلاً کنار بگذاریم.

@@ -8,8 +8,6 @@ die Zeitangabe | the expression of time | قید زمان
 die Richtung | the direction | جهت
 die Lage | the position | موقعیت
 trotz des schlechten Wetters | despite the bad weather | با وجود هوای بد
-während der Arbeitszeit | during working hours | در ساعت کاری
-wegen eines Unfalls | because of an accident | به‌خاطر یک تصادف
 statt einer Antwort | instead of an answer | به‌جای جواب
 innerhalb einer Woche | within a week | ظرف یک هفته
 außerhalb der Stadt | outside the city | بیرون از شهر
@@ -29,21 +27,10 @@ von vornherein | from the outset | از همان اول
 ins Blaue hinein | at random | الله‌بختکی
 auf gut Glück | on the off chance | شانسی
 Ich bin seit drei Monaten in Behandlung. | I've been having treatment for three months. | سه ماه است تحت درمانم.
-Stell die Vase bitte auf den Tisch. | Put the vase on the table, please. | لطفاً گلدان را بگذار روی میز.
-Die Vase steht jetzt auf dem Tisch. | The vase is on the table now. | گلدان حالا روی میز است.
-Wir treffen uns gegenüber der Post. | We'll meet opposite the post office. | روبه‌روی اداره‌ی پست همدیگر را می‌بینیم.
 Bis auf Weiteres bleibt der Eingang gesperrt. | The entrance remains closed until further notice. | ورودی تا اطلاع ثانوی بسته است.
-Ab nächstem Monat gilt der neue Fahrplan. | The new timetable applies from next month. | از ماه بعد برنامه‌ی حرکت جدید اجرا می‌شود.
-Er hat die Prüfung ohne große Mühe bestanden. | He passed the exam without much effort. | بدون زحمت زیاد امتحان را قبول شد.
-Außer mir war niemand da. | No one was there apart from me. | جز من کسی آنجا نبود.
-Ich bin gegen halb acht zu Hause. | I'll be home at around half past seven. | حدود هفت و نیم خانه‌ام.
-Sie arbeitet bei einer Versicherung. | She works at an insurance company. | در یک شرکت بیمه کار می‌کند.
-Das Geschenk ist von meiner Nachbarin. | The present is from my neighbour. | هدیه از طرف همسایه‌ام است.
-Aus welchem Grund wurde das abgesagt? | For what reason was that cancelled? | به چه دلیل لغو شد؟
 Vor lauter Aufregung konnte ich nicht schlafen. | I was so excited that I couldn't sleep. | از فرط هیجان خوابم نبرد.
-Kommst du nach der Arbeit bei mir vorbei? | Will you drop by my place after work? | بعد از کار یک سر می‌آیی پیشم؟
 Binnen weniger Stunden war alles ausverkauft. | Everything sold out within a few hours. | ظرف چند ساعت همه‌چیز تمام شد.
 Per E-Mail geht es am schnellsten. | Email is the quickest way. | با ایمیل از همه سریع‌تر است.
 Entgegen allen Erwartungen haben wir gewonnen. | Contrary to all expectations, we won. | برخلاف همه‌ی انتظارها بردیم.
 An deiner Stelle würde ich nachfragen. | If I were you, I'd ask. | من جای تو بودم پیگیری می‌کردم.
-Um wie viel Prozent ist die Miete gestiegen? | By what percentage has the rent gone up? | اجاره چند درصد بالا رفته؟
+anstelle meines Bruders | in place of my brother | به جای برادرم

@@ -1,5 +1,7 @@
 # Gesellschaft & Welt | Society & World
 ## Religion & Werte | Religion & Values
+einen Feiertag begehen | to observe a religious holiday | عید مذهبی را برگزار کردن
+Jeder soll nach seiner Fasson selig werden. | Live and let live. | هر کس به راه خودش.
 die Glaubensfreiheit | freedom of belief | آزادی عقیده
 die Säkularisierung | secularisation | عرفی شدن جامعه
 die Vergebung | forgiveness | بخشش
@@ -18,7 +20,6 @@ sich zu einem Glauben bekennen | to profess a faith | خود را پیرو دی�
 sein Gelübde ablegen | to take one's vows | سوگند رهبانی یاد کردن
 mit sich ringen | to wrestle with oneself | با خود کلنجار رفتن
 etwas mit seinem Gewissen vereinbaren | to square something with one's conscience | چیزی را با وجدان خود سازگار کردن
-Das ist eine Frage des Prinzips. | It's a matter of principle. | مسئلهٔ اصول است.
 Die Menschenwürde ist unantastbar. | Human dignity is inviolable. | کرامت انسانی خدشه‌ناپذیر است.
 Heiligt der Zweck die Mittel? | Does the end justify the means? | آیا هدف وسیله را توجیه می‌کند؟
 Ich habe dabei ein schlechtes Gefühl im Bauch. | My gut tells me something's wrong about it. | ته دلم حس خوبی به این کار ندارم.

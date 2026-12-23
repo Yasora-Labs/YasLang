@@ -5,7 +5,6 @@ die Gleitzeit | flexitime | ساعت کاری شناور
 die Kernarbeitszeit | core working hours | ساعت‌های حضور الزامی
 die Überstunde | the hour of overtime | ساعت اضافه‌کاری
 die Schicht | the shift | شیفت
-der Arbeitsplatz | the workstation | محل کار
 die Frist | the deadline | مهلت
 die Zeiterfassung | time tracking | ثبت ساعت کاری
 die Kaffeeküche | the office kitchen | آبدارخانه
@@ -16,37 +15,23 @@ sich einstempeln | to clock in | ورود خود را ثبت کردن
 sich ausstempeln | to clock out | خروج خود را ثبت کردن
 Überstunden abbauen | to take time off in lieu | اضافه‌کاری را با مرخصی جبران کردن
 eine Frist einhalten | to meet a deadline | مهلت را رعایت کردن
-eine Aufgabe erledigen | to get a task done | کاری را انجام دادن
 unter Zeitdruck stehen | to be under time pressure | تحت فشار زمانی بودن
 den Überblick behalten | to keep on top of things | حساب کار را در دست داشتن
 etwas auf morgen verschieben | to put something off until tomorrow | کاری را به فردا انداختن
 die Arbeit niederlegen | to stop work | دست از کار کشیدن
 für jemanden einspringen | to fill in for someone | جای کسی را پر کردن
 Schicht arbeiten | to work shifts | شیفتی کار کردن
-Pause machen | to take a break | استراحت کردن
 alle Hände voll zu tun haben | to have your hands full | سرِ خیلی شلوغی داشتن
-im Stress sein | to be stressed out | زیر فشار و استرس بودن
 Ich mache jetzt Schluss für heute. | I'm calling it a day. | من دیگر برای امروز تمامش می‌کنم.
 blaumachen | to skip work | از زیر کار در رفتن و سر کار نرفتن
-eine ruhige Kugel schieben | to take it easy at work | کار سبک و بی‌دردسر داشتن
-Land sehen | to see light at the end of the tunnel | کم‌کم از زیر بار کار خلاص شدن
 der alte Trott | the same old routine | همان روال تکراری
-Wann fängst du morgens an? | What time do you start in the morning? | صبح‌ها کی کارت را شروع می‌کنی؟
-Ich habe gleich Mittagspause. | I'm about to go on my lunch break. | الان وقت استراحت ناهارم می‌شود.
 Heute wird es wohl später. | It looks like I'll be working late today. | امروز احتمالاً دیرتر تمام می‌شود.
 Ich komme gerade nicht dazu. | I can't get round to it right now. | الان فرصتش را ندارم.
-Bis wann brauchst du das? | When do you need this by? | تا کی لازمش داری؟
 Kannst du mir kurz zur Hand gehen? | Can you give me a quick hand? | می‌توانی یک لحظه کمکم کنی؟
-Ich habe heute frei. | I've got the day off today. | امروز مرخصی‌ام.
 Der Drucker streikt schon wieder. | The printer's playing up again. | پرینتر باز هم قهر کرده.
-Ich bin ab 14 Uhr außer Haus. | I'll be out of the office from 2 p.m. | از ساعت دو به بعد بیرون از شرکت هستم.
-Wer kümmert sich darum? | Who's taking care of that? | چه کسی پیگیر این کار است؟
-Ich bin fast fertig damit. | I'm nearly done with it. | تقریباً تمامش کرده‌ام.
 Das hat Zeit bis Montag. | That can wait until Monday. | تا دوشنبه وقت دارد.
 Das muss noch heute raus. | That has to go out today. | این باید همین امروز فرستاده شود.
 Ich habe den Termin völlig verschwitzt. | I completely forgot about the appointment. | قرار را به‌کلی یادم رفت.
 Mir wächst die Arbeit über den Kopf. | I'm drowning in work. | دیگر از پس این همه کار برنمی‌آیم.
-Schönen Feierabend! | Have a nice evening! | خسته نباشید، عصر خوبی داشته باشید!
-Wie war dein Tag im Büro? | How was your day at the office? | روزت در اداره چطور بود؟
 Nach dem Urlaub muss ich mich erst wieder einarbeiten. | After my holiday I need to get back into things first. | بعد از مرخصی اول باید دوباره دستم به کار بیفتد.
 Am Freitag machen wir früher Schluss. | We finish early on Fridays. | جمعه‌ها زودتر تعطیل می‌کنیم.

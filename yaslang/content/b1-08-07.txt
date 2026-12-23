@@ -1,0 +1,19 @@
+# Gesundheit | Health
+## Notfall & Erste Hilfe | Emergency & First Aid
+der Notarzt | the emergency doctor | پزشک اورژانس
+der Notruf | the emergency call | تماس اضطراری
+sich den Arm brechen | to break your arm | دست خود را شکستن
+sich die Finger verbrennen | to burn your fingers | انگشت خود را سوزاندن
+auf Hilfe warten | to wait for help | منتظر کمک ماندن
+Er ist umgekippt. | He keeled over. | یکهو ولو شد روی زمین.
+Sie hat sich böse wehgetan. | She's hurt herself badly. | بدجوری آسیب دیده.
+Die Notrufnummer ist in ganz Europa die 112. | The emergency number throughout Europe is 112. | شماره‌ی اضطراری در سراسر اروپا ۱۱۲ است.
+Wie viele Verletzte gibt es? | How many people are injured? | چند نفر زخمی شده‌اند؟
+Atmet die Person noch? | Is the person still breathing? | آن شخص هنوز نفس می‌کشد؟
+Können Sie mich hören? | Can you hear me? | صدایم را می‌شنوید؟
+Bleiben Sie ganz ruhig liegen. | Lie completely still. | کاملاً بی‌حرکت دراز بکشید.
+Ist hier zufällig ein Arzt? | Is there a doctor here by any chance? | اینجا احیاناً پزشک هست؟
+Das Kind hat etwas Giftiges verschluckt. | The child has swallowed something poisonous. | بچه چیز سمی قورت داده.
+Mir ist jemand ins Auto gefahren. | Someone has driven into my car. | یک نفر زد به ماشینم.
+Ich glaube, mein Handgelenk ist gebrochen. | I think my wrist is broken. | فکر کنم مچ دستم شکسته.
+Bei Feuer keinen Aufzug benutzen. | In case of fire, do not use the lift. | هنگام آتش‌سوزی از آسانسور استفاده نکنید.

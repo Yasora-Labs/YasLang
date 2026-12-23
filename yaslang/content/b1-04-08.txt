@@ -1,0 +1,34 @@
+# Wohnen & Haushalt | Home & Household
+## Haustiere | Pets
+der Welpe | the puppy | توله‌سگ
+das Kätzchen | the kitten | بچه‌گربه
+der Hamster | the hamster | همستر
+das Aquarium | the aquarium | آکواریوم
+der Tierarzt | the vet | دام‌پزشک
+Gassi gehen | to take the dog for a walk | سگ را برای قدم زدن بیرون بردن
+Welche Rasse ist das? | What breed is that? | چه نژادی است؟
+Unser Kater ist seit gestern verschwunden. | Our tomcat has been missing since yesterday. | گربه‌ی نرمان از دیروز گم شده.
+Er frisst seit zwei Tagen nichts. | He hasn't eaten for two days. | دو روز است چیزی نخورده.
+Sie hat sich die Pfote verletzt. | She's hurt her paw. | پنجه‌اش زخمی شده.
+Er hat sich mehrmals übergeben. | He's been sick several times. | چند بار بالا آورده.
+Wann ist die nächste Impfung fällig? | When is the next jab due? | واکسن بعدی کی است؟
+Schokolade ist für Hunde giftig. | Chocolate is poisonous to dogs. | شکلات برای سگ سمی است.
+Lass den Hund nie im heißen Auto. | Never leave a dog in a hot car. | هیچ‌وقت سگ را در ماشین داغ نگذار.
+Er bellt jeden an, der klingelt. | He barks at anyone who rings the bell. | به هر کس زنگ بزند پارس می‌کند.
+Er gehört einfach zur Familie. | He's simply one of the family. | دیگر عضو خانواده است.
+Ich habe eine Tierhaarallergie. | I'm allergic to animal hair. | به موی حیوانات حساسیت دارم.
+Bitte nicht füttern, er ist auf Diät. | Please don't feed him, he's on a diet. | لطفاً چیزی بهش ندهید، رژیم دارد.
+die Ziege | the goat | بز
+Eier legen | to lay eggs | تخم گذاشتن
+Darf ich den Hund streicheln? | May I stroke the dog? | می‌توانم سگ را نوازش کنم؟
+Unser Kater schläft den ganzen Tag. | Our tomcat sleeps all day. | گربه‌ی نرمان تمام روز می‌خوابد.
+Der Hund bellt, sobald es klingelt. | The dog barks as soon as the bell rings. | سگ تا زنگ می‌خورد پارس می‌کند.
+Die Katze hat mich gekratzt. | The cat scratched me. | گربه چنگم زد.
+Wer kümmert sich im Urlaub um die Tiere? | Who'll look after the animals while we're on holiday? | در سفر چه کسی از حیوان‌ها مراقبت می‌کند؟
+Sind Haustiere in der Wohnung erlaubt? | Are pets allowed in the flat? | نگه داشتن حیوان خانگی در آپارتمان مجاز است؟
+Er frisst seit gestern nichts mehr. | He hasn't eaten anything since yesterday. | از دیروز لب به غذا نزده.
+Wir müssen dringend zum Tierarzt. | We need to get to the vet urgently. | باید فوری ببریمش دامپزشک.
+Ich bin gegen Katzenhaare allergisch. | I'm allergic to cat hair. | به موی گربه حساسیت دارم.
+Die Katze schnurrt auf meinem Schoß. | The cat is purring on my lap. | گربه روی پایم خرخر می‌کند.
+Keine Sorge, der tut nichts. | Don't worry, he won't hurt you. | نترس، کاری نمی‌کند.
+der Truthahn | the turkey cock | بوقلمون نر

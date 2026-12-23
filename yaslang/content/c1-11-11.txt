@@ -1,5 +1,6 @@
 # Arbeit & Büro | Work & Office
 ## Kündigung & Jobwechsel | Resigning & Changing Jobs
+innerlich gekündigt haben | to have mentally checked out | از نظر روحی دست از کار کشیده بودن
 das Kündigungsschreiben | letter of resignation | نامهٔ استعفا
 die fristlose Kündigung | summary dismissal | اخراج فوری بدون مهلت
 die betriebsbedingte Kündigung | redundancy | اخراج به دلیل شرایط شرکت
@@ -13,9 +14,5 @@ Personal abbauen | to downsize staff | کم کردن نیرو
 den Bettel hinschmeißen | to chuck it all in | همه‌چیز را ول کردن
 seinen Hut nehmen | to step down | بار و بندیل را جمع کردن و رفتن
 in die Selbstständigkeit gehen | to go self-employed | کار مستقل را شروع کردن
-Ich kündige zum Ende des Quartals. | I'm resigning with effect from the end of the quarter. | استعفا می‌دهم و همکاری‌ام آخر این سه‌ماهه تمام می‌شود.
 Wir haben uns einvernehmlich getrennt. | We parted by mutual agreement. | با توافق دوطرفه جدا شدیم.
-Ich suche eine neue Herausforderung. | I'm looking for a new challenge. | دنبال چالش تازه‌ای هستم.
 Die Aufstiegschancen waren gleich null. | There were no prospects of promotion. | هیچ امیدی به ارتقا نبود.
-Den Schritt habe ich nie bereut. | I've never regretted the move. | هیچ‌وقت از این تصمیم پشیمان نشدم.
-Zum Abschied wünschen wir dir alles Gute. | We wish you all the best for the future. | هنگام خداحافظی برایت آرزوی موفقیت داریم.

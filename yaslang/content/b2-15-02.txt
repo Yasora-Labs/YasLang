@@ -1,46 +1,31 @@
 # IT, KI & SAP | IT, AI & SAP
 ## Internet & Konten | Internet & Accounts
-das Benutzerkonto | the user account | حساب کاربری
-der Benutzername | the username | نام کاربری
-der Browser | the browser | مرورگر
-die Suchmaschine | the search engine | موتور جست‌وجو
 der Spam-Ordner | the spam folder | پوشه‌ی هرزنامه
-das WLAN-Passwort | the Wi-Fi password | رمز وای‌فای
 die Startseite | the home page | صفحه‌ی اصلی
 der Bestätigungscode | the verification code | کد تأیید
 die Datenschutzerklärung | the privacy policy | بیانیه‌ی حریم خصوصی
-ein Konto erstellen | to create an account | حساب ساختن
-sich einloggen | to log in | وارد حساب شدن
-sich abmelden | to log out | از حساب خارج شدن
 das Passwort zurücksetzen | to reset the password | رمز را بازنشانی کردن
-eine Datei hochladen | to upload a file | فایل آپلود کردن
-ein Dokument herunterladen | to download a document | یک سند را دانلود کردن
-im Internet surfen | to browse the internet | در اینترنت گشتن
-auf einen Link klicken | to click a link | روی لینک کلیک کردن
 einen Newsletter abbestellen | to unsubscribe from a newsletter | اشتراک خبرنامه را لغو کردن
 die Cookies ablehnen | to reject cookies | کوکی‌ها را رد کردن
-etwas online bestellen | to order something online | چیزی را آنلاین سفارش دادن
-ein Konto löschen | to delete an account | حساب را حذف کردن
-Das steht im Netz. | It's on the internet. | توی اینترنت هست.
 mal eben googeln | to quickly google it | یک گوگل سریع کردن
-vom Hundertsten ins Tausendste kommen | to go off on endless tangents | از این شاخه به آن شاخه پریدن
 die Zeit totschlagen | to kill time | وقت‌کشی کردن
 Das Netz spinnt wieder. | The internet's playing up again. | اینترنت باز قاطی کرده.
-Ich habe mein Passwort vergessen. | I've forgotten my password. | رمزم را فراموش کرده‌ام.
-Die Seite lädt ewig. | The page is taking forever to load. | صفحه خیلی دیر باز می‌شود.
-Wie lautet das WLAN-Passwort? | What's the Wi-Fi password? | رمز وای‌فای چیست؟
-Du bekommst gleich eine Bestätigungsmail. | You'll get a confirmation email shortly. | الان یک ایمیل تأیید برایت می‌آید.
-Schau mal in deinem Spam-Ordner nach. | Check your spam folder. | پوشه‌ی هرزنامه‌ات را نگاه کن.
 Der Benutzername ist leider schon vergeben. | Unfortunately that username is already taken. | متأسفانه این نام کاربری قبلاً گرفته شده.
 Mein Konto wurde vorübergehend gesperrt. | My account has been temporarily locked. | حسابم موقتاً مسدود شده است.
 Der Anhang ist zu groß zum Verschicken. | The attachment is too big to send. | پیوست برای ارسال زیادی بزرگ است.
 Ich schicke dir den Link per Nachricht. | I'll message you the link. | لینک را با پیام برایت می‌فرستم.
-Der Download bricht ständig ab. | The download keeps failing. | دانلود مدام قطع می‌شود.
 Bitte bleib eingeloggt, ich brauche das gleich noch mal. | Please stay logged in, I'll need it again in a moment. | لطفاً خارج نشو، الان دوباره لازمش دارم.
 Muss ich mich wirklich registrieren, um das zu lesen? | Do I really have to register to read this? | برای خواندن این واقعاً باید ثبت‌نام کنم؟
 Das Passwort muss mindestens zwölf Zeichen lang sein. | The password has to be at least twelve characters long. | رمز باید دست‌کم دوازده نویسه باشد.
 Hast du die Seite in den Favoriten gespeichert? | Have you saved the page to your favourites? | صفحه را در علاقه‌مندی‌ها ذخیره کرده‌ای؟
 Ich habe dir Zugriff auf den Ordner freigegeben. | I've shared the folder with you. | دسترسی به پوشه را برایت باز کردم.
-Im Hotel ist die Verbindung sehr schwach. | The connection at the hotel is very weak. | اینترنت هتل خیلی ضعیف است.
 Die Adresszeile zeigt eine andere Domain an. | The address bar shows a different domain. | در نوار آدرس دامنه‌ی دیگری دیده می‌شود.
 die Zwischenablage | the clipboard | کلیپ‌بورد
+die Zwei-Faktor-Anmeldung | the two-factor login | ورود دومرحله‌ای
+den Verlauf löschen | to clear the browsing history | تاریخچه‌ی مرورگر را پاک کردن
+Der Bestätigungslink ist abgelaufen. | The confirmation link has expired. | لینک تأیید منقضی شده است.
+ein Konto sperren | to lock an account | حساب کاربری را مسدود کردن
+Ich habe mich aus Versehen ausgesperrt. | I've accidentally locked myself out. | اشتباهی دسترسی خودم را قفل کردم.
+Bitte bestätigen Sie, dass Sie es wirklich sind. | Please confirm it's really you. | لطفاً تأیید کنید که واقعاً خودتان هستید.
+Mein Konto wurde offenbar gehackt. | My account has apparently been hacked. | ظاهراً حسابم هک شده است.
+Ich habe die Benachrichtigungen stummgeschaltet. | I've muted the notifications. | اعلان‌ها را بی‌صدا کرده‌ام.

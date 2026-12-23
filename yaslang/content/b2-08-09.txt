@@ -4,49 +4,32 @@ die Frauenärztin | the gynaecologist | متخصص زنان
 die Hebamme | the midwife | ماما
 der Schwangerschaftstest | the pregnancy test | تست بارداری
 der Mutterpass | the maternity record booklet | دفترچه‌ی مراقبت بارداری
-der Geburtstermin | the due date | تاریخ تقریبی زایمان
-das Ungeborene | the unborn child | جنین
-die Fruchtblase | the amniotic sac | کیسه‌ی آب
-die Nabelschnur | the umbilical cord | بند ناف
-die Plazenta | the placenta | جفت
 die Wehen | labour contractions | درد زایمان
 der Kreißsaal | the delivery room | اتاق زایمان
 der Kaiserschnitt | the caesarean section | سزارین
 die Frühgeburt | the premature birth | زایمان زودرس
-ein Kind erwarten | to be expecting a child | منتظر بچه بودن
-schwanger werden | to get pregnant | باردار شدن
-ein Bäuerchen machen | to burp | آروغ زدن نوزاد
 zur Vorsorge gehen | to go for antenatal check-ups | برای مراقبت دوران بارداری رفتن
 einen Geburtsvorbereitungskurs besuchen | to attend antenatal classes | در کلاس آمادگی زایمان شرکت کردن
 auf Alkohol verzichten | to give up alcohol | الکل را کنار گذاشتن
 Folsäure einnehmen | to take folic acid | فولیک اسید مصرف کردن
 eine Kliniktasche packen | to pack a hospital bag | ساک زایمان را بستن
-einen Namen aussuchen | to choose a name | اسم انتخاب کردن
 künstliche Befruchtung | artificial insemination | لقاح مصنوعی
-guter Hoffnung sein | to be expecting | چشم‌انتظار بچه بودن
-Nachwuchs bekommen | to have a little addition to the family | صاحب فرزند شدن
-in anderen Umständen sein | to be in the family way | حامله بودن
 Sie ist im sechsten Monat. | She's six months gone. | شش‌ماهه باردار است.
-Der Kleine ist ein richtiger Wonneproppen. | The little one is a real bundle of joy. | کوچولو تپل‌مپل و دوست‌داشتنی است.
 Sie ist ganz die Mama. | She's the spitting image of her mum. | کپی مامانش است.
 Er schläft wie ein Murmeltier. | He sleeps like a log. | مثل خرس خوابیده.
 Wir sind aus dem Häuschen! | We're over the moon! | از خوشحالی در پوست خود نمی‌گنجیم!
-Unser Schreihals hält uns auf Trab. | Our little screamer keeps us on the go. | نق‌نقوی ما یک لحظه آرام‌مان نمی‌گذارد.
 In der wievielten Woche bist du? | How many weeks are you? | هفته‌ی چندم هستی؟
-Wisst ihr schon, was es wird? | Do you know what you're having yet? | فهمیده‌اید دختر است یا پسر؟
-Wir lassen uns überraschen. | We want it to be a surprise. | می‌خواهیم غافلگیر شویم.
 Ich habe Heißhunger auf saure Gurken. | I'm craving pickles. | ویار خیارشور کرده‌ام.
-Heute hat sich das Baby zum ersten Mal bewegt. | The baby moved for the first time today. | امروز بچه برای اولین بار تکان خورد.
 Auf dem Ultraschall sieht man schon die Händchen. | You can already see the little hands on the scan. | در سونوگرافی دست‌های کوچکش دیده می‌شود.
 Die Wehen kommen alle fünf Minuten. | The contractions are coming every five minutes. | دردها هر پنج دقیقه یک بار می‌آید.
 Ich glaube, es geht los! | I think it's starting! | فکر کنم وقتش رسیده!
 Pressen Sie jetzt! | Push now! | حالا زور بزنید!
 Wie viel hat er bei der Geburt gewogen? | How much did he weigh at birth? | موقع تولد چند کیلو بود؟
 Sie bekommt nur Muttermilch. | She's exclusively breastfed. | فقط شیر مادر می‌خورد.
-Hat das Kind schon gegessen? | Has the baby been fed yet? | بچه غذا خورده؟
 Sie fängt schon an zu krabbeln. | She's already starting to crawl. | تازه دارد چهاردست‌وپا راه می‌رود.
 Wann steht die nächste U-Untersuchung an? | When is the next child health check due? | معاینه‌ی دوره‌ای بعدی کودک کی است؟
 Er schläft noch nicht durch. | He isn't sleeping through the night yet. | هنوز شب را یکسره نمی‌خوابد.
 Riechst du das auch? Da ist Wickeln angesagt. | Can you smell that too? Time for a nappy change. | تو هم بو را حس می‌کنی؟ وقت عوض کردن پوشک است.
 Wir suchen händeringend einen Kitaplatz. | We're desperately looking for a nursery place. | دربه‌در دنبال جا در مهدکودک هستیم.
 Ich beantrage zwölf Monate Elternzeit. | I'm applying for twelve months' parental leave. | برای دوازده ماه مرخصی والدین درخواست می‌دهم.
+die Koliken | colic | دل‌پیچه‌ی نوزادی

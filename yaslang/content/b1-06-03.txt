@@ -1,0 +1,20 @@
+# Einkaufen & Dienstleistungen | Shopping & Services
+## Elektronik kaufen | Buying Electronics
+das Ladekabel | the charging cable | کابل شارژ
+die Herstellergarantie | the manufacturer's warranty | ضمانت سازنده
+Testberichte lesen | to read reviews and test reports | گزارش‌های آزمایش و نقد را خواندن
+den Akku aufladen | to charge the battery | باتری را شارژ کردن
+mit dem WLAN verbinden | to connect to the Wi-Fi | به وای‌فای وصل کردن
+ein Update installieren | to install an update | به‌روزرسانی نصب کردن
+den Vertrag kündigen | to cancel the contract | قرارداد را فسخ کردن
+Ich bin technisch eine Niete. | I'm hopeless with technology. | من در کار فنی صفرم.
+Worin unterscheiden sich die beiden Modelle? | How do the two models differ? | فرق این دو مدل چیست؟
+Ist das Ladegerät im Lieferumfang enthalten? | Is the charger included? | شارژر هم همراهش هست؟
+Wie viel Garantie ist dabei? | How much warranty comes with it? | چقدر ضمانت دارد؟
+Haben Sie den noch auf Lager? | Do you still have this one in stock? | هنوز این را در انبار دارید؟
+Welches Kabel brauche ich dafür? | Which cable do I need for that? | برای این چه کابلی لازم دارم؟
+Nehmen Sie die alte Waschmaschine mit? | Will you take the old washing machine away? | ماشین لباس‌شویی قدیمی را هم می‌برید؟
+Das Gerät lässt sich nicht einschalten. | The device won't switch on. | دستگاه روشن نمی‌شود.
+Ein neues wäre kaum teurer. | A new one would hardly cost more. | نوَش هم تقریباً همین‌قدر درمی‌آید.
+Das Angebot gilt nur noch bis Samstag. | The offer only lasts until Saturday. | این پیشنهاد فقط تا شنبه اعتبار دارد.
+Der Ventilator ist mir zu laut. | The fan is too loud for me. | صدای پنکه برایم زیادی بلند است.

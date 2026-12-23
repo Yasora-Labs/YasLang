@@ -27,7 +27,6 @@ eine Sicherheitslücke schließen | to close a security hole | حفرهٔ امن
 Änderungen zusammenführen | to merge changes | تغییرات را ادغام کردن
 den Aufwand schätzen | to estimate the effort | حجم کار را برآورد کردن
 sich durch fremden Code wühlen | to dig through someone else's code | در کد دیگران کندوکاو کردن
-mit heißer Nadel gestrickt | hastily cobbled together | سرهم‌بندی‌شده
 das Rad neu erfinden | to reinvent the wheel | چرخ را از نو اختراع کردن
 Da ist der Wurm drin. | Something's wrong with it. | یک جای کار می‌لنگد.
 ein Tüftler sein | to be someone who loves tinkering | اهل ور رفتن و حل معما بودن

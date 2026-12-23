@@ -1,46 +1,28 @@
 # Behörden, Geld & Recht | Offices, Money & Law
 ## Bank & Konto | Banking
-das Girokonto | the current account | حساب جاری
-die Bankverbindung | the bank details | مشخصات حساب بانکی
 die Lastschrift | the direct debit | برداشت خودکار
-der Kontoauszug | the bank statement | صورت‌حساب بانکی
-der Geldautomat | the cash machine | خودپرداز
 der Dispokredit | the overdraft facility | اعتبار اضافه‌برداشت
 die Kontoführungsgebühr | the account maintenance fee | کارمزد نگهداری حساب
 der Verwendungszweck | the payment reference | شرح واریز
 die Kartensperrung | the card block | مسدودسازی کارت
-ein Konto eröffnen | to open an account | حساب باز کردن
 ein Konto kündigen | to close an account | حساب را بستن
-Geld einzahlen | to pay money in | پول واریز کردن
-einen Betrag überweisen | to transfer an amount | مبلغی را انتقال دادن
 das Konto überziehen | to overdraw the account | بیش از موجودی برداشت کردن
 die Karte sperren lassen | to have the card blocked | کارت را مسدود کردن
 Zinsen zahlen | to pay interest | سود پرداختن
 einen Kredit tilgen | to pay off a loan | وام را تسویه کردن
 eine Lastschrift zurückbuchen | to reverse a direct debit | برداشت خودکار را برگشت زدن
-den Kontostand prüfen | to check the balance | موجودی را چک کردن
 knapp bei Kasse sein | to be short of cash | دست و بالش تنگ بودن
 Geld auf der hohen Kante haben | to have money put by | پول پس‌انداز داشتن
-Ich bin total pleite. | I'm completely broke. | آه در بساط ندارم.
 Kannst du mir was pumpen? | Can you lend me a bit? | می‌توانی یک کم بهم قرض بدهی؟
 Das reißt ein Loch in meine Kasse. | That'll burn a hole in my budget. | این حسابی جیبم را خالی می‌کند.
 Die Karte streikt schon wieder. | The card's playing up again. | کارت باز هم کار نمی‌کند.
-Der Automat hat meine Karte geschluckt. | The machine swallowed my card. | دستگاه کارتم را خورد.
 Ich überweis dir das gleich. | I'll transfer it to you in a sec. | الان برایت واریز می‌کنم.
-Ich würde gern ein Konto eröffnen. | I'd like to open an account. | می‌خواهم حساب باز کنم.
-Gibt es monatliche Gebühren? | Are there any monthly charges? | کارمزد ماهانه دارد؟
-Wie hoch ist mein Dispo? | How high is my overdraft limit? | سقف اضافه‌برداشتم چقدر است؟
-Ist das Geld schon angekommen? | Has the money arrived yet? | پول رسیده؟
-Die Überweisung dauert einen Werktag. | The transfer takes one working day. | انتقال یک روز کاری طول می‌کشد.
-Ich habe meine PIN vergessen. | I've forgotten my PIN. | رمزم را فراموش کرده‌ام.
-Ich kenne diese Abbuchung nicht. | I don't recognise this debit. | این برداشت را نمی‌شناسم.
-Bitte sperren Sie sofort meine Karte. | Please block my card immediately. | لطفاً فوراً کارتم را مسدود کنید.
-Nehmen Sie auch Bargeld an? | Do you accept cash as well? | پول نقد هم قبول می‌کنید؟
-Wie ist Ihre IBAN? | What's your IBAN? | شماره‌ی شبای شما چیست؟
-Das Gehalt wird am Monatsende gutgeschrieben. | The salary is credited at the end of the month. | حقوق آخر ماه واریز می‌شود.
 Die Bank verlangt eine Schufa-Auskunft. | The bank requires a credit check. | بانک گزارش اعتباری می‌خواهد.
-Ich möchte mein tägliches Limit erhöhen. | I'd like to raise my daily limit. | می‌خواهم سقف برداشت روزانه را بالا ببرم.
 Online-Banking ist bei dem Konto inklusive. | Online banking is included with the account. | اینترنت‌بانک همراه حساب است.
-Geben Sie nie Ihre TAN weiter. | Never pass on your transaction code. | رمز پویا را هرگز به کسی ندهید.
-Das war eine betrügerische E-Mail. | That was a fraudulent email. | آن یک ایمیل کلاهبرداری بود.
-Ich habe mich beim Betrag vertippt. | I mistyped the amount. | مبلغ را اشتباه تایپ کردم.
+Meine Karte wurde vom Automaten eingezogen. | The cash machine has swallowed my card. | خودپرداز کارتم را خورد.
+Bis wann ist das Geld gutgeschrieben? | When will the money be credited? | پول تا کی به حساب می‌نشیند؟
+Die Überweisung wurde zurückgebucht. | The transfer was reversed. | انتقال وجه برگشت خورد.
+der Verfügungsrahmen | the spending limit | سقف برداشت
+die Zugangsdaten fürs Onlinebanking | the online banking login details | اطلاعات ورود به بانکداری اینترنتی
+Die Überweisung ist noch nicht eingegangen. | The transfer hasn't arrived yet. | واریزی هنوز نرسیده است.
+Mein Konto ist mal wieder im Minus. | My account is overdrawn again. | باز حسابم منفی شده است.

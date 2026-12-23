@@ -1,6 +1,5 @@
 # Berufe & Branchen | Professions & Industries
 ## Chemie & Pharma | Chemicals & Pharma
-das Labor | the laboratory | آزمایشگاه
 der Wirkstoff | the active ingredient | ماده‌ی مؤثره
 die Lösung | the solution | محلول
 die Lauge | the alkali | باز، قلیا
@@ -30,7 +29,6 @@ Ich bin doch nicht euer Versuchskaninchen! | I'm not your guinea pig! | من ک�
 Da ist etwas in die Luft gegangen. | Something blew up. | یک چیزی منفجر شد.
 Wir tappen noch im Dunkeln. | We're still in the dark. | هنوز چیزی دستمان نیامده.
 Das ist pures Gift. | That's pure poison. | این سم خالص است.
-Jetzt kommt die Nagelprobe. | Now comes the acid test. | حالا وقت امتحان اصلی است.
 Die Ergebnisse sind nicht das Gelbe vom Ei. | The results aren't exactly brilliant. | نتایج چنگی به دل نمی‌زند.
 Bitte unter dem Abzug arbeiten. | Please work under the fume cupboard. | لطفاً زیر هود کار کنید.
 Die Dämpfe dürfen nicht eingeatmet werden. | The fumes must not be inhaled. | بخارها را نباید استنشاق کرد.
@@ -51,3 +49,5 @@ Wir müssen die Messung wiederholen. | We have to repeat the measurement. | با
 Die Patente laufen bald aus. | The patents expire soon. | مدت پتنت‌ها به‌زودی تمام می‌شود.
 Essen im Labor ist verboten. | Eating in the laboratory is forbidden. | غذا خوردن در آزمایشگاه ممنوع است.
 Die Anlage wird nach jeder Charge gereinigt. | The equipment is cleaned after every batch. | دستگاه بعد از هر بچ تمیز می‌شود.
+Das Medikament ist rezeptpflichtig. | The medicine is prescription-only. | این دارو فقط با نسخه فروخته می‌شود.
+Die Chemie zwischen den Kollegen stimmt. | The colleagues get on well together. | همکارها با هم خوب می‌جوشند.

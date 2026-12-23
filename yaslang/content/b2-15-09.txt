@@ -27,11 +27,8 @@ Zusagen einhalten | to keep commitments | به تعهدها پایبند مان�
 auf Änderungen reagieren | to respond to change | به تغییرات واکنش نشان دادن
 den Rahmen sprengen | to go beyond the scope | از چارچوب بحث فراتر رفتن
 auf Kurs sein | to be on track | طبق برنامه پیش رفتن
-sich verzetteln | to spread yourself too thin | خود را درگیر هزار کار کردن
 Reden wir nicht um den heißen Brei herum. | Let's not beat about the bush. | حاشیه نرویم.
 etwas auf die lange Bank schieben | to put something off indefinitely | کاری را پشت گوش انداختن
-Butter bei die Fische! | Come on, spit it out! | رک و راست بگو!
-Woran arbeitest du heute? | What are you working on today? | امروز روی چه چیزی کار می‌کنی؟
 Ich bin blockiert, weil mir der Zugang fehlt. | I'm blocked because I don't have access. | گیر افتاده‌ام چون دسترسی ندارم.
 Das schaffen wir in diesem Sprint nicht mehr. | We won't manage that in this sprint. | این دیگر به این اسپرینت نمی‌رسد.
 Die Story ist noch nicht klar genug beschrieben. | The story isn't described clearly enough yet. | این داستان کاربری هنوز به اندازه‌ی کافی روشن نیست.
@@ -50,3 +47,4 @@ Das gehört ins Backlog, nicht in den laufenden Sprint. | That belongs in the ba
 das Scrum-Board | the Scrum board | برد اسکرام
 die laufende Arbeit begrenzen | to limit work in progress | تعداد کارهای در جریان را محدود کردن
 Braucht jemand Unterstützung? | Does anyone need a hand? | کسی کمک لازم دارد؟
+Was lief gut, was können wir verbessern? | What went well, what can we improve? | چه چیزی خوب پیش رفت و چه چیزی را می‌شود بهتر کرد؟

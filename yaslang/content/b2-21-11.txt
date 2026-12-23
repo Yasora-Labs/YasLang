@@ -28,15 +28,10 @@ die Naschkatze | the person with a sweet tooth | آدم عاشق شیرینی
 der Warmduscher | the wimp | بچه‌سوسول
 die Leseratte | the bookworm | خوره‌ی کتاب
 Der Vorschlag ist leider undurchführbar. | Unfortunately, the suggestion is unworkable. | متأسفانه پیشنهاد اجراشدنی نیست.
-Das Wasser ist nicht trinkbar. | The water isn't drinkable. | آب قابل‌شرب نیست.
 Die Jacke ist wasserdicht und atmungsaktiv. | The jacket is waterproof and breathable. | کاپشن ضدآب است و هوا از آن رد می‌شود.
-Er hat die Frage völlig missverstanden. | He completely misunderstood the question. | سؤال را کاملاً اشتباه فهمید.
 Bitte zerkleinern Sie den Karton. | Please break up the cardboard box. | لطفاً کارتن را خرد کنید.
-Wir müssen den Text vereinfachen. | We need to simplify the text. | باید متن را ساده‌تر کنیم.
 Die Firma will ihr Angebot erweitern. | The company wants to expand its range. | شرکت می‌خواهد محصولاتش را گسترش دهد.
 Der Kaffee ist inzwischen abgekühlt. | The coffee has cooled down by now. | قهوه دیگر سرد شده.
-Ich habe mich schon wieder verlaufen. | I've got lost again. | باز راه را گم کردم.
-Hast du dich verschlafen? | Did you oversleep? | خواب ماندی؟
 Die Kinder haben das ganze Geld verprasst. | The children blew all the money. | بچه‌ها همه‌ی پول را به باد دادند.
 Ist dieser Ausweis noch gültig oder schon ungültig? | Is this ID still valid or already invalid? | این کارت شناسایی هنوز معتبر است یا باطل شده؟
 Aus welchen Teilen besteht dieses Wort? | What parts is this word made up of? | این کلمه از چه اجزایی تشکیل شده؟
@@ -44,5 +39,7 @@ Die Endung „-ung“ macht das Wort weiblich. | The ending "-ung" makes the wor
 Das letzte Wort bestimmt den Artikel. | The last word determines the article. | آخرین کلمه حرف تعریف را تعیین می‌کند.
 Wie nennt man so etwas in einem Wort? | What's the single word for that? | به چنین چیزی در یک کلمه چه می‌گویند؟
 Die Behandlung ist völlig schmerzfrei. | The treatment is completely painless. | درمان کاملاً بدون درد است.
-Er ist sehr kinderfreundlich und geduldig. | He's great with children and very patient. | خیلی بچه‌دوست و صبور است.
 Deutsch liebt lange Wörter. | German loves long words. | آلمانی عاشق کلمه‌های طولانی است.
+Aus „frei“ wird „die Freiheit“. | "Free" becomes "freedom". | از «آزاد» کلمه‌ی «آزادی» ساخته می‌شود.
+Die Vorsilbe „miss-“ verkehrt den Sinn. | The prefix "miss-" reverses the meaning. | پیشوند «miss» معنی را برعکس می‌کند.
+die trennbare Vorsilbe | the separable prefix | پیشوند جداشدنی

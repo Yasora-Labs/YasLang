@@ -1,0 +1,9 @@
+# Berufe & Branchen | Professions & Industries
+## Logistik & Lager | Logistics & Warehouse
+das Lager | the warehouse | انبار
+Wohin soll ich die Paletten stellen? | Where should I put the pallets? | پالت‌ها را کجا بگذارم؟
+Die Lieferung ist unvollständig. | The delivery is incomplete. | محموله ناقص است.
+Vorsicht, zerbrechlich! | Careful, fragile! | احتیاط، شکستنی!
+Bitte hier nicht durchgehen. | Please don't walk through here. | لطفاً از اینجا رد نشوید.
+Die Regale sind bis oben hin voll. | The shelves are full to the top. | قفسه‌ها تا بالا پر است.
+Die Frühschicht beginnt um sechs. | The early shift starts at six. | شیفت صبح ساعت شش شروع می‌شود.

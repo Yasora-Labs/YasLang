@@ -16,11 +16,9 @@ die Konkurrenz im Auge behalten | to keep an eye on competitors | رقبا را 
 Konditionen aushandeln | to negotiate terms | سر شرایط چانه زدن
 Das Zeug geht weg wie warme Semmeln. | It's selling like hot cakes. | مثل نان داغ فروش می‌رود.
 Den Kunden haben wir an Land gezogen. | We've landed that client. | آن مشتری را تور کردیم.
-Der hat mir das Blaue vom Himmel versprochen. | He promised me the earth. | قول همه‌چیز را به من داد.
 Das ist ein Ladenhüter. | That's a slow seller. | این جنس روی دستمان مانده.
 Wir müssen die Werbetrommel rühren. | We need to drum up publicity. | باید حسابی تبلیغ کنیم.
 Die Zahlen sind im Keller. | The figures are rock bottom. | آمار حسابی پایین آمده.
-Er kann einem Eskimo einen Kühlschrank verkaufen. | He could sell sand in the desert. | به کور هم آینه می‌فروشد.
 Das schlägt voll ein. | It's going to be a huge hit. | حسابی می‌گیرد.
 Wie sind Sie auf uns aufmerksam geworden? | How did you hear about us? | چطور با ما آشنا شدید؟
 Darf ich Ihnen unsere neue Produktlinie vorstellen? | May I show you our new product line? | اجازه می‌دهید سری جدید محصولاتمان را معرفی کنم؟
@@ -29,7 +27,6 @@ Unser Angebot gilt bis Ende des Monats. | Our offer is valid until the end of th
 Die Kampagne hat unsere Erwartungen übertroffen. | The campaign exceeded our expectations. | کمپین از انتظارمان بهتر جواب داد.
 Wir haben das Quartalsziel knapp verfehlt. | We narrowly missed the quarterly target. | با اختلاف کمی به هدف فصل نرسیدیم.
 Der Preis ist leider nicht verhandelbar. | I'm afraid the price isn't negotiable. | متأسفانه قیمت قابل‌مذاکره نیست.
-Ich rufe Sie nächste Woche noch einmal an. | I'll call you again next week. | هفته‌ی آینده دوباره با شما تماس می‌گیرم.
 Die Nachfrage ist saisonabhängig. | Demand depends on the season. | تقاضا به فصل بستگی دارد.
 Soziale Medien sind für uns der wichtigste Kanal. | Social media is our most important channel. | شبکه‌های اجتماعی مهم‌ترین کانال ماست.
 Was unterscheidet Sie von der Konkurrenz? | What sets you apart from the competition? | چه چیزی شما را از رقبا متمایز می‌کند؟
@@ -39,3 +36,15 @@ Lassen Sie uns über die Lieferbedingungen sprechen. | Let's talk about the deli
 Der Vertrag ist so gut wie unterschrieben. | The contract is as good as signed. | قرارداد تقریباً امضا شده است.
 Ich bin für die Region Nord zuständig. | I'm responsible for the northern region. | مسئول منطقه‌ی شمال هستم.
 Der Kunde hat noch Bedenken. | The customer still has reservations. | مشتری هنوز تردید دارد.
+der Umsatzrückgang | the drop in sales | افت فروش
+die Kaltakquise | the cold calling | تماس سرد برای جذب مشتری
+der Messestand | the trade fair stand | غرفه‌ی نمایشگاه
+neue Märkte erschließen | to open up new markets | بازارهای تازه پیدا کردن
+die Kundenbindung stärken | to strengthen customer loyalty | وفاداری مشتری را بیشتر کردن
+den Abschluss unter Dach und Fach bringen | to get the deal sealed | معامله را قطعی کردن
+Die Anzeige hat kaum Klicks gebracht. | The ad brought in hardly any clicks. | آگهی تقریباً هیچ کلیکی نیاورد.
+Wir liegen deutlich über dem Quartalsziel. | We're well above the quarterly target. | خیلی بالاتر از هدف فصلی هستیم.
+Der Kunde zögert noch wegen des Preises. | The customer is still hesitating over the price. | مشتری هنوز به خاطر قیمت دودل است.
+Das Produkt verkauft sich wie warme Semmeln. | The product is selling like hot cakes. | این محصول مثل نقل و نبات فروش می‌رود.
+die Absatzprognose | the sales forecast | پیش‌بینی فروش
+Mundpropaganda | word-of-mouth advertising | تبلیغ دهان‌به‌دهان

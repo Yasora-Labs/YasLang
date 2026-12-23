@@ -1,0 +1,12 @@
+# IT, KI & SAP | IT, AI & SAP
+## SAP Module & Prozesse | SAP Modules & Processes
+die Bestellung | the purchase order | سفارش خرید
+die Lieferung | the delivery | تحویل کالا
+eine Bestellung anlegen | to create a purchase order | سفارش خرید ثبت کردن
+eine Rechnung prüfen | to verify an invoice | فاکتور را بررسی کردن
+die Verfügbarkeit prüfen | to check availability | موجودی را بررسی کردن
+von A bis Z | from start to finish | از سیر تا پیاز
+Die Rechnung stimmt nicht mit der Bestellung überein. | The invoice doesn't match the purchase order. | فاکتور با سفارش خرید نمی‌خواند.
+Das Material ist nicht auf Lager. | The material isn't in stock. | این کالا در انبار موجود نیست.
+Wann wird der Auftrag ausgeliefert? | When will the order be shipped? | سفارش کی ارسال می‌شود؟
+Welche Module sind bei euch im Einsatz? | Which modules do you use? | شما از کدام ماژول‌ها استفاده می‌کنید؟

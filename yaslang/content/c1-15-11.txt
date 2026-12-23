@@ -1,5 +1,8 @@
 # IT, KI & SAP | IT, AI & SAP
 ## SAP Grundlagen | SAP Basics
+sich durchwursteln | to muddle through | هرطور شده سر کردن
+ein Buch mit sieben Siegeln | a closed book | چیزی که اصلاً از آن سر درنمی‌آوری
+eine Wissenschaft für sich | a science in itself | خودش یک علم جداست
 die Organisationseinheit | organisational unit | واحد سازمانی
 die Stammdaten | master data | داده‌های پایه
 die Bewegungsdaten | transaction data | داده‌های تراکنشی

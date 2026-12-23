@@ -1,51 +1,12 @@
 # Wohnen & Haushalt | Home & Household
 ## Wohnungssuche | Flat Hunting
-die Wohnungsanzeige | the flat advert | آگهی اجاره‌ی خانه
-der Makler | the estate agent | مشاور املاک
-die Maklerprovision | the agent's commission | کمیسیون مشاور املاک
-die Kaltmiete | the rent excluding bills | اجاره‌ی خالص بدون هزینه‌ها
-die Warmmiete | the rent including bills | اجاره با هزینه‌ها
-die Kaution | the deposit | ودیعه
-die Selbstauskunft | the tenant's self-disclosure form | فرم معرفی متقاضی
 der Gehaltsnachweis | the proof of income | مدرک درآمد
 die Schufa-Auskunft | the credit report | گزارش اعتبار مالی
-der Besichtigungstermin | the viewing appointment | وقت بازدید
-der Vermieter | the landlord | موجر
-der Nachmieter | the new tenant taking over | مستأجر جایگزین
-auf Wohnungssuche sein | to be flat hunting | دنبال خانه بودن
-eine Anzeige aufgeben | to place an advert | آگهی دادن
-auf eine Anzeige antworten | to reply to an advert | به آگهی پاسخ دادن
-einen Besichtigungstermin vereinbaren | to arrange a viewing | وقت بازدید گرفتن
-den Vertrag unterschreiben | to sign the contract | قرارداد را امضا کردن
 den Zuschlag bekommen | to be chosen | انتخاب شدن برای خانه
 in die engere Wahl kommen | to make the shortlist | به مرحله‌ی نهایی رسیدن
 eine Bürgschaft vorlegen | to provide a guarantor's statement | ضمانت‌نامه ارائه کردن
-einen Suchauftrag anlegen | to set up a search alert | هشدار جست‌وجو تنظیم کردن
 zur Untermiete wohnen | to rent as a subtenant | از مستأجر اصلی اجاره کردن
-Abstriche machen müssen | to have to compromise | مجبور به کوتاه آمدن شدن
-sich im besten Licht zeigen | to present yourself in the best light | خود را به بهترین شکل نشان دادن
-eine Wohnung an Land ziehen | to land a flat | خانه‌ای را جور کردن
-Mietwucher anzeigen | to report rent extortion | اجاره‌ی گزافِ غیرقانونی را گزارش کردن
-Das ist doch reine Abzocke. | That's a total rip-off. | این که سرکیسه کردن است.
-Die Miete ist gesalzen. | The rent is steep. | اجاره سر به فلک می‌کشد.
 Die Sache hat einen Haken. | There's a catch. | یک جای کار می‌لنگد.
-Unter der Hand findet man eher was. | You're more likely to find something through the grapevine. | از راه آشنا راحت‌تر جا پیدا می‌شود.
-Ich habe schon die Nase voll von Besichtigungen. | I'm sick to death of viewings. | دیگر از بازدید خانه حالم به هم می‌خورد.
-Ab wann ist die Wohnung frei? | When is the flat available from? | خانه از کی خالی است؟
-Sind Haustiere erlaubt? | Are pets allowed? | نگهداری حیوان خانگی مجاز است؟
-Warum zieht der jetzige Mieter aus? | Why is the current tenant moving out? | مستأجر فعلی چرا دارد می‌رود؟
-Ist der Vertrag befristet? | Is it a fixed-term contract? | قرارداد مدت‌دار است؟
-Wie viele Interessenten gibt es noch? | How many other people are interested? | چند متقاضی دیگر هستند؟
-Kann ich die Wohnung auch per Video besichtigen? | Can I view the flat by video as well? | می‌شود خانه را تصویری هم دید؟
-Gibt es in der Nähe eine Kita? | Is there a daycare centre nearby? | این نزدیکی مهدکودک هست؟
 Ich bin in ungekündigter Festanstellung. | I have a permanent job and haven't been given notice. | استخدام رسمی‌ام و سر کارم هستم.
-Die Unterlagen schicke ich Ihnen heute noch. | I'll send you the documents today. | مدارک را همین امروز برایتان می‌فرستم.
-Ich könnte sofort einziehen. | I could move in straight away. | می‌توانم فوراً اسباب‌کشی کنم.
-Wir haben uns für jemand anderen entschieden. | We've decided on someone else. | شخص دیگری را انتخاب کرده‌ایم.
 Überweisen Sie nie Geld vor der Besichtigung. | Never transfer money before a viewing. | هیچ‌وقت قبل از بازدید پول واریز نکنید.
-In der Anzeige stand etwas anderes. | The advert said something different. | در آگهی چیز دیگری نوشته بود.
-Am Ende waren dreißig Leute bei der Besichtigung. | In the end thirty people turned up to the viewing. | آخرش سی نفر آمده بودند بازدید.
 Die Wohnung wird provisionsfrei vermietet. | The flat is let with no agent's fee. | خانه بدون کمیسیون اجاره داده می‌شود.
-Lies das Kleingedruckte genau. | Read the small print carefully. | ریزنوشته‌های قرارداد را با دقت بخوان.
-Könnten wir einen anderen Termin finden? | Could we find another time? | می‌شود وقت دیگری هماهنگ کنیم؟
-Wir nehmen, was wir kriegen können. | We'll take what we can get. | هرچه گیرمان بیاید می‌گیریم.

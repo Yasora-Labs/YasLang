@@ -5,8 +5,6 @@ die Intensivstation | the intensive care unit | بخش مراقبت‌های و�
 die Ambulanz | the outpatient department | درمانگاه سرپایی
 der Operationssaal | the operating theatre | اتاق عمل
 die Narkose | the anaesthetic | بیهوشی
-der Chefarzt | the head physician | رئیس بخش
-die Oberärztin | the senior doctor | پزشک ارشد
 die Pflegekraft | the nurse | پرستار
 die Nachtschwester | the night nurse | پرستار شیفت شب
 die Visite | the ward round | ویزیت بیماران بستری
@@ -18,35 +16,19 @@ ambulant operiert werden | to have day surgery | سرپایی عمل شدن
 sich einer Operation unterziehen | to undergo an operation | تحت عمل قرار گرفتن
 unter Vollnarkose liegen | to be under general anaesthetic | تحت بیهوشی کامل بودن
 aus der Narkose aufwachen | to come round from the anaesthetic | به هوش آمدن
-jemanden künstlich beatmen | to put someone on a ventilator | کسی را به دستگاه تنفس وصل کردن
 eine Wunde nähen | to stitch a wound | زخم را بخیه زدن
 den Verband wechseln | to change the dressing | پانسمان را عوض کردن
 eine Infusion anlegen | to put up a drip | سرم وصل کردن
 jemanden auf eine andere Station verlegen | to move someone to another ward | بیمار را به بخش دیگری منتقل کردن
 zur Beobachtung bleiben | to be kept in for observation | برای تحت‌نظر بودن ماندن
-auf eigene Verantwortung gehen | to discharge yourself at your own risk | با رضایت شخصی ترخیص شدن
 Bettruhe verordnen | to order bed rest | استراحت مطلق تجویز کردن
 Er hängt am Tropf. | He's on a drip. | سرم به دستش وصل است.
-Sie ist noch nicht ganz bei sich. | She isn't quite with it yet. | هنوز کاملاً هوش و حواسش سر جا نیامده.
 Das Krankenhausessen ist zum Weglaufen. | The hospital food is enough to make you run away. | غذای بیمارستان اصلاً خوردنی نیست.
 Die Schwestern haben alle Hände voll zu tun. | The nurses have their hands full. | پرستارها سرشان حسابی شلوغ است.
 Mir fällt hier die Decke auf den Kopf. | I'm going stir-crazy in here. | اینجا دلم پوسید.
-Er hat noch einmal die Kurve gekriegt. | He pulled through after all. | باز هم جان سالم به در برد.
 Wir drücken dir die Daumen für die OP. | We're keeping our fingers crossed for your op. | برای عملت دعا می‌کنیم که خوب پیش برود.
-Auf welcher Station liegt Herr Becker? | Which ward is Mr Becker on? | آقای بکر در کدام بخش بستری است؟
 Nur Angehörige dürfen auf die Intensivstation. | Only relatives are allowed into intensive care. | فقط بستگان اجازه‌ی ورود به آی‌سی‌یو دارند.
-Ich habe meine Tasche schon gepackt. | I've already packed my bag. | ساکم را از قبل بسته‌ام.
-Bringen Sie bitte Ihre Unterlagen mit. | Please bring your paperwork with you. | لطفاً مدارکتان را همراه بیاورید.
-Wie lange dauert der Eingriff ungefähr? | Roughly how long will the procedure take? | عمل حدوداً چقدر طول می‌کشد؟
-Wer operiert mich denn? | Who will be operating on me? | چه کسی مرا عمل می‌کند؟
-Die Operation ist gut verlaufen. | The operation went well. | عمل با موفقیت انجام شد.
-Klingeln Sie, wenn Sie etwas brauchen. | Ring if you need anything. | اگر چیزی لازم داشتید زنگ بزنید.
 Auf einer Skala von eins bis zehn, wie stark ist der Schmerz? | On a scale of one to ten, how bad is the pain? | از یک تا ده، دردتان چقدر است؟
-Darf ich schon aufstehen? | Am I allowed to get up yet? | اجازه دارم از تخت بلند شوم؟
 Wann werde ich voraussichtlich entlassen? | When am I likely to be discharged? | احتمالاً کی مرخص می‌شوم؟
-Wir behalten Sie über Nacht hier. | We're going to keep you in overnight. | امشب نگهتان می‌داریم.
-Ich teile mir das Zimmer mit zwei anderen. | I'm sharing the room with two others. | با دو نفر دیگر هم‌اتاقم.
 Könnten Sie das Kopfteil etwas höher stellen? | Could you raise the head of the bed a bit? | می‌شود پشتی تخت را کمی بالاتر ببرید؟
-Mein Nachbar schnarcht die ganze Nacht. | The man in the next bed snores all night. | هم‌تختی‌ام تمام شب خروپف می‌کند.
-Es herrscht akuter Pflegenotstand. | There's a severe shortage of nursing staff. | کمبود شدید پرستار وجود دارد.
 Er hatte Komplikationen nach dem Eingriff. | He had complications after the procedure. | بعد از عمل دچار عوارض شد.

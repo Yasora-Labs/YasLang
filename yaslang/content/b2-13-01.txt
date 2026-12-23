@@ -23,13 +23,9 @@ Da hakt es noch. | It's still not quite working. | یک جای کار هنوز �
 Die Kiste spinnt schon wieder. | The damn thing is playing up again. | این لامصب باز قاطی کرده.
 Das ist nur eine Bastellösung. | That's just a botch job. | این فقط یک راه‌حل سرهم‌بندی است.
 Das passt auf den Millimeter. | It fits to the millimetre. | میلی‌متری جفت می‌شود.
-Jetzt sind wir aus dem Schneider. | We're off the hook now. | حالا دیگر خیالمان راحت شد.
 Die Maschine steht seit heute Morgen still. | The machine has been standing idle since this morning. | دستگاه از صبح خوابیده است.
-Wann ist die nächste Wartung fällig? | When is the next service due? | سرویس بعدی کی است؟
 Das Bauteil entspricht nicht den Maßen. | The part doesn't match the dimensions. | قطعه با اندازه‌ها جور درنمی‌آید.
-Bitte drücken Sie im Notfall den roten Knopf. | In an emergency, please press the red button. | در مواقع اضطراری لطفاً دکمه‌ی قرمز را فشار دهید.
 Wir haben den Liefertermin gerade noch geschafft. | We only just made the delivery date. | تازه به‌زور به موعد تحویل رسیدیم.
-Könnten Sie mir die Zeichnung schicken? | Could you send me the drawing? | می‌شود نقشه را برایم بفرستید؟
 Der Sensor liefert unplausible Werte. | The sensor is giving implausible readings. | حسگر مقادیر غیرمنطقی نشان می‌دهد.
 Vor dem Eingriff muss die Anlage stromlos sein. | The system must be de-energised before any work on it. | قبل از دست زدن باید برق دستگاه قطع باشد.
 Die Konstruktion muss noch einmal überarbeitet werden. | The design needs to be revised once more. | طرح باید یک بار دیگر بازنگری شود.
@@ -43,3 +39,10 @@ Die Übergabe an die Spätschicht steht an. | The handover to the late shift is 
 Das Projekt liegt im Zeitplan. | The project is on schedule. | پروژه طبق برنامه پیش می‌رود.
 Haben Sie Erfahrung mit CNC-Maschinen? | Do you have experience with CNC machines? | با دستگاه‌های سی‌ان‌سی کار کرده‌اید؟
 Wir suchen die Fehlerquelle im Steuerungsprogramm. | We're looking for the source of the error in the control program. | داریم منشأ خطا را در برنامه‌ی کنترل می‌گردیم.
+der Ausschuss in der Produktion | the production scrap | ضایعات تولید
+die Toleranzgrenze | the tolerance limit | حد رواداری
+einen Prototyp entwerfen | to design a prototype | نمونه‌ی اولیه طراحی کردن
+die Maschine umrüsten | to retool the machine | دستگاه را برای محصول دیگر تنظیم کردن
+Die Anlage steht seit heute Morgen still. | The plant has been at a standstill since this morning. | خط از امروز صبح خوابیده است.
+Das Bauteil hält der Belastung nicht stand. | The component can't withstand the load. | این قطعه تحمل بار را ندارد.
+Wir müssen die Durchlaufzeit verkürzen. | We need to cut the lead time. | باید زمان چرخه‌ی تولید را کوتاه کنیم.

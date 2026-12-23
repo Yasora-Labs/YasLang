@@ -23,5 +23,4 @@ sich reproduzieren lassen | to be reproducible | قابل تکرار بودن
 der Schwerkraft trotzen | to defy gravity | گرانش را به چالش کشیدن
 Die Messwerte liegen innerhalb der Toleranz. | The readings are within tolerance. | مقادیر اندازه‌گیری در محدودهٔ مجازند.
 Dieser Effekt ist bislang nicht restlos geklärt. | This effect has not yet been fully explained. | این پدیده هنوز کاملاً روشن نشده.
-Wasser dehnt sich beim Gefrieren aus. | Water expands as it freezes. | آب هنگام یخ زدن منبسط می‌شود.
 Das widerspricht allem, was wir über Physik wissen. | That contradicts everything we know about physics. | این با هر چه از فیزیک می‌دانیم تناقض دارد.

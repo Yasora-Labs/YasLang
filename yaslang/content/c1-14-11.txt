@@ -1,7 +1,7 @@
 # Programmieren | Programming
 ## Backend & APIs | Backend & APIs
+auf Zuruf | on an ad-hoc basis | با یک اشاره و بدون برنامه
 die Anfrage-Antwort-Schleife | request-response cycle | چرخهٔ درخواست و پاسخ
-die Sitzung | session | نشست
 die Idempotenz | idempotency | هم‌توانی (تکرارپذیری بی‌خطر)
 die Paginierung | pagination | صفحه‌بندی
 die Versionierung | versioning | نسخه‌بندی
@@ -21,7 +21,6 @@ fehlerhafte Eingaben zurückweisen | to reject faulty input | ورودی ناد�
 den Aufruf wiederholen | to retry the call | فراخوانی را دوباره انجام دادن
 Die Schnittstelle liefert gelegentlich einen Serverfehler. | The interface occasionally returns a server error. | رابط گاهی خطای سرور برمی‌گرداند.
 Eine Änderung am Antwortformat bricht die Clients. | A change to the response format breaks the clients. | تغییر قالب پاسخ کلاینت‌ها را خراب می‌کند.
-Das Token ist abgelaufen, bitte melden Sie sich neu an. | The token has expired, please sign in again. | توکن منقضی شده است، لطفاً دوباره وارد شوید.
 Unter Volllast gehen die Antwortzeiten in die Höhe. | Under full load response times shoot up. | زیر بار کامل زمان پاسخ بالا می‌رود.
 Die Dokumentation wird automatisch aus dem Code erzeugt. | The documentation is generated automatically from the code. | مستندات خودکار از روی کد ساخته می‌شود.
 Die alte Version wird zum Jahresende abgeschaltet. | The old version will be shut down at year's end. | نسخهٔ قدیمی آخر سال خاموش می‌شود.

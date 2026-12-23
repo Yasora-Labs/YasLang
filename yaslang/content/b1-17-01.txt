@@ -1,0 +1,24 @@
+# Lernen & Wissenschaft | Study & Science
+## Schule | School
+das Schulfach | the school subject | درس مدرسه
+das Gymnasium | the grammar school | دبیرستان نظری
+die Klassenfahrt | the class trip | اردوی کلاسی
+der Schulranzen | the school bag | کیف مدرسه
+die Schule schwänzen | to skip school | از مدرسه جیم زدن
+eine Klasse wiederholen | to repeat a year | مردود شدن و یک سال تکرار کردن
+dem Unterricht folgen | to follow the lesson | درس را دنبال کردن
+gute Noten bekommen | to get good marks | نمره‌ی خوب گرفتن
+in der Pause spielen | to play at break time | زنگ تفریح بازی کردن
+eingeschult werden | to start school | مدرسه رفتن را شروع کردن
+die Schule abschließen | to finish school | مدرسه را تمام کردن
+Der Test war ein Kinderspiel. | The test was child's play. | امتحان مثل آب خوردن بود.
+Die letzte Stunde fällt aus. | The last lesson is cancelled. | زنگ آخر تشکیل نمی‌شود.
+Hat jemand eine Frage dazu? | Does anyone have a question about that? | کسی در این باره سؤالی دارد؟
+Schlagt das Buch auf Seite zehn auf. | Open your books at page ten. | کتاب را صفحه‌ی ده باز کنید.
+Könnten Sie das bitte wiederholen? | Could you repeat that, please? | می‌شود لطفاً دوباره بگویید؟
+Sie ist die Beste in ihrer Klasse. | She's top of her class. | شاگرد اول کلاسش است.
+Die Sommerferien dauern sechs Wochen. | The summer holidays last six weeks. | تعطیلات تابستان شش هفته است.
+Ich muss das Zeugnis unterschreiben. | I have to sign the report. | باید کارنامه را امضا کنم.
+Die Klasse ist viel zu groß. | The class is far too big. | کلاس زیادی شلوغ است.
+Ruhe bitte, es geht los! | Quiet please, we're starting! | لطفاً ساکت، شروع می‌کنیم!
+Vergiss dein Pausenbrot nicht. | Don't forget your packed snack. | ساندویچ زنگ تفریحت یادت نرود.

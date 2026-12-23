@@ -1,46 +1,40 @@
 # Dinge & Gegenstände | Everyday Objects
-## Spielzeug | Toys
-das Kuscheltier | the soft toy | عروسک حیوانی پشمالو
-der Bauklotz | the building block | مکعب خانه‌سازی
-die Puppe | the doll | عروسک
-das Puppenhaus | the doll's house | خانه‌ی عروسکی
-der Drachen | the kite | بادبادک
-die Murmel | the marble | تیله
-der Kreisel | the spinning top | فرفره‌ی چرخان
-das Schaukelpferd | the rocking horse | اسب چوبی گهواره‌ای
-die Wasserpistole | the water pistol | تفنگ آب‌پاش
-einen Turm bauen | to build a tower | برج ساختن
-würfeln und vorrücken | to roll and move forward | تاس انداختن و جلو رفتن
-die Spielsachen wegräumen | to tidy away the toys | اسباب‌بازی‌ها را جمع کردن
-einen Drachen steigen lassen | to fly a kite | بادبادک هوا کردن
-sich um ein Spielzeug streiten | to squabble over a toy | سر اسباب‌بازی دعوا کردن
-das Puzzle zusammensetzen | to do the jigsaw puzzle | پازل را چیدن
-mit der Eisenbahn spielen | to play with the train set | با قطار اسباب‌بازی بازی کردن
-die Spielregeln erklären | to explain the rules of the game | قانون بازی را توضیح دادن
-ein Spielzeug aufziehen | to wind up a toy | اسباب‌بازی را کوک کردن
-etwas in Einzelteile zerlegen | to take something to pieces | چیزی را تکه‌تکه باز کردن
-sich stundenlang beschäftigen | to keep yourself busy for hours | ساعت‌ها سرگرم بودن
-kein Kinderspiel sein | to be no child's play | کار هر کسی نبودن
-ein falsches Spiel treiben | to play a double game | دورویی و دغل‌بازی کردن
-gute Miene zum bösen Spiel machen | to put on a brave face | به روی خود نیاوردن و لبخند زدن
-wie eine Marionette sein | to be like a puppet | مثل عروسک خیمه‌شب‌بازی بودن
-mit dem Feuer spielen | to play with fire | با دم شیر بازی کردن
-Du bist dran. | It's your turn. | نوبت توست.
-Mensch, nicht schon wieder verloren! | Oh no, not lost again! | ای بابا، باز هم باختم!
-Darf ich mitspielen? | Can I join in? | من هم بازی؟
-Für welches Alter ist das Spiel geeignet? | What age is the game suitable for? | این بازی مناسب چه سنی است؟
-In dieser Packung sind verschluckbare Kleinteile. | This pack contains small parts that could be swallowed. | در این بسته قطعات ریز بلعیدنی هست.
-Ohne seinen Teddy schläft er nicht ein. | He won't fall asleep without his teddy. | بدون خرسش خوابش نمی‌برد.
-Dem Auto fehlt ein Rad. | The car is missing a wheel. | ماشین یک چرخ ندارد.
-Das ferngesteuerte Boot braucht neue Batterien. | The remote-controlled boat needs new batteries. | قایق کنترلی باتری نو می‌خواهد.
-Wir sollten ausgemustertes Spielzeug spenden. | We should donate the toys they've outgrown. | باید اسباب‌بازی‌های بلااستفاده را ببخشیم.
-Holzspielzeug hält meistens länger. | Wooden toys usually last longer. | اسباب‌بازی چوبی معمولاً بیشتر دوام می‌آورد.
-Teilt euch die Buntstifte, bitte. | Share the coloured pencils, please. | لطفاً مدادرنگی‌ها را با هم استفاده کنید.
-Wer nicht verlieren kann, sollte nicht spielen. | If you can't bear losing, don't play. | کسی که طاقت باختن ندارد بهتر است بازی نکند.
-Die Kinder haben sich aus Kartons eine Burg gebaut. | The children built themselves a castle out of boxes. | بچه‌ها با کارتن برای خودشان قلعه ساختند.
-der Roller | the scooter | اسکوتر
-die Knete | the play dough | خمیر بازی
-das Planschbecken | the paddling pool | استخر بادی
-das Springseil | the skipping rope | طناب ورزشی
-der Sandeimer | the sand bucket | سطل شن‌بازی
-Nach dem Essen spielen wir noch eine Partie. | We'll play one more round after dinner. | بعد از غذا یک دست دیگر بازی می‌کنیم.
+## Musikinstrumente | Musical Instruments
+die Querflöte | the flute | فلوت
+die Gitarrensaite | the guitar string | سیم گیتار
+der Bogen | the bow | آرشه
+die Trompete | the trumpet | ترومپت
+das Cello | the cello | ویولنسل
+der Notenständer | the music stand | پایه‌ی نت
+das Stimmgerät | the tuner | دستگاه کوک
+ein Instrument stimmen | to tune an instrument | ساز را کوک کردن
+eine Tonleiter üben | to practise a scale | گام تمرین کردن
+auswendig spielen | to play from memory | از حفظ نواختن
+den Takt halten | to keep time | ریتم را نگه داشتن
+jemanden am Klavier begleiten | to accompany someone on the piano | کسی را با پیانو همراهی کردن
+eine Saite neu aufziehen | to restring an instrument | سیم ساز را عوض کردن
+in die Tasten hauen | to hammer away at the keys | محکم روی کلیدها کوبیدن
+ein Stück einstudieren | to rehearse a piece | قطعه‌ای را تمرین و آماده کردن
+ein Solo hinlegen | to deliver a solo | تک‌نوازی اجرا کردن
+die zweite Geige spielen | to play second fiddle | در درجه‌ی دوم بودن
+jemandem den Marsch blasen | to read someone the riot act | حساب کسی را رسیدن
+mit Pauken und Trompeten durchfallen | to fail spectacularly | مفتضحانه رد شدن
+Trübsal blasen | to mope | غمباد گرفتن
+Ich habe als Kind Geige gelernt, aber alles verlernt. | I learnt the violin as a child, but I've forgotten it all. | بچگی ویولن یاد گرفتم ولی همه‌اش یادم رفته.
+Die Gitarre ist völlig verstimmt. | The guitar is completely out of tune. | گیتار کاملاً از کوک خارج شده.
+Mir ist beim Spielen eine Saite gerissen. | I broke a string while playing. | وسط نواختن یک سیمم پاره شد.
+Kannst du das nach Gehör nachspielen? | Can you play that by ear? | می‌توانی گوشی بزنی‌اش؟
+Ein gebrauchtes Instrument reicht für den Anfang. | A second-hand instrument is fine to start with. | برای شروع ساز دست‌دوم کافی است.
+Ich komme bei der Stelle immer raus. | I always lose my place at that bit. | همیشه سر آن تکه قاطی می‌کنم.
+Du musst lockerer aus dem Handgelenk spielen. | You need to keep your wrist looser when you play. | باید با مچ رهاتری بنوازی.
+der Verstärker | the amplifier | آمپلی‌فایر
+das Saxofon | the saxophone | ساکسوفون
+die Mundharmonika | the harmonica | سازدهنی
+die Harfe | the harp | چنگ
+das Akkordeon | the accordion | آکاردئون
+der Geigenkasten | the violin case | جعبه‌ی ویولن
+die Rassel | the rattle | جغجغه
+vom Blatt spielen | to sight-read | از روی نت بی‌تمرین نواختن
+Er klimpert ständig auf dem Klavier herum. | He's forever tinkling on the piano. | مدام با پیانو دنگ‌دنگ می‌کند.
+Spielst du nach Noten oder nach Gehör? | Do you play from sheet music or by ear? | با نت می‌زنی یا گوشی؟
+die Bratsche | the viola | ویولا

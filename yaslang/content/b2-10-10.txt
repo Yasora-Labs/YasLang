@@ -1,7 +1,5 @@
 # Unterhaltung & Hobbys | Entertainment & Hobbies
 ## Ausgehen & Feiern | Going Out & Parties
-die Kneipe | the pub | میخانه
-die Disco | the club | دیسکو
 der Türsteher | the bouncer | مأمور دم در
 die Tanzfläche | the dance floor | سالن رقص
 die Stimmung | the atmosphere | حال‌وهوا
@@ -9,38 +7,24 @@ der Kater | the hangover | خماری
 die Sperrstunde | closing time | ساعت تعطیلی اجباری
 das Buffet | the buffet | میز سلف‌سرویس
 die Runde | the round of drinks | یک دور نوشیدنی
-ausgehen | to go out | بیرون رفتن برای تفریح
-eine Party schmeißen | to throw a party | مهمانی راه انداختن
 die Nacht durchmachen | to stay up all night | شب را تا صبح بیدار ماندن
-Schlange stehen | to queue | در صف ایستادن
-den Geburtstag feiern | to celebrate a birthday | جشن تولد گرفتن
-jemanden nach Hause bringen | to see someone home | کسی را تا خانه رساندن
 früh aufbrechen | to leave early | زود رفتن
 sich prächtig amüsieren | to have a splendid time | حسابی خوش گذراندن
 die Gäste bewirten | to look after the guests | از مهمان‌ها پذیرایی کردن
-auf den Putz hauen | to paint the town red | حسابی خوش‌گذرانی و ریخت‌وپاش کردن
 die Sau rauslassen | to let your hair down | حسابی دیوانه‌بازی درآوردن
 um die Häuser ziehen | to go out on the town | از این‌جا به آن‌جا پرسه زدن و تفریح کردن
-ein Partymuffel sein | to be a party pooper | اهل مهمانی نبودن
 blau sein | to be plastered | مست و پاتیل بودن
 sich verdrücken | to slip away | جیم شدن
 Das war eine Bombenstimmung! | The atmosphere was fantastic! | مجلس ترکانده بود!
 eine Stimmungskanone sein | to be the life and soul of the party | گرم‌کننده‌ی مجلس بودن
-Hast du am Freitag schon was vor? | Have you got plans for Friday? | جمعه برنامه‌ای داری؟
-Kommst du heute Abend mit auf ein Bier? | Coming for a beer tonight? | امشب می‌آیی برویم یک چیزی بنوشیم؟
-Ich bin heute der Fahrer, ich trinke nichts. | I'm driving tonight, so I'm not drinking. | امشب راننده منم، چیزی نمی‌نوشم.
-Die Getränke gehen auf mich. | The drinks are on me. | نوشیدنی‌ها مهمان من.
-Soll ich etwas mitbringen? | Shall I bring anything? | چیزی بیاورم؟
-Wir sind erst im Morgengrauen heimgekommen. | We didn't get home until dawn. | دم‌دم‌های صبح برگشتیم خانه.
 Hier ist es so laut, dass man sein eigenes Wort nicht versteht. | It's so loud here you can't hear yourself speak. | اینجا آن‌قدر شلوغ است که صدا به صدا نمی‌رسد.
-Die letzte Bahn fährt um halb eins. | The last train goes at half past twelve. | آخرین قطار ساعت دوازده‌ونیم حرکت می‌کند.
-Mir ist das hier zu voll, gehen wir woandershin? | It's too crowded for me here; shall we go somewhere else? | اینجا برایم زیادی شلوغ است، برویم جای دیگر؟
-Danke für die Einladung, es war ein toller Abend. | Thanks for having me; it was a great evening. | ممنون از دعوتتان، شب فوق‌العاده‌ای بود.
 die Cocktailbar | the cocktail bar | کافه‌بار
 das Volksfest | the funfair | جشنواره‌ی مردمی
 die Überraschungsfeier | the surprise party | جشن غافلگیرانه
 das Feuerwerk | the fireworks | آتش‌بازی
 der Junggesellenabschied | the stag do | جشن خداحافظی با مجردی
-eingeladen sein | to be invited | دعوت داشتن
-absagen müssen | to have to cancel | ناچار به لغو قرار شدن
-Die Nachbarn haben sich über den Lärm beschwert. | The neighbours complained about the noise. | همسایه‌ها از سروصدا شکایت کردند.
+Er ist eine echte Stimmungskanone. | He's the life and soul of the party. | او گرمابخش مجلس است.
+Die Party war nach einer Stunde schon tot. | The party had fizzled out after an hour. | مهمانی بعد از یک ساعت از رونق افتاد.
+auf den letzten Nachtbus angewiesen sein | to depend on the last night bus | مجبور بودن به آخرین اتوبوس شبانه
+Er hat gestern ordentlich einen über den Durst getrunken. | He had one too many last night. | دیشب زیادی نوشیده بود.
+Ich muss leider passen, morgen muss ich früh raus. | I'll have to skip it, I've an early start tomorrow. | نمی‌توانم بیایم، فردا باید زود بیدار شوم.
