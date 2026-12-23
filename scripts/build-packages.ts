@@ -14,8 +14,8 @@ import { readContent, readTopics } from "./content.ts";
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
 
-const VERSION = "3.6.0";
-const MIN_APP = "1.3.0";
+const VERSION = "3.7.0";
+const MIN_APP = "1.4.7";
 // Voices need the app that has their engine.
 const VOICE_APP = "1.4.0";
 // Changes only with the voice files, so a card update does not ask for them again.
@@ -45,6 +45,9 @@ for (const row of etude.db.all<{ id: string; fields: string }>("SELECT id, field
 const content = join(import.meta.dirname, "..", "yaslang", "content");
 const tree = readTopics(readFileSync(join(content, "topics.md"), "utf8"));
 const placed = new Map(Object.entries(JSON.parse(readFileSync(join(content, "..", "user-cards.json"), "utf8")) as Record<string, number[]>).flatMap(([topic, cards]) => cards.map((card) => [card, tree.get(topic)!] as const)));
+// Persian for those cards, by card number: the word, then its three examples. The study screen hides it on request.
+const persian = JSON.parse(readFileSync(join(content, "..", "user-cards-fa.json"), "utf8")) as Record<string, string[]>;
+const fa = (text: string) => `<div class="e-muted" dir="auto">${text.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</div>`;
 /** A word with or without its article is the same card. */
 const bare = (text: string) => text.toLowerCase().replace(/^(der|die|das|the|to) /, "").replace(/[.!?…]+$/, "").trim();
 const taken = new Set<string>();
@@ -63,6 +66,9 @@ for (const [i, l] of LANGUAGES.entries()) {
     fields.Category = place.areas[i]!;
     fields.Topic = place.topics[i]!;
     fields.Source = "";
+    const translated = persian[Number(fields.ID!.split("-").at(-1))];
+    if (!translated) throw new Error(`no Persian for card ${fields.ID}`);
+    for (const [n, field] of ["Meaning", "Example1EN", "Example2EN", "Example3EN"].entries()) if (fields[field]) fields[field] += fa(translated[n]!);
     etude.db.run("UPDATE items SET fields = ? WHERE id = ?", JSON.stringify(fields), row.id);
   }
   for (const [deck, ids] of [...moves].sort(([a], [b]) => a.localeCompare(b))) etude.moveItems(ids, deck);

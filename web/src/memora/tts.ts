@@ -63,6 +63,8 @@ export function stop() {
 
 /** False when no voice for this language has been downloaded yet. `ready` runs when the sound starts. */
 export function speak(text: string, lang: Lang, ready?: () => void): boolean {
+  // The voices read German and English; a translation in the same field stays silent.
+  text = text.replace(/[\u0600-\u06ff\u200c]+/g, " ").replace(/\s+/g, " ");
   const voice = chosen()[lang];
   if (!voice || !text.trim()) return !!voice;
   context ??= new AudioContext();
