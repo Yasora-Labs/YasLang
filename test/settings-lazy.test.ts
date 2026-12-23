@@ -73,6 +73,7 @@ for (const [name, members] of Object.entries({
   "code-editor": "CodeEditor", "card-frame": "CardFrame", holiday: "HolidayBlock", "minimi-faces": "useMinimiFaces",
   "settings-agents": "AskSettings", "settings-chatgpt": "ChatGptBlock", "app-store-plans": "AppStoreCreditPacks", markdown: "Markdown",
 })) stubs[`@/components/${name}`] = members.split(" ").map(m => `export const ${m} = () => null;`).join("");
+stubs["@/memora/about"] = "export const AboutYasora = () => null;";
 const { act, createContext, createElement } = await import("react");
 Object.assign(fixture, { context: createContext(null) });
 const { createRoot } = await import("react-dom/client");

@@ -28,7 +28,9 @@ Apply this to each of my tools once it is final, and again after every release t
 
 ## About screen in the app
 
-Every app has an About section: its version, licence and credits, the link to its GitHub repository, a feedback link, a short paragraph about Yasora Labs and links to the other products that have a public page. Say the status of each (released, alpha, in development) as it is in https://github.com/Yasora-Labs/.github; never present a plan as a product. Reference: `web/src/memora/about.tsx` in YasMemora.
+Every app has an About section: its version, licence and credits, the link to its GitHub repository, a feedback link, a short paragraph about Yasora Labs and links, with their marks, to every other product in `brand/family/products.json` that has a public page (never a hard-coded list), and a "Check for updates" button that asks the GitHub releases of this app and offers the newest one without touching the user's data. Say the status of each (released, alpha, in development) as it is in https://github.com/Yasora-Labs/.github; never present a plan as a product. Reference: `web/src/memora/about.tsx` and `web/src/memora/update-notice.tsx` in YasMemora.
+
+Use the shared jasmine mark as set out in [brand/family/README.md](../brand/family/README.md), inside the app and outside it.
 
 ## Release
 

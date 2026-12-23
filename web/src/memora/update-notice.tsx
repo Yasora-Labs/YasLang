@@ -17,19 +17,28 @@ function asset(): string {
   return "YasMemora-linux-x86_64.AppImage";
 }
 
+/** The newest released version, or null when GitHub cannot be asked. */
+export async function latestRelease(): Promise<string | null> {
+  try {
+    const r = await fetch("https://api.github.com/repos/Yasora-Labs/YasMemora/releases/latest", { headers: { Accept: "application/vnd.github+json" } });
+    const tag = r.ok ? ((await r.json()) as { tag_name?: string }).tag_name?.replace(/^v/, "") : undefined;
+    return tag && /^\d+(\.\d+)*$/.test(tag) ? tag : null;
+  } catch {
+    return null;
+  }
+}
+
+export const downloadUrl = (version: string): string => `${REPO}/releases/download/v${version}/${asset()}`;
+
 export function UpdateNotice() {
   const { lang } = useText();
   const [latest, setLatest] = useState<string | null>(null);
   useEffect(() => {
     if (!desktopApp() && !inNativeShell()) return;
-    void fetch("https://api.github.com/repos/Yasora-Labs/YasMemora/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((r: { tag_name?: string } | null) => {
-        const tag = r?.tag_name?.replace(/^v/, "");
-        if (tag && /^\d+(\.\d+)*$/.test(tag) && newer(tag, APP_VERSION) && localStorage.getItem(LATER) !== tag) setLatest(tag);
-      })
-      // Offline: the next start asks again.
-      .catch(() => {});
+    // Offline: the next start asks again.
+    void latestRelease().then((tag) => {
+      if (tag && newer(tag, APP_VERSION) && localStorage.getItem(LATER) !== tag) setLatest(tag);
+    });
   }, []);
   if (!latest) return null;
   const [title, get, later] =
@@ -39,7 +48,7 @@ export function UpdateNotice() {
   return (
     <div role="status" className="fixed inset-x-3 bottom-20 z-[90] mx-auto flex max-w-md flex-wrap items-center gap-3 rounded-xl border border-border bg-popover p-4 text-sm shadow-lg">
       <span className="min-w-0 flex-1">{title}</span>
-      <a className="mm-primary" href={`${REPO}/releases/download/v${latest}/${asset()}`} target="_blank" rel="noreferrer">{get}</a>
+      <a className="mm-primary" href={downloadUrl(latest)} target="_blank" rel="noreferrer">{get}</a>
       <button type="button" className="mm-quiet" onClick={() => { localStorage.setItem(LATER, latest); setLatest(null); }}>{later}</button>
     </div>
   );
