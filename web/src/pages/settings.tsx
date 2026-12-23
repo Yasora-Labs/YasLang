@@ -27,6 +27,7 @@ import { SyncSection } from "@/components/settings-sync";
 import { ACCOUNT_EVENT } from "@/components/settings-account";
 import { STOREKIT_EVENT } from "@/lib/storekit";
 import { DesktopSection } from "@/components/settings-desktop";
+import { AboutYasora } from "@/memora/about";
 import { ActivitySection, HiddenAuthorsSection, PrivacySection } from "@/components/settings-privacy";
 import { PluginsSection } from "@/components/settings-plugins";
 import { canShowPurchases, desktopApp, isNativeApp } from "@/lib/platform";
@@ -1075,7 +1076,7 @@ export function SettingsPage() {
                   </div>
                 }
               />}
-
+              {typeof __YASLANG__ !== "undefined" && <Block><AboutYasora /></Block>}
             </Group>
             <DesktopSection />
           </>

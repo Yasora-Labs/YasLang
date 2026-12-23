@@ -26,6 +26,10 @@ Apply this to each of my tools once it is final, and again after every release t
 - Issues turned on.
 - Keep the top folder short, because GitHub always shows the file list above the README: move `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` and similar into `.github/`, other documents into `docs/`, and fix every link you break. `README.md`, `LICENSE` and `CHANGELOG.md` stay.
 
+## About screen in the app
+
+Every app has an About section: its version, licence and credits, the link to its GitHub repository, a feedback link, a short paragraph about Yasora Labs and links to the other products that have a public page. Say the status of each (released, alpha, in development) as it is in https://github.com/Yasora-Labs/.github; never present a plan as a product. Reference: `web/src/memora/about.tsx` in YasMemora.
+
 ## Release
 
 - Every platform file attached, plain release notes that say what changed, whether installing over the old version keeps the data, and any warning the system will show.
