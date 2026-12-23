@@ -1,3 +1,4 @@
+import { newer } from "../web/src/memora/newer.ts";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -48,4 +49,10 @@ test("the app knows its own version, or packages would call it too old", () => {
   const root = join(import.meta.dirname, "..");
   const built = /versionName "([^"]+)"/.exec(readFileSync(join(root, "android", "app", "build.gradle"), "utf8"))![1]!;
   assert.match(readFileSync(join(root, "web", "src", "memora", "packages.ts"), "utf8"), new RegExp(`APP_VERSION = "${built}"`));
+});
+
+test("a release tag is offered only when it is later than the app", () => {
+  assert.ok(newer("v1.4.10", "1.4.9"));
+  assert.ok(!newer("1.4.9", "1.4.9"));
+  assert.ok(!newer("1.4", "1.4.9"));
 });

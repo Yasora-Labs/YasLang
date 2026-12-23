@@ -1,3 +1,15 @@
+/* The learning cards (they name their level): a navy sheet with the level, the category, a speak button and the IPA. */
+#card:has(> .ym-hero) { background: #1b3044; border: 1px solid #324b62; border-radius: 18px; padding: 0 22px 22px; overflow: hidden; gap: 0.6rem; }
+.ym-hero { margin: 0 -22px 0.4rem; padding: 18px 22px; background: #14344e; border-bottom: 5px solid #7654bd; color: #fff; }
+.ym-chips { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; }
+.ym-chips span { background: #ffffff1f; border-radius: 5px; padding: 3px 8px; }
+.ym-cat { margin-top: 10px; font-size: 15px; font-weight: 600; }
+#card:has(> .ym-hero) .prose.front { font-size: 2rem; font-weight: 700; line-height: 1.25; color: #edf3fb; }
+.ym-say { align-self: flex-start; border: 1px solid #47627c; border-radius: 9px; background: transparent; padding: 6px 14px; cursor: pointer; }
+.ym-ipa { color: #b5c4d5; font-size: 1rem; }
+#card:has(> .ym-hero) .e-reveal { border-top: 1px solid #324b62; padding-top: 0.9rem; gap: 0.5rem; }
+#card:has(> .ym-hero) .e-reveal > .prose:first-child { font-size: 1.35rem; font-weight: 600; color: #c1d9f9; }
+@media (max-width: 560px) { #card:has(> .ym-hero) .prose.front { font-size: 1.5rem; } }
 /* Etude 3: the front is one big serif question; the back repeats it small, then the answer. */
 #card > .prose:first-child { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 2.75rem; line-height: 1.18; letter-spacing: -0.005em; margin-top: 0.7rem; }
 #card > .prose:first-child code { font-size: 0.8em; }

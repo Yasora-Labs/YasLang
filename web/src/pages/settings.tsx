@@ -1,4 +1,5 @@
 import { Action, ChoiceContent, ChoiceTrigger, SearchField, PageTitle } from "@/components/ui/workspace";
+import { APP_VERSION } from "@/memora/packages";
 import { currentLocale, fmtHour, fmtPercent, t as tr, useI18n } from "@/lib/i18n";
 import { useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
@@ -658,7 +659,7 @@ export function SettingsPage() {
     data: tr("settings.page.dataSummary"),
     privacy: tr("settings.page.privacySummary"),
     keys: tr("settings.page.keyboardSummary"),
-    about: typeof __YASLANG__ === "undefined" ? tr("settings.page.version", { version: saved.version ?? "" }).trim() : "YasMemora 1.4.2",
+    about: typeof __YASLANG__ === "undefined" ? tr("settings.page.version", { version: saved.version ?? "" }).trim() : `YasMemora ${APP_VERSION}`,
   };
 
   const body = (g: GroupId, deferred: boolean) => {
@@ -1033,7 +1034,7 @@ export function SettingsPage() {
                     </div>
                   </div>
                 </div>
-                <UpdateSettingsRow />
+                {typeof __YASLANG__ === "undefined" && <UpdateSettingsRow />}
                 <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm" data-about-links>
                   {/* The website sells Sync and paid decks, so the store apps don't link to it. */}
                   {ABOUT_LINKS.filter((l) => canShowPurchases() || l.label !== "Website").map((l) => (

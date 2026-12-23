@@ -58,6 +58,7 @@ body {
 
 .e-muted { color: var(--muted-foreground); }
 /* The Persian line, when the learner has switched it off. */
+.e-muted[dir="auto"]:dir(rtl) { text-align: left; }
 [data-fa="off"] .e-muted[dir="auto"]:dir(rtl) { display: none; }
 .e-label { font-size: 0.8rem; font-weight: 500; color: var(--muted-foreground); letter-spacing: 0.01em; }
 .e-row { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }

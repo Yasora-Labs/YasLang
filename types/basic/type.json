@@ -5,7 +5,14 @@
   "fields": [
     { "name": "front", "kind": "markdown", "required": true },
     { "name": "back", "kind": "markdown", "required": true, "private": true },
-    { "name": "extra", "kind": "markdown", "private": true }
+    { "name": "extra", "kind": "markdown", "private": true },
+    { "name": "ipa", "kind": "text" },
+    { "name": "ipaBack", "kind": "text", "private": true },
+    { "name": "lang", "kind": "text" },
+    { "name": "langBack", "kind": "text" },
+    { "name": "level", "kind": "text" },
+    { "name": "category", "kind": "text" },
+    { "name": "topic", "kind": "text" }
   ],
   "grader": { "kind": "self" }
 }

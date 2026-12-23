@@ -731,6 +731,12 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
       target?.playAudio({ scope: "all" });
       return;
     }
+    if (phase === "answer" || phase === "result") {
+      if (key === "ArrowRight") return void move(false);
+      if (key === "ArrowLeft") return void previous();
+      if (key.toLowerCase() === "s") return void move(true);
+      if (key.toLowerCase() === "f") return phase === "answer" ? void reveal() : void setFlip((f) => f && { key: f.key, side: f.side === "back" ? "front" : "back" });
+    }
     if (phase === "answer") {
       // YasMemora grades a card straight from its front, without showing the answer.
       if (typeof __YASLANG__ !== "undefined" && !preview && card?.scheduler.ratings !== false && ["1", "2", "3", "4"].includes(key)) return void know(Number(key) as Rating);
@@ -751,7 +757,7 @@ function StudySession({ scope, title, startCard, batch }: StudyProps & { batch?:
         rate(s);
       }
     }
-  }, [cardGen, phoneMenuOpen, phase, card, reveal, rate, result, undo, setAside, again, chatting, backToRating, flipping, leaveFocus, flip, currentKey, studyPrefs.spaceAnswersCard]);
+  }, [cardGen, phoneMenuOpen, phase, card, reveal, rate, result, undo, setAside, again, chatting, backToRating, flipping, leaveFocus, flip, currentKey, studyPrefs.spaceAnswersCard, move, previous]);
 
   const keyStateRef = useRef({ onKey, phoneMenuOpen, focused, leaveFocus, chatting, backToRating, exit });
   keyStateRef.current = { onKey, phoneMenuOpen, focused, leaveFocus, chatting, backToRating, exit };

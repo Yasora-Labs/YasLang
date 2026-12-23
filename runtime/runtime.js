@@ -659,7 +659,7 @@ function forwardKeys() {
       if (e.key === " ") e.preventDefault();
       return;
     }
-    const keys = result ? ["1", "2", "3", "4", " ", "Enter", "u", "U", "r", "R", "=", "-", "@", "!"] : [" ", "Enter", "u", "U", "r", "R", "=", "-", "@", "!"];
+    const keys = result ? ["1", "2", "3", "4", " ", "Enter", "u", "U", "r", "R", "f", "F", "s", "S", "=", "-", "@", "!"] : ["1", "2", "3", "4", " ", "Enter", "u", "U", "r", "R", "f", "F", "s", "S", "=", "-", "@", "!"];
     if (!keys.includes(e.key)) return;
     // Let the card's own handlers run first; forward only keys the card didn't use.
     setTimeout(() => {

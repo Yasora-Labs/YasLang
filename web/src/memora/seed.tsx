@@ -1,26 +1,30 @@
-// The first start: the cards that came with the app go into the empty collection.
+// The cards that came with the app: all of them into an empty collection on the first start, and after
+// an app update the installed levels again, newer.
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
-import { manifest, unpack, RECORD } from "./packages";
+import { newer } from "./newer";
+import { manifest, unpack, APP_VERSION, RECORD } from "./packages";
 import { useText } from "./strings";
 
 const DONE = "yasmemora.seeded";
 const BEGUN = "yasmemora.seeding";
 
 async function install(progress: (done: number, total: number) => void): Promise<boolean> {
-  // A collection that already has cards is the learner's own and stays as it is.
-  if (!localStorage.getItem(BEGUN) && (await api.decks()).some((d) => d.cards > 0)) return false;
+  const record: Record<string, { version: string }> = JSON.parse(localStorage.getItem(RECORD) ?? "{}");
+  // A collection that already has cards is the learner's own: only the levels installed from here change.
+  const own = !localStorage.getItem(BEGUN) && (await api.decks()).some((d) => d.cards > 0);
   const { packages } = await manifest(new URL(`${import.meta.env.BASE_URL}packs/manifest.json`, location.href).href);
-  localStorage.setItem(BEGUN, "1");
-  const record: Record<string, { version: string }> = {};
-  for (const [at, p] of packages.entries()) {
-    progress(at, packages.length);
+  const wanted = own ? packages.filter((p) => record[p.id] && newer(p.version, record[p.id]!.version)) : packages;
+  if (!wanted.length) return false;
+  if (!own) localStorage.setItem(BEGUN, "1");
+  for (const [at, p] of wanted.entries()) {
+    progress(at, wanted.length);
     const res = await fetch(p.url);
     if (!res.ok) throw new Error(`${p.url}: HTTP ${res.status}`);
     await api.importPack(await unpack(new Uint8Array(await res.arrayBuffer())), false, true);
     record[p.id] = { version: p.version };
+    localStorage.setItem(RECORD, JSON.stringify(record));
   }
-  localStorage.setItem(RECORD, JSON.stringify(record));
   return true;
 }
 
@@ -30,10 +34,10 @@ export function Seed() {
   const { lang } = useText();
   const [at, setAt] = useState<[number, number] | null>(null);
   useEffect(() => {
-    if (localStorage.getItem(DONE)) return;
+    if (localStorage.getItem(DONE) === APP_VERSION) return;
     running ??= install((done, total) => setAt([done + 1, total]));
     running.then((installed) => {
-      localStorage.setItem(DONE, "1");
+      localStorage.setItem(DONE, APP_VERSION);
       localStorage.removeItem(BEGUN);
       if (installed) location.reload();
     }, (e: unknown) => {

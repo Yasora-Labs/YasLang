@@ -100,6 +100,7 @@ export function MemoraLibrary() {
             {m("library")}
           </button>
           <StudyImportant key={chosen.name} deck={chosen.name} />
+          {!chosen.depth && <Suspense fallback={null}><NewCategory parent={chosen.name} changed={retry} /></Suspense>}
           <button type="button" className="mm-primary" onClick={() => study(chosen.name)}>
             <Play size={18} strokeWidth={1.5} aria-hidden="true" />{m("study")}
           </button>
@@ -108,7 +109,7 @@ export function MemoraLibrary() {
         <Suspense fallback={null}>
           <CategoryActions key={chosen.name} deck={chosen} cards={inStudy(rows, chosen.name).cards} title={short(chosen.name)} icon={iconOf(chosen)} changed={retry} />
         </Suspense>
-        <div className="mm-tiles">
+        <div className="mm-tiles" style={{ marginTop: 16 }}>
           {childrenOf(chosen).map((d) => <Tile key={d.id} deck={d} rows={rows} drill={!!childrenOf(d).length} onClick={() => open(d)} />)}
         </div>
         {data && !childrenOf(chosen).length && <Cards key={chosen.name} deck={chosen.name} />}
@@ -137,7 +138,19 @@ export function MemoraLibrary() {
       {failed && <Failed retry={retry} />}
       {!data && !failed && <p className="mm-muted" role="status">{m("loading")}</p>}
       {data && !groups.length && <p className="mm-muted">{m("none")}</p>}
-      {groups.map(({ top, shown }) => (
+      {/* Browsing shows the levels as tiles; a level opens its categories. Searching shows the matching topics. */}
+      {!q && (["de", "en", null] as const).map((lang) => {
+        const levels = groups.filter((g) => languageOf(g.top.name) === lang).map((g) => g.top).sort((a, b) => a.name.localeCompare(b.name));
+        return !!levels.length && (
+          <section key={lang ?? "other"} className="mm-section">
+            {lang && <h2>{m(lang === "de" ? "german" : "english")}</h2>}
+            <div className="mm-tiles">
+              {levels.map((d) => <Tile key={d.id} deck={d} rows={rows} drill onClick={() => open(d)} label={short(d.name).replace(/^(Deutsch|English) /, "")} />)}
+            </div>
+          </section>
+        );
+      })}
+      {q && groups.map(({ top, shown }) => (
         <section key={top.id} className="mm-section">
           <h2><bdi dir="ltr">{short(top.name)}</bdi> · {n(inStudy(rows, top.name).cards)} {m("cards")}</h2>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>

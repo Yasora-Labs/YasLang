@@ -3,10 +3,12 @@
 // <voices dir> holds, in supertonic/, the files of https://huggingface.co/Supertone/supertonic-3
 // (onnx/, voice_styles/ and LICENSE). Cards carry no recordings: the app reads them aloud.
 // Levels written for this app are text files in yaslang/content.
+import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { promisify } from "node:util";
 import { gzipSync } from "node:zlib";
 import { Etude } from "../src/core/engine.ts";
 import { readContent, readTopics } from "./content.ts";
@@ -14,8 +16,8 @@ import { readContent, readTopics } from "./content.ts";
 const [source, voicesDir, out] = process.argv.slice(2);
 if (!source || !voicesDir || !out) throw new Error("usage: build-packages.ts <collection dir> <voices dir> <out dir>");
 
-const VERSION = "3.8.1";
-const MIN_APP = "1.4.2";
+const VERSION = "3.9.0";
+const MIN_APP = "1.4.9";
 // Voices need the app that has their engine.
 const VOICE_APP = "1.4.0";
 // Changes only with the voice files, so a card update does not ask for them again.
@@ -50,6 +52,15 @@ const persian = JSON.parse(readFileSync(join(content, "..", "user-cards-fa.json"
 const fa = (text: string) => `<div class="e-muted" dir="auto">${text.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</div>`;
 /** A word with or without its article is the same card. */
 const bare = (text: string) => text.toLowerCase().replace(/^(der|die|das|the|to) /, "").replace(/[.!?…]+$/, "").trim();
+const run = promisify(execFile);
+/** Automatic IPA (espeak-ng must be installed on the machine that builds the packages). */
+async function ipa(text: string, lang: string): Promise<string> {
+  const plain = text.replace(/<[^>]*>/g, " ").replace(/[*_`]/g, "").trim();
+  const { stdout } = await run("espeak-ng", ["-v", lang === "de" ? "de" : "en-us", "-q", "--ipa", "--", plain]);
+  const said = stdout.split("\n").map((line) => line.trim()).filter(Boolean).join(" ");
+  if (!said) throw new Error(`no IPA for ${text}`);
+  return `[${said}]`;
+}
 const taken = new Set<string>();
 const PACKS: { id: string; language: string; name: string; deck: string; level: string }[] = [];
 for (const [i, l] of LANGUAGES.entries()) {
@@ -69,6 +80,7 @@ for (const [i, l] of LANGUAGES.entries()) {
     const translated = persian[Number(fields.ID!.split("-").at(-1))];
     if (!translated) throw new Error(`no Persian for card ${fields.ID}`);
     for (const [n, field] of ["Meaning", "Example1EN", "Example2EN", "Example3EN"].entries()) if (fields[field]) fields[field] += fa(translated[n]!);
+    if (!fields.IPA) Object.assign(fields, { IPA: await ipa(fields.Target!, l.code), PhoneticSource: "" });
     etude.db.run("UPDATE items SET fields = ? WHERE id = ?", JSON.stringify(fields), row.id);
   }
   for (const [deck, ids] of [...moves].sort(([a], [b]) => a.localeCompare(b))) etude.moveItems(ids, deck);
@@ -83,6 +95,7 @@ for (const [i, l] of LANGUAGES.entries()) {
 const born = JSON.parse(readFileSync(join(content, "..", "first-level.json"), "utf8")) as Record<string, string>;
 // One sentence in three languages serves both courses: each shows its own language first.
 const written = new Set<string>();
+const cards: (() => Promise<() => void>)[] = [];
 for (const name of readdirSync(content).filter((f) => f.endsWith(".txt")).sort()) {
   const level = name.split("-")[0]!.toUpperCase();
   for (const { areas, topics, de, en, fa } of readContent(readFileSync(join(content, name), "utf8"))) {
@@ -92,12 +105,18 @@ for (const name of readdirSync(content).filter((f) => f.endsWith(".txt")).sort()
       const first = born[`${level.toLowerCase()}|${topics[0]}|${de}`] ?? level.toLowerCase();
       if (taken.has(`${l.code} ${level} ${bare(front)}`) || taken.has(`${l.code} ${first.toUpperCase()} ${bare(front)}`)) continue;
       const id = `ym-${first}-${l.code}-${createHash("sha256").update(`${topics[i]}|${front}`).digest("hex").slice(0, 12)}`;
-      etude.upsertItem({ id, type: "basic", deck: `${l.deck} ${level}::${areas[i]}::${topics[i]}`, fields: { front, back, extra: fa } });
+      const [lang, langBack] = i ? ["en", "de"] : ["de", "en"];
+      cards.push(async () => {
+        const fields = { front, back, extra: fa, ipa: await ipa(front, lang!), ipaBack: await ipa(back, langBack!), lang: lang!, langBack: langBack!, level, category: areas[i]!, topic: topics[i]! };
+        return () => etude.upsertItem({ id, type: "basic", deck: `${l.deck} ${level}::${areas[i]}::${topics[i]}`, fields });
+      });
       if (!PACKS.some((p) => p.id === `${l.code}-${level.toLowerCase()}`)) PACKS.push({ id: `${l.code}-${level.toLowerCase()}`, language: l.code, name: `${l.name} ${level}`, deck: `${l.deck} ${level}`, level });
       written.add(`${l.code}-${level}`);
     }
   }
 }
+// espeak-ng runs once per line, several at a time; the order of the cards is kept.
+for (let at = 0; at < cards.length; at += 12) for (const add of await Promise.all(cards.slice(at, at + 12).map((card) => card()))) add();
 // Every level carries the folders planned for it, also the ones without cards yet.
 const filled = new Set(PACKS.map((p) => p.level));
 /** An export leaves out decks without cards, so an empty level names its folders itself. */

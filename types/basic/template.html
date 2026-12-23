@@ -1,7 +1,12 @@
-<div class="prose">{{md:front}}</div>
+{{#level}}<header class="ym-hero"><div class="ym-chips"><span>{{level}}</span><span>{{topic}}</span></div><div class="ym-cat">✦ {{category}}</div></header>{{/level}}
+<div class="prose front">{{md:front}}</div>
+{{#lang}}<button type="button" class="ym-say" data-say="{{front}}" data-lang="{{lang}}" aria-label="Audio">🔊</button>{{/lang}}
+{{#ipa}}<div class="ym-ipa">{{ipa}}</div>{{/ipa}}
 <template data-on="result">
   <div class="e-reveal">
     <div class="prose">{{md:back}}</div>
+    {{#langBack}}<button type="button" class="ym-say" data-say="{{back}}" data-lang="{{langBack}}" aria-label="Audio">🔊</button>{{/langBack}}
+    {{#ipaBack}}<div class="ym-ipa">{{ipaBack}}</div>{{/ipaBack}}
     {{#extra}}<div class="prose e-muted" dir="auto">{{md:extra}}</div>{{/extra}}
   </div>
 </template>

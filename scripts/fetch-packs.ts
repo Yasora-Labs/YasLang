@@ -4,9 +4,9 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const RELEASE = "https://github.com/Yasora-Labs/YasMemora/releases/download/packages-v3.8.1";
+const RELEASE = "https://github.com/Yasora-Labs/YasMemora/releases/download/packages-v3.9.0";
 // The list of that release, pinned: change both together.
-const DIGEST = "8b016f0dec5f3f4a36979a7db8548430847bfae36b0f7b1ee2f20c1d3964b98e";
+const DIGEST = "12f807ac17ad529d490349e05472c3446104e2cba21f2df894b4de7ec449660c";
 const out = join(import.meta.dirname, "..", "web", "public", "packs");
 const hash = (data: Uint8Array) => createHash("sha256").update(data).digest("hex");
 async function get(name: string): Promise<Uint8Array> {

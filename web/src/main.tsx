@@ -21,6 +21,7 @@ import { ErrorBoundary } from "@/components/error-boundary";
 import { applyDevice } from "@/lib/device";
 import { startLiveReload } from "@/lib/live-reload";
 import { Seed } from "@/memora/seed";
+import { UpdateNotice } from "@/memora/update-notice";
 
 void syncBrowserTrafficFromUrl();
 
@@ -60,6 +61,7 @@ createRoot(document.getElementById("root")!).render(
         <App />
         <LectureHost />
         {typeof __YASLANG__ !== "undefined" && <Seed />}
+      {typeof __YASLANG__ !== "undefined" && <UpdateNotice />}
       </I18nProvider>
     </ErrorBoundary>
   </StrictMode>,

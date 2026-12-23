@@ -40,7 +40,7 @@ export const APP_CSP = [
   "img-src 'self' data: blob: https:",
   "media-src 'self' data: blob: https:",
   "font-src 'self' data:",
-  "connect-src 'self' https://yasora-labs.github.io",
+  "connect-src 'self' https://yasora-labs.github.io https://api.github.com",
   // Notes can embed YouTube (privacy-enhanced) and Vimeo players; nothing else frames in the app page.
   "frame-src 'self' https://www.youtube-nocookie.com https://player.vimeo.com",
   "worker-src 'self' blob:",
