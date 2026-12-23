@@ -5,6 +5,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const RELEASE = "https://github.com/Yasora-Labs/YasMemora/releases/download/packages-v3.8.1";
+// The list of that release, pinned: change both together.
+const DIGEST = "8b016f0dec5f3f4a36979a7db8548430847bfae36b0f7b1ee2f20c1d3964b98e";
 const out = join(import.meta.dirname, "..", "web", "public", "packs");
 const hash = (data: Uint8Array) => createHash("sha256").update(data).digest("hex");
 async function get(name: string): Promise<Uint8Array> {
@@ -14,8 +16,11 @@ async function get(name: string): Promise<Uint8Array> {
 }
 
 mkdirSync(out, { recursive: true });
-const { schema, packages } = JSON.parse(new TextDecoder().decode(await get("manifest.json"))) as { schema: number; packages: { url: string; sha256: string }[] };
+const listed = await get("manifest.json");
+if (hash(listed) !== DIGEST) throw new Error("manifest.json: checksum mismatch");
+const { schema, packages } = JSON.parse(new TextDecoder().decode(listed)) as { schema: number; packages: { url: string; sha256: string }[] };
 for (const p of packages) {
+  if (!/^[a-z0-9][a-z0-9._-]*\.ypack$/.test(p.url)) throw new Error(`${p.url}: not a package name`);
   const path = join(out, p.url);
   if (existsSync(path) && hash(readFileSync(path)) === p.sha256) continue;
   const data = await get(p.url);
