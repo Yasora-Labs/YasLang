@@ -59,7 +59,7 @@
   "scripts": {
     "dev": "node --watch src/cli/main.ts serve --dev",
     "dev:web": "vite --config web/vite.config.ts",
-    "build": "vite build --config web/vite.config.ts && vite build --config web/vite.kit.config.ts",
+    "build": "node scripts/fetch-packs.ts && vite build --config web/vite.config.ts && vite build --config web/vite.kit.config.ts",
     "start": "node src/cli/main.ts serve",
     "desktop": "npm --prefix desktop install --no-audit --no-fund --loglevel=error && npm --prefix desktop start",
     "lint": "oxlint --deny-warnings",
@@ -70,7 +70,7 @@
     "site:serve": "node site/tools/serve.mjs",
     "test:wasm": "ETUDE_SQL=wasm node --test \"test/**/*.test.ts\"",
     "test:fuzz": "bash test/fuzz/run.sh",
-    "build:browser": "node src/browser/tools/build-frame.mjs && vite build --config src/browser/vite.config.ts"
+    "build:browser": "node scripts/fetch-packs.ts && node src/browser/tools/build-frame.mjs && vite build --config src/browser/vite.config.ts"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.5",

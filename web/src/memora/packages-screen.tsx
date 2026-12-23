@@ -4,7 +4,7 @@ import { Check, Download, FileUp, HardDrive, Pause, Play, RotateCw, ShieldCheck,
 import { AnkiImportButton } from "@/components/anki-import-button";
 import { api } from "@/lib/api";
 import { navigate } from "@/lib/router";
-import { APP_VERSION, compareVersions, discard, download, manifest, unpack, voiceFiles, PACKAGES_URL, type Package, type PackFile, type Voice } from "./packages";
+import { APP_VERSION, RECORD, compareVersions, discard, download, manifest, unpack, voiceFiles, PACKAGES_URL, type Package, type PackFile, type Voice } from "./packages";
 import { useText } from "./strings";
 import { choose, chosen, setDownloaded, speak, voiceKey, warm, VOICE_CACHE, type Chosen, type Lang } from "./tts";
 
@@ -44,7 +44,6 @@ const WORDS = {
   soon: ["Coming soon", "Demnächst", "به‌زودی"],
 } as const;
 
-const RECORD = "yasmemora.packages";
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 type Record_ = { [id: string]: { version: string } };
 const recorded = (): Record_ => JSON.parse(localStorage.getItem(RECORD) ?? "{}");

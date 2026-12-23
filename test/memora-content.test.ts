@@ -38,6 +38,12 @@ test("content files use only the categories of topics.md", () => {
     for (const row of readContent(readFileSync(join(dir, name), "utf8"))) for (const used of [row.areas[0], row.topics[0]]) assert.ok(known.has(used), `${name}: ${used}`);
 });
 
+test("the pages deploy and the app build carry the same packages", () => {
+  const root = join(import.meta.dirname, "..");
+  const tag = (file: string) => /packages-v[\d.]+/.exec(readFileSync(join(root, file), "utf8"))![0].replace(/\.$/, "");
+  assert.equal(tag("scripts/fetch-packs.ts"), tag(".github/workflows/pages.yml"));
+});
+
 test("the app knows its own version, or packages would call it too old", () => {
   const root = join(import.meta.dirname, "..");
   const built = /versionName "([^"]+)"/.exec(readFileSync(join(root, "android", "app", "build.gradle"), "utf8"))![1]!;

@@ -72,3 +72,12 @@ test("a package that regroups cards removes only the decks it emptied", async ()
   const decks = etude.db.all<{ name: string }>("SELECT name FROM decks WHERE name LIKE 'Lang%' ORDER BY name").map((d) => d.name);
   assert.deepEqual(decks, ["Lang", "Lang::Mixed", "Lang::Mixed::Topic", "Lang::My empty one", "Lang::New", "Lang::New::Topic"]);
 });
+
+test("a package update keeps the learner's own tags", async () => {
+  const etude = await Etude.open(":memory:");
+  const item = { id: "ym-t1", type: "basic", deck: "Lang::Topic", fields: { front: "a", back: "b" } };
+  etude.importPack({ etude: "pack/1", items: [item] }, { keep: true });
+  etude.tagItems(["ym-t1"], ["important"], []);
+  etude.importPack({ etude: "pack/1", items: [{ ...item, deck: "Lang::Other" }] }, { keep: true });
+  assert.equal(etude.db.get<{ n: number }>("SELECT COUNT(*) AS n FROM item_tags WHERE item_id = 'ym-t1' AND tag = 'important'")!.n, 1);
+});

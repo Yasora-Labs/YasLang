@@ -51,3 +51,6 @@ etude-backup*.zip
 *.apk
 *.aab
 /yasmemora/out/
+
+# Learning packages fetched into the build
+web/public/packs/

@@ -35,7 +35,7 @@ jobs:
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: installer
-      - name: Install, start and check the collection is empty
+      - name: Install, start and check its cards install
         shell: pwsh
         run: |
           Start-Process .\YasMemora-Windows-setup.exe -ArgumentList '/S' -Wait
@@ -52,9 +52,15 @@ jobs:
           if (-not $page -or $page.StatusCode -ne 200) { throw 'the app did not serve its page' }
           Start-Sleep 10
           if (-not (Get-Process YasMemora -ErrorAction SilentlyContinue)) { throw 'the app stopped' }
-          $count = python -c "import sqlite3,sys; c=sqlite3.connect(sys.argv[1]); print(c.execute('select count(*) from cards').fetchone()[0], c.execute('select count(*) from reviews').fetchone()[0])" $db
-          "cards and reviews: $count"
-          if ($count -ne '0 0') { throw 'the installer must not carry cards' }
+          # the cards that came with the app install themselves in its window
+          $count = 0
+          foreach ($i in 1..100) {
+            $count = [int](python -c "import sqlite3,sys; print(sqlite3.connect(sys.argv[1]).execute('select count(*) from cards').fetchone()[0])" $db)
+            if ($count -gt 37000) { break }
+            Start-Sleep 3
+          }
+          "cards: $count"
+          if ($count -le 37000) { throw 'the cards did not install' }
       - name: Keep the app log
         if: always()
         shell: pwsh

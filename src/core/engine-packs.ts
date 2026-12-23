@@ -318,13 +318,13 @@ export function importPack(host: PackHost, pack: unknown, opts: { dryRun?: boole
     (pack.items ?? []).forEach((it, i) => {
       try {
         const fields = unpackMedia(store, it.fields ?? {}, !!opts.dryRun);
-        const old = opts.keep ? host.db.get<{ fields: string; deck: string }>("SELECT i.fields, d.name AS deck FROM items i JOIN decks d ON d.id = i.deck_id WHERE i.id = ?", idOf(it.id)) : undefined;
+        const old = opts.keep ? host.db.get<{ fields: string; tags: string; deck: string }>("SELECT i.fields, i.tags, d.name AS deck FROM items i JOIN decks d ON d.id = i.deck_id WHERE i.id = ?", idOf(it.id)) : undefined;
         if (old && old.deck !== it.deck) left.add(old.deck);
         // An update never empties a field or repoints media the collection already has.
         if (old) for (const [k, v] of Object.entries(parse<Record<string, unknown>>(old.fields, {}))) {
           if (v && (!fields[k] || String(v).includes("/media/"))) fields[k] = v;
         }
-        const r = host.upsertItem({ id: idOf(it.id), type: it.type, deck: it.deck, fields, tags: it.tags ?? [], source: it.source ?? "", notes: it.notes ?? "", archived: !!it.archived }, { ord: base + i });
+        const r = host.upsertItem({ id: idOf(it.id), type: it.type, deck: it.deck, fields, tags: old ? [...new Set([...parse<string[]>(old.tags, []), ...(it.tags ?? [])])] : (it.tags ?? []), source: it.source ?? "", notes: it.notes ?? "", archived: !!it.archived }, { ord: base + i });
         report.items[r]++;
       } catch (e) {
         report.errors.push(`${it.id}: ${(e as Error).message}`);

@@ -29,7 +29,7 @@ jobs:
       - run: npm ci --prefix desktop
       - run: npm run build
       - run: node desktop/build.ts
-      - name: Start the AppImage and check it has no cards
+      - name: Start the AppImage and check its cards install
         run: |
           sudo apt-get update -qq && sudo apt-get install -qq -y xvfb >/dev/null
           cd desktop/dist/out
@@ -38,9 +38,16 @@ jobs:
           XDG_DATA_HOME="$RUNNER_TEMP/data" ETUDE_TELEMETRY=0 xvfb-run -a ./squashfs-root/AppRun --no-sandbox > app.log 2>&1 &
           for i in $(seq 1 60); do curl -sf -o /dev/null http://127.0.0.1:4627/ && break; sleep 3; done
           curl -sf -o /dev/null http://127.0.0.1:4627/ || { cat app.log; exit 1; }
-          count=$(python3 -c "import sqlite3,sys; print(sqlite3.connect(sys.argv[1]).execute('select count(*) from cards').fetchone()[0])" "$RUNNER_TEMP/data/YasMemora/collection/yasmemora.db")
+          # the cards that came with the app install themselves in its window
+          db="$RUNNER_TEMP/data/YasMemora/collection/yasmemora.db"
+          count=0
+          for i in $(seq 1 100); do
+            count=$(python3 -c "import sqlite3,sys; print(sqlite3.connect(sys.argv[1]).execute('select count(*) from cards').fetchone()[0])" "$db" 2>/dev/null || echo 0)
+            test "$count" -gt 37000 && break
+            sleep 3
+          done
           echo "cards: $count"
-          test "$count" = 0
+          test "$count" -gt 37000 || { cat app.log; exit 1; }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: linux

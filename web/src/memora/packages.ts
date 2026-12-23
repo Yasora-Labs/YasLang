@@ -1,4 +1,6 @@
 // Downloads learning packages: in resumable parts that survive a restart, checked against the manifest before use.
+/** localStorage key: which package versions are installed. */
+export const RECORD = "yasmemora.packages";
 export const APP_VERSION = "1.4.8";
 export const PACKAGES_URL = "https://yasora-labs.github.io/YasMemora/packages/manifest.json";
 
